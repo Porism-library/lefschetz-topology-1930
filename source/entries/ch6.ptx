@@ -320,9 +320,9 @@
                             Three schematic diagrams, one above another, each a rectangle standing
                             for the product <m>K \times K'</m> of two segments, with the segment
                             <m>K</m> drawn below it and the segment <m>K'</m> drawn at its left.
-                            Some sides of each rectangle are drawn heavy and some light; the heavy
-                            sides are labeled <m>\mathcal{A}^1</m> and the light ones
-                            <m>\mathcal{A}^2</m>. Two curves inside each rectangle, labeled
+                            Some sides of each rectangle are drawn heavy and some light; in each
+                            diagram the label <m>\mathcal{A}^1</m> stands under the bottom side and
+                            the label <m>\mathcal{A}^2</m> beside the right side. Two curves inside each rectangle, labeled
                             <m>\Gamma^1_n</m> and <m>\Gamma^2_n</m>, cross each other. In the top
                             diagram the ends of <m>K</m> are labeled <m>L^1</m> and <m>L^2</m> and
                             those of <m>K'</m> are labeled <m>L'^1</m> (below) and <m>L'^2</m>
@@ -330,7 +330,8 @@
                             diagram both ends of <m>K</m> are labeled <m>L</m> and both ends of
                             <m>K'</m> are labeled <m>L'</m>; the top and bottom sides are heavy. In
                             the bottom diagram the ends are labeled in the same way, and the left
-                            and right sides are heavy.
+                            and right sides are heavy, so that here <m>\mathcal{A}^2</m> marks a
+                            heavy side and <m>\mathcal{A}^1</m> a light one.
                         </p>
                     </description>
                 </image>

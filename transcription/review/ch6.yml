@@ -1,0 +1,11 @@
+entry: ch6
+decisions:
+  - pdf_page: 265
+    pdf_pages: [265, 266]   # figure printed on PDF 265, but placed in the file after the PDF 266 page marker
+    where: "No. 4, Fig. 15 (ch6-fig-15), image description"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The description said heavy sides are labelled A^1 and light ones A^2. The page puts A^1 under the bottom side and A^2 beside the right side in every diagram, and in the bottom diagram the right side is heavy and the bottom light. The description now says where the labels stand, and says that in the bottom diagram A^2 marks a heavy side and A^1 a light one."
+summary: "The single finding (the alt-text of Fig. 15 got the heavy and light sides of the bottom diagram wrong) is confirmed on the page and fixed in the image description. The reviewer found nothing else and I added nothing."
