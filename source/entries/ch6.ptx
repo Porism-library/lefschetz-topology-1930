@@ -21,7 +21,7 @@
             complexes, with the result that we have a central formula,
             <xref ref="ch6-eq-22" text="custom">(22)</xref>, which includes all known similar
             formulas as special cases. The extension to arbitrary compact metric spaces will be
-            given in Ch. VII, § 6<!-- XREF: Ch. VII, section 6 (ch7-sec-6) -->.
+            given in Ch. VII, <xref ref="ch7-sec-6" text="custom">§ 6</xref>.
         </p>
         <p>
             An elementary example will serve to illustrate the problem and its solution. A
@@ -2183,7 +2183,7 @@
                 identity and <m>\tau = +1</m>. If <m>T</m> is an attraction towards <m>P</m>, each
                 point of <m>H_{n-1}</m> is transformed into its antipode, hence
                 <m>UH_{n-1} = (-1)^n H_{n-1}</m> and <m>\tau = (-1)^n</m>. Taking coördinate
-                systems, after the manner considered in more detail in Ch. VIII, § 2<!-- XREF: Ch. VIII, section 2 (ch8-sec-2) -->,
+                systems, after the manner considered in more detail in Ch. VIII, <xref ref="ch8-sec-2" text="custom">§ 2</xref>,
                 or else as in our paper <xref ref="bibliography-lefschetz-8" text="custom">[8]</xref>,
                 No. 60, we find, by the simplest possible calculation, that the respective
                 contributions to the Kronecker index, are respectively <m>(-1)^n</m> and
@@ -2233,7 +2233,7 @@
                 relation to the fixed point problem, see the summary by Feigl
                 <xref ref="bibliography-feigl-2" text="custom">[2]</xref>, where quite complete
                 references will also be found, notably to some recent work by Hopf. See also
-                Ch. VIII, No. 15<!-- XREF: Ch. VIII, article 15 (ch8-art-15) -->.
+                Ch. VIII, <xref ref="ch8-art-15" text="custom">No. 15</xref>.
             </p>
         </subsection>
     </section>

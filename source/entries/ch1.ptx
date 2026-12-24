@@ -257,7 +257,7 @@
                 <m>K_2</m>. Then <m>K_2</m> plus the segment do not constitute a complex. On the
                 other hand, assuming <m>A^0</m> on the spherical part of <m>K_2</m>, let us draw
                 the segment <m>A^0 A^1</m>. That segment plus <m>K_2</m> constitute a new
-                <m>K_2</m>.<!-- Original: footnote * --><fn xml:id="ch1-fn-3">One restriction which our definition imposes on the simplicial complex is of a more arbitrary nature; viz., that the complex be actually representable as a polyhedron in Euclidean space of sufficiently high dimension. Less restrictive conditions are usually imposed which, for example, allow a circle to be represented as a <m>1</m>-complex by two <m>1</m>-cells incident with two <m>0</m>-cells. We have imposed this restriction for the sake of the added convenience of applying to our complexes the notions of straightness and distance implicit in their Euclidean prototypes. As a matter of fact it is removed together with many others in the generalisation of complexes at the end of Ch. II.<!-- XREF: Ch. II, the closing sections on generalized complexes (entry ch2) --></fn>
+                <m>K_2</m>.<!-- Original: footnote * --><fn xml:id="ch1-fn-3">One restriction which our definition imposes on the simplicial complex is of a more arbitrary nature; viz., that the complex be actually representable as a polyhedron in Euclidean space of sufficiently high dimension. Less restrictive conditions are usually imposed which, for example, allow a circle to be represented as a <m>1</m>-complex by two <m>1</m>-cells incident with two <m>0</m>-cells. We have imposed this restriction for the sake of the added convenience of applying to our complexes the notions of straightness and distance implicit in their Euclidean prototypes. As a matter of fact it is removed together with many others in the generalisation of complexes at the end of <xref ref="ch2" text="custom">Ch. II</xref>.</fn>
             </p>
             <!-- Original: Fig. 1 (set in the middle of the sentence "at a point R / on a 2-cell", PDF 28) -->
             <figure xml:id="ch1-fig-1">
@@ -538,7 +538,7 @@
                 order, so there may be developed a theory of complexes without the theory of
                 orientation. This has been done in fact by Veblen and Alexander
                 [22]<!-- XREF: Bibliography, Veblen and Alexander [22] -->, very extensively in
-                Veblen's Colloquium Lectures [5]<!-- XREF: Bibliography, Veblen [5] -->. Such a
+                Veblen's Colloquium Lectures [<xref ref="bibliography-veblen-5" text="custom">5</xref>]. Such a
                 theory presents indeed a good deal of merit on the score of simplicity. But on the
                 one hand its theorems are as
                 <!-- page 15 (PDF 31) -->
@@ -587,9 +587,9 @@
             </p>
             <p>
                 Relations such as <xref ref="ch1-eq-2"/> and their generalizations are due to
-                Poincaré [2]<!-- XREF: Bibliography, Poincaré [2] -->. However, he used
+                Poincaré [<xref ref="bibliography-poincare-2" text="custom">2</xref>]. However, he used
                 <m>\equiv</m> in place of the very convenient <m>\to</m> introduced by Alexander
-                [19]<!-- XREF: Bibliography, Alexander [19] -->.
+                [<xref ref="bibliography-alexander-19" text="custom">19</xref>].
             </p>
             <p>
                 Strictly speaking, what we have said has no application to zero-simplexes. It is
@@ -760,18 +760,18 @@
                 will be called <em>relative</em> or <em>modular.</em>
             </p>
             <p>
-                Historically, absolute chains and their theory go back to Poincaré [2, 3,
-                4]<!-- XREF: Bibliography, Poincaré [2, 3, 4] -->. Boundary relations and chains
-                mod 2 were first considered by Tietze [1]<!-- XREF: Bibliography, Tietze [1] -->,
+                Historically, absolute chains and their theory go back to Poincaré [<xref ref="bibliography-poincare-2" text="custom">2</xref>, <xref ref="bibliography-poincare-3" text="custom">3</xref>,
+                <xref ref="bibliography-poincare-4" text="custom">4</xref>]. Boundary relations and chains
+                mod 2 were first considered by Tietze [<xref ref="bibliography-tietze-1" text="custom">1</xref>],
                 then by Veblen-Alexander [22]<!-- XREF: Bibliography, Veblen and Alexander [22] -->
                 <!-- page 19 (PDF 35) -->
                 and their theory systematically developed by Veblen
-                [5]<!-- XREF: Bibliography, Veblen [5] -->. They present many features of
+                [<xref ref="bibliography-veblen-5" text="custom">5</xref>]. They present many features of
                 exceptional simplicity due mainly to the fact that in dealing with them
                 orientation may be disregarded. The case of the general <m>m</m> was introduced
-                and studied at length by Alexander [19]<!-- XREF: Bibliography, Alexander [19] -->.
+                and studied at length by Alexander [<xref ref="bibliography-alexander-19" text="custom">19</xref>].
                 Chains and boundary relations mod <m>L</m> or mod <m>(L, m)</m> were first
-                considered in our papers [12, 14]<!-- XREF: Bibliography, Lefschetz [12, 14] -->.
+                considered in our papers [<xref ref="bibliography-lefschetz-12" text="custom">12</xref>, <xref ref="bibliography-lefschetz-14" text="custom">14</xref>].
                 It will be found that practically the whole of known Combinatorial Analysis Situs
                 can be extended to the most general modular system.
             </p>
@@ -1182,7 +1182,7 @@
                 canonical reduction of a pair of matrices <m>\boldsymbol{a}</m>,
                 <m>\boldsymbol{b}</m> such that <m>\boldsymbol{a}\boldsymbol{b} = 0</m>. It is
                 implicit in a topological proposition given by Veblen
-                [5]<!-- XREF: Bibliography, Veblen [5] -->. Suppose indeed that
+                [<xref ref="bibliography-veblen-5" text="custom">5</xref>]. Suppose indeed that
                 <!-- page 26 (PDF 42) -->
                 <!-- The diagonal block is boxed in the original by a rule below it and a rule to its right. -->
                 <md>
@@ -1609,7 +1609,7 @@
                 elements of that base. <xref ref="ch1-thm-2" text="custom">Theorem II</xref> is
                 then a statement of a well known theorem on finite Abelian groups, but most proofs
                 given for it are rather involved and indirect. The very simple one just given has
-                recently been published by Alexander [20]<!-- XREF: Bibliography, Alexander [20] -->.
+                recently been published by Alexander [<xref ref="bibliography-alexander-20" text="custom">20</xref>].
             </p>
         </subsection>
 
@@ -1625,7 +1625,7 @@
                 <m>tx \sim 0</m> merely implies that <m>x</m> is a zero-divisor, not that it is
                 <m>\sim 0</m>. In many questions of analysis situs this introduces great
                 simplifications, as exemplified in our paper
-                [14]<!-- XREF: Bibliography, Lefschetz [14] -->.
+                [<xref ref="bibliography-lefschetz-14" text="custom">14</xref>].
             </p>
             <p>
                 Another notion of great importance is that of the independence of the elements of
@@ -1656,7 +1656,7 @@
                 <p>
                     The notion of modulus may be extended to linear combinations with rational
                     coefficients. This can be done freely when dealing with <m>\approx</m> and shall
-                    be done exclusively in Ch. VII.<!-- XREF: Ch. VII (entry ch7) -->
+                    be done exclusively in <xref ref="ch7" text="custom">Ch. VII</xref>.
                 </p>
             </remark>
         </subsection>
@@ -1673,7 +1673,7 @@
                 We have already outlined in an example
                 (<xref ref="ch1-art-16" text="custom">No. 16</xref>) the direction in which the
                 preceding arithmetical discussion is to be applied. The treatment follows closely
-                that of Veblen [5]<!-- XREF: Bibliography, Veblen [5] -->. It rests essentially
+                that of Veblen [<xref ref="bibliography-veblen-5" text="custom">5</xref>]. It rests essentially
                 upon a proper choice of moduli <m>\mathfrak{M}</m>, <m>\mathfrak{M}^0</m>. There
                 are four different choices according to the particular type of modular relation
                 chosen.
@@ -1697,7 +1697,7 @@
                 <em><m>p</m>-th torsion coefficients</em> and will be denoted by
                 <m>\theta_i^p</m>. They were
                 <!-- page 35 (PDF 51) -->
-                first introduced by Poincaré [3]<!-- XREF: Bibliography, Poincaré [3] -->. The
+                first introduced by Poincaré [<xref ref="bibliography-poincare-3" text="custom">3</xref>]. The
                 dimension of <m>\mathfrak{M} \bmod \mathfrak{M}^0</m> is designated by
                 <m>R_p(K)</m> and will be called the <em><m>p</m>-th Betti number of
                 <m>K</m>.</em>
@@ -1917,9 +1917,9 @@
                 </md>
             </p>
             <p>
-                The preceding reduction is essentially Poincaré's [3,
-                4]<!-- XREF: Bibliography, Poincaré [3, 4] -->, with the important improvement,
-                due to Veblen [5]<!-- XREF: Bibliography, Veblen [5] -->, that
+                The preceding reduction is essentially Poincaré's [<xref ref="bibliography-poincare-3" text="custom">3</xref>,
+                <xref ref="bibliography-poincare-4" text="custom">4</xref>], with the important improvement,
+                due to Veblen [<xref ref="bibliography-veblen-5" text="custom">5</xref>], that
                 <!-- page 39 (PDF 55) -->
                 all incidence matrices are simultaneously reduced to the quasi-canonical form. The
                 application to relative boundary relations is found here for the first time.
@@ -2242,7 +2242,7 @@
                     <p>
                         When all the Betti numbers <m>R(K; L)</m> and <m>R(K; L, m)</m> are known
                         the torsion coefficients can be calculated. (Alexander
-                        [19]<!-- XREF: Bibliography, Alexander [19] -->).
+                        [<xref ref="bibliography-alexander-19" text="custom">19</xref>]).
                     </p>
                 </statement>
             </proposition>
@@ -2401,7 +2401,7 @@
             <p>
                 When <m>L</m> is of dimension <m>\lt n - 1</m>, we have an <em>absolute
                 circuit</em> or circuit in the sense of Lennes [1]<!-- XREF: Bibliography, Lennes [1] -->
-                (<m>n = 3</m>) and Veblen [5]<!-- XREF: Bibliography, Veblen [5] --> (any
+                (<m>n = 3</m>) and Veblen [<xref ref="bibliography-veblen-5" text="custom">5</xref>] (any
                 <m>n</m>). Simple examples of absolute circuits are: (1) an <m>n</m>-sphere,
                 <m>H_n</m>, in which each <m>(n - 1)</m>-cell is incident with exactly two
                 <m>n</m>-cells; (2) the configuration resulting from pinching a meridian circle of
@@ -2452,7 +2452,7 @@
                 <!-- page 47 (PDF 63) -->
                 <m>n</m>-cells of it. Whenever this holds the circuit is said to be
                 <em>simple.</em> The simple circuit is the same thing as the <em>pseudo-manifold</em>
-                of Brouwer [8]<!-- XREF: Bibliography, Brouwer [8] -->. For the applications we
+                of Brouwer [<xref ref="bibliography-brouwer-8" text="custom">8</xref>]. For the applications we
                 have the important
             </p>
             <!-- Original: unnumbered Theorem (run-in heading in small capitals), PDF 63 -->
@@ -2859,7 +2859,7 @@
             <title/>
             <p>
                 In the paper in which he introduced torsion
-                [4]<!-- XREF: Bibliography, Poincaré [4] --> Poincaré associated its presence with
+                [<xref ref="bibliography-poincare-4" text="custom">4</xref>] Poincaré associated its presence with
                 certain types of chains. As he defines them they are configurations which
                 generalize the twisted Möbius strip. As Poincaré has it, the presence of torsion
                 for the dimension <m>n</m> is evidence of a sort of internal twist or torsion
@@ -3502,10 +3502,10 @@
                 answer is affirmative. For accounts which deal with problems of this sort the reader
                 is referred to the Encyklopädie article of Dehn-Heegard
                 [2]<!-- XREF: Bibliography, Dehn and Heegaard [2] --> and to the more recent writings
-                of Weyl [3]<!-- XREF: Bibliography, Weyl [3] -->, Bilz
-                [1]<!-- XREF: Bibliography, Bilz [1] -->, Newman [1, 2, 3,
-                4]<!-- XREF: Bibliography, Newman [1, 2, 3, 4] -->, Alexander
-                [21]<!-- XREF: Bibliography, Alexander [21] -->.
+                of Weyl [<xref ref="bibliography-weyl-3" text="custom">3</xref>], Bilz
+                [<xref ref="bibliography-bilz-1" text="custom">1</xref>], Newman [<xref ref="bibliography-newman-1" text="custom">1</xref>, <xref ref="bibliography-newman-2" text="custom">2</xref>, <xref ref="bibliography-newman-3" text="custom">3</xref>,
+                <xref ref="bibliography-newman-4" text="custom">4</xref>], Alexander
+                [<xref ref="bibliography-alexander-21" text="custom">21</xref>].
             </p>
             <p>
                 We shall not attempt to develop the theory in this manner. Since we are dealing
@@ -3835,7 +3835,7 @@
                 of the <m>E_{r+1}</m>'s coincides with the star. The result of replacing in
                 <m>K</m> the star of <m>E_p</m> by <m>A + \sum E_{r+1}</m> is called an
                 <em>elementary</em> subdivision of <m>K</m> (Alexander,
-                [19]<!-- XREF: Bibliography, Alexander [19] -->). In the simple 2-complex
+                [<xref ref="bibliography-alexander-19" text="custom">19</xref>]). In the simple 2-complex
                 represented by the solid lines of the accompanying figure, the dotted lines
                 indicate a typical elementary subdivision.
             </p>
@@ -3897,8 +3897,8 @@
                 this way, using in turn the stars of <m>E_n^3, \cdots, E_0^{\alpha_0}</m>, we
                 finally reach a complex <m>K'</m> called the first <em>derived</em> complex of
                 <m>K</m>. The operation of obtaining <m>K'</m> from <m>K</m> is called <em>regular
-                subdivision</em> (Poincaré [3]<!-- XREF: Bibliography, Poincaré [3] -->, Veblen
-                [5]<!-- XREF: Bibliography, Veblen [5] -->). The result of two successive
+                subdivision</em> (Poincaré [<xref ref="bibliography-poincare-3" text="custom">3</xref>], Veblen
+                [<xref ref="bibliography-veblen-5" text="custom">5</xref>]). The result of two successive
                 applications of regular subdivision, i. e. the derived complex of the derived
                 complex, will be called the <em>second derived</em> complex of <m>K</m>, etc. By
                 <q>the derived complex</q> we shall generally understand the first derived.
@@ -4077,7 +4077,7 @@
                 showing that when any <m>p</m>-cell is replaced by two new <m>p</m>-cells with a
                 common <m>(p - 1)</m>-face, all cells being convex, the homology characters are
                 unchanged. In this reduced form this proposition is due to Tietze
-                [1]<!-- XREF: Bibliography, Tietze [1] -->.
+                [<xref ref="bibliography-tietze-1" text="custom">1</xref>].
             </p>
             <p>
                 We may assume that <m>E_p^1</m> is the altered cell and call <m>E'_p</m>,

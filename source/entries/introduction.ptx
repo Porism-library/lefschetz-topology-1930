@@ -21,8 +21,8 @@
             When <m>B</m> coincides with <m>A</m> we write <m>B = A</m>.
             Negation of a relation is designated by drawing a line through its symbol,
             as <m>A \not\subset B</m>, <m>A \neq B</m>, etc.</fn>
-            [1]<!-- XREF: Bibliography, Fréchet [1] -->. On these questions the reader will consult
-            with profit the interesting papers by Chittenden [1, 2]<!-- XREF: Bibliography, Chittenden [1, 2] -->.
+            [<xref ref="bibliography-frechet-1" text="custom">1</xref>]. On these questions the reader will consult
+            with profit the interesting papers by Chittenden [<xref ref="bibliography-chittenden-1" text="custom">1</xref>, <xref ref="bibliography-chittenden-2" text="custom">2</xref>].
         </p>
     </section>
 
@@ -208,7 +208,7 @@
             of neighborhoods is replaced by an equivalent set. From the very general type of
             space considered so far we proceed to what might be termed <q>working spaces</q> by
             imposing restrictive axioms upon the neighborhoods. The set in widest use today goes
-            back to Hausdorff [1]<!-- XREF: Bibliography, Hausdorff [1] --> and characterizes
+            back to Hausdorff [<xref ref="bibliography-hausdorff-1" text="custom">1</xref>] and characterizes
             what we shall call a <em>Hausdorff space.</em> It consists of
             <xref ref="introduction-axiom-1" text="custom">Axiom I</xref> plus the following
             three:
@@ -318,7 +318,7 @@
         </p>
         <p>
             From these two properties one may deduce, as observed by Lindenbaum
-            [1]<!-- XREF: Bibliography, Lindenbaum [1] -->, the other two usually ascribed to
+            [<xref ref="bibliography-lindenbaum-1" text="custom">1</xref>], the other two usually ascribed to
             the distance:
         </p>
         <p>
@@ -385,9 +385,9 @@
             <em>metrisable</em> (susceptible of having a distance function affixed to it)? In
             the light of the preceding remarks it is largely answered for all spaces that offer
             any interest by the following fundamental theorem due to Urysohn
-            [1, 2]<!-- XREF: Bibliography, Urysohn [1, 2] -->, with an important complement
+            [<xref ref="bibliography-urysohn-1" text="custom">1</xref>, <xref ref="bibliography-urysohn-2" text="custom">2</xref>], with an important complement
             regarding the condition of regularity by Tychonoff
-            [1]<!-- XREF: Bibliography, Tychonoff [1] -->:
+            [<xref ref="bibliography-tychonoff-1" text="custom">1</xref>]:
         </p>
         <!-- Original: unnumbered statement in italics, no heading, PDF 22 -->
         <theorem xml:id="introduction-thm-urysohn">
@@ -424,7 +424,7 @@
         <title/>
         <p>
             An important result obtained in recent years is the proof by Alexandroff
-            [10]<!-- XREF: Bibliography, Alexandroff [10] --> that compact metric spaces can be
+            [<xref ref="bibliography-alexandroff-10" text="custom">10</xref>] that compact metric spaces can be
             indefinitely approximated by certain polyhedral configurations, the
             <em>complexes.</em> The topological theory of complexes acquires thus a fundamental
             importance; it is in truth the necessary first step in a general study of metric

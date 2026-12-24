@@ -18,7 +18,7 @@
         </p>
         <p>
             The present Chapter is strictly combinatorial in scope, and the true topological
-            questions raised will be taken up in Chapter VII. <!-- XREF: Chapter VII (entry ch7) -->
+            questions raised will be taken up in <xref ref="ch7" text="custom">Chapter VII</xref>. 
             We first make a thorough study of the general theory of manifolds, then take up their
             duality theory. This is a live question and it may not be amiss to recall its present
             status (1929). There were at first in existence three unrelated groups of relations:
@@ -256,8 +256,8 @@
                 if <m>E_n</m> is a cell of <m>K</m>, <m>Lk(E_n)</m> is a <m>K_{-1}</m> or an
                 <m>H_{-1}</m>. The part here played by the null set is wholly analogous to that
                 which it plays in the definition of dimensionality by Urysohn-Menger. Another
-                instance of the same thing occurs later (Ch. IV, § 5).
-                <!-- XREF: Ch. IV, § 5 (entry ch4) -->
+                instance of the same thing occurs later (Ch. IV, <xref ref="ch4-sec-5" text="custom">§ 5</xref>).
+                
             </p>
             <p>
                 The generic notation for an <m>n</m>-manifold will be <m>M_n</m>.
@@ -1227,8 +1227,8 @@
                 <xref ref="bibliography-poincare-3" text="custom">[3]</xref>, which he called
                 <q>polyèdre réciproque</q>. The derivation of the duality relations and
                 <!-- page 133 (PDF 149) -->
-                a good part of the intersection theory to be taken up in Ch. IV
-                <!-- XREF: Ch. IV (entry ch4) -->
+                a good part of the intersection theory to be taken up in <xref ref="ch4" text="custom">Ch. IV</xref>
+                
                 rest on the properties of dual complexes.
             </p>
         </subsection>
@@ -1506,7 +1506,7 @@
             <title/>
             <p>
                 The number <m>\beta_p \beta_{n-p} \beta_n = \pm 1</m> is what we shall designate
-                later (Ch. IV) <!-- XREF: Ch. IV (entry ch4) --> as the <em>Kronecker index</em> of
+                later (<xref ref="ch4" text="custom">Ch. IV</xref>)  as the <em>Kronecker index</em> of
                 <m>E_p</m> and <m>E^*_{n-p}</m>. We leave aside for the present all questions
                 pertaining to it, contenting ourselves with the little that we need for the
                 immediate sequel. Since this number is fixed any two <m>\beta</m>'s will determine
@@ -1713,8 +1713,8 @@
                 and of <m>K - L^2</m> mod <m>L^1</m>. As we shall see <em>they include all duality
                 relations between the homology characters as special cases.</em> For the present we
                 are dealing exclusively with the characters of <q>polyhedral</q> configurations.
-                The extension to the general case will be found in Ch. VII, § 3.
-                <!-- XREF: Ch. VII, § 3 (entry ch7) -->
+                The extension to the general case will be found in Ch. VII, <xref ref="ch7-sec-3" text="custom">§ 3</xref>.
+                
             </p>
             <p>
                 We have just stated that we have polyhedral configurations throughout, whereas at
@@ -1980,8 +1980,8 @@
             <remark xml:id="ch3-remark-34">
                 <p>
                     Alexander's complete result holds for any <m>L</m> immersed in <m>H</m> and not
-                    merely for a subcomplex of <m>H</m>. It will be taken up in Ch. VII §§ 3, 4,
-                    <!-- XREF: Ch. VII, §§ 3, 4 (entry ch7) -->
+                    merely for a subcomplex of <m>H</m>. It will be taken up in Ch. VII <xref ref="ch7-sec-3" text="custom">§§ 3</xref>, <xref ref="ch7-sec-4" text="custom">4</xref>,
+                    
                     together with the extension of <xref ref="ch3-eq-7" text="custom">(7)</xref>.
                     It may be pointed out incidentally that <em>no similar extensions for torsion
                     numbers (i. e. of Formula <xref ref="ch3-eq-17-prime" text="custom">(17')</xref>)
@@ -2441,7 +2441,7 @@
             <p>
                 The chain <m>C_{q-p-1}</m> is the <em>trace</em> of <m>D_q</m> on
                 <m>K_{\pi-p-1}</m>. We shall find traces of that type very useful in an important
-                connection in Ch. IV, § 6. <!-- XREF: Ch. IV, § 6 (entry ch4) --> We have then
+                connection in Ch. IV, <xref ref="ch4-sec-6" text="custom">§ 6</xref>.  We have then
                 <!-- Original: (27) -->
                 <md xml:id="ch3-eq-27" number="yes">
                     D_q = (\sigma_p, \mathit{trace}\ D_q) + \cdots
