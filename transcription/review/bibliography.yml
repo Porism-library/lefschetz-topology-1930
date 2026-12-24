@@ -1,0 +1,10 @@
+entry: bibliography
+decisions:
+  - pdf_page: 423
+    where: "Vietoris 2, the word \"Symmetrie\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "German title \"Über die Symmetrie der Zusammenhangszahlen ...\"; the page prints Symmetrie, which is the correct German word, not OCR damage"
+summary: "The Claude reviewer found no errors. The one automatic check, \"Symmetrie\" in Vietoris 2, is correct German as printed and is rejected. The transcription is unchanged."

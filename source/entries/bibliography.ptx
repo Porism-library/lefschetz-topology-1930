@@ -1,7 +1,861 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="bibliography" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bibliography</title>
-    <p>
-        Not yet transcribed (printed pages 393-407).
+    <!-- page 393 (PDF 409) -->
+    <!-- The bibliography is printed as a list of authors in alphabetical order, each with
+         their works numbered 1, 2, ...; the text cites them as "Author [n]". Each author is
+         a paragraph holding an ordered list, so that the printed numbers are kept; each work
+         has the xml:id bibliography-AUTHOR-N. Journal and book titles are pubtitle (the
+         original sets everything in roman; its volume numbers are in bold, not kept). -->
+
+    <p xml:id="bibliography-alexander">
+        Alexander, J. W.
+        <ol>
+            <li xml:id="bibliography-alexander-1">Sur les cycles des surfaces algébriques et sur une définition topologique de l'invariant de Zeuthen-Segre. <pubtitle>Rendic. dei Lincei</pubtitle> (2) 23 (1914), 55<ndash/>62.</li>
+            <li xml:id="bibliography-alexander-2">A proof of the invariance of certain constants of analysis situs. <pubtitle>Trans. Am. M. S.</pubtitle> 16 (1915), 148<ndash/>154.</li>
+            <li xml:id="bibliography-alexander-3">Normal forms for one- and two-sided surfaces. <pubtitle>Annals of Math.</pubtitle> (2) 16 (1915), 158<ndash/>161.</li>
+            <li xml:id="bibliography-alexander-4">Note on two three-dimensional manifolds with the same group. <pubtitle>Trans. Am. M. S.</pubtitle> 20 (1919), 339<ndash/>342.</li>
+            <li xml:id="bibliography-alexander-5">Note on Riemann spaces. <pubtitle>Bull. Am. M. S.</pubtitle> 26 (1920), 370<ndash/>372.</li>
+            <li xml:id="bibliography-alexander-6">On transformations with invariant points. <pubtitle>Trans. Am. M. S.</pubtitle> 23 (1922), 89<ndash/>95.</li>
+            <li xml:id="bibliography-alexander-7">A proof of Jordan's theorem about a simple closed curve. <pubtitle>Annals of Math.</pubtitle> (2) 21 (1919), 180<ndash/>184.</li>
+            <li xml:id="bibliography-alexander-8">A proof and extension of the Jordan-Brouwer separation theorem. <pubtitle>Trans. Am. M. S.</pubtitle> 23 (1922), 333<ndash/>349.</li>
+            <li xml:id="bibliography-alexander-9">Invariant points of a surface transformation of a given class. <pubtitle>Trans. Am. M. S.</pubtitle> 25 (1923), 173<ndash/>184.</li>
+            <li xml:id="bibliography-alexander-10">A lemma on a system of knotted curves. <pubtitle>Proc. Nat. Acad.</pubtitle> 9 (1923), 93<ndash/>95.</li>
+            <li xml:id="bibliography-alexander-11">On the deformation of an <m>n</m>-cell. <pubtitle>Proc. Nat. Acad.</pubtitle> 9 (1923), 406<ndash/>407.</li>
+            <li xml:id="bibliography-alexander-12">On the subdivision of three-space by a polyhedron. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 6<ndash/>8.</li>
+            <li xml:id="bibliography-alexander-13">An example of a simply connected surface bounding a region which is not simply connected. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 8<ndash/>10.</li>
+            <li xml:id="bibliography-alexander-14">Remarks on a point set constructed by Antoine. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 10<ndash/>12.</li>
+            <li xml:id="bibliography-alexander-15">New topological invariants expressible as tensors. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 99<ndash/>101.</li>
+            <li xml:id="bibliography-alexander-16">On certain new topological invariants of a manifold. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 101<ndash/>103.</li>
+            <li xml:id="bibliography-alexander-17">Topological invariants of a manifold. <pubtitle>Proc. Nat. Acad.</pubtitle> 10 (1924), 493<ndash/>494.</li>
+            <!-- page 394 (PDF 410) -->
+            <li xml:id="bibliography-alexander-18">On the intersection invariants of a manifold. <pubtitle>Proc. Nat. Acad.</pubtitle> 11 (1925), 143<ndash/>146.</li>
+            <li xml:id="bibliography-alexander-19">Combinatorial analysis situs, I. <pubtitle>Trans. Am. M. S.</pubtitle> 28 (1926), 301<ndash/>329.</li>
+            <!-- A reader's pencil marks in the margin beside items 20 and 23 are not transcribed. -->
+            <li xml:id="bibliography-alexander-20">Topological invariants of knots and links. <pubtitle>Trans. Am. M. S.</pubtitle> 30 (1928). 275<ndash/>306.</li>
+            <li xml:id="bibliography-alexander-21">The combinatorial theory of complexes. <pubtitle>Annals of Math.</pubtitle> (2) 31 (1930), 294<ndash/>322.</li>
+            <li xml:id="bibliography-alexander-22">(With Veblen) Manifolds of <m>n</m> dimensions. <pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 163<ndash/>178.</li>
+            <li xml:id="bibliography-alexander-23">(With Briggs, G. B.) On types of knotted curves. <pubtitle>Annals of Math.</pubtitle> (2) 28 (1927), 562<ndash/>586.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-alexandroff">
+        Alexandroff, P.
+        <ol>
+            <li xml:id="bibliography-alexandroff-1">Zur Begründung der <m>n</m>-dimensionalen mengentheoretischen Topologie. <pubtitle>Math. Ann.</pubtitle> 94 (1925), 296<ndash/>308.</li>
+            <li xml:id="bibliography-alexandroff-2">Simpliziale Approximationen in der allgemeinen Topologie. <pubtitle>Math. Ann.</pubtitle> 96 (1925), 488<ndash/>511.</li>
+            <li xml:id="bibliography-alexandroff-3">Über kombinatorische Eigenschaften allgemeiner Kurven. <pubtitle>Math. Ann.</pubtitle> 96 (1925), 512<ndash/>554.</li>
+            <li xml:id="bibliography-alexandroff-4">Darstellung der Grundzüge der Urysohnschen Dimensionstheorie. <pubtitle>Math. Ann.</pubtitle> 98 (1926), 31<ndash/>63.</li>
+            <li xml:id="bibliography-alexandroff-5">Über den allgemeinen Dimensionsbegriff und seine Beziehung zur elementaren geometrischen Anschauung. <pubtitle>Math. Ann.</pubtitle> 98 (1926). 617<ndash/>636.</li>
+            <li xml:id="bibliography-alexandroff-6">Über die Dualität zwischen den Zusammenhangszahlen einer abgeschlossenen Menge und des zu ihr komplementären Raumes. <pubtitle>Göttinger Nachr.</pubtitle> (1927).</li>
+            <li xml:id="bibliography-alexandroff-7">Une définition des nombres de Betti pour un ensemble fermé quelconque. <pubtitle>Comptes Rendus</pubtitle> 184 (1927), 317<ndash/>319.</li>
+            <li xml:id="bibliography-alexandroff-8">Sur la décomposition de l'espace par des ensembles fermés. <pubtitle>Comptes Rendus</pubtitle> 184 (1927), 425<ndash/>428.</li>
+            <li xml:id="bibliography-alexandroff-9">Une généralisation nouvelle du théorème de Phragmén-Brouwer. <pubtitle>Comptes Rendus</pubtitle> 184 (1927), 575<ndash/>577.</li>
+            <li xml:id="bibliography-alexandroff-10">Untersuchungen über Gestalt und Lage abgeschlossener Mengen beliebiger Dimension. <pubtitle>Annals of Math.</pubtitle> (2) 30 (1928), 101<ndash/>187.</li>
+            <li xml:id="bibliography-alexandroff-11">Sur la théorie de la dimension. <pubtitle>Comptes Rendus</pubtitle> 190 (1930), 1102<ndash/>1105.</li>
+            <li xml:id="bibliography-alexandroff-12">(With Urysohn, P.) Mémoire sur les espaces topologiques compacts. <pubtitle>Verhand. der Akad. van Wetensch. Amsterdam</pubtitle>, Deel XIV (1929), 1<ndash/>96.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-antoine">
+        Antoine, L.
+        <ol>
+            <li xml:id="bibliography-antoine-1">Sur l'homéomorphie de deux figures et de leurs voisinages. <pubtitle>Journal de Math.</pubtitle> (8) 4 (1921), 221<ndash/>325.</li>
+            <li xml:id="bibliography-antoine-2">Sur les ensembles parfaits partout discontinus. <pubtitle>Comptes Rendus</pubtitle> 173 (1921), 284<ndash/>285.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-artin">
+        Artin, E.
+        <ol>
+            <li xml:id="bibliography-artin-1">Theorie der Zöpfe. <pubtitle>Hamburger Abhand.</pubtitle> 4 (1925), 47<ndash/>72.</li>
+        </ol>
+    </p>
+
+    <!-- page 395 (PDF 411) -->
+    <p xml:id="bibliography-baer">
+        Baer, R.
+        <ol>
+            <li xml:id="bibliography-baer-1">Isotopie von Kurven auf orientierbaren, geschlossenen Flächen und ihr Zusammenhang mit der topologischen Deformation der Flächen. <pubtitle>Journal für Math.</pubtitle> 159 (1928), 101<ndash/>116.</li>
+            <li xml:id="bibliography-baer-2">Zur Einführung des Schaarbegriffs. <pubtitle>Journal für Math.</pubtitle> 160 (1929). 199<ndash/>207.</li>
+            <li xml:id="bibliography-baer-3">Zur Topologie der Gruppen. <pubtitle>Journal für Math.</pubtitle> 160 (1929), 208<ndash/>226.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-bankwitz">
+        Bankwitz, C.
+        <ol>
+            <li xml:id="bibliography-bankwitz-1">Über die Torsionszahlen der alternierenden Knoten. <pubtitle>Math. Ann.</pubtitle> 103 (1930), 145<ndash/>162.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-bilz">
+        Bilz, E.
+        <ol>
+            <li xml:id="bibliography-bilz-1">Beitrag zu den Grundlagen der kombinatorischen Analysis Situs. <pubtitle>Math. Zeitsch.</pubtitle> 18 (1923), 1<ndash/>41.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-birkhoff">
+        Birkhoff, G. D.
+        <ol>
+            <li xml:id="bibliography-birkhoff-1">Proof of Poincaré's geometric theorem. <pubtitle>Trans. Am. M. S.</pubtitle> 14 (1913). 14<ndash/>22.</li>
+            <li xml:id="bibliography-birkhoff-2">Dynamical systems with two degrees of freedom. <pubtitle>Trans. Am. M. S.</pubtitle> 18 (1917), 199<ndash/>300.</li>
+            <li xml:id="bibliography-birkhoff-3">An extension of Poincaré's last geometric theorem. <pubtitle>Acta Mat.</pubtitle> 47 (1926), 279<ndash/>311.</li>
+            <li xml:id="bibliography-birkhoff-4"><pubtitle>Dynamical Systems</pubtitle>. <pubtitle>Amer. Math. Soc. Colloquium Publications</pubtitle> IX. New York (1927).</li>
+            <li xml:id="bibliography-birkhoff-5">(With Kellogg, O. D.) Invariant points in function space. <pubtitle>Trans. Am. M. S.</pubtitle> 23 (1922), 96<ndash/>115.</li>
+            <li xml:id="bibliography-birkhoff-6">(With Smith, P. A.) Structure analysis of surface transformations. <pubtitle>Journal de Math.</pubtitle> (9) 7 (1928), 345<ndash/>379.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-bochner">
+        Bochner, S.
+        <ol>
+            <li xml:id="bibliography-bochner-1">Der Dimensionsbegriff für Punktmengen in Kartesischen Räumen. <pubtitle>Math. Ann.</pubtitle> 102 (1930), 768<ndash/>784.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-boy">
+        Boy, W.
+        <ol>
+            <li xml:id="bibliography-boy-1">Über die Curvatura integra und die Topologie geschlossener Flächen. <pubtitle>Math. Ann.</pubtitle> 57 (1903), 151<ndash/>184.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-brahana">
+        Brahana, H. R.
+        <ol>
+            <li xml:id="bibliography-brahana-1">Systems of circuits on two-dimensional manifolds. <pubtitle>Annals of Math.</pubtitle> (2) 23 (1921), 144<ndash/>168.</li>
+            <li xml:id="bibliography-brahana-2">Regular maps on an anchor ring. <pubtitle>American Journal</pubtitle> 48 (1926), 225<ndash/>240.</li>
+            <li xml:id="bibliography-brahana-3">Regular maps and their groups. <pubtitle>American Journal</pubtitle> 49 (1927), 268<ndash/>284.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-briggs">
+        Briggs, G. B.
+        <ol>
+            <li xml:id="bibliography-briggs-1">(See <xref ref="bibliography-alexander-23" text="custom">Alexander 23</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-brouwer">
+        Brouwer, L. E. J.
+        <ol>
+            <li xml:id="bibliography-brouwer-1">On continuous vector distributions on surfaces. <pubtitle>Amsterdam Proc.</pubtitle> 11 (1909), 850<ndash/>858; 12 (1910), 716<ndash/>734; 13 (1910), 171<ndash/>186.</li>
+            <li xml:id="bibliography-brouwer-2">On continuous one-to-one transformations of surfaces into themselves. <pubtitle>Amsterdam Proc.</pubtitle> 11 (1909), 788<ndash/>798; 12 (1909), 286<ndash/>297; 13 (1911).
+            <!-- page 396 (PDF 412) -->
+            767<ndash/>777; 14 (1911), 300<ndash/>310; 15 (1912), 352<ndash/>360; 22 (1920), 811<ndash/>814; 23 (1920), 232<ndash/>234.</li>
+            <li xml:id="bibliography-brouwer-3">Die Theorie der endlichen kontinuierlichen Gruppen unabhängig von den Axiomen von Lie. <pubtitle>Math. Ann.</pubtitle> 67 (1909), 246<ndash/>267.</li>
+            <li xml:id="bibliography-brouwer-4">Zur Analysis Situs. <pubtitle>Math. Ann.</pubtitle> 68 (1910), 422<ndash/>434.</li>
+            <li xml:id="bibliography-brouwer-5">Beweis des Jordanschen Kurvensatzes. <pubtitle>Math. Ann.</pubtitle> 69 (1910), 169<ndash/>175.</li>
+            <li xml:id="bibliography-brouwer-6">Beweis der Invarianz der Dimensionszahl. <pubtitle>Math. Ann.</pubtitle> 70 (1911), 161<ndash/>165.</li>
+            <li xml:id="bibliography-brouwer-7">Über Abbildungen von Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 97<ndash/>115.</li>
+            <li xml:id="bibliography-brouwer-8">Beweis der Invarianz des <m>n</m>-dimensionalen Gebiets. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 305<ndash/>313.</li>
+            <li xml:id="bibliography-brouwer-9">Beweis des Jordanschen Satzes für <m>n</m>-dimensionalen Raum. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 314<ndash/>319.</li>
+            <li xml:id="bibliography-brouwer-10">Über Jordansche Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 320<ndash/>327, 598.</li>
+            <li xml:id="bibliography-brouwer-11">Zur Invarianz des <m>n</m>-dimensionalen Gebiets. <pubtitle>Math. Ann.</pubtitle> 72 (1912), 55<ndash/>56.</li>
+            <li xml:id="bibliography-brouwer-12">Beweis des ebenen Translationssatzes. <pubtitle>Math. Ann.</pubtitle> 72 (1912), 37<ndash/>54.</li>
+            <li xml:id="bibliography-brouwer-13">Beweis der Invarianz der geschlossenen Kurve. <pubtitle>Math. Ann.</pubtitle> 72 (1912), 422<ndash/>425.</li>
+            <li xml:id="bibliography-brouwer-14">Sur la notion de <q>classe</q> de transformations d'une multiplicité. <pubtitle>Proc. 5th Intern. Math. Congr.</pubtitle> 2 (1912), 9<ndash/>10.</li>
+            <li xml:id="bibliography-brouwer-15">On looping coefficients. <pubtitle>Amsterdam Proc.</pubtitle> 15 (1912), 113<ndash/>122.</li>
+            <li xml:id="bibliography-brouwer-16">Über den natürlichen Dimensionsbegriff. <pubtitle>Jahrb. für Math.</pubtitle> 142 (1913), 146<ndash/>152.</li>
+            <li xml:id="bibliography-brouwer-17">Über topologische Involutionen. <pubtitle>Amsterdam Proc.</pubtitle> 21 (1919), 1143<ndash/>1145.</li>
+            <li xml:id="bibliography-brouwer-18">Aufzählung der periodischen Transformationen des Torus. <pubtitle>Amsterdam Proc.</pubtitle> 21 (1919), 1352<ndash/>1356.</li>
+            <li xml:id="bibliography-brouwer-19">Enumération des surfaces de Riemann régulières de genre un. <pubtitle>Comptes Rendus</pubtitle> 168 (1919), 677<ndash/>678.</li>
+            <li xml:id="bibliography-brouwer-20">Enumération des groupes finis de transformations topologiques du tore. <pubtitle>Comptes Rendus</pubtitle> 168 (1919), 845<ndash/>848.</li>
+            <li xml:id="bibliography-brouwer-21">Sur les points invariants des transformations topologiques des surfaces. <pubtitle>Comptes Rendus</pubtitle> 168 (1919), 1042<ndash/>1044.</li>
+            <li xml:id="bibliography-brouwer-22">Enumération des classes de représentations du plan projectif. <pubtitle>Comptes Rendus</pubtitle> 170 (1920), 834<ndash/>835.</li>
+            <li xml:id="bibliography-brouwer-23">Über die periodischen Transformationen der Kugel. <pubtitle>Math. Ann.</pubtitle> 80 (1921), 39<ndash/>41.</li>
+            <li xml:id="bibliography-brouwer-24">Über die Minimalzahl der Fixpunkte bei den Klassen von eindeutigen stetigen Transformationen der Ringflächen. <pubtitle>Math. Ann.</pubtitle> 82 (1921), 94<ndash/>96.</li>
+            <li xml:id="bibliography-brouwer-25">Aufzählung der Abbildungsklassen endlichfach zusammenhängender Flächen. <pubtitle>Math. Ann.</pubtitle> 82 (1921), 280<ndash/>286.</li>
+            <li xml:id="bibliography-brouwer-26">Über den natürlichen Dimensionsbegriff. <pubtitle>Amsterdam Proc.</pubtitle> 26 (1923). 795<ndash/>800.</li>
+            <!-- page 397 (PDF 413) -->
+            <li xml:id="bibliography-brouwer-27">Zum natürlichen Dimensionsbegriff. <pubtitle>Math. Zeitsch.</pubtitle> 21 (1924), 312<ndash/>314.</li>
+            <li xml:id="bibliography-brouwer-28">On the <m>n</m>-dimensional simplex-star in <m>R_n</m>. <pubtitle>Amsterdam Proc.</pubtitle> 27 (1924), 778<ndash/>780.</li>
+            <li xml:id="bibliography-brouwer-29">Intuitionistischer Beweis des Jordanschen Kurvensatzes. <pubtitle>Amsterdam Proc.</pubtitle> 28 (1925), 503<ndash/>508.</li>
+            <li xml:id="bibliography-brouwer-30">Intuitionistische Einführung des Dimensionsbegriff. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 855<ndash/>863.</li>
+            <li xml:id="bibliography-brouwer-31">On transformations of projective spaces. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 864<ndash/>865.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-brown">
+        Brown, A. B.
+        <ol>
+            <li xml:id="bibliography-brown-1">Relations between the critical points and curves of a real analytic function of two independent variables. <pubtitle>Annals of Math.</pubtitle> (2) 31 (1930), 251<ndash/>270.</li>
+            <li xml:id="bibliography-brown-2">Relations between the critical points of a real analytic function of <m>n</m> independent variables. <pubtitle>American Journal</pubtitle> 52 (1930), 449<ndash/>456.</li>
+            <li xml:id="bibliography-brown-3">Coalescence of parts of a complex. <pubtitle>Proc. Nat. Acad.</pubtitle> 16 (1930), 401<ndash/>406.</li>
+            <li xml:id="bibliography-brown-4">An extension of the Alexander duality theorem. <pubtitle>Proc. Nat. Acad.</pubtitle> 16 (1930), 407<ndash/>408.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-cairns">
+        Cairns, S. S.
+        <ol>
+            <li xml:id="bibliography-cairns-1">The cellular division and approximation of regular spreads. <pubtitle>Proc. Nat. Acad.</pubtitle> 16 (1930), 488<ndash/>490.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-caratheodory">
+        Carathéodory, C.
+        <ol>
+            <li xml:id="bibliography-caratheodory-1">Über die Begrenzung einfach zusammenhängender Gebiete. <pubtitle>Math. Ann.</pubtitle> 73 (1913), 323<ndash/>370.</li>
+            <li xml:id="bibliography-caratheodory-2"><pubtitle>Vorlesungen über reelle Funktionen</pubtitle>, 2nd edit. Leipzig (1927).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-chittenden">
+        Chittenden, E. W.
+        <ol>
+            <li xml:id="bibliography-chittenden-1">On the metrization problem and related problems in the theory of abstract sets. <pubtitle>Bull. Am. M. S.</pubtitle> 33 (1927), 13<ndash/>34.</li>
+            <li xml:id="bibliography-chittenden-2">On general topology and the relation of the properties of the class of all continuous functions to the properties of space. <pubtitle>Trans. Am. M. S.</pubtitle> 31 (1929), 290<ndash/>322.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-chuard">
+        Chuard, J.
+        <ol>
+            <li xml:id="bibliography-chuard-1">Questions d'analysis situs. <pubtitle>Palermo Rendic.</pubtitle> 46 (1921<ndash/>22), 185<ndash/>224.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-danzig">
+        van Danzig, D.
+        <ol>
+            <li xml:id="bibliography-danzig-1">Über topologisch homogene Kontinua. <pubtitle>Fundamenta Mat.</pubtitle> 14 (1930). 102<ndash/>125.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-dehn">
+        Dehn, M.
+        <ol>
+            <li xml:id="bibliography-dehn-1">Über die Topologie des drei-dimensionalen Raumes. <pubtitle>Math. Ann.</pubtitle> 69 (1910), 137<ndash/>168.</li>
+            <li xml:id="bibliography-dehn-2">Über unendliche diskontinuierliche Gruppen. <pubtitle>Math. Ann.</pubtitle> 71 (1911). 116<ndash/>144.</li>
+            <li xml:id="bibliography-dehn-3">Transformationen der Kurven auf zweiseitigen Flächen. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 413<ndash/>421.</li>
+            <li xml:id="bibliography-dehn-4">Die beiden Kleeblattschlingen. <pubtitle>Math. Ann.</pubtitle> 75 (1914), 402<ndash/>413.</li>
+            <!-- page 398 (PDF 414) -->
+            <li xml:id="bibliography-dehn-5">(With Heegaard) Analysis Situs. <pubtitle>Encykl. der M. W.</pubtitle> III <m>1^1</m> AB 3, 153<ndash/>220.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-dyck">
+        v. Dyck, W.
+        <ol>
+            <li xml:id="bibliography-dyck-1">Beiträge zur Analysis Situs I. Ein- und zwei-dimensionale Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 32 (1888), 457<ndash/>512.</li>
+            <li xml:id="bibliography-dyck-2">Beiträge zur Analysis Situs II. Mannigfaltigkeiten von <m>n</m> Dimensionen. <pubtitle>Math. Ann.</pubtitle> 37 (1890), 273<ndash/>316.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-errera">
+        Errera, A.
+        <ol>
+            <li xml:id="bibliography-errera-1">L'origine et les problèmes de l'analysis situs. <pubtitle>Revue de l'Univ. de Bruxelles</pubtitle>, 7<ndash/>8 (1922), 1<ndash/>15.</li>
+            <li xml:id="bibliography-errera-2"><pubtitle>Sur les polyèdres réguliers de l'analysis situs</pubtitle>. Bruxelles (1922).</li>
+            <li xml:id="bibliography-errera-3">Le théorème de Jordan pour les polygones. <pubtitle>Mathesis</pubtitle> 36 (1922), 13<ndash/>16.</li>
+            <li xml:id="bibliography-errera-4">Une démonstration du théorème de Jordan. <pubtitle>Mathesis</pubtitle> 36 (1922), 374<ndash/>386.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-feigl">
+        Feigl, G.
+        <ol>
+            <li xml:id="bibliography-feigl-1">Über einige Eigenschaften der einfachen stetigen Kurven, I. <pubtitle>Math. Zeitsch.</pubtitle> 27 (1927), 161<ndash/>186.</li>
+            <li xml:id="bibliography-feigl-2">Fixpunktsätze für spezielle <m>n</m>-dimensionale Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 98 (1928), 355<ndash/>390.</li>
+            <li xml:id="bibliography-feigl-3">Geschichtliche Entwicklung der Topologie. <pubtitle>Jahresb. der D. M. V.</pubtitle> 37 (1928), 273<ndash/>286.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-flexner">
+        Flexner, W. W.
+        <ol>
+            <li xml:id="bibliography-flexner-1">(With Lefschetz). On the duality theorems for the Betti numbers of topological manifolds. <pubtitle>Proc. Nat. Acad.</pubtitle> 16 (1930), 530<ndash/>533.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-frankl">
+        Frankl, F.
+        <ol>
+            <li xml:id="bibliography-frankl-1">Topologische Beziehungen in sich kompakter Teilmengen euklidischer Räume zu ihren Komplementen sowie Anwendung auf die Primendentheorie. <pubtitle>Wiener Berichte</pubtitle> 136 (1927), 689<ndash/>699.</li>
+            <li xml:id="bibliography-frankl-2">(With Pontrjagin, L.) Ein Knotensatz mit Anwendung auf die Dimensionstheorie. <pubtitle>Math. Ann.</pubtitle> 102 (1930), 785<ndash/>789.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-franklin">
+        Franklin, P.
+        <ol>
+            <li xml:id="bibliography-franklin-1">(With Wiener, N.) Analytic approximations to topological transformations. <pubtitle>Trans. Am. M. S.</pubtitle> 28 (1926), 762<ndash/>785.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-frechet">
+        Fréchet, M.
+        <ol>
+            <li xml:id="bibliography-frechet-1"><pubtitle>Les Espaces Abstraits</pubtitle>. Paris, Gauthiers-Villars (1926).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-furch">
+        Furch, R.
+        <ol>
+            <li xml:id="bibliography-furch-1">Orientierung von Hyperflächen im projektiven Raum. <pubtitle>Hamburger Abhand.</pubtitle> 1 (1922), 210<ndash/>212.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hadamard">
+        Hadamard, J.
+        <ol>
+            <li xml:id="bibliography-hadamard-1">Sur quelques applications de l'indice de Kronecker. Note at end of J. Tannery's <pubtitle>Introduction à la Théorie des Fonctions d'une Variable</pubtitle>. Vol. 2, 437<ndash/>477. Paris (1910).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hausdorff">
+        Hausdorff, F.
+        <ol>
+            <li xml:id="bibliography-hausdorff-1"><pubtitle>Grundzüge der Mengenlehre</pubtitle>. First edition, Leipzig (1914), Veit und Co. Second edition, Leipzig (1927), Walter de Gruyter.</li>
+        </ol>
+    </p>
+
+    <!-- page 399 (PDF 415) -->
+    <p xml:id="bibliography-heegaard">
+        Heegaard, P.
+        <ol>
+            <li xml:id="bibliography-heegaard-1">Sur l'Analysis Situs. <pubtitle>Bull. Soc. M. de F.</pubtitle> 44 (1916), 161<ndash/>242. Translated from <pubtitle>Forstudier til en topologisk Teori for de algebraiske Fladers Sammenhang</pubtitle>. Diss. Kopenhagen (1898).</li>
+            <li xml:id="bibliography-heegaard-2">(See <xref ref="bibliography-dehn-5" text="custom">Dehn 5</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hildebrandt">
+        Hildebrandt, T. H.
+        <ol>
+            <li xml:id="bibliography-hildebrandt-1">The Borel theorem and its generalizations. <pubtitle>Bull. Am. M. S.</pubtitle> 32 (1926), 423<ndash/>474.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hopf">
+        Hopf, H.
+        <ol>
+            <li xml:id="bibliography-hopf-1">Zum Clifford-Kleinschen Raumproblem. <pubtitle>Math. Ann.</pubtitle> 95 (1925), 313<ndash/>339.</li>
+            <li xml:id="bibliography-hopf-2">Die Curvatura integra Clifford-Kleinscher Raumformen. <pubtitle>Göttinger Nachr.</pubtitle> (1925), 131<ndash/>141.</li>
+            <li xml:id="bibliography-hopf-3">Über die Curvatura integra geschlossener Hyperflächen. <pubtitle>Math. Ann.</pubtitle> 95 (1925), 340<ndash/>367.</li>
+            <li xml:id="bibliography-hopf-4">Abbildungsklassen <m>n</m>-dimensionaler Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 96 (1926), 209<ndash/>224.</li>
+            <li xml:id="bibliography-hopf-5">Vectorfelder in <m>n</m>-dimensionalen Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 96 (1926), 225<ndash/>250.</li>
+            <li xml:id="bibliography-hopf-6">Über Mindestzahlen von Fixpunkten. <pubtitle>Math. Zeitsch.</pubtitle> 26 (1927), 762<ndash/>774.</li>
+            <li xml:id="bibliography-hopf-7">A new proof of the Lefschetz formula on invariant points. <pubtitle>Proc. Nat. Acad.</pubtitle> 14 (1928), 149<ndash/>153.</li>
+            <li xml:id="bibliography-hopf-8">On some properties of one-valued transformations of manifolds. <pubtitle>Proc. Nat. Acad.</pubtitle> 14 (1928), 206<ndash/>214.</li>
+            <!-- The c of "Nachr." is damaged in the print (it looks like a t). -->
+            <li xml:id="bibliography-hopf-9">Eine Verallgemeinerung der Euler-Poincaréschen Formel. <pubtitle>Göttinger Nachr.</pubtitle> (1928), 127<ndash/>136.</li>
+            <li xml:id="bibliography-hopf-10">Zur Topologie der Abbildungen von Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle>; I. Neue Darstellung der Theorie des Abbildungsgrades für topologische Mannigfaltigkeiten, 100 (1928), 579<ndash/>608; II. Klasseninvarianten von Abbildungen, 102 (1929), 562<ndash/>623.</li>
+            <li xml:id="bibliography-hopf-11">Über die algebraische Anzahl von Fixpunkten. <pubtitle>Math. Zeitsch.</pubtitle> 29 (1929), 493<ndash/>525.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hotelling">
+        Hotelling, H.
+        <ol>
+            <li xml:id="bibliography-hotelling-1">Three dimensional manifolds of states of motion. <pubtitle>Trans. Am. M. S.</pubtitle> 27 (1925), 329<ndash/>344; 28 (1926), 479<ndash/>490.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-hurewicz">
+        Hurewicz, W.
+        <ol>
+            <li xml:id="bibliography-hurewicz-1">Über ein topologisches Theorem. <pubtitle>Math. Ann.</pubtitle> 101 (1929), 210<ndash/>218.</li>
+            <li xml:id="bibliography-hurewicz-2">Ein Theorem der Dimensionstheorie. <pubtitle>Annals of Math.</pubtitle> 21 (2) (1930), 176<ndash/>180.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-kampen">
+        van Kampen, E. R.
+        <ol>
+            <li xml:id="bibliography-kampen-1">Eine Verallgemeinerung des Alexanderschen Dualitätssatzes. <pubtitle>Amsterdam Proc.</pubtitle> 31 (1928), 899<ndash/>905.</li>
+            <li xml:id="bibliography-kampen-2">Zur Isotopie zweidimensionaler Flächen im <m>R_4</m>. <pubtitle>Hamburger Abhand.</pubtitle> 6 (1928), 216.</li>
+            <li xml:id="bibliography-kampen-3"><pubtitle>Die kombinatorische Topologie und die Dualitätssätze</pubtitle>. The Hague (1929). (Leyden thesis.)</li>
+        </ol>
+    </p>
+
+    <!-- page 400 (PDF 416) -->
+    <p xml:id="bibliography-kerekjarto">
+        v. Kerékjártó, B.
+        <ol>
+            <li xml:id="bibliography-kerekjarto-1">Beweis des Jordanschen Kurvensatzes. <pubtitle>Math. Naturw. Ber. d. Ungarischen Akad. d. Wiss.</pubtitle> 38 (1919), 194<ndash/>198.</li>
+            <li xml:id="bibliography-kerekjarto-2">Über Transformationen des ebenen Kreisringes. <pubtitle>Amsterd. Akad. Versl.</pubtitle> 28 (1919).</li>
+            <li xml:id="bibliography-kerekjarto-3">Über die Brouwerschen Fixpunktsätze. <pubtitle>Math. Ann.</pubtitle> 80 (1919), 29<ndash/>32.</li>
+            <li xml:id="bibliography-kerekjarto-4">Über Transformationen des ebenen Kreisringes. <pubtitle>Math. Ann.</pubtitle> 80 (1919), 33<ndash/>35.</li>
+            <li xml:id="bibliography-kerekjarto-5">Über die periodischen Transformationen der Kreisscheibe und der Kugelfläche. <pubtitle>Math. Ann.</pubtitle> 80 (1919), 36<ndash/>38.</li>
+            <li xml:id="bibliography-kerekjarto-6">Zur Theorie der mehrdeutigen stetigen Abbildungen. <pubtitle>Math. Zeitsch.</pubtitle> 8 (1920), 310<ndash/>319.</li>
+            <li xml:id="bibliography-kerekjarto-7">Zur Gebietsinvarianz. <pubtitle>Math. Nat. Ber. d. Ung. Akad. d. Wiss.</pubtitle> 39 (1921), 220<ndash/>221.</li>
+            <li xml:id="bibliography-kerekjarto-8">Kurvenscharen auf Flächen. <pubtitle>Gött. Nachr.</pubtitle> (1922), 71<ndash/>79.</li>
+            <li xml:id="bibliography-kerekjarto-9">Zur Topologie von Kurven und Kurvenscharen. <pubtitle>Math. Nat. Ber. d. Ung. Akad. d. Wiss.</pubtitle> 39 (1922), 306<ndash/>313.</li>
+            <li xml:id="bibliography-kerekjarto-10"><pubtitle>Vorlesungen über Topologie. I. Flächentopologie</pubtitle>. Berlin, Springer (1923).</li>
+            <li xml:id="bibliography-kerekjarto-11">Hauptsatz der Flächentopologie bei unendlich hohem Zusammenhang. <pubtitle>Jahresb. der D. M. V.</pubtitle> 31 (1923), 98<ndash/>99.</li>
+            <li xml:id="bibliography-kerekjarto-12">The plane translation theorem of Poincaré. <pubtitle>Acta Litt. ac. Scient.</pubtitle> 4 (1928), 86<ndash/>102.</li>
+            <li xml:id="bibliography-kerekjarto-13">Démonstration élémentaire du théorème de Jordan sur les courbes simples. <pubtitle>Szeged Acta</pubtitle> 5 (1930), 56<ndash/>59.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-knaster">
+        Knaster, B.
+        <ol>
+            <li xml:id="bibliography-knaster-1">(With Kuratowski, C., and Masurkiewicz, S.). Ein Beweis des Fixpunktsatzes für <m>n</m>-dimensionale Simplexe. <pubtitle>Fundamenta Mat.</pubtitle> 14 (1929). 132<ndash/>137.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-kneser">
+        Kneser, H.
+        <ol>
+            <li xml:id="bibliography-kneser-1">Kurvenscharen auf geschlossenen Flächen. <pubtitle>Jahresb. der D. M. V.</pubtitle> 30 (1921), 83<ndash/>85.</li>
+            <li xml:id="bibliography-kneser-2">Reguläre Kurvenscharen auf den Ringflächen. <pubtitle>Mat. Ann.</pubtitle> 91 (1924), 135<ndash/>154.</li>
+            <li xml:id="bibliography-kneser-3">Die Topologie der Mannigfaltigkeiten. <pubtitle>Jahresb. der D. M. V.</pubtitle> 34 (1925), 1<ndash/>14.</li>
+            <li xml:id="bibliography-kneser-4">Eine Bemerkung über dreidimensionale Mannigfaltigkeiten. <pubtitle>Göttinger Nachr.</pubtitle> (1925), 128<ndash/>130.</li>
+            <li xml:id="bibliography-kneser-5">Die Deformationssätze der einfach zusammenhängenden Flächen. <pubtitle>Math. Zeitsch.</pubtitle> 25 (1926), 362<ndash/>372.</li>
+            <li xml:id="bibliography-kneser-6">Glättung von Flächenabbildungen. <pubtitle>Math. Ann.</pubtitle> 100 (1928), 609<ndash/>617.</li>
+            <li xml:id="bibliography-kneser-7">Die kleinste Bedeckungszahl innerhalb einer Klasse von Flächenabbildungen. <pubtitle>Math. Ann.</pubtitle> 103 (1930), 347<ndash/>358.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-konig">
+        König, D.
+        <ol>
+            <li xml:id="bibliography-konig-1">Zur Analysis Situs der Doppelmannigfaltigkeiten und der projektiven Räume. <pubtitle>Internat. Cong. of Math., Cambridge</pubtitle> (1912), 1<ndash/>5.</li>
+            <!-- page 401 (PDF 417) -->
+            <li xml:id="bibliography-konig-2">Über Ein- und Zweiseitigkeit mehrdimensionaler Mannigfaltigkeiten. <pubtitle>Archiv der Math. u. Phys.</pubtitle> (3) 19 (1912), 214<ndash/>224.</li>
+            <li xml:id="bibliography-konig-3"><pubtitle>Az Analysis Situs Elemei</pubtitle>. Budapest (1918).</li>
+            <li xml:id="bibliography-konig-4">Sur les rapports topologiques d'un problème d'analyse combinatoire. <pubtitle>Acta Litt. ac. Scient.</pubtitle> 2 (1924), 32<ndash/>38.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-kronecker">
+        Kronecker, L.
+        <ol>
+            <li xml:id="bibliography-kronecker-1">Über Systeme von Funktionen mehrerer Variabeln. <pubtitle>Werke</pubtitle>, Vol. 1, 175<ndash/>227. Leipzig (1869).</li>
+        </ol>
+    </p>
+
+    <!-- A library stamp, "DEPARTMENT OF MATHEMATICS", is printed diagonally across the
+         Künneth entries; it is not transcribed. The letters it covers are noted below. -->
+    <p xml:id="bibliography-kunneth">
+        Künneth, H.
+        <ol>
+            <!-- The stamp covers "ung" of "Untersuchung" (only "Untersuch" and a final "g"
+                 show) and the dash and first digit of the second page number: "213" and
+                 "20" show. -->
+            <li xml:id="bibliography-kunneth-1">Zur topologischen Untersuchung geometrischer Gebilde. <pubtitle>Sitzb. der Bayer. Akad. d. Wiss.</pubtitle> (1922), 213<ndash/>220<!-- UNREADABLE: PDF page 417, the first digit of the end page (stamp); "2" supplied -->.</li>
+            <!-- The stamp covers "pe" of "Fundamentalgruppe" and the sign between "54" and
+                 "55" (a hyphen or dash is supplied). -->
+            <li xml:id="bibliography-kunneth-2">Zur Bestimmung der Fundamentalgruppe einer Produktmannigfaltigkeit. <pubtitle>Sitzb. der Phys.-Med. Soz. in Erlangen</pubtitle> 54<ndash/>55<!-- UNREADABLE: PDF page 417, the sign between 54 and 55 (stamp) --> (1922<ndash/>23), 190<ndash/>196.</li>
+            <!-- The stamp covers "t" of "Produktmannigfaltigkeit". -->
+            <li xml:id="bibliography-kunneth-3">Über die Bettischen Zahlen einer Produktmannigfaltigkeit. <pubtitle>Math. Ann.</pubtitle> 90 (1923), 65<ndash/>85.</li>
+            <!-- The stamp covers "fal" of "Produktmannigfaltigkeiten". -->
+            <li xml:id="bibliography-kunneth-4">Über die Torsionszahlen von Produktmannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 91 (1924), 125<ndash/>134.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-kuratowski">
+        Kuratowski, C.
+        <ol>
+            <li xml:id="bibliography-kuratowski-1">(See <xref ref="bibliography-knaster-1" text="custom">Knaster 1</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-landsberg">
+        Landsberg, G.
+        <ol>
+            <li xml:id="bibliography-landsberg-1">Beiträge zur Topologie geschlossener Kurven mit Knotenpunkten und zur Kronekerschen Charakteristikentheorie. <pubtitle>Math. Ann.</pubtitle> 70 (1911), 563<ndash/>579.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lebesgue">
+        Lebesgue, H.
+        <ol>
+            <li xml:id="bibliography-lebesgue-1">Sur l'invariance du nombre de dimensions d'un espace et sur le théorème de M. Jordan relatif aux variétés fermées. <pubtitle>Comptes Rendus</pubtitle> 152 (1911), 841<ndash/>844.</li>
+            <li xml:id="bibliography-lebesgue-2">Sur les correspondances entre les points de deux espaces. <pubtitle>Fundamenta Mat.</pubtitle> 2 (1921), 256<ndash/>285.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lefschetz">
+        Lefschetz, S.
+        <ol>
+            <li xml:id="bibliography-lefschetz-1">Algebraic surfaces, their cycles and integrals. <pubtitle>Annals of Math.</pubtitle> (2) 21 (1920), 225<ndash/>258; 23 (1922), 33.</li>
+            <li xml:id="bibliography-lefschetz-2">On certain numerical invariants of algebraic varieties with application to Abelian varieties. <pubtitle>Trans. Am. M. S.</pubtitle> 22 (1921), 327<ndash/>482.</li>
+            <li xml:id="bibliography-lefschetz-3">Report on curves traced on algebraic surfaces. <pubtitle>Bull. Am. M. S.</pubtitle> 29 (1923), 242<ndash/>258.</li>
+            <li xml:id="bibliography-lefschetz-4">Continuous transformations of manifolds. <pubtitle>Proc. Nat. Acad.</pubtitle> 9 (1923), 90<ndash/>93.</li>
+            <li xml:id="bibliography-lefschetz-5"><pubtitle>L'analysis situs et la géométrie algébrique</pubtitle>. Paris, Gauthiers-Villars (1924).</li>
+            <li xml:id="bibliography-lefschetz-6">Intersections of complexes on manifolds. <pubtitle>Proc. Nat. Acad.</pubtitle> 11 (1925), 287<ndash/>289.</li>
+            <li xml:id="bibliography-lefschetz-7">Continuous transformations of manifolds. <pubtitle>Proc. Nat. Acad.</pubtitle> 11 (1925), 290<ndash/>292.</li>
+            <!-- page 402 (PDF 418) -->
+            <li xml:id="bibliography-lefschetz-8">Intersections and transformations of complexes and manifolds. <pubtitle>Trans. Am. M. S.</pubtitle> 28 (1926), 1<ndash/>29.</li>
+            <li xml:id="bibliography-lefschetz-9">Transformations of manifolds with a boundary. <pubtitle>Proc. Nat. Acad.</pubtitle> 12 (1926), 737<ndash/>739.</li>
+            <li xml:id="bibliography-lefschetz-10">Correspondences between algebraic curves. <pubtitle>Annals of Math.</pubtitle> (2) 28 (1927), 342<ndash/>354.</li>
+            <li xml:id="bibliography-lefschetz-11">Manifolds with a boundary and their transformations. <pubtitle>Trans. Am. M. S.</pubtitle> 29 (1927), 429<ndash/>462.</li>
+            <li xml:id="bibliography-lefschetz-12">The residual set of a complex on a manifold and related questions. <pubtitle>Proc. Nat. Acad.</pubtitle> 13 (1927), 614<ndash/>622, 805<ndash/>807.</li>
+            <li xml:id="bibliography-lefschetz-13">(With National Research Committee on Rational Transformations) <pubtitle>Selected topics in algebraic geometry</pubtitle>, Chs. 15, 16, 17. Washington (1928).</li>
+            <li xml:id="bibliography-lefschetz-14">Closed point-sets on a manifold. <pubtitle>Annals of Math.</pubtitle> (2) 29 (1928). 232<ndash/>254.</li>
+            <li xml:id="bibliography-lefschetz-15">Duality relations in topology. <pubtitle>Proc. Nat. Acad.</pubtitle> 15 (1929), 367<ndash/>369.</li>
+            <li xml:id="bibliography-lefschetz-16"><pubtitle>Géométrie sur les surfaces et les variétés algébriques</pubtitle>. <pubtitle>Mémorial des Sc. Math.</pubtitle> 40, Paris, Gauthiers-Villars (1929).</li>
+            <li xml:id="bibliography-lefschetz-17">Les transformations continues des ensembles fermés et leurs points fixes. <pubtitle>Comptes Rendus</pubtitle> 190 (1930), 99<ndash/>100.</li>
+            <li xml:id="bibliography-lefschetz-18">On transformations of closed sets. <pubtitle>Annals of Math.</pubtitle> (2) 32 (1930). 273<ndash/>282.</li>
+            <li xml:id="bibliography-lefschetz-19">(See <xref ref="bibliography-flexner-1" text="custom">W. W. Flexner, 1</xref>).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lenness">
+        Lenness, N. J.
+        <ol>
+            <li xml:id="bibliography-lenness-1">Theorems on the Simple Finite Polygon and Polyhedron. <pubtitle>American Journal</pubtitle> 33 (1911), 37<ndash/>62.</li>
+            <li xml:id="bibliography-lenness-2">Curves in Non-Metrical Analysis Situs with Application in the Calculus of Variations. <pubtitle>American Journal</pubtitle> 33 (1911), 287<ndash/>326.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-levi">
+        Levi, F.
+        <ol>
+            <li xml:id="bibliography-levi-1">Streckenkomplexe auf Flächen. <pubtitle>Math. Zeitsch.</pubtitle> 16 (1923), 148<ndash/>158.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lindenbaum">
+        Lindenbaum, A.
+        <ol>
+            <li xml:id="bibliography-lindenbaum-1">Contributions à l'étude de l'espace métrique I. <pubtitle>Fundamenta Mat.</pubtitle> 8 (1926), 209<ndash/>222.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lobell">
+        Löbell, F.
+        <ol>
+            <li xml:id="bibliography-lobell-1">Ein Satz über die eindeutigen Bewegungen Clifford-Kleinscher Flächen in sich. <pubtitle>Journal f. Math.</pubtitle> 162 (1930), 114<ndash/>125.</li>
+            <li xml:id="bibliography-lobell-2">Zur Frage der Struktur der geschlossenen geodätischen Linien in den offenen Clifford-Kleinschen Flächen mit positiver Charakteristik. <pubtitle>Journal f. Math.</pubtitle> 162 (1930), 125<ndash/>134.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-luroth">
+        Lüroth, J.
+        <ol>
+            <li xml:id="bibliography-luroth-1">Über Abbildung von Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 63 (1907), 222<ndash/>238.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lusternik">
+        Lusternik, L.
+        <ol>
+            <li xml:id="bibliography-lusternik-1">Topologische Grundlagen der allgemeinen Eigenwerttheorie. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 37 (1930) 125<ndash/>130.</li>
+            <!-- page 403 (PDF 419) -->
+            <li xml:id="bibliography-lusternik-2">(With Schnirelmann, L.) Méthodes topologiques dans les problèmes variationnels. <pubtitle>Publ. of the res. inst. for math. and mechanics of the first state Univ. of Moscow</pubtitle> (1930), 68 pages. (In Russian.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-lwowski">
+        Lwowski, W.
+        <ol>
+            <!-- "Matematiceski": the page prints a bar under the first "e" and a bar over the "c"
+                 (a transliteration of the Russian); kept with combining characters. -->
+            <li xml:id="bibliography-lwowski-1">Konstruktion geschlossener einseitiger Flächen mit geschlossenen Doppellinien. <pubtitle>Mate̱matic̄eski Sbornik</pubtitle> (1925), 325<ndash/>364.</li>
+            <li xml:id="bibliography-lwowski-2">Über geschlossene zweiseitige Flächen. <pubtitle>Journal of the Leningrad Math. Soc.</pubtitle> (Russian) (1927), 169<ndash/>181.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-masurkiewicz">
+        Masurkiewicz, S.
+        <ol>
+            <li xml:id="bibliography-masurkiewicz-1">(See <xref ref="bibliography-knaster-1" text="custom">Knaster 1</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-mayer">
+        Mayer, W.
+        <ol>
+            <li xml:id="bibliography-mayer-1">Über abstrakte Topologie. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 36 (1929), 1<ndash/>42.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-menger">
+        Menger, K.
+        <ol>
+            <li xml:id="bibliography-menger-1"><pubtitle>Dimensionstheorie</pubtitle>. Leipzig und Berlin (1928).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-moore">
+        Moore, R. L.
+        <ol>
+            <li xml:id="bibliography-moore-1">Report on continuous curves from the viewpoint of analysis situs. <pubtitle>Bull. Am. M. S.</pubtitle> 29 (1923), 289<ndash/>302.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-morse">
+        Morse, M.
+        <ol>
+            <li xml:id="bibliography-morse-1">Recurrent geodesics on a surface of negative curvature. <pubtitle>Trans. Am. M. S.</pubtitle> 22 (1921), 84<ndash/>100.</li>
+            <li xml:id="bibliography-morse-2">A fundamental class of geodesics on any closed surface of genus greater than one. <pubtitle>Trans. Am. M. S.</pubtitle> 26 (1924), 25<ndash/>60.</li>
+            <li xml:id="bibliography-morse-3">Relations between the critical points of a real analytic function of <m>n</m> independent variables. <pubtitle>Trans. Am. M. S.</pubtitle> 27 (1925), 345<ndash/>396.</li>
+            <li xml:id="bibliography-morse-4">The analysis and analysis situs of regular <m>n</m>-spreads in <m>(n+r)</m>-space. <pubtitle>Proc. Nat. Acad.</pubtitle> 13 (1927), 813<ndash/>817.</li>
+            <li xml:id="bibliography-morse-5">Singular points of vector fields under general boundary conditions. <pubtitle>American Journal</pubtitle> 51 (1929), 165<ndash/>178.</li>
+            <li xml:id="bibliography-morse-6">The foundations of a theory in the calculus of variations in the large. <pubtitle>Trans. Am. M. S.</pubtitle> 30 (1928), 213<ndash/>274.</li>
+            <li xml:id="bibliography-morse-7">The critical points of functions and the calculus of variations in the large. <pubtitle>Bull. Am. M. S.</pubtitle> 35 (1929), 38<ndash/>54.</li>
+            <li xml:id="bibliography-morse-8">The foundations of the calculus of variations in the large in <m>m</m>-space (first paper). <pubtitle>Trans. Am. M. S.</pubtitle> 31 (1929), 379<ndash/>404.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-nagy">
+        Nagy, J. v. Sz.
+        <ol>
+            <li xml:id="bibliography-nagy-1">Zur Topologie der geschlossenen Kurven auf der Sphäre. <pubtitle>Szeged Acta</pubtitle> 5 (1930), 1<ndash/>12.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-newman">
+        Newman, M. H. A.
+        <ol>
+            <li xml:id="bibliography-newman-1">On the foundations of combinatory analysis situs. <pubtitle>Amsterdam Proc.</pubtitle>; I. Definitions and elementary theorems, 29 (1926), 611<ndash/>626; II. Theorems on sets of elements, 29 (1926), 627<ndash/>641; Additions and corrections, 30 (1927), 670<ndash/>673.</li>
+            <li xml:id="bibliography-newman-2">A property of 2-dimensional elements. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 1401<ndash/>1405.</li>
+            <!-- page 404 (PDF 420) -->
+            <li xml:id="bibliography-newman-3">On the superposition of <m>n</m>-dimensional manifolds. <pubtitle>Journal of London M. S.</pubtitle> 2 (1927), 56<ndash/>64.</li>
+            <li xml:id="bibliography-newman-4">Topological equivalence of complexes. <pubtitle>Math. Ann.</pubtitle> 98 (1927<ndash/>28). 399<ndash/>412.</li>
+            <li xml:id="bibliography-newman-5">Combinatory topology of convex regions. <pubtitle>Proc. Nat. Acad.</pubtitle> 16 (1930), 240<ndash/>242.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-nielsen">
+        Nielsen, J.
+        <ol>
+            <li xml:id="bibliography-nielsen-1">Die Isomorphismen der allgemeinen, unendlichen Gruppe mit zwei Erzeugenden. <pubtitle>Math. Ann.</pubtitle> 78 (1918), 385<ndash/>397.</li>
+            <li xml:id="bibliography-nielsen-2">Über fixpunktfreie topologische Abbildungen geschlossener Flächen <pubtitle>Math. Ann.</pubtitle> 81 (1920), 94<ndash/>96.</li>
+            <li xml:id="bibliography-nielsen-3">Über die Minimalzahl der Fixpunkte bei den Abbildungstypen der Ringflächen. <pubtitle>Math. Ann.</pubtitle> 82 (1920<ndash/>21), 83<ndash/>93.</li>
+            <li xml:id="bibliography-nielsen-4">Über topologische Abbildungen geschlossener Flächen. <pubtitle>Hamburger Abhand.</pubtitle> 3 (1924), 246<ndash/>260.</li>
+            <li xml:id="bibliography-nielsen-5">Zur Topologie der geschlossenen Flächen. <pubtitle>Vorträge 6. skand. Math. Kong.</pubtitle>, Kopenhagen (1925).</li>
+            <li xml:id="bibliography-nielsen-6">Untersuchungen zur Topologie der geschlossenen zweiseitigen Flächen. <pubtitle>Acta Mat.</pubtitle>; I. 50 (1927), 189<ndash/>358; II. 53 (1929), 1<ndash/>76.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-osgood">
+        Osgood, W. F.
+        <ol>
+            <li xml:id="bibliography-osgood-1"><pubtitle>Lehrbuch der Funktionentheorie</pubtitle>, vol. II, second edition. Leipzig. Teubner (1929).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-picard">
+        Picard, E.
+        <ol>
+            <li xml:id="bibliography-picard-1">(With Simart, G.) <pubtitle>Théorie des fonctions algébriques de deux variables indépendentes</pubtitle>. Paris, Gauthiers-Villars. Vol. I (1897), Vol. II (1906).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-poincare">
+        Poincaré, H.
+        <ol>
+            <li xml:id="bibliography-poincare-1">Sur les courbes définies par une équation différentielle. <pubtitle>Journal de Math.</pubtitle> (3) 7 (1881), 375<ndash/>424; (3) 8 (1882), 251<ndash/>296; (4) 1 (1885), 167<ndash/>244; (4) 2 (1886), 151<ndash/>217.</li>
+            <li xml:id="bibliography-poincare-2">Analysis situs. <pubtitle>Journal de l'Ec. Polyt.</pubtitle> (2) 1 (1895), 1<ndash/>123.</li>
+            <li xml:id="bibliography-poincare-3">Complément à l'analysis situs. <pubtitle>Palermo Rendic.</pubtitle> 13 (1899), 285<ndash/>343.</li>
+            <li xml:id="bibliography-poincare-4">Deuxième complément à l'analysis situs. <pubtitle>Proc. London M. S.</pubtitle> 32 (1900), 277<ndash/>308.</li>
+            <li xml:id="bibliography-poincare-5">Sur certaines surfaces algébriques. Troisième complément à l'analysis situs. <pubtitle>Bull. Soc. M. de F.</pubtitle> 30 (1902), 49<ndash/>70.</li>
+            <li xml:id="bibliography-poincare-6">Sur les cycles des surfaces algébriques. Quatrième complément à l'analysis situs. <pubtitle>Journal de Math.</pubtitle> (5) 8 (1902), 169<ndash/>214.</li>
+            <li xml:id="bibliography-poincare-7">Cinquième complément à l'analysis situs. <pubtitle>Palermo Rendic.</pubtitle> 18 (1904), 45<ndash/>110.</li>
+            <li xml:id="bibliography-poincare-8">Sur un théorème de géométrie. <pubtitle>Palermo Rendic.</pubtitle> 33 (1912), 375<ndash/>407.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-pontrjagin">
+        Pontrjagin, L.
+        <ol>
+            <li xml:id="bibliography-pontrjagin-1">Zum Alexanderschen Dualitätssatz. <pubtitle>Göttinger Nachr.</pubtitle> (1927), 315<ndash/>322.</li>
+            <li xml:id="bibliography-pontrjagin-2">Sur une hypothèse fondamentale de la théorie de la dimension. <pubtitle>Comptes Rendus</pubtitle> 190 (1930), 1105<ndash/>1107.</li>
+            <li xml:id="bibliography-pontrjagin-3">(See <xref ref="bibliography-frankl-2" text="custom">Frankl 2</xref>.)</li>
+        </ol>
+    </p>
+
+    <!-- page 405 (PDF 421) -->
+    <p xml:id="bibliography-rado">
+        Radó, T.
+        <ol>
+            <li xml:id="bibliography-rado-1">Über den Begriff der Riemann'schen Fläche. <pubtitle>Acta Litt. ac. Scient.</pubtitle> 2 (1925), 101<ndash/>121.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-reidemeister">
+        Reidemeister, K.
+        <ol>
+            <li xml:id="bibliography-reidemeister-1">Knoten und Gruppen. <pubtitle>Hamburger Abhand.</pubtitle> 5 (1926), 7<ndash/>22.</li>
+            <li xml:id="bibliography-reidemeister-2">Elementare Begründung der Knotentheorie. <pubtitle>Hamburger Abhand.</pubtitle> 5 (1926), 24<ndash/>32.</li>
+            <li xml:id="bibliography-reidemeister-3">Über unendliche diskrete Gruppen. <pubtitle>Hamburger Abhand.</pubtitle> 5 (1926), 33<ndash/>39.</li>
+            <li xml:id="bibliography-reidemeister-4">Fundamentalgruppe und Überlagerungsräume. <pubtitle>Göttinger Nachr.</pubtitle> (1928), 69<ndash/>76.</li>
+            <li xml:id="bibliography-reidemeister-5">Über Knotengruppen. <pubtitle>Hamburger Abhand.</pubtitle> 6 (1928), 56<ndash/>64.</li>
+            <li xml:id="bibliography-reidemeister-6">Knoten und Verkettungen. <pubtitle>Math. Zeitsch.</pubtitle> 27 (1928), 713<ndash/>729.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-riemann">
+        Riemann, B.
+        <ol>
+            <li xml:id="bibliography-riemann-1">Theorie der Abelschen Funktionen. <pubtitle>Journal für Math.</pubtitle> 54 (1857), 115<ndash/>155.</li>
+            <li xml:id="bibliography-riemann-2"><pubtitle>Gesammelte mathematische Werke</pubtitle>. Leipzig (1892).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-schauder">
+        Schauder, J.
+        <ol>
+            <li xml:id="bibliography-schauder-1">Zur Theorie stetiger Abbildungen in Funktionalräumen. <pubtitle>Math. Zeitsch.</pubtitle> 26 (1927), 47<ndash/>65; 417<ndash/>431.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-schnirelmann">
+        Schnirelmann, L.
+        <ol>
+            <li xml:id="bibliography-schnirelmann-1">Über eine neue kombinatorische Invariante. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 37 (1930) 131<ndash/>134.</li>
+            <li xml:id="bibliography-schnirelmann-2">(See <xref ref="bibliography-lusternik-2" text="custom">Lusternik 2</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-schoenflies">
+        Schoenflies, A.
+        <ol>
+            <li xml:id="bibliography-schoenflies-1">Die Entwicklung der Lehre von den Punktmannigfaltigkeiten II. <pubtitle>Jahresb. der D. M. V.</pubtitle> Ergänz. II. Leipzig (1908).</li>
+            <li xml:id="bibliography-schoenflies-2">Bemerkungen zu dem vorstehenden Aufsatz des Herrn L. E. J. Brouwer. <pubtitle>Math. Ann.</pubtitle> 68 (1910), 435<ndash/>444.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-severi">
+        Severi, F.
+        <ol>
+            <li xml:id="bibliography-severi-1">Sulle corrispondenze fra i punti di una curva algebrica e sopra certe classi di superficie. <pubtitle>Torino Mem.</pubtitle> 54 (1903).</li>
+            <li xml:id="bibliography-severi-2">Sulla totalità delle curve algebriche tracciate sopra una superficie algebrica. <pubtitle>Math. Ann.</pubtitle> 62 (1906).</li>
+            <li xml:id="bibliography-severi-3">Sul principio della conservazione del numero. <pubtitle>Palermo Rendic.</pubtitle> 33 (1912), 313<ndash/>327.</li>
+            <li xml:id="bibliography-severi-4">Sui fundamenti della geometria numerativa e sulla teoria delle caratteristiche. <pubtitle>Veneto Atti</pubtitle> 75 (1916), 1121<ndash/>1162.</li>
+            <li xml:id="bibliography-severi-5"><pubtitle>Conferenze di geometria algebrica</pubtitle>, raccolte da B. Segre (Lithographed Lectures). Rome (1930).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-simart">
+        Simart, G.
+        <ol>
+            <li xml:id="bibliography-simart-1">(See <xref ref="bibliography-picard-1" text="custom">Picard 1</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-smith">
+        Smith, P. A.
+        <ol>
+            <!-- As printed: the joint paper with Smith is Birkhoff 6; Birkhoff 5 is the one
+                 with Kellogg. The link follows the printed number. -->
+            <li xml:id="bibliography-smith-1">(See <xref ref="bibliography-birkhoff-5" text="custom">Birkhoff 5</xref>.)</li>
+        </ol>
+    </p>
+
+    <!-- page 406 (PDF 422) -->
+    <p xml:id="bibliography-sperner">
+        Sperner, E.
+        <ol>
+            <li xml:id="bibliography-sperner-1">Neuer Beweis für die Invarianz der Dimensionszahl und des Gebietes. <pubtitle>Hamburger Abhand.</pubtitle> 6 (1928), 265<ndash/>272.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-steinitz">
+        Steinitz, E.
+        <ol>
+            <li xml:id="bibliography-steinitz-1">Konfigurationen der projektiven Geometrie. <pubtitle>Encykl. der M. W.</pubtitle> III <m>1^1</m>, AB 5a, 481<ndash/>516.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-tietze">
+        Tietze, H.
+        <ol>
+            <li xml:id="bibliography-tietze-1">Über die topologischen Invarianten mehrdimensionaler Mannigfaltigkeiten. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 19 (1908), 1<ndash/>118.</li>
+            <li xml:id="bibliography-tietze-2">Einige Bemerkungen über das Problem des Kartenfärbens auf einseitigen Flächen. <pubtitle>Jahresb. der D. M. V.</pubtitle> 19 (1910), 155<ndash/>159.</li>
+            <li xml:id="bibliography-tietze-3">Sur les réprésentations continues des surfaces sur elles-mêmes. <pubtitle>Comptes Rendus</pubtitle> 157 (1913), 509<ndash/>512.</li>
+            <li xml:id="bibliography-tietze-4">Über stetige Abbildungen einer Quadratfläche auf sich selbst. <pubtitle>Palermo Rendic.</pubtitle> 38 (1914), 247<ndash/>304.</li>
+            <li xml:id="bibliography-tietze-5">Über den Richtungssinn und seine Verallgemeinerung. <pubtitle>Jahresb. der D. M. V.</pubtitle> 29 (1920), 95<ndash/>123.</li>
+            <li xml:id="bibliography-tietze-6">Über Analysis Situs. <pubtitle>Hamburger Mat. Einzelschr.</pubtitle> 32 (1923), 8.</li>
+            <li xml:id="bibliography-tietze-7">Zur Topologie berandeter Mannigfaltigkeiten. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 33 (1923), 15<ndash/>17.</li>
+            <li xml:id="bibliography-tietze-8">Beiträge zur allgemeinen Topologie. I. Axiome für verschiedene Fassungen des Umgebungsbegriffs. <pubtitle>Math. Ann.</pubtitle> 88 (1923), 290<ndash/>312. II. Über die Einführung uneigentlicher Elemente. <pubtitle>Math. Ann.</pubtitle> 91 (1924), 210<ndash/>224. III. Über die Komponenten offener Mengen. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 33 (1923), 15<ndash/>17.</li>
+            <li xml:id="bibliography-tietze-9">Zur Topologie berandeter Mannigfaltigkeiten. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 35 (1928), 25<ndash/>44.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-tychonoff">
+        Tychonoff, A.
+        <ol>
+            <li xml:id="bibliography-tychonoff-1">Über einen Metrisationssatz von P. Urysohn. <pubtitle>Math. Ann.</pubtitle> 95 (1926), 139<ndash/>142.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-ursell">
+        Ursell, H. D.
+        <ol>
+            <li xml:id="bibliography-ursell-1">Intersection of complexes. <pubtitle>Journal London Math. Soc.</pubtitle> 3 (1928), 38<ndash/>48.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-urysohn">
+        Urysohn, P.
+        <ol>
+            <li xml:id="bibliography-urysohn-1">Über die Metrisation der kompakten topologischen Räume. <pubtitle>Math. Ann.</pubtitle> 92 (1924), 275<ndash/>293.</li>
+            <li xml:id="bibliography-urysohn-2">Zum Metrisationsproblem. <pubtitle>Math. Ann.</pubtitle> 94 (1924), 309<ndash/>315.</li>
+            <li xml:id="bibliography-urysohn-3">Mémoire sur les multiplicités cantoriennes. <pubtitle>Fundamenta Mat.</pubtitle> 7 (1925), 30<ndash/>140; 8 (1926), 225<ndash/>359.</li>
+            <!-- As printed: the joint memoir with Urysohn is Alexandroff 12; Alexandroff 11 is
+                 "Sur la théorie de la dimension". The link follows the printed number. -->
+            <li xml:id="bibliography-urysohn-4">(See <xref ref="bibliography-alexandroff-11" text="custom">Alexandroff 11</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-veblen">
+        Veblen, O.
+        <ol>
+            <li xml:id="bibliography-veblen-1">Theory of plane curves in non-metrical analysis situs. <pubtitle>Trans. Am. M. S.</pubtitle> 6 (1905), 83<ndash/>98.</li>
+            <li xml:id="bibliography-veblen-2">Decomposition of <m>n</m>-space by a polyhedron. <pubtitle>Trans. Am. M. S.</pubtitle> 14 (1913), 65<ndash/>72; 15 (1914), 506.</li>
+            <!-- page 407 (PDF 423) -->
+            <li xml:id="bibliography-veblen-3">An application of modular equations in analysis situs. <pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 86<ndash/>94.</li>
+            <li xml:id="bibliography-veblen-4">On the deformation of an <m>n</m>-cell. <pubtitle>Proc. Nat. Acad.</pubtitle> 3 (1917), 654<ndash/>656.</li>
+            <li xml:id="bibliography-veblen-5"><pubtitle>Analysis Situs</pubtitle>. <pubtitle>The Cambridge Colloquium</pubtitle>, Part II. New York (1922).</li>
+            <li xml:id="bibliography-veblen-6">The intersection numbers. <pubtitle>Trans. Am. M. S.</pubtitle> 25 (1923), 540<ndash/>550.</li>
+            <li xml:id="bibliography-veblen-7">Invariance of the Poincaré numbers of a discrete group. <pubtitle>Bull. Am. M. S.</pubtitle> 30 (1924), 405<ndash/>406.</li>
+            <li xml:id="bibliography-veblen-8">(See <xref ref="bibliography-alexander-22" text="custom">Alexander 22</xref>.)</li>
+            <li xml:id="bibliography-veblen-9">(With Young) <pubtitle>Projective Geometry</pubtitle>, Vol. II (by Oswald Veblen) Boston (1918).</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-vietoris">
+        Vietoris, L.
+        <ol>
+            <li xml:id="bibliography-vietoris-1">Über den höheren Zusammenhang kompakter Räume und eine Klasse von zusammenhangstreuen Abbildungen. <pubtitle>Math. Ann.</pubtitle> 97 (1927), 454<ndash/>472.</li>
+            <li xml:id="bibliography-vietoris-2">Über die Symmetrie der Zusammenhangszahlen kombinatorischer Mannigfaltigkeiten. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 35 (1928), 165<ndash/>174.</li>
+            <li xml:id="bibliography-vietoris-3">Zum höheren Zusammenhang der kompakten Räume. <pubtitle>Math. Ann.</pubtitle> 101 (1929), 219<ndash/>225.</li>
+            <li xml:id="bibliography-vietoris-4">Erzeugung der regulären Unterteilung von simplizialen Komplexen durch wiederholte Zweiteilung. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 37 (1930), 97<ndash/>102.</li>
+            <li xml:id="bibliography-vietoris-5">Über die Homologiegruppen der Vereinigung zweier Komplexe. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 37 (1930) 159<ndash/>162.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-waerden">
+        van der Waerden, B. L.
+        <ol>
+            <li xml:id="bibliography-waerden-1">Topologische Begründung des Kalküls der abzählenden Geometrie. <pubtitle>Math. Ann.</pubtitle> 102 (1929), 337<ndash/>362.</li>
+            <li xml:id="bibliography-waerden-2">Kombinatorische Topologie. <pubtitle>Jahresb. der D. M. V.</pubtitle> 39 (1930), 121<ndash/>139.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-weyl">
+        Weyl, H.
+        <ol>
+            <li xml:id="bibliography-weyl-1">Strenge Begründung der Charakteristikentheorie auf zweiseitige Flächen. <pubtitle>Jahresb. der D. M. V.</pubtitle> 25 (1916), 265<ndash/>278.</li>
+            <li xml:id="bibliography-weyl-2"><pubtitle>Die Idee der Riemannschen Fläche</pubtitle>. Leipzig (1923). Second Edition.</li>
+            <li xml:id="bibliography-weyl-3">Analysis situs combinatorio. <pubtitle>Revista Mat.</pubtitle> 5 (1923), 209<ndash/>218, 241<ndash/>249, 273<ndash/>279.</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-wiener">
+        Wiener, N.
+        <ol>
+            <li xml:id="bibliography-wiener-1">(See <xref ref="bibliography-franklin-1" text="custom">Franklin 1</xref>.)</li>
+        </ol>
+    </p>
+
+    <p xml:id="bibliography-wilson">
+        Wilson, W.
+        <ol>
+            <li xml:id="bibliography-wilson-1">The equivalence in <m>R_n</m> of the <m>n</m>-dimensional simplex star and the spherical neighborhood. <pubtitle>Amsterdam Proc.</pubtitle> 27 (1924), 773<ndash/>777.</li>
+            <li xml:id="bibliography-wilson-2">The normal, not absolutely closed, topological space. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 462<ndash/>464.</li>
+            <li xml:id="bibliography-wilson-3">Representation of a simplicial manifold in a locally simplicial manifold. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 1129<ndash/>1133.</li>
+            <li xml:id="bibliography-wilson-4"><pubtitle>Afbeelding van Ruimten</pubtitle>. Proefschrift (Thesis), Amsterdam (1928).</li>
+            <li xml:id="bibliography-wilson-5">Representation of Manifolds. <pubtitle>Math. Ann.</pubtitle> 100 (1928), 552<ndash/>578.</li>
+        </ol>
     </p>
 </appendix>
