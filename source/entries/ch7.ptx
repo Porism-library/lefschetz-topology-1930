@@ -28,7 +28,7 @@
         <p>
             The preceding considerations justify the investigation of infinite complexes and
             manifolds for their own sake. This investigation constitutes the subject matter of
-            <xref first="ch7-sec-1" last="ch7-sec-3" text="custom">§§ 1-3</xref>. The most
+            <xref first="ch7-sec-1" last="ch7-sec-3" text="custom">§§ 1<ndash/>3</xref>. The most
             elusive task proved to be the determination of the bases for the various types of
             cycles considered and the extension of the duality theorems of
             <xref ref="ch3" text="custom">Ch. III</xref> for open manifolds
@@ -2640,7 +2640,7 @@
                 this proposition to an arbitrary compact metric space had much to do with our
                 introducing the relative Betti numbers some years ago
                 [<xref ref="bibliography-lefschetz-12" text="custom">12</xref>,
-                <xref ref="bibliography-lefschetz-14" text="custom">14</xref>] (1927-28). That
+                <xref ref="bibliography-lefschetz-14" text="custom">14</xref>] (1927<ndash/>28). That
                 this proposition does not hold in general has just been established by Pontrjagin
                 <xref ref="bibliography-pontrjagin-3" text="custom">[3]</xref> as follows: From
                 the result of <xref ref="ch7-art-15" text="custom">No. 15</xref>, applied to the
