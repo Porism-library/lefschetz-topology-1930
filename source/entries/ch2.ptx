@@ -1316,7 +1316,7 @@
                 <xref ref="bibliography-veblen-5" text="custom">[5]</xref>. The proof given here
                 is essentially Veblen's and closely related to Alexander's first proof. A second
                 proof by Alexander is based upon a condition for the homeomorphism of two
-                complexes and will be recalled in Ch. 6, § 3.<!-- XREF: Ch. VI, § 3 (entry ch6, ch6-sec-3) -->
+                complexes and will be recalled in Ch. 6, <xref ref="ch6-sec-3" text="custom">§ 3</xref>.
             </p>
         </subsection>
 
@@ -2778,7 +2778,7 @@
                 <xref ref="bibliography-poincare-4" text="custom">[4]</xref>, later also by
                 Newman <xref ref="bibliography-newman-1" text="custom">[1]</xref>. There is a close
                 relationship with the <em>products</em> of configurations studied at length in
-                Ch. V.<!-- XREF: Ch. V (entry ch5) -->
+                <xref ref="ch5" text="custom">Ch. V</xref>.
             </p>
             <p>
                 <!-- A stray rule under "(i + j + 1)" repeats the overline of the next line; a printing artifact. -->
@@ -2850,9 +2850,9 @@
             </theorem>
             <p>
                 The proof of this proposition is word for word the same as that of an important
-                similar theorem treated in Ch. V Nos. 11, 13,<!-- XREF: Ch. V, Nos. 11 and 13 (entry ch5) -->
-                with <xref ref="ch2-eq-9" text="custom">(9)</xref> taking the place of formula
-                (6) of Ch. V<!-- XREF: Ch. V, formula (6) (entry ch5) -->
+                similar theorem treated in Ch. V <xref ref="ch5-art-11" text="custom">Nos. 11</xref>, <xref ref="ch5-art-13" text="custom">13</xref>,
+                with <xref ref="ch2-eq-9" text="custom">(9)</xref> taking the place of <xref ref="ch5-eq-6" text="custom">formula
+                (6)</xref> of Ch. V
                 <!-- page 112 (PDF 128) -->
                 in the proof. There is then no necessity for giving it explicitly here.
             </p>

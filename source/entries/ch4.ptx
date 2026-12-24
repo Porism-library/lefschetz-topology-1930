@@ -46,7 +46,7 @@
             coefficients, etc. in the literature. We may mention only the noted double integral of
             Gauss, and the characteristics and integrals considered by Kronecker and Poincaré.
             There are also numerous applications to algebraic geometry as will be shown in
-            Ch. VIII. <!-- XREF: Chapter VIII (entry ch8) -->
+            <xref ref="ch8" text="custom">Ch. VIII</xref>. 
         </p>
     </introduction>
 
@@ -1400,8 +1400,8 @@
                 continuous topology, to the same order of ideas as the Jordan curve theory, the
                 deformation theorems of <xref ref="ch2" text="custom">Ch. II</xref>, etc. We shall
                 treat here solely the case of a manifold <m>K - L</m>, <m>L</m> a subcomplex of
-                <m>K</m>. The case of a more general <m>L</m> is reserved for Ch. VII.
-                <!-- XREF: Chapter VII (entry ch7) -->
+                <m>K</m>. The case of a more general <m>L</m> is reserved for <xref ref="ch7" text="custom">Ch. VII</xref>.
+                
             </p>
             <p>
                 The actual point-set common to <m>C_p</m>, <m>C_q</m> may be very involved. In any
