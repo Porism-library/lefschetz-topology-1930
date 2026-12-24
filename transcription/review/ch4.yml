@@ -1,0 +1,24 @@
+entry: ch4
+decisions:
+  - pdf_page: 204
+    where: "No. 31, 'an important conseqnence'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page really prints 'conseqnence' (turned u). The file keeps it as printed with a comment."
+  - pdf_page: 208
+    where: "No. 33, display after 'We have, by the Lemma,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints the label '(33)', repeating the Lemma's label. The mark near it is a stray speck, not a prime. The transcription had supplied (33') from the citation on PDF 209. The label is now \\tag{33} as printed, with a comment. The xml:id and the printed citation '(33')' on PDF 209 are unchanged."
+  - pdf_page: 231
+    where: "'The invariance theory will now go through with ease.'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "'with ease' is the right word in context, and the page prints it."
+summary: "One real finding: the second (33) on PDF 208 had been given a prime the page does not print. It now carries its printed label (33), with a comment. The two flags from the automatic checks were false alarms: 'conseqnence' is a real misprint, already kept with a comment, and 'with ease' is correct."
