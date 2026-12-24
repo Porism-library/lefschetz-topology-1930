@@ -11,34 +11,34 @@
         <ul marker="">
             <!-- PDF 424, left column -->
             <li>Analytical element 364</li>
-            <li>Base 28, 300
+            <li><p>Base 28, 300
                 <ul marker="">
                     <li><mdash/> canonical 239</li>
                     <li><mdash/> minimal 28</li>
                     <li><mdash/> semi-finite 301</li>
-                    <li><mdash/> semi-infinite 301
+                    <li><p><mdash/> semi-infinite 301
                         <ul marker="">
                             <li><mdash/> <mdash/> of the first or second kind 301</li>
                         </ul>
-                    </li>
+                    </p></li>
                     <li><mdash/> totally infinite 301</li>
                     <li><mdash/> of modulus 28</li>
                 </ul>
-            </li>
+            </p></li>
             <li>Betti numbers 35</li>
-            <li>boundary
+            <li><p>boundary
                 <ul marker="">
                     <li><mdash/> of chain 17</li>
                     <li><mdash/> of manifold 120</li>
                     <li><mdash/> of point-set 2</li>
-                    <li><mdash/> relations, absolute 18
+                    <li><p><mdash/> relations, absolute 18
                         <ul marker="">
                             <li><mdash/> <mdash/> relative 17</li>
                         </ul>
-                    </li>
+                    </p></li>
                 </ul>
-            </li>
-            <li>Cell 9
+            </p></li>
+            <li><p>Cell 9
                 <ul marker="">
                     <li><mdash/> closed 9</li>
                     <li><mdash/> combinatorial 106</li>
@@ -51,8 +51,8 @@
                     <li><mdash/> semi-regular 120</li>
                     <li><mdash/> singular 73</li>
                 </ul>
-            </li>
-            <li>chain 16
+            </p></li>
+            <li><p>chain 16
                 <ul marker="">
                     <li><mdash/> absolute 18</li>
                     <li><mdash/> combinatorial 107</li>
@@ -61,34 +61,34 @@
                     <li><mdash/> Poincaré 52</li>
                     <li><mdash/> relative 17</li>
                 </ul>
-            </li>
+            </p></li>
             <!-- PDF 424, right column; it opens with the headword repeated in full -->
             <li>chain singular 74</li>
-            <li>circuit 46
+            <li><p>circuit 46
                 <ul marker="">
                     <li><mdash/> absolute 46</li>
                     <li><mdash/> simple 47</li>
                 </ul>
-            </li>
+            </p></li>
             <li>closure, of set 2</li>
-            <li>coincidences 245
+            <li><p>coincidences 245
                 <ul marker="">
-                    <li><mdash/> signed 247
+                    <li><p><mdash/> signed 247
                         <ul marker="">
                             <li><mdash/> <mdash/> number of 268</li>
                         </ul>
-                    </li>
+                    </p></li>
                 </ul>
-            </li>
-            <li>collineations 55
+            </p></li>
+            <li><p>collineations 55
                 <ul marker="">
                     <li><mdash/> direct 55</li>
                     <li><mdash/> inverse 55</li>
                 </ul>
-            </li>
+            </p></li>
             <!-- A speck after "complement" on the page; not a comma. -->
             <li>complement 1</li>
-            <li>complex 10
+            <li><p>complex 10
                 <ul marker="">
                     <li><mdash/> analytical 364</li>
                     <li><mdash/> combinatorial 107</li>
@@ -103,29 +103,29 @@
                     <li><mdash/> simplicial 10</li>
                     <li><mdash/> transverse 117</li>
                 </ul>
-            </li>
-            <li>connectedness 39, 47
+            </p></li>
+            <li><p>connectedness 39, 47
                 <ul marker="">
                     <li><mdash/> local 91</li>
                 </ul>
-            </li>
+            </p></li>
             <li>contraction 287, 345</li>
-            <li>covering complex 14, 364
+            <li><p>covering complex 14, 364
                 <ul marker="">
                     <li><mdash/> set 326</li>
                 </ul>
-            </li>
+            </p></li>
             <li>cut, of a chain 305</li>
-            <li>cycle 17
+            <li><p>cycle 17
                 <ul marker="">
                     <li><mdash/> absolute 18</li>
                     <li><mdash/> infinite 293</li>
                 </ul>
-            </li>
+            </p></li>
             <!-- page 409 (PDF 425) -->
             <!-- PDF 425, left column; it opens with the headword repeated in full -->
             <li>cycle relative 17</li>
-            <li>Deformation 77
+            <li><p>Deformation 77
                 <ul marker="">
                     <li><mdash/> cell 78</li>
                     <li><mdash/> chain 78, 79</li>
@@ -136,7 +136,7 @@
                     <li><mdash/> signed fixed points of 272</li>
                     <li><mdash/> theorems 86, 92, 107, 294, 328</li>
                 </ul>
-            </li>
+            </p></li>
             <li>degree of transformation 253</li>
             <li>diameter 5</li>
             <li>distance 5</li>
@@ -145,22 +145,22 @@
             <li>Expansion 287, 345</li>
             <li>extension 287, 344</li>
             <li>Factor set 220</li>
-            <li>fixed points 246
+            <li><p>fixed points 246
                 <ul marker="">
-                    <li><mdash/> signed 247
+                    <li><p><mdash/> signed 247
                         <ul marker="">
                             <li><mdash/> <mdash/> number of 271</li>
                         </ul>
-                    </li>
+                    </p></li>
                 </ul>
-            </li>
+            </p></li>
             <li>Group, Poincaré 82</li>
-            <li>Homeomorphism 3
+            <li><p>Homeomorphism 3
                 <ul marker="">
                     <li><mdash/> partial 90</li>
                 </ul>
-            </li>
-            <li>homology 27, 34
+            </p></li>
+            <li><p>homology 27, 34
                 <ul marker="">
                     <li><mdash/> characters 35, 75</li>
                     <li><mdash/> class of transformations 255</li>
@@ -168,55 +168,55 @@
                     <li><mdash/> topological characters 75</li>
                     <li><mdash/> with division 33</li>
                 </ul>
-            </li>
+            </p></li>
             <li>homologous family about a set 183</li>
             <li>homotopy 77</li>
-            <li>Ideal element 295
+            <li><p>Ideal element 295
                 <ul marker="">
                     <li><mdash/> closed 297</li>
                     <li><mdash/> open 297</li>
                     <li><mdash/> total 297</li>
                 </ul>
-            </li>
+            </p></li>
             <li>incidence, relations of 16</li>
-            <li>index
+            <li><p>index
                 <ul marker="">
                     <li><mdash/> fixed point 276</li>
                     <!-- Printed "Kronecker, see Kronecker in-" with "[dex" turned over
                          to the next line, flush right. -->
                     <li><mdash/> Kronecker, see Kronecker index</li>
                 </ul>
-            </li>
-            <li>indicatrix 49, 55
+            </p></li>
+            <li><p>indicatrix 49, 55
                 <ul marker="">
                     <li><mdash/> concordant 56</li>
                 </ul>
-            </li>
+            </p></li>
             <li>inner point 2</li>
             <!-- PDF 425, right column -->
-            <li>intersection cells 163
+            <li><p>intersection cells 163
                 <ul marker="">
                     <li><mdash/> chains 165, 168</li>
                     <li><mdash/> point-sets 1</li>
                     <li><mdash/> varieties 369, 381</li>
                 </ul>
-            </li>
+            </p></li>
             <li>invariant factors 25</li>
             <li>isotopy 77</li>
             <li>Join 110</li>
             <li>Jordan curve 13</li>
-            <li>Kronecker index 165, 168
+            <li><p>Kronecker index 165, 168
                 <ul marker="">
                     <!-- A speck above the 2 of "23" on the page; not an accent. -->
                     <li><mdash/> symbols <m>\delta_{ij}</m> 23</li>
                 </ul>
-            </li>
+            </p></li>
             <li>Limit point 2</li>
             <li>linked complex 117</li>
             <li>locally connected set 91</li>
             <li>locus, singular 363</li>
             <li>looping coefficients 206</li>
-            <li>Manifold 119
+            <li><p>Manifold 119
                 <ul marker="">
                     <li><mdash/> absolute 120</li>
                     <li><mdash/> infinite 312</li>
@@ -224,8 +224,8 @@
                     <li><mdash/> boundary of 120</li>
                     <li><mdash/> with regular boundary 120</li>
                 </ul>
-            </li>
-            <li>matrix 23
+            </p></li>
+            <li><p>matrix 23
                 <ul marker="">
                     <li><mdash/> canonical 25</li>
                     <li><mdash/> equivalent 23</li>
@@ -235,26 +235,26 @@
                     <li><mdash/> notations for 23</li>
                     <li><mdash/> rank of 25</li>
                 </ul>
-            </li>
-            <li>mesh
+            </p></li>
+            <li><p>mesh
                 <ul marker="">
                     <li><mdash/> of a complex 85</li>
                     <li><mdash/> of a covering 326</li>
                 </ul>
-            </li>
-            <li>modulus 27
+            </p></li>
+            <li><p>modulus 27
                 <ul marker="">
                     <li><mdash/> algebraic 388</li>
                 </ul>
-            </li>
-            <li>Neighborhood 1, 2
+            </p></li>
+            <li><p>Neighborhood 1, 2
                 <ul marker="">
                     <li><mdash/> <m>K</m>- 91</li>
                     <li><mdash/> normal 91</li>
                 </ul>
-            </li>
+            </p></li>
             <li>Orientation 15</li>
-            <li>Product of abstract sets 220
+            <li><p>Product of abstract sets 220
                 <ul marker="">
                     <li><mdash/> cells 222</li>
                     <li><mdash/> circuits 230</li>
@@ -262,34 +262,34 @@
                     <li><mdash/> manifolds 236</li>
                     <li><mdash/> spaces 221</li>
                 </ul>
-            </li>
+            </p></li>
             <!-- page 410 (PDF 426) -->
             <!-- PDF 426, left column -->
             <li>projection 223</li>
-            <li>pseudocycles 284, 341
+            <li><p>pseudocycles 284, 341
                 <ul marker="">
                     <li><mdash/> absolute 285</li>
                     <li><mdash/> complementary 287</li>
                     <li><mdash/> relative 285</li>
                 </ul>
-            </li>
+            </p></li>
             <li>pseudomanifold 47</li>
             <li>Regionality, invariance of 100</li>
             <li>regular subdivision 66</li>
-            <li>Set
+            <li><p>Set
                 <ul marker="">
                     <li><mdash/> closed 2</li>
                     <li><mdash/> open 2</li>
                     <li><mdash/> closure of 2</li>
                 </ul>
-            </li>
-            <li>simplex 8
+            </p></li>
+            <li><p>simplex 8
                 <ul marker="">
                     <li><mdash/> degenerate 73</li>
                 </ul>
-            </li>
+            </p></li>
             <li>singular configuration 73</li>
-            <li>space, abstract 1
+            <li><p>space, abstract 1
                 <ul marker="">
                     <li><mdash/> compact 4</li>
                     <li><mdash/> Hausdorff 4</li>
@@ -297,26 +297,26 @@
                     <li><mdash/> regular 4</li>
                     <li><mdash/> separable 4</li>
                 </ul>
-            </li>
-            <li>sphere 9
+            </p></li>
+            <li><p>sphere 9
                 <ul marker="">
                     <li><mdash/> combinatorial 106</li>
                 </ul>
-            </li>
+            </p></li>
             <li>star of a cell 65</li>
             <li>subchain 17</li>
             <!-- PDF 426, right column -->
             <li>subcomplex 17</li>
-            <li>subdivision 59
+            <li><p>subdivision 59
                 <ul marker="">
                     <li><mdash/> elementary 66</li>
                     <li><mdash/> convex 62</li>
                     <li><mdash/> regular 66</li>
                     <li><mdash/> by section 68</li>
                 </ul>
-            </li>
+            </p></li>
             <li>Torsion numbers or coefficients 34</li>
-            <li>transformation 3
+            <li><p>transformation 3
                 <ul marker="">
                     <li><mdash/> barycentric 85</li>
                     <li><mdash/> continuous 3</li>
@@ -328,17 +328,17 @@
                     <li><mdash/> degree of 253</li>
                     <li><mdash/> extension of 287, 354</li>
                 </ul>
-            </li>
+            </p></li>
             <li>transverse complex 117</li>
             <li>Unimodular matrix 23</li>
-            <li>Varieties
+            <li><p>Varieties
                 <ul marker="">
                     <li><mdash/> algebraic 366</li>
                     <li><mdash/> analytical 363</li>
                     <li><mdash/> complex 377</li>
                     <li><mdash/> irreducible or reducible 363</li>
                 </ul>
-            </li>
+            </p></li>
             <li>Zero-divisor 32</li>
         </ul>
     </p>
