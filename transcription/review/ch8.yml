@@ -1,0 +1,10 @@
+entry: ch8
+decisions:
+  - pdf_page: 401
+    where: "No. 24, first sentence (\"treated now with ease\")"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints \"with ease\", which is the intended English; not OCR damage for \"case\"."
+summary: "The only finding (a flagged word \"ease\" on p. 401) is what the page prints and is correct; the Claude reviewer found no discrepancies. No changes to the transcription."

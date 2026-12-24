@@ -2,7 +2,1896 @@
 <!-- Original: VIII. Applications to analytical and algebraic varieties -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Applications to analytical and algebraic varieties</title>
-    <p>
-        Not yet transcribed (printed pages 361-392).
-    </p>
+    <!-- page 361 (PDF 377) -->
+
+    <introduction>
+        <p>
+            In the applications of Analysis Situs, one rarely meets configurations conveniently
+            cut into cells, such as we have been studying. It is, then, a practical question, to
+            find when an assigned configuration may be broken up into the cells of a complex or a
+            manifold. The most important class of point sets that possess that property consists
+            of the <em>analytical varieties</em>, characterized by local analytical parametric
+            representations. As a matter of fact, the functions of the representations may be
+            taken merely single-valued, with a sufficient number of derivatives, but the relative
+            simplicity of analytical functions justifies giving them the preference. Furthermore
+            the passage from analytical functions to the more general class is by a fairly
+            standard procedure of real function theory.
+        </p>
+        <p>
+            The first investigations on Analysis Situs (Riemann, Betti, Poincaré) were confined
+            to analytical varieties, or rather to the more general type just mentioned. In his
+            first paper on Analysis Situs (1895)
+            <xref ref="bibliography-poincare-2" text="custom">[2]</xref> Poincaré dealt
+            exclusively with them. He attempted to develop the subject on strictly analytical
+            lines, without the process of cutting into cells. Up to a certain point he met with
+            success, in particular as regards orientation and the Kronecker index, and the
+            definitions of homology and of the Betti numbers. He did not succeed, however, in
+            proving the duality theorem in this fashion and missed torsion (Heegaard
+            <xref ref="bibliography-heegaard-1" text="custom">[1]</xref>). It was precisely in
+            order to overcome these difficulties that, in his subsequent papers, Poincaré
+            introduced the complex and the manifold.
+        </p>
+        <!-- page 362 (PDF 378) -->
+        <p>
+            These historical remarks indicate that the direct treatment of analytical varieties,
+            while perhaps the more natural and intuitive procedure, presents serious practical
+            difficulties.
+        </p>
+        <p>
+            We will suppose, for the moment, that it has been shown, as recently done by Van der
+            Waerden <xref ref="bibliography-waerden-1" text="custom">[1]</xref>, that an
+            analytical variety is a manifold. The question arises to investigate the topology of
+            the variety directly and effectively from the analytical representation. This is the
+            question which will occupy us in the present chapter. We had planned it substantially
+            in the present form, intending to integrate and complete our earlier writings on the
+            same topic (see notably our monographs
+            [<xref ref="bibliography-lefschetz-13" text="custom">13</xref>,
+            <xref ref="bibliography-lefschetz-16" text="custom">16</xref>]), when Van der
+            Waerden's article appeared (January 1930), more or less on the same topic. It is not
+            surprising, therefore, that there will be found numerous points of contact with him.
+        </p>
+        <p>
+            The varieties on which information is most extensive are the algebraic varieties.
+            Some of the most difficult and hidden properties of algebraic surfaces are
+            inextricably interwoven with their topology, as may be seen from a perusal of
+            [<xref ref="bibliography-lefschetz-13" text="custom">13</xref>,
+            <xref ref="bibliography-lefschetz-16" text="custom">16</xref>], also from Severi's
+            lithographed Lectures <xref ref="bibliography-severi-5" text="custom">[5]</xref>
+            which appeared as we were going to press. These properties are cursorily examined in
+            the last section of the chapter.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch8-sec-1">
+        <title>Analytical Varieties</title>
+
+        <!-- Original: article 1 -->
+        <subsection xml:id="ch8-art-1">
+            <title/>
+            <p>
+                Let <m>S_n</m> be the space of the real coördinates <m>x_1, \dots, x_n</m>,
+                <m>\mathfrak{R}</m> a region of <m>S_n</m>,
+                <m>F_i(x_1, \dots, x_n) = F_i(x)</m>, <m>i = 1, 2, \dots, r</m>. a set of real
+                functions holomorphic on <m>\mathfrak{R}</m>. It may be shown exactly as in the
+                case of complex functions of complex variables (Weierstrass; compare Osgood
+                <xref ref="bibliography-osgood-1" text="custom">[1]</xref> pp. 91, 132), that the
+                system
+                <md>
+                    <mrow xml:id="ch8-eq-1" number="yes">F_i(x) = 0</mrow>
+                </md>
+                represents a subset of <m>\mathfrak{R}</m>, which consists of an enumerable
+                aggregate of connected subsets, any one of which say <m>V_p</m>, is
+                characterized by the property that the Jacobian matrix
+                <!-- page 363 (PDF 379) -->
+                <md>
+                    <mrow xml:id="ch8-eq-2" number="yes">\left\| \frac{\partial F_i}{\partial x_j} \right\|</mrow>
+                </md>
+                is of rank at most <m>n - p \leq n</m> on <m>V_p</m>; the subset of <m>V_p</m>
+                for which the rank does not assume its maximum value is a true subset <m>W</m> of
+                <m>V_p</m>, which is the sum of an enumerable set of varieties analogous to
+                <m>V</m> but with a smaller <m>p</m>. A <m>V_0</m> consists of isolated points.
+                On <m>V_p</m> itself, the <m>r</m> functions <m>F_i</m> are functionally
+                dependent upon <m>n - p</m> of the set. Therefore, if we are only concerned with
+                representing <m>V_p</m>, we may assume that the system has the form
+                <md>
+                    <mrow xml:id="ch8-eq-1p">F_i(x) = 0, \qquad i = 1, 2, \dots, n - p. \tag{1'}</mrow>
+                </md>
+                However, we are not assured that
+                <xref ref="ch8-eq-1p" text="custom">(1')</xref> will represent <m>V_p</m> alone
+                over <m>\mathfrak{R}</m>. To have a representation of <m>V_p</m> alone we must
+                confine ourselves to a small neighborhood <m>N</m> of a point of <m>V_p</m>, that
+                is reduce <m>\mathfrak{R}</m> to <m>N</m>, and then a suitable system
+                <xref ref="ch8-eq-1p" text="custom">(1')</xref> will represent <m>V_p</m> alone
+                on <m>N</m>.
+            </p>
+            <p>
+                If <m>Q\colon (a_1, \dots, a_n)</m> or <m>(a)</m>, is any point of
+                <m>V_p - W</m> on <m>\mathfrak{R}</m>, there is a neighborhood of <m>Q</m> on
+                <m>V_p</m> which is an <em>analytical <m>p</m>-cell</em>, that is, a cell
+                parametrically represented by equations
+                <md>
+                    <mrow xml:id="ch8-eq-3" number="yes">x_i - a_i = \varphi_i(u_1, \dots, u_p), \qquad i = 1, 2, \dots, n; \quad |u_i| \lt \varepsilon,</mrow>
+                </md>
+                where the <m>\varphi</m>'s are holomorphic in the region
+                <m>|u_i| \lt \varepsilon</m> and have a Jacobian matrix of rank <m>p</m> at
+                <m>(u) = 0</m>. We say that <m>V_p</m> is a <em><m>p</m> dimensional analytical
+                variety</em>, or more simply <em><m>p</m>-variety</em> and that <m>W</m> is its
+                <em>singular locus</em>.
+            </p>
+            <p>
+                The definition can be extended to a (finite or enumerable) sum of analytical
+                varieties <m>V_{p_i}</m>, <m>p_i \leq p</m>. We likewise designate this more
+                general variety by <m>V_p</m> and consider as its singular locus the set of all
+                its points on <m>\mathfrak{R}</m> that do not have an <m>E_p</m> for
+                neighborhood. The type of variety first defined, which constitutes a connected
+                point-set, is said to be <em>irreducible</em>, the more general type
+                <em>reducible</em>.
+                <!-- PDF page 379: the mark after "irreducible" is faint; read as a comma (the next word begins with a small letter). -->
+            </p>
+            <p>
+                A <m>V_n</m> of <m>S_n</m> is a sum of regions of <m>S_n</m> together with some
+                varieties of dimensions <m>\lt n</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 2 -->
+        <subsection xml:id="ch8-art-2">
+            <title/>
+            <p>
+                We may similarly introduce the <m>p</m>-varieties on a real projective
+                <m>n</m>-space which we shall designate by <m>\Sigma_n</m>. From
+                <!-- page 364 (PDF 380) -->
+                our point of view, <m>\Sigma_n</m> is best defined as the totality of sets of real
+                numbers <m>x_0, \dots, x_n</m> not all zero, two proportional sets being
+                considered as defining the same point of <m>\Sigma_n</m>. If we remove any
+                <m>\Sigma_{n-1}</m> from <m>\Sigma_n</m>, the residual space is Euclidean. A
+                <m>V_p</m> of <m>\Sigma_n</m> is then a set which becomes a <q>Euclidean</q>
+                <m>p</m>-variety in the previous sense on some <m>\Sigma_n - \Sigma_{n-1}</m> of
+                our projective space. Its singular locus <m>W</m> is the subset of <m>V_p</m>
+                which becomes the singular locus on the Euclidean variety. The analytical
+                <m>p</m>-cell is defined as previously, except that the differences
+                <m>x_i - a_i</m> are replaced by <m>kx_i</m>, where <m>k</m> is a factor of
+                proportionality, and the Jacobian matrix of the <m>\varphi</m>'s by its projective
+                equivalent
+                <md>
+                    <mrow>\left\| \begin{matrix} \varphi_0, \amp \varphi_1, \amp \cdots, \amp \varphi_n \\ \dfrac{\partial \varphi_0}{\partial u_j}, \amp \amp \cdots, \amp \dfrac{\partial \varphi_n}{\partial u_j} \end{matrix} \right\|,</mrow>
+                </md>
+                whose rank must now be <m>p + 1</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 3 -->
+        <subsection xml:id="ch8-art-3">
+            <title/>
+            <p>
+                The connection between analytical varieties and combinatorial topology rests upon
+                a simple proposition often taken for granted. We believe that its first proof is
+                the one recently published by Van der Waerden
+                <xref ref="bibliography-waerden-1" text="custom">[1]</xref> and it will be
+                substantially followed here. Similar results with weaker hypotheses have just been
+                obtained by S. S. Cairns <xref ref="bibliography-cairns-1" text="custom">[1]</xref>.
+            </p>
+            <p>
+                We shall first introduce analytical elements and complexes. By an
+                <em>analytical <m>p</m>-element</em> <m>\varepsilon_p</m> is meant an open subset
+                of a <m>V_p</m>, such that <m>\overline{\varepsilon}_p</m> is also on <m>V_p</m>,
+                and that the boundary <m>\overline{\varepsilon}_p - \varepsilon_p</m> consists of
+                a finite number of non-intersecting elements of dimension <m>\lt p</m>. An
+                <m>\varepsilon_0</m> is a point. An <em>analytical <m>p</m>-complex</em>
+                <m>\varkappa_p</m> is made up of <m>\varepsilon</m>'s like an ordinary complex of
+                cells. From the elementary properties of varieties we find readily that (a) the
+                intersection of several <m>\varkappa</m>'s is a <m>\varkappa</m>; (b) the
+                parallel projection of a <m>\varkappa</m> on an <m>S_{n-1}</m> of <m>S_n</m> is
+                likewise a <m>\varkappa</m>.
+            </p>
+            <p>
+                We shall define <m>\varkappa</m> as finite or infinite accordingly as the number
+                of its <m>\varepsilon</m>'s is finite or not. Finally, we shall say that
+                <m>\varkappa</m> <em>covers</em> a given point set, if it coincides with the set.
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-3">
+                <statement>
+                    <p>
+                        Let the analytical complex <m>\varkappa_p</m>, <m>p \lt n</m>, be on the
+                        bounded region <m>\mathfrak{R}_n</m> of <m>S_n</m>, and let
+                        <m>\varepsilon^i_{q_i}</m> be its elements. There
+                        <!-- page 365 (PDF 381) -->
+                        exists a simplicial <m>K_n</m> covering <m>\mathfrak{R}_n</m> with
+                        <m>p</m>- and <m>q_i</m>-subcomplexes covering <m>\varkappa_p</m> and
+                        <m>\varepsilon^i_{q_i}</m>. When <m>\varkappa_p</m> is finite and the
+                        boundary of <m>\mathfrak{R}_n</m> is a finite <m>\varkappa_{n-1}</m>, the
+                        covering complexes are all finite and we may replace the region by its
+                        closure.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The required theorem being trivial for <m>n = 0</m>, we use induction on
+                <m>n</m>. We assume first that the boundary of <m>\mathfrak{R}_n</m> is a finite
+                <m>\varkappa_{n-1}</m> and also that <m>\varkappa_p</m> is finite. Then the point
+                set <m>\varkappa_{n-1} + \varkappa_p</m> can be covered with a unique complex
+                <m>\varkappa'_{n-1}</m> having a subcomplex covering <m>\varkappa_p</m>. We
+                therefore do not introduce any restrictions if we assume that <m>\varkappa_p</m>
+                is a <m>\varkappa_{n-1}</m> having a subcomplex covering the boundary of
+                <m>\mathfrak{R}_n</m>.
+            </p>
+            <p>
+                The projection of <m>\mathfrak{R}_n</m> on an <m>S_{n-1}</m> of <m>S_n</m> is an
+                <m>\mathfrak{R}_{n-1}</m> of <m>S_{n-1}</m> whose boundary is a finite
+                <m>\varkappa'_{n-2}</m> and the projection of <m>\varkappa_{n-1}</m> will be a
+                <m>\varkappa'_{n-1}</m> covering <m>\overline{\mathfrak{R}}_{n-1}</m>. The
+                conditions for the coincidence of two points on the same or on two distinct
+                <m>\varepsilon</m>'s of <m>\varkappa_{n-1}</m> are expressed by the vanishing of
+                functions holomorphic over certain regions of <m>S_{n-1}</m>, so that the
+                coincident points will be distributed into sets of analytical elements. Owing to
+                this and to obvious reasons of continuity we can cover
+                <m>\overline{\mathfrak{R}}_{n-1}</m> with a finite <m>\varkappa''_{n-1}</m> having
+                the following property. If <m>Q</m> is a point on <m>\varepsilon''</m> of
+                <m>\varkappa''_{n-1}</m> and <m>P^1, \dots, P^t</m> the points of
+                <m>\varkappa_{n-1}</m> projected on <m>Q</m>, the number <m>t</m> is independent
+                of the position of <m>Q</m> on <m>\varepsilon''</m>, and when <m>Q</m> describes
+                <m>\varepsilon''</m>, <m>P^i</m> remains on a unique element <m>\varepsilon^i</m>
+                of <m>\varkappa_{n-1}</m>.
+            </p>
+            <p>
+                By the hypothesis of the induction the theorem holds on <m>S_{n-1}</m>. Therefore
+                if <m>\varkappa''_{n-2}</m> is the complex obtained on removing the
+                <m>(n-1)</m>-elements from <m>\varkappa''_{n-1}</m>, we can cover
+                <m>\overline{\mathfrak{R}}_{n-1}</m> with a simplicial <m>K'_{n-1}</m> having an
+                <m>(n-2)</m>-subcomplex covering <m>\varkappa''_{n-2}</m> and its elements, in the
+                manner prescribed by the theorem. <m>K'_{n-1}</m> and its cells will be related to
+                <m>\varkappa_{n-1}</m> like <m>\varkappa''_{n-1}</m> and its elements
+                <m>\varepsilon''</m>. Therefore the property just obtained holds when <m>Q</m>
+                describes any cell <m>E'_q</m> of <m>K'_{n-1}</m>. But when <m>Q</m> describes
+                <m>E'_q</m>, the points <m>P^i</m> and the open segments <m>P^i P^{i+1}</m>
+                describe <m>q</m>- and <m>(q+1)</m>-cells whose boundaries are ordinary
+                <m>(q-1)</m>- and <m>q</m>-spheres. There results a <m>K_n</m> covering
+                <m>\mathfrak{R}_n</m> and behaving as required, except that its cells are not
+                simplexes. However, since their boundaries are ordinary spheres, the first derived
+                of <m>K_n</m> will fulfill all the conditions of the theorem.
+            </p>
+            <!-- page 366 (PDF 382) -->
+            <p>
+                When the boundary of <m>\mathfrak{R}_n</m> is not a <m>\varkappa_{n-1}</m> we
+                approximate it by a sequence of regions <m>\{\mathfrak{R}^i_n\}</m>, each having a
+                <m>\varkappa_{n-1}</m> for boundary, and such that
+                <m>\overline{\mathfrak{R}}^i_n \subset \mathfrak{R}^{i+1}_n</m>. We construct as
+                above a <m>K^1_n</m> covering <m>\overline{\mathfrak{R}}^1_n</m>
+                <!-- PDF page 382: the bar over this R is short and faint; read as the closure, like the barred R's of the same sentence. -->
+                and a <m>K^{i+1}_n</m> covering
+                <m>\overline{\mathfrak{R}}^{i+1}_n - \mathfrak{R}^i</m> such that
+                <m>\sum_{i=1}^{h} K^i_n</m> behaves as required relatively to
+                <m>\overline{\mathfrak{R}}^h</m>. The infinite sum of all the <m>K</m>'s will
+                have again a first derived such as demanded by the theorem. A similar treatment
+                may be applied to the infinite <m>\varkappa_p</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 4 -->
+        <subsection xml:id="ch8-art-4">
+            <title/>
+            <!-- Original: COROLLARIES. I. (heading in capitals and small capitals; the corollaries are numbered I, II) -->
+            <corollary xml:id="ch8-cor-4-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        If <m>W</m> is the singular locus of <m>V_p</m>, <m>V_p - W</m> is a
+                        <m>p</m>-manifold.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                For every point of <m>V_p - W</m> has a neighborhood which is a <m>p</m>-cell
+                whose diameter is arbitrarily small, hence the covering open complex is a manifold
+                (<xref ref="ch3-sec-4" text="custom">Ch. III, § 4</xref>).
+            </p>
+            <!-- Original: Corollary II. -->
+            <corollary xml:id="ch8-cor-4-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The Theorem and Corollary hold for analytical varieties on projective
+                        spaces.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                The same proofs apply throughout, with parallel projection replaced by central
+                projection.
+            </p>
+        </subsection>
+
+        <!-- Original: article 5 -->
+        <subsection xml:id="ch8-art-5">
+            <title/>
+            <p>
+                A particularly interesting type of variety is the <em>algebraic</em> variety, or
+                variety defined by equations <xref ref="ch8-eq-1" text="custom">(1)</xref> with
+                the <m>F</m>'s all polynomials. In projective <m>n</m>-space, <m>\Sigma_n</m>,
+                they are obtained by equating to zero a certain number of homogeneous polynomials.
+                Real algebraic varieties represent the real sheets of complex algebraic varieties,
+                or simply <q>algebraic</q> varieties, the word complex being usually omitted: an
+                algebraic variety is complex unless otherwise stated. The preceding results imply
+                the
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-5">
+                <statement>
+                    <p>
+                        The real sheets of algebraic varieties are manifolds. When they are bounded
+                        and without singularities they are absolute manifolds and can be covered
+                        with finite complexes.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 6 (bold run-in heading) -->
+        <subsection xml:id="ch8-art-6">
+            <title>Orientation of analytical varieties</title>
+            <p>
+                It follows from <xref ref="ch8-cor-4-1" text="custom">Corollary I</xref> of
+                <xref ref="ch8-art-4" text="custom">No. 4</xref> that a connected subset of
+                <m>V_p - W</m> is a simple <m>p</m>-circuit. We will assume at first that
+                <m>V_p - W</m> is connected, so that it is itself a simple circuit.
+            </p>
+            <p>
+                From the construction of <xref ref="ch8-art-3" text="custom">No. 3</xref> plus an
+                elementary induction, we find that the <m>K_n</m> of that number can be so chosen
+                that each <m>p</m>-cell is on a single analytical <m>p</m>-cell. Then, by
+                subdividing
+                <!-- page 367 (PDF 383) -->
+                further, if necessary, the <m>K_p</m> covering <m>V_p</m>, and still calling the
+                new subdivision <m>K_p</m>, we can so choose it that any two closed
+                <m>p</m>-cells of <m>K_p</m>, with a common <m>(p-1)</m>-face and exterior to any
+                assigned neighborhood of <m>W</m>, are on a single analytical <m>p</m>-cell.
+            </p>
+            <p>
+                We will first orient the individual cells, and then the circuit itself, when it is
+                orientable.
+            </p>
+        </subsection>
+
+        <!-- Original: article 7 (italic run-in heading "(a) Orientation of E_p.") -->
+        <subsection xml:id="ch8-art-7">
+            <title>(a) Orientation of <m>E_p</m></title>
+            <p>
+                Let <m>H_{p-1}</m> be its boundary sphere, and <m>u_1, \dots, u_p</m> the
+                variables of the parametric representation for an analytical cell carrying
+                <m>E_p</m>. We can consider <m>E_p</m> as a cell of the <m>S_p</m> of the
+                variables <m>u_1, \dots, u_p</m>, and adopt for the present the language
+                corresponding to straightness for that space. Thus a simplex is now the image of a
+                simplex of <m>S_p</m>, etc. Since <m>E_p</m> and <m>H_{p-1}</m> are complexes, we
+                can take them as the <m>K</m>, <m>L</m> of
+                <xref ref="ch2-sec-5" text="custom">Ch. II, § 5</xref>. We wish to construct a
+                cycle <m>\Delta_p</m>, such as the <m>\Delta</m>'s of
+                <xref ref="ch2-art-26" text="custom">Ch. II, No. 26</xref>, approximating
+                <m>\overline{E}_p</m> oriented in a definite way as a cycle mod <m>H_{p-1}</m>. In
+                the present instance, the construction loc. cit. merely amounts to this: Take a
+                sufficiently narrow neighborhood <m>N</m> of <m>H</m> on <m>\overline{E}</m>;
+                subdivide <m>S_p</m> into cells whose diameter is less than the width of <m>N</m>.
+                The sum of all closed <m>p</m>-cells on <m>E</m> (hence not meeting <m>H</m>) can
+                be oriented so as to become a <m>p</m>-cycle mod <m>N</m>. That <m>p</m>-cycle,
+                or its opposite, is <m>\Delta_p</m>. An assigned orientation will determine which
+                of the two must be chosen, and conversely, the choice of <m>\Delta_p</m>
+                determines the orientation of the cell.
+            </p>
+            <p>
+                Since the situation is referred to a Euclidean space, it is essentially as in
+                <xref ref="ch1-sec-6" text="custom">Ch. I, § 6</xref>, and the orientation of
+                <m>E_p</m> is determined by the order in which the local coördinates are named. We
+                can, however, enlarge the range of the method loc. cit., and instead of comparing
+                merely affine transformations we can compare the parametric representations of all
+                the elements <m>E_p</m>. Instead of the signs of the determinants of the
+                transformations from one set of variables to another we now take the signs of the
+                Jacobians. That is, if <m>u_1, \dots, u_p</m> and <m>v_1, \dots, v_p</m> are two
+                sets of variables associated with two analytical cells both <m>\supset E_p</m>,
+                and
+                <!-- page 368 (PDF 384) -->
+                <md>
+                    <mrow>J = \frac{D(v_1, \dots, v_p)}{D(u_1, \dots, u_p)},</mrow>
+                </md>
+                then the orientations are concordant when <m>J \gt 0</m>, non concordant
+                otherwise. The Jacobian, however, while more general than the determinant, is
+                strictly local in its effect.
+            </p>
+        </subsection>
+
+        <!-- Original: article 8 (italic run-in heading "(b) Orientation of the circuit.") -->
+        <subsection xml:id="ch8-art-8">
+            <title>(b) Orientation of the circuit</title>
+            <p>
+                The whole problem is to correlate the orientations of two cells <m>E_p</m>,
+                <m>E'_p</m> with a common <m>(p-1)</m>-face <m>E_{p-1}</m>. The sum
+                <m>E_p + E'_p + E_{p-1}</m> is a <m>p</m>-cell whose boundary <m>H'_{p-1}</m> is
+                a sphere. We must now orient <m>E'_p</m> in such manner that the new
+                <m>p</m>-cell is a circuit mod <m>H'</m>. By assumption there is an analytical
+                <m>p</m>-cell of <m>V - W</m> which carries both <m>E_p</m> and <m>E'_p</m>.
+                Therefore we can proceed exactly as above and use as indicatrix of the new
+                <m>\Delta</m> any cell of the former <m>\Delta</m> corresponding to <m>E_p</m>.
+                There results an orientation for the new circuit, and hence for <m>E'_p</m>.
+            </p>
+            <p>
+                The preceding scheme evidently amounts to orienting <m>E'_p</m> like <m>E_p</m> by
+                the order in which we name the variables <m>u_i</m> of the representation of the
+                analytical <m>p</m>-cell carrying both. By means of the Jacobians, we can then
+                correlate this mode of orienting <m>E'_p</m> with any other associated with any
+                analytical cell that carries it, whether it carries <m>E_p</m> or not. If we
+                proceed thus step by step, we find that we compare Jacobians of the variables for
+                pairs of overlapping analytical cells. Starting from any element and returning to
+                it, if we come back to the initial variables always in the same order, that is
+                with a <m>J \gt 0</m>, <m>V - W</m> is orientable; if that is not the case it is
+                non-orientable. In the orientable case an orientation of <m>V - W</m> is assigned
+                by specifying the order of naming the variables for a single analytical element.
+            </p>
+            <p>
+                When <m>V - W</m> consists of several disconnected parts, each of them is a
+                circuit and we treat it as above. If all these circuits are orientable, so is the
+                manifold. In the orientable case a choice of orientations for the component
+                circuits defines a unique fundamental <m>p</m>-cycle mod <m>W</m> for each.
+                Hereafter <m>V_p</m> will designate indifferently the variety itself or the chain
+                sum of these <m>p</m>-cycles.
+            </p>
+            <!-- page 369 (PDF 385) -->
+            <p>
+                The ultimate orientation scheme that we have obtained is essentially the same as
+                given by Poincaré in his first paper on Analysis Situs
+                <xref ref="bibliography-poincare-2" text="custom">[2]</xref>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ch8-sec-2">
+        <title>Intersections of Analytical Varieties</title>
+
+        <!-- Original: article 9 -->
+        <subsection xml:id="ch8-art-9">
+            <title/>
+            <p>
+                We will first treat a preliminary question. Let <m>E_r</m> be an analytical cell
+                on another <m>E_p</m>, <m>u_1, \dots, u_r</m> and <m>v_1, \dots, v_p</m> their
+                parameters, and let their equations be
+                <md>
+                    <mrow>E_r\colon\ x_i = f_i(u); \qquad E_p\colon\ x_i = \varphi_i(v).</mrow>
+                </md>
+                We will suppose that the point <m>P</m>, <m>(u) = 0</m>, of <m>E_r</m> is also
+                the point <m>(v) = 0</m>, its coördinates being <m>x^0_i</m>. Since the Jacobian
+                matrix of the <m>f</m>'s is of rank <m>r</m> and that of the <m>\varphi</m>'s of
+                rank <m>p</m>, we can express the <m>v</m>'s as power series of <m>p</m> of the
+                differences <m>x_i - x^0_i</m>, about their values zero, the Jacobian matrix
+                being of rank <m>p</m>. Substituting from the equations of <m>E_r</m>, we obtain
+                for the latter a representation in terms of the <m>v</m>'s:
+                <md>
+                    <mrow>v_i = \psi_i(u), \qquad i = 1, 2, \dots, p,</mrow>
+                </md>
+                where the <m>\psi</m>'s are holomorphic about <m>(u) = 0</m> and have a Jacobian
+                matrix of rank <m>r</m> at that point.
+            </p>
+            <p>
+                Let for example the Jacobian determinant of <m>\psi_1, \psi_2, \dots, \psi_r</m>
+                be <m>\neq 0</m>. Then we can solve for the <m>u</m>'s in terms of
+                <m>v_1, \dots, v_r</m>, and substitute in the last <m>p - r</m> functions
+                <m>\psi</m>, so that they will assume the form <m>\omega_i</m>, where
+                <md>
+                    <mrow>w_i = v_{r+i} - \omega_i(v_1, \dots, v_r) = 0, \qquad i = 1, 2, \dots, p - r.</mrow>
+                </md>
+                The Jacobian of the variables <m>v_1, \dots, v_r</m>,
+                <m>w_1, \dots, w_{p-r}</m> relatively to the set <m>v_1, \dots, v_p</m>, is
+                <m>+1</m>. Therefore we can choose as parameters on <m>E_p</m> near <m>P</m> the
+                variables <m>v</m>, <m>w</m> and referred to these, the equations
+                <m>w_i = 0</m> will be satisfied on <m>E_r</m> about <m>P</m>. Therefore, with a
+                slight change in notation:
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-9">
+                <statement>
+                    <p>
+                        Let <m>E_r</m> be an analytical cell on another, <m>E_p</m>, and <m>P</m>
+                        a point of <m>E_r</m>. There exist analytical subcells <m>E'_r</m>,
+                        <m>E'_p</m>
+                        <!-- page 370 (PDF 386) -->
+                        of the two given cells, and parametric representations, such that: (a)
+                        <m>E'_p \supset E'_r \supset P</m>. (b) Referred to the parameters
+                        <m>v_1, \dots, v_p</m> of <m>E'_p</m> the equations of <m>E'_r</m> are
+                        <m>v_{r+1} = \dots = v_p = 0</m>, so that <m>v_1, \dots, v_r</m> are the
+                        parameters for <m>E'_r</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 10 -->
+        <subsection xml:id="ch8-art-10">
+            <title/>
+            <p>
+                Suppose now that two analytical cells <m>E_r</m>, <m>E_s</m> are on the analytical
+                <m>E_p</m> and have in common an analytical <m>E_t</m>, <m>t = r + s - p</m>.
+                Their tangent spaces along <m>E_t</m> are then in position of maximum generality
+                with respect to one another. Replacing if need be the cells by subcells, if
+                <m>P</m> is a point of <m>E_t</m>, we can choose, according to the above,
+                variables <m>u_1, \dots, u_{r-t}</m>, <m>v_1, \dots, v_{s-t}</m>,
+                <m>w_1, \dots, w_t</m> for <m>E_p</m>, such that: (a) The <m>w</m>'s are the
+                parameters for <m>E_t</m>, the <m>u</m>'s and <m>w</m>'s those for <m>E_r</m>,
+                the <m>v</m>'s and <m>w</m>'s those for <m>E_s</m>, and all three sets the
+                parameters for <m>E_p</m>. (b) The equations of the cells are
+                <md>
+                    <mrow>E_r\colon\ v_i = 0; \qquad E_s\colon\ u_i = 0; \qquad E_t\colon\ u_i = 0, \ v_j = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Let the parameters <m>u, w</m>; <m>w, v</m>; <m>u, w, v</m>; <m>w</m> constitute
+                respective indicatrices of <m>\beta_r E_r</m>, <m>\beta_s E_s</m>,
+                <m>\beta_p E_p</m>, <m>\beta_t E_t</m>. The cell <m>E_t</m> will be considered as
+                the oriented intersection of <m>E_r</m> and <m>E_s</m>, if we have as in
+                <xref ref="ch4-sec-1" text="custom">Ch. IV, § 1</xref>,
+                <md>
+                    <mrow>\beta_r \beta_s \beta_p \beta_t = +1.</mrow>
+                </md>
+                When <m>t = 0</m>, <m>s = p - r</m>, we have a Kronecker index
+                <md>
+                    <mrow>(E_r \cdot E_{p-r}) = \beta_t,</mrow>
+                </md>
+                as in <xref ref="ch4" text="custom">Ch. IV</xref>. This is the same index as
+                derived from <xref ref="ch4" text="custom">Ch. IV</xref>, for on <m>E_p</m>, about
+                <m>P</m>, everything is as if we were dealing with flat intersecting cells on
+                <m>S_p</m>, and as shown in <xref ref="ch4-sec-6" text="custom">Ch. IV, § 6</xref>,
+                the rule for convex cells, here used, yields the same result as that of
+                <xref ref="ch4-sec-1" text="custom">Ch. IV, § 1</xref>.
+            </p>
+            <p>
+                The extension to intersections of more than two cells is obvious.
+            </p>
+        </subsection>
+
+        <!-- Original: article 11 -->
+        <subsection xml:id="ch8-art-11">
+            <title/>
+            <p>
+                We now return to our analytical <m>V_p</m>, with the singular locus
+                <m>W_{p'}</m>. Since <m>V - W</m> is an <m>M_p</m>, we can apply to chains on it
+                the intersection theory of <xref ref="ch4" text="custom">Ch. IV</xref>. We take it
+                to be
+                <!-- page 371 (PDF 387) -->
+                orientable and oriented, with the usual observation regarding the non-orientable
+                case and mod <m>2</m>. The oriented manifold is a certain <m>p</m>-chain, which we
+                also designate by <m>V_p</m>.
+            </p>
+            <p>
+                Let <m>V_r</m>, <m>V_s</m> be analytical orientable varieties on <m>V_p</m> with
+                <m>W_{r'}</m>, <m>W_{s'}</m> as their respective singular loci. We will suppose
+                that they intersect in an orientable <m>V_t</m> on <m>V_p - W_{p'}</m>, with a
+                singular locus <m>W_{t'}</m> such that, if <m>P</m> is any point of
+                <m>V_t - W_{t'}</m> there pass through it four cells <m>E_r</m>, <m>E_s</m>,
+                <m>E_t</m>, <m>E_p</m>, respectively on <m>V_r - W_{r'}, \dots</m>, related to one
+                another as the cells of same designations in
+                <xref ref="ch8-art-10" text="custom">No. 10</xref>. The two intersecting varieties
+                are then said to be <em>in general position relatively to one another</em>.
+            </p>
+            <p>
+                Under the circumstances, we define as <em>intersection chain of <m>V_r</m> and
+                <m>V_s</m></em> the chain <m>V_t</m>, oriented by the indicatrices such as
+                <m>E_t</m> just considered. We say <q>indicatrices</q> and not
+                <q>indicatrix</q>, because <m>V_t - W_{t'}</m>, may consist of several
+                disconnected parts each requiring its indicatrix.
+            </p>
+            <p>
+                Let us suppose that <m>L</m> is a closed locally connected subset of
+                <m>\overline{V}_p</m> which includes the boundary points of the manifold, and let
+                the manifolds <m>V_r - W_{r'}</m>, <m>V_s - W_{s'}</m>, fail to meet each other's
+                boundaries on <m>\overline{V}_p - L</m>. Then it is a simple matter to show that
+                <m>V_t</m> itself is a member of the homologous family about <m>V_t</m> which
+                defines the intersection cycle <m>V_r \cdot V_s</m> in the sense of
+                <xref ref="ch4-sec-3" text="custom">Ch. IV, § 3</xref>. All that is necessary is to
+                reason as in <xref ref="ch4-art-46" text="custom">Ch. IV, No. 46</xref>, with an
+                analytical cell <m>E_{p-t}</m> intersecting <m>V_t</m> at a point, in place of the
+                cell <m>E^{**k}_{n-s}</m> there considered.
+            </p>
+        </subsection>
+
+        <!-- Original: article 12 -->
+        <subsection xml:id="ch8-art-12">
+            <title/>
+            <p>
+                All this can be extended to the case where <m>V_r</m>, <m>V_s</m> intersect in
+                several orientable varieties <m>V^i_t</m>, concerning which nothing further is
+                specified. We may consider the closure of each <m>V^i</m> as a variety and count
+                it separately, which is equivalent to assuming that the manifold part of every
+                <m>V^i</m> is a simple orientable, and oriented, circuit. Then there exists an
+                analytical <m>E^i_{p-t}</m> on <m>V_p - W_{p'}</m>, intersecting <m>V^i_t</m> at
+                a single point but no other <m>V_t</m>. We may assume that
+                <m>\overline{E}^i</m>
+                <!-- PDF page 387: only a short stroke at the upper left of this E survives; read as a broken overbar (closure). -->
+                does not meet the boundary of <m>V^i</m>. Then
+                <m>(V^i_t \cdot E^i_{p-t}) = \lambda_i</m> is a well defined integer, and we set
+                <md>
+                    <mrow>V_r \cdot V_s = \sum \lambda_i V^i_t.</mrow>
+                </md>
+            </p>
+            <!-- page 372 (PDF 388) -->
+            <p>
+                One surmises that the <m>\lambda</m>'s are independent of the particular cells
+                <m>E^i_{p-t}</m> by means of which they are determined. This is readily shown as
+                follows. Suppose that
+                <md>
+                    <mrow>V_r \cdot V_s \sim \sum \mu_i V^i_t.</mrow>
+                </md>
+                Then we would have
+                <md>
+                    <mrow>\sum (\lambda_i - \mu_i) V^i_t \sim 0,</mrow>
+                </md>
+                mod as narrow a neighborhood of the <m>V</m>'s as we please. But the chain whose
+                boundary is at the left is deformable onto <m>\sum V^i_t</m>, since the latter is
+                a complex and hence locally connected. Therefore
+                <md>
+                    <mrow>\sum (\lambda_i - \mu_i) V^i_t \sim 0 \text{ on } \sum V^i_t.</mrow>
+                </md>
+                This homology between the <m>t</m>-cells of a <m>K_t</m> is impossible, hence
+                <m>\lambda_i = \mu_i</m> for every <m>i</m>.
+            </p>
+            <p>
+                The analytical intersections just determined can take everywhere the place of
+                polyhedral intersections; for example in approximating chains, etc.
+            </p>
+        </subsection>
+
+        <!-- Original: article 13 -->
+        <subsection xml:id="ch8-art-13">
+            <title/>
+            <p>
+                It is worth while to examine more closely, at least for the Kronecker index, the
+                analytical implications of our discussion.
+            </p>
+            <p>
+                Let <m>V_r</m>, <m>V_{p-r}</m> be in general position on <m>V_p</m>. Then their
+                intersection on <m>V_p - W_{p'}</m> consists of a finite number of isolated
+                points, and if <m>P</m> is one of them, the two varieties have indicatrices
+                <m>E_r</m>, <m>E_{p-r}</m>, through <m>P</m>, referred to parameters
+                <m>u_1, \dots, u_r</m> for the first, <m>u_{r+1}, \dots, u_p</m> for the second,
+                such that:
+            </p>
+            <p>
+                (a) The equations of the cells are
+                <md>
+                    <mrow>E_r\colon\ u_{r+i} = 0, \quad i \leq p - r; \qquad E_{p-r}\colon\ u_i = 0, \quad i \leq r.</mrow>
+                </md>
+            </p>
+            <p>
+                (b) The <m>u</m>'s are parameters for an analytical <m>p</m>-cell on <m>V_p</m>
+                through <m>P</m>. We will suppose that the orders of the two sets are such as to
+                orient the manifolds in preassigned manner. Let <m>u_1, \dots, u_p</m> be the
+                order of these parameters by which <m>E_p</m> is oriented. The index is
+                <m>\pm 1</m> according as <m>V_p</m> has for indicatrix <m>\pm E_p</m>. If
+                <m>v_1, \dots, v_p</m> are preassigned parameters for
+                <!-- page 373 (PDF 389) -->
+                some analytical <m>p</m>-cell which is an indicatrix of <m>V_p</m> through
+                <m>P</m>, we have
+                <md>
+                    <mrow>(E_r \cdot E_{p-r}) = \frac{J}{|J|}, \qquad J = \frac{D(u_1, \dots, u_p)}{D(v_1, \dots, v_p)}.</mrow>
+                </md>
+                In other words, the index has the sign of <m>J</m>.
+            </p>
+            <p>
+                Let <m>V_r</m> and <m>V_{p-r}</m> intersect at the points <m>P^i</m>. Then
+                <md>
+                    <mrow>(V_r \cdot V_{p-r}) = \sum \frac{J(P^i)}{|J(P^i)|}.</mrow>
+                </md>
+                The index is then <em>the difference between the number of points where
+                <m>J \gt 0</m> and where <m>J \lt 0</m></em>.
+            </p>
+            <p>
+                It is as convenient as it is instructive to have a method for obtaining the index
+                directly in terms of representations such as
+                <xref ref="ch8-eq-2" text="custom">(2)</xref>, by equations and inequalities.
+                Since we consider only points of the sets <m>V - W</m>, the inequalities such as
+                <m>\varphi \gt 0</m> are satisfied <em>a priori</em> under our assumptions. It
+                will be sufficient to take up the case where <m>p = n</m> and <m>V_p</m> is a
+                region of <m>S_n</m>. Let the equations be
+                <md>
+                    <mrow>V_r\colon\ F_i = 0, \quad i \leq n - r; \qquad V_{n-r}\colon\ F_{n-r+i} = 0.</mrow>
+                </md>
+                Assuming again that the varieties are in general position, the intersections are
+                isolated, and if <m>P</m>, <m>(x^0)</m>, is one of them,
+                <md>
+                    <mrow>J^* = \frac{D(F_1, \dots, F_n)}{D(x_1, \dots, x_n)} \neq 0</mrow>
+                </md>
+                at <m>P</m>. It follows that any one of the three systems
+                <md>
+                    <mrow>F_i \amp = 0, \quad i \leq n - r, \qquad F_{n-r+i} = u_{n-r+i};</mrow>
+                    <mrow>F_i \amp = u_i, \quad i \leq n - r, \qquad F_{n-r+i} = 0;</mrow>
+                    <mrow>F_i \amp = u_i, \quad i = 0, 1, 2, \dots, n;</mrow>
+                </md>
+                can be solved for the <m>(x)</m>'s in the form of holomorphic functions about
+                <m>(u) = 0</m>, taking the values <m>x^0_i</m> at <m>(u) = 0</m>. This means
+                that the <m>F</m>'s themselves can be taken as the <m>u</m>'s of
+                <xref ref="ch8-art-10" text="custom">No. 10</xref>, however with reversal of the
+                order of the two intersecting
+                <!-- page 374 (PDF 390) -->
+                cells. Thus the order of the equations for each of the two cells is associated
+                with an orientation for the other. Granting that the orientation is that of an
+                indicatrix, the contribution of <m>P</m> to the index
+                <m>(E_{n-r} \cdot E_r)</m> has the sign of <m>J^*(x^0)</m>.
+            </p>
+            <!-- Original: REMARK. (unnumbered) -->
+            <remark xml:id="ch8-remark-13">
+                <p>
+                    Suppose that <m>V_r</m> alone is given. We can then find equations of a
+                    <m>V_{n-r}</m> through <m>P</m> such that <m>(E_{n-r} \cdot E_r) = 1</m>. The
+                    orientation of <m>E_{n-r}</m>, hence that of <m>E_r</m> itself, is determined
+                    by the order in which the equations of <m>E_r</m> are written. This mode of
+                    associating an orientation for <m>V_p</m> with the order of writing its
+                    equations was also given by Poincaré
+                    <xref ref="bibliography-poincare-2" text="custom">[2]</xref>.
+                </p>
+            </remark>
+            <p>
+                In view of the theory developed in <xref ref="ch4" text="custom">Ch. IV</xref>,
+                the extension to several intersecting varieties is obvious.
+            </p>
+        </subsection>
+
+        <!-- Original: article 14 (bold run-in heading, printed "Histortcal note.", a misprint kept as printed) -->
+        <subsection xml:id="ch8-art-14">
+            <title>Histortcal note</title>
+            <p>
+                The Kronecker index was considered for the first time in its non-elementary form
+                in a most interesting paper published by Kronecker in 1869,
+                <xref ref="bibliography-kronecker-1" text="custom">[1]</xref>. This fully
+                justifies attaching his name to that index. Kronecker was interested in the
+                following problem:
+            </p>
+            <!-- Original: unnumbered statement in italics, introduced as "the following problem"; no heading printed -->
+            <problem xml:id="ch8-problem-14">
+                <statement>
+                    <p>
+                        <em>Let <m>F_i(x_1, \dots, x_n)</m>, <m>i = 0, 1, \dots, n</m>, be
+                        functions such that every equation <m>F_i = 0</m> separates <m>S_n</m>
+                        into two regions where <m>F_i</m> takes opposite signs, one of the two
+                        being bounded, say <m>\mathfrak{R}^i</m>. To find the number of solutions
+                        of the system</em>
+                        <md>
+                            <mrow>F_0 = \dots = F_{i-1} = F_{i+1} = \dots = F_n = 0</mrow>
+                        </md>
+                        <em>on</em> <m>\mathfrak{R}^i</m>.
+                    </p>
+                </statement>
+            </problem>
+            <p>
+                To bring the problem within the scope of our theory, we shall assume that the
+                <m>F</m>'s are holomorphic wherever considered, and never vanish simultaneously.
+                To normalize the problem, it is also convenient to choose the signs of the
+                <m>F</m>'s such that <m>F_i \lt 0</m> on <m>\mathfrak{R}^i</m>. Finally, in order
+                to make our intersection theory applicable we must assume that
+                <md>
+                    <mrow>J_i = \frac{D(F_0, \dots, F_{i-1}, F_{i+1}, \dots, F_n)}{D(x_1, \dots, x_n)} \neq 0</mrow>
+                </md>
+                for any solution of the required nature. Kronecker imposes all these conditions
+                except analyticity and merely assumes that the <m>F</m>'s are continuous,
+                single-valued and possess all their first partial derivatives wherever they are
+                needed.
+            </p>
+            <!-- page 375 (PDF 391) -->
+            <p>
+                Let then <m>P^h</m>, <m>h = 1, 2, \dots, s</m>, be the points determined by the
+                roots of our system. The numbers <m>J_i(P^h)</m> are all <m>\neq 0</m>, so that,
+                say <m>\pi</m> are positive, <m>\varkappa</m> negative. Let
+                <m>\varrho = \pi - \varkappa</m>. Kronecker proves:
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-14">
+                <statement>
+                    <p>
+                        The number <m>\varrho</m> is independent of <m>i</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Thus <m>\varrho</m> depends solely upon the set of <m>n + 1</m> functions and their
+                order. Kronecker calls it the <em>characteristic</em> of the system
+                <m>F_0, \dots, F_n</m>.
+            </p>
+            <p>
+                The region <m>\mathfrak{R}^i</m> is a sum of <m>n</m>-circuits. Let us orient each
+                concordantly with <m>S_n</m>, and let <m>V^i_{n-1}</m> be the boundary variety
+                <m>F_i = 0</m>, positively related to <m>\mathfrak{R}^i</m>. This will normalize
+                the geometric situation. Having operated likewise on all the <m>V</m>'s let
+                <m>V^{hi}_{n-1}</m> be the subchain of <m>V^h_{n-1}</m> which is on
+                <m>\overline{\mathfrak{R}}^i</m>, that is
+                <m>V^{hi}_{n-1} = V^h \cdot \overline{\mathfrak{R}}^i</m>. Then by reference to
+                <xref ref="ch8-art-13" text="custom">No. 13</xref>, we find that
+                <md>
+                    <mrow>\varrho = \pm (V^{0i} \ldots V^{i-1, i} \cdot V^{i+1, i} \ldots V^n)</mrow>
+                </md>
+                where the sign depends upon <m>n</m> alone.
+            </p>
+            <p>
+                To show that <m>\varrho</m> is independent of <m>i</m>, Kronecker had recourse to
+                the curve of intersection of all but two of the <m>V</m>'s, and used a
+                transformation of indices analogous to that represented by formula
+                <xref ref="ch4-eq-20" text="custom">(20)</xref> of
+                <xref ref="ch4" text="custom">Ch. IV</xref>. Incidentally, he gave the first
+                instance of an oriented intersection of dimensions <m>\gt 0</m>,<mdash/>naturally
+                in analytical form only.
+            </p>
+            <p>
+                The independence of <m>\varrho</m> from <m>i</m> becomes obvious when we introduce
+                the looping coefficients. We have, indeed,
+                <m>\mathfrak{R}^i \to V^i_{n-1}</m>. Therefore, by an evident extension of the
+                definitions of <xref ref="ch4-sec-5" text="custom">Ch. IV, § 5</xref>,
+                <md>
+                    <mrow>\varrho = \pm (V^0 \ldots V^{i-1} \cdot \overline{\mathfrak{R}}^i \cdot V^{i+1} \ldots V^n) = \pm Lc(V^0 V^1 \ldots V^n),</mrow>
+                </md>
+                the sign being again dependent solely upon <m>n</m> and not upon the <m>V</m>'s or
+                the functions <m>F</m>. Without mentioning the looping coefficients we can also
+                obtain the same result by considering <m>S_n</m> as immersed in some
+                <m>S_{n+1}</m> and paraphrasing the treatment of
+                <xref ref="ch4-art-51" text="custom">Ch. IV, No. 51</xref>. The number
+                <m>\varrho</m> becomes then the index <m>(\Delta^0 \ldots \Delta^n)</m> of certain
+                conical <m>n</m>-varieties of <m>S_{n+1}</m> whose bases are the <m>V</m>'s.
+            </p>
+        </subsection>
+
+        <!-- page 376 (PDF 392) -->
+        <!-- Original: article 15 -->
+        <subsection xml:id="ch8-art-15">
+            <title/>
+            <p>
+                The question considered by Kronecker is in intimate relation with the theory of
+                vector distributions on <m>S_n</m>. We have already considered vector
+                distributions on an <m>M_n</m> in connection with fixed points of deformations
+                (<xref ref="ch6-art-31" text="custom">Ch. VI, No. 31</xref>). Certain notions
+                there considered are readily extended. A vector field or vector distribution on
+                <m>S_n</m> is simply a set of <m>n</m> point-functions or components
+                <m>F_i(x)</m>, <m>i = 1, 2, \dots, n</m>, whose range is a certain set on
+                <m>S_n</m>.
+            </p>
+            <p>
+                Let the range be a bounded region <m>\mathfrak{R}</m> with a <m>V_{n-1}</m>,
+                <!-- PDF page 392: the mark after V_{n-1} is faint, a comma or a period; read as a comma. -->
+                <m>F_0(x) = 0</m>, for its boundary, and let the <m>F</m>'s be holomorphic on
+                <m>\mathfrak{R}</m>, and never vanish simultaneously on <m>V_{n-1}</m>. Then the
+                points of indetermination of the field are merely the solutions of the system
+                <m>F_i(x) = 0</m>, <m>i = 1, 2, \dots, n</m> on <m>\mathfrak{R}</m>. The number of
+                <q>signed</q> indeterminations is precisely the index <m>\varrho</m> of
+                <xref ref="ch8-art-14" text="custom">No. 14</xref>.
+            </p>
+            <p>
+                It is possible to interpret <m>\varrho</m> in terms of the degree of a certain
+                transformation after the manner of
+                <xref ref="ch6-art-32" text="custom">Ch. VI, No. 32</xref>, as done by Hadamard
+                <xref ref="bibliography-hadamard-1" text="custom">[1]</xref>. Let <m>P</m> be any
+                point of <m>V_{n-1}</m>, <m>O</m> a fixed point, <m>OQ</m> a vector equal to the
+                vector of our distribution at <m>P</m>, <m>H_{n-1}</m> a Euclidean sphere of center
+                <m>O</m> and radius <m>r</m>. Since the distribution has no point of indetermination
+                on <m>V_{n-1}</m>, <m>OQ</m> has a positive lower bound and we take <m>r</m> less
+                than that lower bound. Then <m>OQ</m> meets <m>H_{n-1}</m> at a unique point
+                <m>Q'</m>, and the correspondence between <m>Q</m>, <m>Q'</m>, defines a continuous
+                single-valued transformation <m>T</m> of <m>V_{n-1}</m> into <m>H_{n-1}</m>, whose
+                degree is <m>\varrho</m>, provided that certain orientation conventions are
+                observed. The scheme is of course the same as in
+                <xref ref="ch6-art-32" text="custom">Ch. VI, No. 32</xref>, but applied to the
+                whole region <m>\mathfrak{R}</m> and not merely locally on the given manifold. This
+                is due to the fact that on <m>S_n</m> we are able to transport vectors at a
+                distance. There is an evident extension to the general manifolds possessing the
+                so-called <em>Levi-Civita parallelism</em> of modern differential geometry.
+            </p>
+            <p>
+                When the vectors on <m>V_{n-1}</m> all point inward or outward, the number
+                <m>\pm \varrho</m> is equal to the Euler characteristic of the region
+                (<xref ref="ch6-art-31" text="custom">Ch. VI, No. 31</xref>). When the behavior on
+                the boundary is arbitrary it is not possible to give a strictly topological
+                evaluation of the index, for the interpretation of <m>\varrho</m> at the
+                <!-- page 377 (PDF 393) -->
+                end of <xref ref="ch8-art-14" text="custom">No. 14</xref> shows clearly that it is
+                in large measure arbitrary. There exist, however some interesting results
+                regarding it.
+            </p>
+            <p>
+                I. <em>Theorem of Poincaré-Bohl.</em> (See Hadamard loc. cit.) This proposition
+                asserts that if two distributions whose general vectors are <m>A</m>, <m>B</m>, do
+                not have the same index relatively to <m>V_{n-1}</m>, then there exists a positive
+                <m>k</m> such that <m>A + kB = 0</m> for some point of <m>V_{n-1}</m>; when their
+                indices are not in the ratio <m>(-1)^n</m>, there exists a negative <m>k</m>
+                having the same property.
+            </p>
+            <p>
+                This proposition is of importance in the applications to differential equations
+                and dynamics.
+            </p>
+            <p>
+                II. Morse <xref ref="bibliography-morse-5" text="custom">[5]</xref> has recently
+                studied at length vector distributions on a general Riemannian manifold (manifold
+                with a metric defined by a quadratic differential form). He has given definite
+                relations between the index <m>\varrho</m> and certain indices attached to the
+                vector distribution on <m>V_{n-1}</m> which is generated by the orthogonal
+                projections on <m>V_{n-1}</m> of the vectors of the assigned distribution, then
+                indices of similar projections on certain varieties <m>V_{n-2}</m>,
+                <m>V_{n-3}</m>, etc.
+            </p>
+            <p>
+                III. Morse <xref ref="bibliography-morse-3" text="custom">[3]</xref> has also
+                investigated at length the singularities of a <em>gradient vector</em>, that is, of
+                a vector whose components are the partial derivatives
+                <m>\dfrac{\partial F}{\partial x_i}</m> of a point function <m>F(x)</m>. He
+                obtained a set of characteristic integers for the various types of singular points
+                in the general case, and some very interesting inequalities between the type
+                numbers. He has since applied these results with great success in the calculus of
+                variations [<xref ref="bibliography-morse-6" text="custom">6</xref>,
+                <xref ref="bibliography-morse-7" text="custom">7</xref>,
+                <xref ref="bibliography-morse-8" text="custom">8</xref>]. These investigations
+                extend earlier work by Poincaré
+                <xref ref="bibliography-poincare-1" text="custom">[1]</xref> and Birkhoff
+                <xref ref="bibliography-birkhoff-2" text="custom">[2]</xref>. Further
+                investigations on the same subject have been made recently by Brown
+                [<xref ref="bibliography-brown-1" text="custom">1</xref>,<xref ref="bibliography-brown-2" text="custom">2</xref>].
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ch8-sec-3">
+        <title>Complex Varieties</title>
+
+        <!-- Original: article 16 -->
+        <subsection xml:id="ch8-art-16">
+            <title/>
+            <p>
+                When the ranges of functions and variables are all complex numbers we have the
+                complex cartesian or projective spaces and their varieties. We shall designate them
+                by
+                <!-- page 378 (PDF 394) -->
+                German letters as <m>\mathfrak{A}_p</m>, <m>\mathfrak{V}_p</m> etc., the dimension
+                being now the complex dimension, defined as in
+                <xref ref="ch8-art-1" text="custom">No. 1</xref>.
+            </p>
+            <p>
+                The space of particular interest, and which shall alone occupy us for the present,
+                is the complex projective <m>n</m>-space. Let <m>x_0, \dots, x_n</m> be homogeneous
+                coördinates of reference so chosen that <m>x_0 = 0</m> is an assigned
+                <m>\mathfrak{S}_{n-1}</m> of <m>\mathfrak{S}_n</m>. We can introduce cartesian
+                coördinates
+                <md>
+                    <mrow>y_j = y'_j + i y''_j = \frac{x_j}{x_0}</mrow>
+                </md>
+                for <m>\mathfrak{S}_n - \mathfrak{S}_{n-1}</m>, then define the analytical elements
+                as before, and analytical manifolds by reference to the real coördinates
+                <m>y'</m>, <m>y''</m>, or to any similar system.
+            </p>
+            <p>
+                Among the varieties are found the <em>complex</em> <m>p</m>-varieties. They are
+                defined by means of equations <xref ref="ch8-eq-1" text="custom">(1)</xref> with
+                the <m>F</m>'s holomorphic complex functions of the (complex) coördinates
+                <m>y_j</m>. A variety of that nature is designated by <m>\mathfrak{V}_p</m> and it
+                is a simple matter to show that it is a <m>V_{2p}</m>.
+            </p>
+            <p>
+                The most interesting type of <m>\mathfrak{V}_p</m> is the algebraic
+                <m>p</m>-variety. It is defined as in
+                <xref ref="ch8-art-5" text="custom">No. 5</xref>, except that the coefficients of
+                the polynomials and the variables now range over the whole complex domain.
+            </p>
+            <p>
+                As regards complex varieties, the analytical <m>p</m>-cell is to be replaced
+                throughout by the complex <m>p</m>-cell <m>\mathfrak{E}_p</m>, which is a real
+                <m>2p</m>-cell. It is defined as in <xref ref="ch8-art-1" text="custom">No. 1</xref>,
+                except that the ranges of variables and functions are complex.
+            </p>
+        </subsection>
+
+        <!-- Original: article 17 -->
+        <subsection xml:id="ch8-art-17">
+            <title/>
+            <p>
+                We shall now extend the covering theorem of
+                <xref ref="ch8-art-3" text="custom">No. 3</xref>. We first cover
+                <m>\mathfrak{S}_n</m> with a <m>K_{2n}</m>.
+            </p>
+            <p>
+                Given any <m>\mathfrak{S}_{n-1}</m> of <m>\mathfrak{S}_n</m>, the space
+                <m>\mathfrak{S}_n - \mathfrak{S}_{n-1}</m> may be considered in a well known sense
+                as an <m>S_{2n}</m>. The real simplexes of any such <m>S_{2n}</m> shall be called
+                the simplexes of <m>\mathfrak{S}_n</m>. Every point of <m>\mathfrak{S}_n</m> is on
+                some <m>\overline{\sigma}_{2n}</m>, and since the space is compact and separable, it
+                may be covered with a finite number of simplexes <m>\overline{\sigma}^i_{2n}</m>
+                that may, however, overlap. Now <m>\sigma^1</m> can be taken as the
+                <m>\mathfrak{R}</m> of <xref ref="ch8-art-3" text="custom">No. 3</xref>, and its
+                intersections with the other simplexes and their faces as parts of the analytical
+                varieties there considered. Therefore <m>\overline{\sigma}^1</m> can be covered
+                with a <m>K_{2n}</m> such that the parts of the faces of various dimensions of the
+                other <m>\sigma</m>'s
+                <!-- page 379 (PDF 395) -->
+                that are on <m>\overline{\sigma}^1</m> are covered by subcomplexes of
+                <m>K^1_{2n}</m> whose dimension is the same. We can assume that
+                <m>\overline{\sigma}^2 \not\subset \overline{\sigma}^1</m>, else we would discard
+                it. Let then <m>\zeta^2_{2n}</m> represent the region left when the part of
+                <m>\overline{\sigma}^2</m> on <m>\overline{\sigma}^1</m> is removed from
+                <m>\sigma^2</m>, i. e. let
+                <m>\zeta^2 = \sigma^2 - \overline{\sigma}^1 \cdot \sigma^2</m>. We reason with
+                <m>\overline{\zeta}^2</m> exactly as above, and cover it with a <m>K^2_{2n}</m>
+                which has subcomplexes covering the cells of <m>K^1_{2n}</m> on
+                <m>F(\zeta^2)</m>. As a consequence, <m>K^1_{2n} + K^2_{2n}</m> will cover
+                <m>\overline{\sigma}^1 + \overline{\sigma}^2</m>. Its <m>2n</m>-cells are obtained
+                by taking <m>2n</m>-simplexes and covering some of their faces with simplicial
+                subdivisions so that <m>K^1 + K^2</m> is merely convex. We proceed in the same
+                manner until all <m>\sigma</m>'s have been brought into play. At the end we shall
+                have a convex complex <m>\sum K^i_{2n}</m> covering <m>\mathfrak{S}_n</m>. A first
+                derived of that complex will be simplicial.
+            </p>
+            <p>
+                If we have a set of analytical varieties on <m>\mathfrak{S}_n</m>, we reason in the
+                same way, merely taking care to construct the complexes <m>K^1_{2n}</m>,
+                <m>K^2_{2n}, \dots</m> such as to have subcomplexes covering the portions of the
+                varieties on <m>\overline{\sigma}^1</m>, <m>\overline{\zeta}^2</m>, etc. The
+                modifications when <m>\mathfrak{S}_n</m> is replaced by some region of the space
+                are insignificant. Therefore:
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-17">
+                <statement>
+                    <p>
+                        The covering theorem of <xref ref="ch8-art-3" text="custom">No. 3</xref>
+                        holds for <m>\mathfrak{S}_n</m>, even when <m>\mathfrak{R}</m> is
+                        <m>\mathfrak{S}_n</m> itself. In particular, a variety defined by functions
+                        holomorphic over the whole space can be covered with a finite subcomplex of
+                        a finite complex covering <m>\mathfrak{S}_n</m> itself.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: COROLLARIES. I. (heading in capitals and small capitals; the corollaries are numbered I, II) -->
+            <corollary xml:id="ch8-cor-17-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        <m>\mathfrak{S}_n</m> is an absolute <m>M_{2n}</m>.
+                    </p>
+                </statement>
+            </corollary>
+            <!-- Original: Corollary II. -->
+            <corollary xml:id="ch8-cor-17-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Let an algebraic <m>\mathfrak{V}_n</m> have <m>\mathfrak{W}</m> for singular
+                        locus. Then <m>\mathfrak{V}_n - \mathfrak{W}</m> is an <m>M_{2n}</m> and
+                        <m>\overline{M} = \mathfrak{V}</m>. Furthermore <m>\overline{M}</m> is a sum
+                        of a finite number of absolute circuits.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                In both cases there are finite covering complexes. All this follows at once from
+                what precedes plus the fact that every point of <m>\mathfrak{S}_n</m> or of
+                <m>\mathfrak{V}_n - \mathfrak{W}</m> has a complex <m>E_n</m> (<m>=</m> an
+                <m>E_{2n}</m>) for neighborhood, and that <m>\mathfrak{W}</m> is of dimension
+                <m>\leq 2n - 2</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 18 -->
+        <subsection xml:id="ch8-art-18">
+            <title/>
+            <p>
+                We shall now examine the orientation of complex varieties. Consider first the
+                complex cell <m>\mathfrak{E}_p</m>:
+                <md>
+                    <mrow>x_i = \varphi_i(u_1, \dots, u_p),</mrow>
+                </md>
+                and let us suppose that it possesses a point <m>P</m> whose <m>x_0 \neq 0</m>. If we
+                set
+                <!-- page 380 (PDF 396) -->
+                <md>
+                    <mrow>y_j = \frac{x_j}{x_0}; \quad \psi_j = \frac{\varphi_j}{\varphi_0},</mrow>
+                </md>
+                we have for <m>\mathfrak{E}_p</m> a representation as a cell of complex Euclidean
+                <m>n</m>-space
+                <md>
+                    <mrow>y_j = \psi_j(u_1, \dots, u_p).</mrow>
+                </md>
+            </p>
+            <p>
+                Separating real and complex parts, let us write <m>y_j = y'_j + i y''_j, \dots</m>.
+                Then <m>\mathfrak{E}_p</m> is homeomorphic to the analytical <m>2p</m>-cell of real
+                <m>S_{2n}</m>:
+                <md>
+                    <mrow>y'_j \amp = \psi'_j(u'_1, u''_1, \dots, u'_p, u''_p)</mrow>
+                    <mrow>y''_j \amp = \psi''_j(u'_1, u''_1, \dots, u'_p, u''_p).</mrow>
+                </md>
+                We shall agree once and for all to orient the analytical cell and concordantly with
+                it <m>\mathfrak{E}_p</m>, by naming the real parameters <m>u'</m>, <m>u''</m> in the
+                following order: <m>u'_1, u''_1, u'_2, u''_2, \dots, u'_p, u''_p</m>.
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-18-1">
+                <statement>
+                    <p>
+                        The orientation of <m>\mathfrak{E}_p</m> is independent of the order of the
+                        complex parameters <m>u_1, u_2, \dots, u_p</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For when two of them are permuted there results an even permutation in the assigned
+                order of the real parameters <m>u'</m>, <m>u''</m>.
+            </p>
+            <p>
+                Suppose now that we make a complex change of variables
+                <md>
+                    <mrow>v_h = \omega_h(u_1, \dots, u_p), \qquad h = 1, 2, \dots, p,</mrow>
+                </md>
+                where at <m>(u) = 0</m> the <m>\omega</m>'s are holomorphic, and the Jacobian
+                <md>
+                    <mrow>J = \left\| \frac{\partial \omega_h}{\partial u_j} \right\| \neq 0.</mrow>
+                </md>
+                Our convention demands that the cell be oriented by the order
+                <m>v'_1, v''_1, \dots, v''_p</m> of the new real parameters. <em>The new
+                orientation is the same as the old.</em> For we have the well known relation,
+                proved by elementary operations on the Jacobian,
+                <md>
+                    <mrow>\frac{D(v'_1, v''_1, \dots, v''_p)}{D(u'_1, u''_1, \dots, u''_p)} = J \overline{J};</mrow>
+                </md>
+                and since <m>J \neq 0</m>, the Jacobian at the left is <m>\gt 0</m>. Referring to
+                <xref ref="ch8-art-7" text="custom">No. 7</xref>, our assertion follows.
+            </p>
+            <!-- page 381 (PDF 397) -->
+            <p>
+                Henceforth it will be understood that all complex analytical cells are to be
+                oriented in the invariant manner just introduced.
+            </p>
+            <p>
+                Suppose now that we have a complex <m>\mathfrak{V}_p</m>, with its singular locus
+                <m>\mathfrak{W}</m>. If we take any connected subset of the manifold
+                <m>\mathfrak{V} - \mathfrak{W}</m>, the result just proved shows that the
+                indicatrices are concordant in the parts common to any pair of <m>p</m>-cells,
+                since the Jacobians corresponding to the passage from one set of variables to the
+                other are always <m>\gt 0</m>. Referring to
+                <xref ref="ch8-art-8" text="custom">No. 8</xref>, it follows that the connected
+                subset of <m>\mathfrak{V} - \mathfrak{W}</m> considered is an orientable circuit.
+                Therefore (Lefschetz <xref ref="bibliography-lefschetz-5" text="custom">[5]</xref>):
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-18-2">
+                <statement>
+                    <p>
+                        Every complex variety is an orientable manifold. In particular algebraic
+                        varieties and complex projective spaces are all orientable manifolds.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Chosing an <m>\mathfrak{E}_p</m> on any connected part of
+                <m>\mathfrak{V} - \mathfrak{W}</m>, oriented in the manner just prescribed, as
+                indicatrix for that part, we have a unique fundamental <m>2p</m>-cycle mod
+                <m>\mathfrak{W}</m> for each part. Henceforth we designate indifferently by
+                <m>\mathfrak{V}</m> the complex variety itself or the chain sum of these
+                <m>2p</m>-cycles. This enables us to introduce, wherever the requisite conditions
+                of <xref ref="ch4-sec-4" text="custom">Ch. IV, § 4</xref>, are fulfilled, the chain
+                intersections of two or more complex varieties and their Kronecker indices. We
+                shall now examine some special but highly important intersection properties of
+                complex varieties.
+            </p>
+            <p>
+                The association of a chain with <m>\mathfrak{V}</m> is as in
+                <xref ref="ch8-art-9" text="custom">No. 9</xref>, except that, due to the unique
+                choice of indicatrices, the chain <m>\mathfrak{V}</m> introduced here is unique.
+            </p>
+        </subsection>
+
+        <!-- Original: article 19 (bold run-in heading) -->
+        <subsection xml:id="ch8-art-19">
+            <title>Intersections</title>
+            <p>
+                Suppose that we have the complex cells <m>\mathfrak{E}_r</m>,
+                <m>\mathfrak{E}_{p-r}</m> on <m>\mathfrak{V}_p - \mathfrak{W}</m>, intersecting at
+                a point <m>Q</m> and in general position. Then, as in
+                <xref ref="ch8-art-9" text="custom">No. 9</xref>, we can replace the two cells by
+                subcells, to be designated by the same letters, and such that if
+                <m>u_1, \dots, u_r</m> are the parameters for the first, <m>u_{r+1}, \dots, u_p</m>
+                those for the second, there exists an <m>\mathfrak{E}_p</m> on
+                <m>\mathfrak{V}_p - \mathfrak{W}</m> through <m>Q</m>, with <m>u_1, \dots, u_p</m>
+                for parameters. Since the orientations of the three cells are given by the orders
+                <m>u'_1, u''_1, \dots, u''_r</m>; <m>u'_{r+1}, \dots, u''_{2p}</m> and
+                <m>u'_1, \dots, u''_{2p}</m>, we always have
+                <md>
+                    <mrow xml:id="ch8-eq-4" number="yes">(\mathfrak{E}_r \cdot \mathfrak{E}_{p-r}) = +1.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 382 (PDF 398) -->
+        <!-- Original: article 20 -->
+        <subsection xml:id="ch8-art-20">
+            <title/>
+            <p>
+                Let now <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}_{p-r}</m> have an isolated
+                intersection <m>Q</m> on <m>\mathfrak{V}_p - \mathfrak{W}</m>. The natural
+                definition for the geometric multiplicity with which <m>Q</m> is to be counted among
+                the intersections, is to single out a sufficiently small neighborhood of <m>Q</m>
+                say on <m>\mathfrak{V}_r</m>, then to displace it slightly so as to have
+                intersections at non-singular points and without contact. Their number <m>\mu</m>
+                is then by definition the multiplicity. Here we have a basic theorem (Lefschetz
+                [<xref ref="bibliography-lefschetz-2" text="custom">2</xref>,
+                <xref ref="bibliography-lefschetz-5" text="custom">5</xref>]):
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-20">
+                <statement>
+                    <p>
+                        The geometric multiplicity <m>\mu</m> of an isolated intersection <m>Q</m> of
+                        <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}_{p-r}</m> on
+                        <m>\mathfrak{V}_p - \mathfrak{W}</m> is positive, and equal to the
+                        contribution of <m>Q</m> to the Kronecker index
+                        <m>(\mathfrak{V}_r \cdot \mathfrak{V}_{p-r})</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>\mathfrak{V}_p - \mathfrak{W} \supset \mathfrak{E}_p \supset Q</m>, the cell
+                carrying no other intersection of <m>\mathfrak{V}_r</m> and
+                <m>\mathfrak{V}_{p-r}</m>. As far as our proof is concerned, we may confine the
+                intersecting varieties to <m>\mathfrak{E}_p</m> and assume them irreducible on it,
+                and represented about <m>Q</m> in the form
+                <md>
+                    <mrow>\mathfrak{V}_r\colon \amp \quad \varphi_i(u) = 0, \amp \amp i = 1, 2, \dots, p - r;</mrow>
+                    <mrow>\mathfrak{V}_{p-r}\colon \amp \quad \psi_i(u) = 0, \amp \amp i = 1, 2, \dots, r.</mrow>
+                </md>
+                We may cover <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}_{p-r}</m> with complexes
+                having <m>Q</m> for vertex and such that all closed cells of which it is a vertex
+                are on <m>\mathfrak{E}_p</m>, then restrict the varieties to the sums of those
+                cells alone, which we denote by <m>\mathfrak{V}^*_r</m>,
+                <m>\mathfrak{V}^*_{p-r}</m>. Ultimately, then, we have to prove
+                <md>
+                    <mrow xml:id="ch8-eq-5" number="yes">(\mathfrak{V}^*_r \cdot \mathfrak{V}^*_{p-r}) = \mu \gt 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Since <m>Q</m> is not on the boundaries of the varieties considered as oriented
+                chains, the new operations leading to the starred chains introduce no boundary
+                cells incident with <m>Q</m>, hence <m>Q \not\subset F(\mathfrak{V}^*_r)</m> or
+                <m>F(\mathfrak{V}^*_{p-r})</m>. It follows by reasoning as in
+                <xref ref="ch4-art-42" text="custom">Ch. IV, No. 42</xref>, that if
+                <m>\mathfrak{V}^{*\prime}_{p-r}</m> is obtained from <m>\mathfrak{V}^*_{p-r}</m> by
+                a sufficiently small deformation
+                <md>
+                    <mrow xml:id="ch8-eq-6" number="yes">(\mathfrak{V}^*_r \cdot \mathfrak{V}^{*\prime}_{p-r}) = (\mathfrak{V}^*_r \cdot \mathfrak{V}^*_{p-r}).</mrow>
+                </md>
+            </p>
+            <p>
+                Hence in proving <xref ref="ch8-eq-5" text="custom">(5)</xref> we can replace
+                <m>\mathfrak{V}^*_{p-r}</m> by a <m>\mathfrak{V}^{*\prime}_{p-r}</m> obtained from
+                it by a small translation in the space of the variables <m>u_i</m>.
+            </p>
+        </subsection>
+
+        <!-- page 383 (PDF 399) -->
+        <!-- Original: article 21 -->
+        <subsection xml:id="ch8-art-21">
+            <title/>
+            <p>
+                The proof rests upon the following proposition:
+            </p>
+            <!-- Original: unnumbered statement in italics, introduced as "the following proposition"; no heading printed -->
+            <proposition xml:id="ch8-prop-21">
+                <statement>
+                    <p>
+                        Let <m>\mathfrak{V}_r</m>, <m>\mathfrak{V}_s</m> of <m>\mathfrak{S}_p</m>
+                        intersect at the isolated point <m>Q</m>. If <m>\mathfrak{V}_s</m> undergoes
+                        a small arbitrary translation it will continue to intersect
+                        <m>\mathfrak{V}_r</m> in the vicinity of <m>Q</m> when <m>s = p - r</m>,
+                        and will not when <m>s \lt p - r</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                (An arbitrary translation is one whose components <m>w_i</m> are not constrained to
+                satisfy a certain number of analytical relations.)
+            </p>
+            <p>
+                The result concerning <m>s = p - r</m> is a special case of a theorem given in
+                Osgood <xref ref="bibliography-osgood-1" text="custom">[1]</xref>, p. 135. Let then
+                <m>r + s \lt p</m>. When the sum is zero the proposition is obvious. We assume it
+                proved for values up to <m>r + s - 1</m> of the sum, and show that it holds for
+                <m>r + s</m>. By a first small arbitrary translation impressed upon
+                <m>\mathfrak{V}_s</m> we replace it by <m>\mathfrak{V}'_s</m> such that
+                <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}'_s</m> do not intersect each other's
+                singular loci about <m>Q</m>. We are then back to the initial case with <m>Q</m> a
+                non-singular point of the varieties. We then have about <m>Q</m> parametric
+                representations:
+                <md>
+                    <mrow>u_i = F_i(x_1, \dots, x_r); \qquad u_i = G_i(y_1, \dots, y_s).</mrow>
+                </md>
+                If the required result were false we would have a compatible system in the
+                variables <m>u</m>, <m>x</m>, <m>y</m> about the values zero,
+                <md>
+                    <mrow>u_i = F_i, \qquad u_i - w_i = G_i,</mrow>
+                </md>
+                whatever the <m>w</m>'s. Hence, about the values zero, we could represent the
+                <m>w</m>'s in the form: <m>w_i = F_i - G_i</m>, that is in terms of less than
+                <m>p</m> variables, which is absurd since they are independent.
+            </p>
+        </subsection>
+
+        <!-- Original: article 22 -->
+        <subsection xml:id="ch8-art-22">
+            <title/>
+            <p>
+                Going back to our problem, according to what has just been proved we can assume
+                that <m>\mathfrak{V}'_{p-r}</m> actually intersects <m>\mathfrak{V}_r</m> in a
+                certain number (<m>\gt 0</m>) of isolated points, but that the varieties do not
+                intersect each other's singular loci in the region considered. The problem is thus
+                reduced to the case of a single intersection <m>Q</m> which is non-singular for
+                <m>\mathfrak{V}_r</m> or <m>\mathfrak{V}_{p-r}</m>.
+            </p>
+            <p>
+                Under the circumstances, about <m>Q</m> we may assume for <m>\mathfrak{V}_r</m> the
+                representation <m>u_{r+i} = 0</m>, i. e. <m>\varphi_i(u) \equiv u_{r+i}</m>, and
+                we impress upon <m>\mathfrak{V}_{p-r}</m> a small translation
+                <md>
+                    <mrow>u'_i = u_i - w_i, \qquad i \lt r, \qquad u'_{r+i} = u_{r+i}.</mrow>
+                </md>
+                <!-- page 384 (PDF 400) -->
+                The varieties have then a variable intersection <m>Q'</m> about which I say that
+                they are in general position. In the contrary case we find that
+                <md>
+                    <mrow>\frac{D(\psi_1, \dots, \psi_r)}{D(u_1, \dots, u_r)} = 0,</mrow>
+                </md>
+                when every <m>u_{r+i} = 0</m>. Therefore (Osgood
+                <xref ref="bibliography-osgood-1" text="custom">[1]</xref>, p. 165), the
+                <m>\psi</m>'s vanish on a <m>\mathfrak{V}_t</m>, <m>t \gt 0</m>, of the space
+                <m>u_{r+i} = 0</m>, which passes through <m>Q</m>. This means that
+                <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}_{p-r}</m> intersect in
+                <m>\mathfrak{V}_t</m> through <m>Q</m>, which is not the case. Therefore the
+                varieties <m>\mathfrak{V}_r</m>, <m>\mathfrak{V}'_{p-r}</m> are in general position
+                about <m>Q'</m>.
+            </p>
+            <p>
+                It follows from <xref ref="ch8-art-19" text="custom">No. 19</xref> that each of the
+                points <m>Q'</m> contributes <m>+1</m> to the index
+                <xref ref="ch8-eq-6" text="custom">(6)</xref>. Their number <m>\mu \gt 0</m> as we
+                have seen, and by what precedes,
+                <md>
+                    <mrow xml:id="ch8-eq-7" number="yes">(\mathfrak{V}^*_r \cdot \mathfrak{V}^{*\prime}_{p-r}) = \mu \gt 0.</mrow>
+                </md>
+            </p>
+            <p>
+                From <xref ref="ch8-eq-7" text="custom">(7)</xref> and
+                <xref ref="ch8-eq-6" text="custom">(6)</xref> follows
+                <xref ref="ch8-eq-5" text="custom">(5)</xref>, and since <m>\mu</m> is the number of
+                isolated ordinary intersections of one of the varieties with the other slightly
+                translated, our theorem is proved.
+            </p>
+        </subsection>
+
+        <!-- Original: article 23 -->
+        <subsection xml:id="ch8-art-23">
+            <title/>
+            <p>
+                If we have two varieties <m>\mathfrak{V}_r</m>, <m>\mathfrak{V}_{p-r}</m>
+                intersecting in isolated points of <m>\mathfrak{V}_p - \mathfrak{W}</m> with
+                geometric multiplicities <m>\mu_i</m>, we will have, summing for all the
+                intersections,
+                <md>
+                    <mrow>(\mathfrak{V}_r \cdot \mathfrak{W}_{p-r}) = \sum \mu_i.</mrow>
+                </md>
+                <!-- As printed: the second factor is a Fraktur W, not the V of the rest of the article (PDF page 400). -->
+                This proves the
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-23-1">
+                <statement>
+                    <p>
+                        If two complex varieties intersect in isolated points the total number of
+                        intersections, each counted with its geometric multiplicity, is equal to
+                        their Kronecker index.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                It is always understood that the only intersections considered are those on the
+                manifold <m>\mathfrak{V}_p - \mathfrak{W}</m>.
+            </p>
+            <p>
+                As an application let us suppose that we have the situation of
+                <xref ref="ch3-art-29" text="custom">Ch. III, No. 29</xref>, with <m>K - L</m> a
+                submanifold of the manifold <m>\mathfrak{V}_p - \mathfrak{W}</m>. We will briefly
+                call a chain coincident with a <m>\mathfrak{V}_r</m>, a complex <m>r</m>-chain.
+                Then if <m>\mathfrak{V}_r</m> and <m>\mathfrak{V}_{p-r}</m> are of the dual types
+                <m>K - L^i \bmod L^j</m>, and intersect in isolated points, it follows from (12)
+                <!-- XREF: formula (12), not of this chapter (whose displays are numbered (1) to (7)); probably a formula of Ch. III, No. 29 or of Ch. IV; target not identified -->
+                that <m>(\mathfrak{V}_r \cdot \mathfrak{V}_{p-r}) \neq 0</m>, hence
+                (<xref ref="ch4-sec-2" text="custom">Ch. IV, § 2</xref>)
+                <m>\mathfrak{V}_r \not\approx 0</m>, in its appropriate sense, and likewise for
+                <m>\mathfrak{V}_{p-r}</m>. Therefore:
+            </p>
+            <!-- page 385 (PDF 401) -->
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-23-2">
+                <statement>
+                    <p>
+                        If the complex cycle <m>\mathfrak{V}_r</m> of type <m>K - L^i \bmod L^j</m>
+                        is intersected in isolated points by a complex <m>(p-r)</m>-cycle of dual
+                        type, it is <m>\not\approx 0</m> on <m>K - L^i \bmod L^j</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This theorem has important applications in algebraic geometry
+                (<xref ref="ch8-sec-4" text="custom">§ 4</xref>).
+            </p>
+        </subsection>
+
+        <!-- Original: article 24 -->
+        <subsection xml:id="ch8-art-24">
+            <title/>
+            <p>
+                We have considered so far only questions related to the Kronecker index, but the
+                more general intersections can be treated now with ease. For let
+                <m>\mathfrak{V}_q</m>, <m>\mathfrak{V}_r</m> have for intersections varieties
+                <m>\mathfrak{V}^i_s</m> on <m>\mathfrak{V}_p - \mathfrak{W}</m>,
+                <m>s = q + r - p</m>. Then we define the <m>\lambda</m>'s as in
+                <xref ref="ch8-art-12" text="custom">No. 12</xref>, except that the cells are now
+                complex. As a consequence, from <xref ref="ch8-eq-5" text="custom">(5)</xref>
+                follows that every <m>\lambda \gt 0</m>. Then, here as in
+                <xref ref="ch8-art-12" text="custom">No. 12</xref>:
+                <md>
+                    <mrow>\mathfrak{V}_q \cdot \mathfrak{V}_r = \sum \lambda_i \mathfrak{V}^i_s,</mrow>
+                </md>
+                and <m>\lambda_i</m> is the geometric multiplicity with which
+                <m>\mathfrak{V}^i_s</m> is counted in the intersection of <m>\mathfrak{V}_q</m> and
+                <m>\mathfrak{V}_r</m>. Here also the coefficients <m>\lambda_i</m> depend solely
+                upon the intersecting varieties.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ch8-sec-4">
+        <title>Applications to Algebraic Geometry</title>
+
+        <!-- Original: article 25 -->
+        <subsection xml:id="ch8-art-25">
+            <title/>
+            <p>
+                In the applications of Analysis Situs to algebraic geometry, it is highly important
+                to bear in mind that the basic group in dealing with any configuration is not the
+                homeomorphic group, but the birational group. To take a very simple example,
+                consider the complex cubic curve
+                <md>
+                    <mrow>x^3 + y^3 - xy = 0.</mrow>
+                </md>
+                It is a <m>\mathfrak{V}_1</m> with a double point at the origin <m>O</m>. The point
+                <m>O</m> has a neighborhood on <m>\mathfrak{V}_1</m> consisting of two 2-cells. The
+                singular variety <m>\mathfrak{W} = O</m>, and <m>\mathfrak{V}_1 - O</m>
+                <!-- PDF page 401: a raised speck follows this O; read as a stray mark, since the singular variety is O. -->
+                is an <m>M_2</m> but <m>\mathfrak{V}_1</m> is not. However, from the point of view
+                of the intrinsic algebraic properties of <m>\mathfrak{V}_1</m>, it may be replaced
+                by a birational transform. Now
+                <md>
+                    <mrow>x = \frac{x'}{1 + x'^3}, \qquad y = \frac{x'^2}{1 + x'^3}</mrow>
+                </md>
+                is a birational transformation of <m>\mathfrak{V}_1</m> into the <m>x</m>-axis,
+                that is, into an <m>H_2</m> which is an absolute <m>M_2</m>. Thus the modification
+                <!-- page 386 (PDF 402) -->
+                incurred is topologically improper, but algebraically satisfactory. Regarding
+                algebraic curves we have the following basic.
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-25">
+                <statement>
+                    <p>
+                        Every irreducible algebraic curve is birationally transformable into a
+                        non-singular irreducible algebraic curve of some <m>\mathfrak{S}_n</m>. The
+                        transform curve is an orientable absolute <m>M_2</m>, whose topological type
+                        is unique.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The Betti number <m>R_1(M_2)</m> is even
+                (<xref ref="ch4-art-60" text="custom">Ch. IV, No. 60</xref>), and if <m>2p</m> is
+                its value, <m>p</m> is the <em>genus</em> of the curve. That genus is a birational
+                invariant of the initial curve, and it determines in unique manner the type of
+                <m>M_2</m>. It is then also in a sense a topological invariant of the curve itself.
+                All these facts are classical in algebraic geometry, and are taken up at length in
+                any major treatise on the subject (Picard, <pubtitle>Cours d'Analyse</pubtitle>,
+                vol. II; Severi-Loeffler, <pubtitle>Vorlesungen über algebraische
+                Geometrie</pubtitle>; etc.).
+            </p>
+        </subsection>
+
+        <!-- Original: article 26 -->
+        <subsection xml:id="ch8-art-26">
+            <title/>
+            <p>
+                The situation is much less precise as regards algebraic surfaces and varieties.
+                There are invariants of several types, some topologically, but not birationally,
+                invariant, and <em>vice versa</em>. Altogether it cannot be said that perfection
+                has as yet been achieved in clearing up ideas along that line. The present Chapter,
+                however, taken together with our monographs of the Borel series
+                <xref ref="bibliography-lefschetz-5" text="custom">[5]</xref>, and of the Memorial
+                series <xref ref="bibliography-lefschetz-16" text="custom">[16]</xref>, will put the
+                subject on a fairly solid basis. We will merely describe some of the main results,
+                and refer the reader to our monographs for the rest.
+            </p>
+            <p>
+                To avoid complications we shall consider only non-singular varieties on
+                <m>\mathfrak{S}_n</m>. This is, however, more a matter of convenience than of
+                necessity. For in the first place it is a simple matter to dispose of the singular
+                <m>(p-1)</m>-varieties, somewhat after the manner indicated for the multiple points
+                of an algebraic curve. In the second place it is often possible to find suitable
+                parametric representations for the isolated singularities, and by means of them to
+                introduce ideal points which turn <m>\mathfrak{V}_p</m> into an absolute manifold:
+                the cone is an example.
+            </p>
+        </subsection>
+
+        <!-- Original: article 27 -->
+        <subsection xml:id="ch8-art-27">
+            <title/>
+            <p>
+                Henceforth it will be understood that <m>\mathfrak{V}_q</m> stands for an algebraic
+                variety. That variety is in any case a <m>2q</m>-cycle
+                <!-- page 387 (PDF 403) -->
+                and cycles depending upon such cycles will be called <em>algebraic</em>. We have
+                first the important
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch8-thm-27">
+                <statement>
+                    <p>
+                        Every <m>\mathfrak{V}_q</m> on <m>\mathfrak{V}_p</m> is
+                        <m>\not\approx 0</m> on <m>\mathfrak{V}_p</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For there exists always an <m>\mathfrak{S}_{n-q}</m> intersecting
+                <m>\mathfrak{V}_q</m> in isolated points, hence
+                <m>\mathfrak{V}_q \not\approx 0</m> on <m>\mathfrak{S}_n</m>
+                (<xref ref="ch8-art-23" text="custom">No. 23</xref>) and <em>a fortiori</em> on
+                <m>\mathfrak{V}_p</m>.
+            </p>
+            <p>
+                The set of all algebraic <m>2q</m>-cycles is a submodulus of the modulus of all
+                <m>2q</m>-cycles. We designate it by <m>\mathfrak{A}_q</m>. Since
+                <m>\mathfrak{V}_p</m> can be covered by a finite complex its Betti numbers are all
+                finite. Therefore any <m>1 + R_{2q}(\mathfrak{V}_p)</m> elements of
+                <m>\mathfrak{A}_q</m> satisfy a homology whose coefficients are integers. Taking as
+                the zero-modulus the modulus of all bounding <m>2q</m>-cycles, it is not difficult
+                to show that since the modulus of all <m>2q</m>-cycles has a base, this is also the
+                case for <m>\mathfrak{A}_q</m>. Therefore <m>\mathfrak{A}_q</m> possesses a Betti
+                number <m>R_{2q}(\mathfrak{A}_q)</m> and likewise torsion coefficients. We can
+                similarly consider its Betti numbers mod <m>2</m> or mod <m>m</m>. Regarding the
+                absolute homology characters of <m>\mathfrak{A}_{p-1}</m> much interesting
+                information is at hand, and we shall examine that modulus presently. Concerning
+                the other moduli, or even the characters of <m>\mathfrak{A}_{p-1}</m> mod
+                <m>2</m>, mod <m>m</m>, practically nothing is known.
+            </p>
+        </subsection>
+
+        <!-- Original: article 28 -->
+        <subsection xml:id="ch8-art-28">
+            <title/>
+            <p>
+                The homology theory of the modulus <m>\mathfrak{A}_{p-1}</m> is in the closest
+                possible relationship with a fundamental algebro-geometric notion due to Severi
+                <xref ref="bibliography-severi-2" text="custom">[2]</xref>, the notion of
+                <em>algebraic dependence</em> between the curves on a surface, or the hypersurfaces
+                (<m>=</m> the <m>\mathfrak{V}_{p-1}</m>'s) on a <m>\mathfrak{V}_p</m>. Let
+                <m>\mathfrak{V}^i_{p-1}</m>, <m>i = 1, 2, \dots, r</m>, be assigned hypersurfaces
+                of <m>\mathfrak{V}_p</m>, and let us suppose that there can be found a new
+                hypersurface <m>\mathfrak{V}^0_{p-1}</m>, and a continuous algebraic system of
+                hypersurfaces <m>\{\mathfrak{V}_{p-1}\}</m>, such that for some values of its
+                parameters it breaks up into a variety
+                <m>\lambda_0 \mathfrak{V}^0 + \sum \lambda_i \mathfrak{V}^i</m>, for some others
+                into another variety <m>\lambda_0 \mathfrak{V}^0 + \sum \mu_i \mathfrak{V}^i</m>.
+                Then Severi states that the varieties <m>\mathfrak{V}^i</m> are algebraically
+                dependent, and writes for them the symbolic relation of algebraic dependence,
+                <md>
+                    <mrow>\sum (\lambda_i - \mu_i) \mathfrak{V}^i_{p-1} = 0.</mrow>
+                </md>
+                The convention is made that such relations are to be treated like homologies:
+                transposition of terms is allowed, etc.
+            </p>
+            <!-- page 388 (PDF 404) -->
+            <!-- Original: EXAMPLES. I. (heading in capitals and small capitals; the examples are numbered I, II) -->
+            <example xml:id="ch8-example-28-1">
+                <title>I</title>
+                <p>
+                    Let <m>\mathfrak{V}_p = \mathfrak{S}_n</m> and let
+                    <m>\mathfrak{V}^\mu_{n-1}</m> be a hypersurface of order <m>\mu</m>,
+                    <m>\mathfrak{S}_{n-1}</m> a <q>hyperplane</q> of the space. The system of all
+                    hypersurfaces of order <m>\mu</m> is a <m>\{\mathfrak{V}_{n-1}\}</m> with
+                    <m>\mu \mathfrak{S}_{n-1}</m> and <m>\mathfrak{V}^\mu_{n-1}</m> among its
+                    elements. Therefore
+                    <md>
+                        <mrow>\mathfrak{V}^\mu_{n-1} = \mu \mathfrak{S}_{n-1}.</mrow>
+                    </md>
+                    <!-- PDF page 404: a stray dot is printed after the full stop of this display. -->
+                </p>
+            </example>
+            <!-- Original: Example II. -->
+            <example xml:id="ch8-example-28-2">
+                <title>II</title>
+                <p>
+                    Let <m>\mathfrak{V}_2</m> be an ordinary quadric, <m>G^1</m>, <m>G^2</m> two
+                    generators of opposite systems. Then it is a well known theorem that every
+                    algebraic curve <m>D</m> on <m>\mathfrak{V}_2</m> can be cut out by a surface
+                    <m>\mathfrak{V}^\mu_2</m> passing, say <m>\nu</m> times, through one of the
+                    generators. But <m>\mathfrak{V}^\mu_2</m> cuts out on <m>\mathfrak{V}^2</m> the
+                    system cut out by <m>\mu \mathfrak{S}_2</m>. Since a suitable tangent
+                    <m>\mathfrak{S}_2</m> cuts out <m>G^1 + G^2</m>, we have
+                    <md>
+                        <mrow>D = \mu(G^1 + G^2) - \nu G^1 = \mu G^1 + \lambda G^2.</mrow>
+                    </md>
+                </p>
+            </example>
+        </subsection>
+
+        <!-- Original: article 29 -->
+        <subsection xml:id="ch8-art-29">
+            <title/>
+            <p>
+                The preceding examples exhibit the clearest possible resemblance between algebraic
+                dependence and homology. Algebraic dependence gives rise to an algebraic modulus,
+                provided that so-called <em>virtual</em> hypersurfaces are counted in. We then have:
+            </p>
+            <!-- Original: Theorem I. -->
+            <theorem xml:id="ch8-thm-29-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The algebraic modulus coincides with the homology modulus (Lefschetz
+                        [<xref ref="bibliography-lefschetz-2" text="custom">2</xref>,
+                        <xref ref="bibliography-lefschetz-5" text="custom">5</xref>]).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In his investigations on integrals of total differentials attached to an algebraic
+                surface, Picard (<xref ref="bibliography-picard-1" text="custom">[1]</xref>, vol.
+                II) had occasion to introduce what might be called <q>transcendental</q>
+                equivalence between its algebraic curves with an associated Betti number
+                <m>\varrho</m>, since then designated as the <em>Picard number</em>. It is one unit
+                less than the least number of algebraic curves that are the logarithmic
+                singularities of an integral of total differentials with an integrand rational on
+                the surface. A similar number can be defined for any <m>\mathfrak{V}_p</m>, and we
+                have:
+            </p>
+            <!-- Original: Theorem II. -->
+            <theorem xml:id="ch8-thm-29-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The Betti number <m>R_{2p-2}(\mathfrak{A}_p)</m> is equal to the Picard
+                        number <m>\varrho</m> of <m>\mathfrak{V}_p</m>, (Severi
+                        <xref ref="bibliography-severi-2" text="custom">[2]</xref>).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Further important theorems are also:
+            </p>
+            <!-- Original: Theorem III. -->
+            <theorem xml:id="ch8-thm-29-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Every zero-divisor of <m>\mathfrak{V}_p</m> for the dimension
+                        <m>2p - 2</m> is <m>\sim</m> to a cycle of <m>\mathfrak{A}_{p-1}</m>.
+                        Therefore the torsion coefficients of <m>\mathfrak{V}_p</m> and of
+                        <m>\mathfrak{A}_p</m> for the dimension <m>2p - 2</m> are the same
+                        (Lefschetz).
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 389 (PDF 405) -->
+            <!-- Original: Theorem IV. -->
+            <theorem xml:id="ch8-thm-29-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        Let <m>\mathfrak{G}</m> designate an arbitrary hyperplane section of
+                        <m>\mathfrak{V}_p</m>. When <m>p \gt 2</m>, the relations
+                        <md>
+                            <mrow>\mathfrak{V}_{p-1} \amp = \mathfrak{V}'_{p-1}, \amp \mathfrak{V}_{p-1} \cdot \mathfrak{G} \amp = \mathfrak{V}'_{p-1} \cdot \mathfrak{G} \text{ on } \mathfrak{G},</mrow>
+                            <mrow>\mathfrak{V}_{p-1} \amp \sim \mathfrak{V}'_{p-1}, \amp \mathfrak{V}_{p-1} \cdot \mathfrak{G} \amp \sim \mathfrak{V}'_{p-1} \cdot \mathfrak{G} \text{ on } \mathfrak{G},</mrow>
+                        </md>
+                        are all equivalent (Severi, Lefschetz).
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Theorem V. -->
+            <theorem xml:id="ch8-thm-29-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        Let the variety be an algebraic surface with <m>G</m> as an arbitrary
+                        hyperplane section. A necessary and sufficient condition in order that the
+                        algebraic curves <m>D^1, \dots, D^r</m> be dependent is that the matrix
+                        <md>
+                            <mrow>\left\| \begin{matrix} (D^i \cdot D^j) \\ (D^i \cdot G) \end{matrix} \right\|</mrow>
+                        </md>
+                        be of rank <m>\lt r</m> (Severi
+                        <xref ref="bibliography-severi-2" text="custom">[2]</xref>).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The algebraic part of these theorems is due to Severi and we first gave the
+                topological part in <xref ref="bibliography-lefschetz-2" text="custom">[2]</xref>.
+                A summary and detailed references will be found in our monograph
+                <xref ref="bibliography-lefschetz-16" text="custom">[16]</xref>, complete proofs in
+                <xref ref="bibliography-lefschetz-5" text="custom">[5]</xref>.
+            </p>
+            <p>
+                In combination with the intersection theory of
+                <xref ref="ch4" text="custom">Ch. IV</xref>, the algebraic moduli may be used to
+                clear up the numerous questions of enumeration that arise in algebraic geometry.
+                For many of them this has never been possible before. The most important instances
+                are:
+            </p>
+            <p>
+                I. <em>Questions of enumeration for an <m>\mathfrak{S}_n</m>.</em> We refer to
+                theorems similar to those of Bezout. As an example, it is not an easy matter to
+                prove algebraically that when a <m>\mathfrak{V}_k</m> and
+                <m>\mathfrak{V}_{n-k}</m> on <m>\mathfrak{S}_n</m> whose orders are respectively
+                <m>m</m>, <m>m'</m> intersect in isolated points, the total number of points, each
+                counted with its multiplicity, is <m>mm'</m>. Topologically it is a matter of a few
+                lines, as we have shown in
+                <xref ref="bibliography-lefschetz-16" text="custom">[16]</xref>:
+            </p>
+            <p>
+                (a) <m>\mathfrak{S}_n</m> is an orientable <m>2n</m>-circuit, hence
+                <m>R_{2n}(\mathfrak{S}_n) = 1</m>, and it has no torsion coefficients for the
+                dimension <m>2n - 1</m>.
+            </p>
+            <p>
+                (b) <m>\mathfrak{S}_n - \mathfrak{S}_{n-1}</m> is a Euclidean <m>S_{2n}</m> and
+                therefore an ordinary <m>E_{2n}</m>. Hence every cycle mod
+                <m>\mathfrak{S}_{n-1}</m> is deformable onto <m>\mathfrak{S}_{n-1}</m>. It follows
+                that every <m>\Gamma_{2n-1} \sim 0</m> on <m>\mathfrak{S}_n</m>, and that if
+                <m>\mathfrak{S}_{n-1} \supset \Gamma_k \sim 0</m> on <m>\mathfrak{S}_n</m>,
+                likewise <m>\Gamma_k \sim 0</m> on <m>\mathfrak{S}_{n-1}</m>. Hence, by (a):
+                <!-- page 390 (PDF 406) -->
+                <md>
+                    <mrow>R_p(\mathfrak{S}_n) = \begin{cases} 1 \text{ for } p \text{ even and } \leq 2n, \\ 0 \text{ for } p \text{ odd}, \end{cases}</mrow>
+                </md>
+                and <m>\mathfrak{S}_n</m> has no torsion coefficients. Moreover, an
+                <m>\mathfrak{S}_k</m> is a base for all <m>2k</m>-cycles.
+            </p>
+            <p>
+                (c) From (b) follows <m>\mathfrak{V}_k \sim \mu \mathfrak{S}_k</m>. But since
+                <m>\mathfrak{V}_k</m> is of order <m>m</m> there is an <m>\mathfrak{S}_{n-k}</m>
+                intersecting it in <m>m</m> isolated points. Therefore
+                <md>
+                    <mrow>(\mathfrak{V}_k \cdot \mathfrak{S}_{n-k}) = m = \mu (\mathfrak{S}_k \cdot \mathfrak{S}_{n-k}) = \mu</mrow>
+                </md>
+                and hence <m>\mathfrak{V}_k \sim m \mathfrak{S}_k</m>. Similarly
+                <m>\mathfrak{V}_{n-k} \sim m' \mathfrak{S}_{n-k}</m>, hence finally
+                <md>
+                    <mrow>(\mathfrak{V}_k \cdot \mathfrak{V}_{n-k}) = mm' (\mathfrak{S}_k \cdot \mathfrak{S}_{n-k}) = mm'.</mrow>
+                </md>
+            </p>
+            <p>
+                II. <em>Poncelet's continuity principle; Schubert's enumeration principle.</em> This
+                principle has had a great vogue since Poncelet applied it with much success in
+                projective geometry. It will be remembered that Poncelet, in a manner that seemed
+                rather reckless in his day, did not hesitate to introduce imaginary elements in
+                questions of enumeration as if they were real. Later Schubert was guilty of a
+                similar recklessness in far more sophisticated form; and many authors have used
+                that mode of reasoning wherein abstraction is made of all difficulties that may
+                occur when coefficients of algebraic equations are allowed to vary with abandon.
+                Poncelet's initial procedure has been justified long since, but it is only recently
+                that Schubert's so-called <pubtitle>Kalkül der abzählenden Geometrie</pubtitle> has
+                been put on a firm basis. It has been shown in fact by Van der Waerden
+                <xref ref="bibliography-waerden-1" text="custom">[1]</xref> (1929) that the
+                enumeration formulas of Schubert are essentially homologies between certain
+                algebraic cycles, and relations between Kronecker indices resulting from our
+                intersection theory. Somewhat earlier Severi
+                (<xref ref="bibliography-severi-3" text="custom">[3]</xref>, 1912;
+                <xref ref="bibliography-severi-4" text="custom">[4]</xref>, 1916), had shown that
+                Schubert's results could be reduced in most cases to the algebraic intersection
+                theorems which follow from his theory of equivalence. It is, however, in the nature
+                of Severi's theory that only intersections between the hypersurfaces of a
+                <m>\mathfrak{V}_p</m> can enter into it, whereas, in general, intersections between
+                all sorts of algebraic cycles
+                <!-- page 391 (PDF 407) -->
+                might occur, and in that case our intersection theory alone can clear up the
+                matter.
+            </p>
+            <p>
+                The doubtful and cumbersome cases which have been brought forth against the
+                principle of Schubert are to be explained off by amplifying the basic
+                <m>\mathfrak{V}_p</m> as indicated at the end of
+                <xref ref="ch8-art-27" text="custom">No. 27</xref>, so as to turn it into an
+                absolute <m>\mathfrak{M}_{2p}</m>. This is really implicit in the explanation given
+                by Severi <xref ref="bibliography-severi-3" text="custom">[3]</xref> of the examples
+                proposed by Kohn and Study as contradicting Schubert's principle.
+            </p>
+            <p>
+                III. <em>Enumeration in the theory of multiply periodic functions.</em> In that
+                theory there occur important formulas, due largely to Poincaré and Wirtinger,
+                giving the number of common zeros of sets of multiply periodic functions and the
+                like. We have shown [<xref ref="bibliography-lefschetz-2" text="custom">2</xref>,
+                <xref ref="bibliography-lefschetz-5" text="custom">5</xref>] that all these formulas
+                are reducible to questions of intersection on a <m>2p</m>-ring, where <m>p</m> is
+                the genus of the functions, or the rank of their period matrix. Indeed, by means of
+                our intersection theory, the derivation of the formulas in question becomes wholly
+                elementary. Many other important results can be derived in that field by means of
+                relatively simple topological considerations.
+            </p>
+            <p>
+                IV. <em>Algebraic correspondences.</em> Let <m>D</m>, <m>D'</m>, be two irreducible
+                algebraic curves, and <m>T_1</m> an algebraic correspondence or transformation of
+                one into the other. Then <m>D \times D'</m> is an algebraic surface which is an
+                <m>M_4</m>, and <m>T_1</m> is represented on it by an algebraic curve
+                <m>\Gamma^1</m>. If <m>T_2</m> is another such correspondence, and <m>\Gamma^2</m>
+                its image on <m>D \times D'</m>, then <m>(\Gamma^1 \cdot \Gamma^2)</m> is the number
+                of the coincidences unsigned, that is, each counted with its multiplicity. The value
+                of the index is given by formula <xref ref="ch6-eq-22" text="custom">(22)</xref> of
+                <xref ref="ch6" text="custom">Ch. VI</xref>. The sum in
+                <xref ref="ch6-eq-22" text="custom">(22)</xref> consists of three terms, the extreme
+                terms being very simple. Let <m>\mu_1</m>, <m>\mu'_1</m> be the degrees of
+                <m>T_1</m> and <m>T_1^{-1}</m>, <m>\mu_2</m>, <m>\mu'_2</m> the same numbers for
+                <m>T_2</m>. They are called the <em>indices</em> of the transformations. Using the
+                double interpretation of the index we recall that for example <m>\mu_1</m>
+                represents the number of times that <m>T_1 \cdot D</m> covers <m>D'</m>, while
+                <m>\mu'_1</m> is the number of points of <m>D'</m> derived by <m>T_1</m> from a
+                given point of <m>D</m>. Therefore, in the notation of
+                <xref ref="ch6-sec-5" text="custom">Ch. VI, § 5</xref>,
+                <md>
+                    <mrow>\mu_1 = f^2, \quad \mu'_1 = f^0; \qquad \mu_2 = g^2, \quad \mu'_2 = g^0.</mrow>
+                </md>
+            </p>
+            <!-- page 392 (PDF 408) -->
+            <p>
+                Since any point is a zero-cycle we have
+                <md>
+                    <mrow>\boldsymbol{\alpha}^0 = \boldsymbol{\alpha}^2 = \boldsymbol{\beta}^0 = \boldsymbol{\beta}^2 = 1.</mrow>
+                </md>
+                Hence the extreme terms in formula <xref ref="ch6-eq-22" text="custom">(22)</xref>
+                are <m>\mu_1 \mu'_2 + \mu_2 \mu'_1</m>. If <m>\{\gamma^i\}</m> and
+                <m>\{\delta^i\}</m> are the bases for the one-cycles on <m>D</m> and <m>D'</m>,
+                <md>
+                    <mrow>\boldsymbol{\alpha} = \|(\gamma^i \cdot \gamma^j)\|, \qquad \boldsymbol{\beta} = \|(\delta^i \cdot \delta^j)\|,</mrow>
+                </md>
+                and <m>\boldsymbol{f}</m>, <m>\boldsymbol{g}</m> are the transformation matrices for
+                the same cycles. The coincidence formula yields here,
+                <md>
+                    <mrow>(\Gamma^1 \cdot \Gamma^2) = \mu_1 \mu'_2 + \mu_2 \mu'_1 - \mathit{trace}\, \boldsymbol{\alpha}^{-1} \boldsymbol{g} \boldsymbol{\beta} \boldsymbol{f}'.</mrow>
+                </md>
+                <!-- PDF page 408: the beta of this display is printed lighter than the bold alpha, g, f beside it; set bold, as the matrix beta of the line above. -->
+                This is simply, under another form, the noted coincidence formula due to A. Hurwitz
+                and obtained by him by rather difficult manipulations of <m>\theta</m> functions. If
+                <m>T</m> is an algebraic correspondence between the points of <m>D</m> itself, with
+                <m>\mu</m>, <m>\mu'</m> for indices and <m>\boldsymbol{f}</m> as transformation
+                matrix of the cycles, we have, by <xref ref="ch6-eq-28" text="custom">(28)</xref>
+                of <xref ref="ch6" text="custom">Ch. VI</xref>, for its fixed points the expression
+                <md>
+                    <mrow>(\Gamma \cdot \Gamma^0) = \mu + \mu' - \mathit{trace}\, \boldsymbol{f},</mrow>
+                </md>
+                where <m>\Gamma^0</m> represents the identity on the product surface. The simplest
+                possible case and also the most frequent in practise, is when <m>\boldsymbol{f}</m>
+                is a multiple of the identity. The number <m>v</m> such that
+                <m>\boldsymbol{f} = -v \boldsymbol{1}</m>, is then called the <em>valence</em> of
+                <m>T</m>, and <m>T</m> is said to be a correspondence with valence. The fixed point
+                formula reduces then to the classical Cayley-Brill formula:
+                <md>
+                    <mrow>(\Gamma \cdot \Gamma^0) = \mu + \mu' + 2vp,</mrow>
+                </md>
+                where <m>p</m> is the genus of <m>D</m> (<m>2p = R_1(D)</m>).
+            </p>
+            <p>
+                Regarding this important question the reader will consult with profit Severi
+                <xref ref="bibliography-severi-1" text="custom">[1]</xref>, where the preceding
+                notions are used with great advantage in their geometric form. Further details
+                concerning the topological treatment will be found in our paper
+                <xref ref="bibliography-lefschetz-10" text="custom">[10]</xref>, a summary of the
+                work along that line and full references in
+                <xref ref="bibliography-lefschetz-13" text="custom">[13]</xref>, Ch. 16.
+            </p>
+        </subsection>
+    </section>
 </chapter>
