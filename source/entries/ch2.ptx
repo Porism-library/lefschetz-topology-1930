@@ -2,7 +2,2754 @@
 <!-- Original: II. Topological invariance of the homology characters. Generalized complexes -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Topological invariance of the homology characters. Generalized complexes</title>
-    <p>
-        Not yet transcribed (printed pages 72-114).
-    </p>
+    <!-- page 72 (PDF 88) -->
+
+    <introduction>
+        <p>
+            In the preceding chapter there were introduced a series of combinatorial characters
+            of a complex <m>K</m>, or of <m>K</m> and a subcomplex <m>L</m> of <m>K</m>. In the
+            present chapter we shall establish their topological invariance, and as an incidental
+            application the invariance of dimensionality and regionality (Brouwer). The proofs
+            revolve essentially around certain deformation theorems, the first of which was
+            proved by Alexander. Regarding the relative characters, it turns out that when
+            <m>L</m> is a very general subset of <m>K</m>, they are topological invariants of
+            <m>K - L</m> alone, i.e. unchanged under a transformation homeomorphic over
+            <m>K - L</m> but not necessarily over the whole of <m>K</m>.
+        </p>
+        <p>
+            The theory thus obtained belongs to much more general complexes. How general their
+            class is we do not know as yet. In the study of manifolds however a type essentially
+            due to Alexander appears to be the most natural. It consists of aggregates of
+            circuits which behave like cells only as far as their homology and circuit
+            characters are concerned, and it is with the study of this class of generalized
+            complexes that we conclude the chapter.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch2-sec-1">
+        <title>Topological Homology Characters</title>
+
+        <!-- Original: article 1 -->
+        <subsection xml:id="ch2-art-1">
+            <title/>
+            <p>
+                To establish the invariance of the homology characters of
+                <xref ref="ch1" text="custom">Ch. I</xref> we identify them with certain
+                analogous characters that are invariant practically by definition. These
+                characters are defined in terms of continuous single-valued images of the
+                <!-- page 73 (PDF 89) -->
+                <!-- A speck over the e of "studied" is dirt, not an accent. -->
+                configurations studied in <xref ref="ch1" text="custom">Ch. I</xref>. Following
+                Alexander <xref ref="bibliography-alexander-2" text="custom">[2]</xref> and
+                Veblen <xref ref="bibliography-veblen-5" text="custom">[5]</xref> we shall call
+                them <em>singular</em> configurations. Explicitly, if <m>g</m> is any
+                configuration, in particular a complex, cell, etc., as considered in
+                <xref ref="ch1" text="custom">Ch. I</xref>, a singular <m>g</m> on a point set
+                <m>A</m>, is a continuous single-valued image <m>G</m> of <m>g</m> on <m>A</m>, a
+                <q>map</q> of <m>g</m> on <m>A</m>. It is essential to remember that <m>G</m> is
+                not necessarily the homeomorph of <m>g</m>, although <em>homeomorphism is not
+                excluded.</em>
+            </p>
+            <!-- Original: EXAMPLES. I. (heading in capitals and small capitals; the two examples are numbered I, II) -->
+            <example xml:id="ch2-example-1-1">
+                <title>I</title>
+                <p>
+                    The orthogonal projection of a three-space figure on a plane <m>\pi</m> of
+                    the space is a singular image of the figure. Thus the orthogonal projection
+                    of an ordinary sphere is a closed circular region on <m>\pi</m>, which is to
+                    be considered as a singular sphere.
+                </p>
+            </example>
+            <!-- Original: II. -->
+            <example xml:id="ch2-example-1-2">
+                <title>II</title>
+                <p>
+                    The Peano curve is a singular one-cell filling a square. To each point of a
+                    certain segment there corresponds a unique point of the square. There is an
+                    everywhere dense set on the square of which each point is the image of four
+                    points of the segment. Thus we see that the singular image of the simplest
+                    possible configuration can be extremely complicated. This is clearly shown by
+                    the extensive research of R. L. Moore
+                    <xref ref="bibliography-moore-1" text="custom">[1]</xref> and his school in the
+                    United States, and the Polish school abroad on the subject of the singular
+                    one-cell.
+                </p>
+            </example>
+            <p>
+                Concerning the relationship between a configuration and its singular image very
+                little is known in general and none is needed in the sequel. Some relationship
+                assuredly exists as the following properties indicate. They are given solely to
+                show what sort of restriction one may expect and also to elucidate further the
+                notion of singular configuration.
+            </p>
+            <p>
+                (a) The singular image of a closed set is a closed set.
+            </p>
+            <p>
+                (b) If <m>g</m> is closed and admits the Borel covering property so does
+                <m>G</m>.
+            </p>
+            <p>
+                (c) The singular image of a closed connected set is connected.
+            </p>
+        </subsection>
+
+        <!-- Original: article 2 -->
+        <subsection xml:id="ch2-art-2">
+            <title/>
+            <p>
+                A <m>\overline{\sigma}_{n-i}</m> may be considered as a singular
+                <m>\overline{\sigma}_n</m> with coincident vertices. A homeomorph of
+                <m>\overline{\sigma}_{n-i}</m> may then also be considered as a singular closed
+                <m>n</m>-cell. We shall call it briefly a <em>degenerate simplicial cell.</em> It
+                is interesting to observe that if we write down formally the boundary of
+                <m>\sigma_{n-i}</m> as if it were a true <m>\sigma_n</m>, the non-singular
+                <m>\sigma_{n-1}</m>'s, if any are present, cancel. They can
+                <!-- page 74 (PDF 90) -->
+                occur only as a matter of fact when <m>i = 1</m>. Such a degenerate
+                <m>\sigma_n</m> can be symbolically represented by <m>\pm A A \sigma_{n-2}</m>
+                and its boundary is <m>\pm (A \sigma_{n-2} - A \sigma_{n-2})</m> plus degenerate
+                cells, so that the latter alone remain.
+            </p>
+        </subsection>
+
+        <!-- Original: article 3 -->
+        <subsection xml:id="ch2-art-3">
+            <title/>
+            <p>
+                Consider an ordinary simplicial chain
+                <md>
+                    c_p = \sum t_i\, e_p^i
+                </md>
+                with <m>\{e_q^j\}</m> as the set of its cells. Let <m>e_q^j</m> have for
+                continuous single-valued image on <m>A</m> the (singular) cell <m>E_q^j</m>. We
+                write the symbolic sum
+                <!-- Original: (1) -->
+                <md xml:id="ch2-eq-1" number="yes">
+                    C_p = \sum t_i\, E_p^i,
+                </md>
+                <em>omitting all <m>E</m>'s which are degenerate simplicial <m>p</m>-cells.</em>
+                This symbol associated with the set <m>\{E_q^j\}</m> is called a <em>singular
+                <m>p</m>-chain on <m>A</m>.</em> The points on the cells are the points of the
+                chain which we name by its symbol: <m>C_p</m>.
+            </p>
+            <p>
+                Let the boundary relation for the cells <m>e_p^i</m> and for <m>c_p</m> be
+                <md>
+                    e_p^i \to \sum \eta_{ij}\, e_{p-1}^j, \quad c_p \to \sum \eta_j\, e_{p-1}^j = F(c_p), \quad \eta_j = \sum t_i\, \eta_{ij}.
+                </md>
+                Then we write down in full analogy
+                <md>
+                    E_p^i \to \sum \eta_{ij}\, E_{p-1}^j,
+                </md>
+                and define the boundary <m>F(C_p)</m> of <m>C_p</m> as the chain
+                <md>
+                    F(C_p) = \sum \eta_j\, E_{p-1}^j
+                </md>
+                with the symbolic boundary relations
+                <md>
+                    C_p \to \sum \eta_j\, E_{p-1}^j, \qquad C_p \to F(C_p).
+                </md>
+                It follows from <xref ref="ch2-art-2" text="custom">No. 2</xref> that if
+                <m>E_p^i</m> is a degenerate simplicial cell the sum of its boundary cells is
+                zero, so that
+                <!-- Original: (2) -->
+                <md xml:id="ch2-eq-2" number="yes">
+                    F(C_p) = \sum t_i\, F(E_p^i),
+                </md>
+                <!-- page 75 (PDF 91) -->
+                the coefficients <m>t_i</m> actually present being the same as in
+                <xref ref="ch2-eq-1" text="custom">(1)</xref>. The definition of the
+                <m>p</m>-cycle follows as in <xref ref="ch1-art-14" text="custom">Ch. I, No.
+                14</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 4 -->
+        <subsection xml:id="ch2-art-4">
+            <title/>
+            <p>
+                Let <m>B</m> be any other configuration which may or may not meet <m>A</m>.
+                Suppose that <m>C_p</m> has cells on <m>B</m> and if so let us omit them. We
+                then have chains, cycles, boundaries, mod <m>B</m>. Similarly for the chains,
+                cycles, boundaries mod <m>m</m> or <m>(B, m)</m>.
+            </p>
+            <p>
+                For any one of these categories the linear properties of
+                <xref ref="ch1-art-15" text="custom">Ch. I, No. 15</xref> are verified and
+                follow from the fact that they hold for the entities whose singular images they
+                are. In fact the terminology loc. cit. can be extended automatically.
+            </p>
+            <p>
+                <em>The totality of all chains, cycles, boundaries of any particular type
+                (absolute, mod <m>B</m>, etc.) constitutes a class which is topologically
+                definite for the pair <m>A</m>, <m>B</m>.</em> For let <m>A'</m> be a
+                homeomorph of <m>A</m>, with <m>B'</m> a set whose intersection with <m>A'</m>
+                is the image of the intersection of <m>A</m> with <m>B</m>. If, for example, the
+                chain <m>\sum t_i\, e_p^i</m> has for image on <m>A</m> the cycle
+                <m>\Gamma_p</m> mod <m>B</m> it will have likewise for image on <m>A'</m> the
+                transform <m>\Gamma'_p</m> of <m>\Gamma_p</m> under the homeomorphism between
+                <m>A</m> and <m>A'</m> and <m>\Gamma'_p</m> is a cycle mod <m>B'</m>. Similarly
+                for the other cases.
+            </p>
+            <p>
+                <em>Every one of the above classes is a modulus.</em> Again if <m>C_p^i</m> is a
+                singular chain on <m>A</m>, image of the non-singular chain
+                <!-- As printed: capital C (one might expect c_p^i, as in the next line). -->
+                <m>C_p^i</m>, then <m>\sum t_i\, C_p^i</m> is a chain on <m>A</m>, image of
+                <m>\sum t_i\, c_p^i</m>. Furthermore from <xref ref="ch2-eq-2" text="custom">(2)</xref>
+                follows
+                <md>
+                    F\left(\sum t_i\, C_p^i\right) = \sum t_i\, F(C_p^i) = \text{the image of } \sum t_i\, F(c_p^i).
+                </md>
+                Hence the boundary relations are again linearly combined like the chains
+                themselves. It follows that the cycles and the bounding cycles constitute moduli.
+                Similarly for the relations mod <m>B</m>, mod <m>m</m> or mod <m>(B, m)</m>.
+            </p>
+            <!-- Original: CONCLUSION: (run-in heading in capitals and small capitals; statement in italics) -->
+            <paragraphs xml:id="ch2-conclusion-4">
+                <title>Conclusion</title>
+                <p>
+                    <em>The boundary relations of various types are homeomorphically
+                    invariant.</em>
+                </p>
+            </paragraphs>
+            <p>
+                Let us define the cycle-moduli and the corresponding zero-moduli formally as in
+                <xref ref="ch1" text="custom">Ch. I</xref> but in terms of chains on <m>A</m>
+                mod <m>B</m>, mod <m>m</m> or mod <m>(B, m)</m>. The associated moduli on
+                <m>A</m> and <m>A'</m> will correspond to one another term for term. It follows
+                that their homology characters are topological invariants. We call these numbers
+                the <em>topological</em> Betti and torsion numbers
+                <!-- page 76 (PDF 92) -->
+                of <m>A</m>, or of <m>A</m> mod <m>B</m>, mod <m>m</m>, or mod <m>(B, m)</m>,
+                generically: <em>topological homology characters.</em> The same homologies, etc.
+                written for the subchains of a complex are extended to the chains on <m>A</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 5 -->
+        <subsection xml:id="ch2-art-5">
+            <title/>
+            <p>
+                The <m>n</m>-circuit can also be defined in an invariant manner. <m>A</m> is an
+                <m>n</m>-circuit mod <m>B</m> if the following conditions hold: (a)
+                <m>R_n(A; B, 2) = 1</m>. It implies that every <m>n</m>-cycle is homologous to a
+                single one, <m>\Gamma_n</m>, mod <m>(B, 2)</m>. (b) Every point of
+                <m>A - B</m> is on any cycle <m>\Gamma_n</m> mod <m>(B, 2)</m>. This implies that
+                no subset of <m>A - B</m> has the same properties. (c) Every
+                <m>(n + i)</m>-th Betti number is zero. The circuit is then
+                <em>orientable</em> when <m>R_n(A; B) = 1</m>, in which case every
+                <m>n</m>-cycle mod <m>B</m> is a multiple of a unique <m>\Gamma_n</m>. The
+                orientation is then possible in two ways. The analogy with the case of complexes
+                is complete.
+            </p>
+            <!-- Original: EXAMPLE: (heading in capitals and small capitals) -->
+            <example xml:id="ch2-example-5">
+                <p>
+                    The <m>n</m>-cell is an orientable <m>n</m>-circuit mod its boundary, whether
+                    the latter is a complex or not. (See <xref ref="ch2-sec-5" text="custom">§ 5</xref>.)
+                </p>
+            </example>
+        </subsection>
+
+        <!-- Original: article 6 -->
+        <subsection xml:id="ch2-art-6">
+            <title/>
+            <p>
+                The geometric significance of what precedes may be brought out as follows:
+                suppose that <m>C_{p-1} = F(C_p)</m>. Given <m>C_{p-1}</m>, usually <m>C_p</m>
+                will not be unique. For example if <m>C_{p-1}</m> is a circumference in
+                <m>S_3</m>, any cone with it as a base will be a suitable <m>C_p</m>. By
+                considering an improper image of the configuration on a plane, we see that the
+                same observation holds for a circumference in the plane. What matters chiefly is
+                then merely whether <m>A</m> carries some <m>C_p \to C_{p-1}</m>.
+            </p>
+            <p>
+                After we have introduced deformation in the next section we shall be able to give
+                a much more intuitive interpretation of homology.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ch2-sec-2">
+        <title>Deformations. The Poincaré Group</title>
+
+        <!-- Original: article 7 -->
+        <subsection xml:id="ch2-art-7">
+            <title/>
+            <p>
+                Let there be given a configuration <m>a</m> in some <m>S_{n-1}</m>, itself
+                immersed in an <m>S_n</m>. Impress upon <m>S_{n-1}</m> a parallel translation
+                carrying it into <m>S'_{n-1}</m>, and <m>a</m> into <m>a'</m>, denoting by
+                <m>b</m> the cylinder locus of <m>a</m>. Suppose now that we have on a point set
+                <m>G</m> a singular image <m>B</m> of the cylinder <m>b</m>, with <m>A</m> and
+                <m>A'</m> as the corresponding singular images of <m>a</m> and <m>a'</m>. We may
+                <!-- page 77 (PDF 93) -->
+                think of it as defining a singular translation of <m>A</m> into <m>A'</m>, over
+                <m>G</m>. We will say that <m>A</m> and <m>A'</m> are <em>homotopically
+                deformable,</em> or simply <em>deformable,</em> into one another, over <m>G</m>.
+                The singular translation of <m>A</m> into <m>A'</m> just described is called a
+                <em>homotopic deformation,</em> or <em>homotopy,</em> or simply
+                <em>deformation.</em>
+            </p>
+            <p>
+                Let <m>p</m> be any point of <m>a</m>, <m>p'</m> the point of <m>a'</m> into
+                which it is translated. Let <m>P</m>, <m>P'</m>, <m>PP'</m> be the images of the
+                points <m>p</m>, <m>p'</m> and the segment <m>pp'</m>. The <m>1</m>-cell
+                <m>PP'</m> is the <em>path</em> of <m>P</m>. When all these paths are of
+                diameters <m>\lt \varepsilon</m>, we have what is called an
+                <m>\varepsilon</m>-deformation (Brouwer).
+            </p>
+            <p>
+                If the position of <m>a</m> at each stage of the parallel translation is
+                homeomorphic to its image on <m>G</m>, we have an <em>isotopic deformation,</em>
+                or simply <em>isotopy.</em>
+            </p>
+            <!-- Original: EXAMPLES: (heading in capitals and small capitals) -->
+            <example xml:id="ch2-example-7">
+                <p>
+                    <m>A</m> is a plane, <m>B</m> a circle, <m>B'</m> a figure 8 curve. Then there
+                    is a homotopic deformation of <m>B</m> into <m>B'</m>. On the other hand, if
+                    two circles are similarly oriented there is an isotopic deformation of one
+                    into the other.
+                </p>
+            </example>
+            <p>
+                The terms <q>homotopy</q>, <q>isotopy</q> were introduced by Dehn-Heegaard
+                <xref ref="bibliography-dehn-2" text="custom">[2]</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 8 -->
+        <subsection xml:id="ch2-art-8">
+            <title/>
+            <p>
+                Now let <m>\Pi_n</m> be a simplicial polyhedron whose faces <m>\sigma_p^i</m> are
+                cells of a <m>K_n</m> and let its containing space <m>S_{q-1}</m> be itself
+                immersed in an <m>S_q</m>. We impress upon <m>S_{q-1}</m> a parallel translation
+                bringing it into <m>S'_{q-1} \neq S_{q-1}</m>, with <m>\Pi'_n</m> as the image
+                of <m>\Pi_n</m>.
+            </p>
+            <p>
+                Let <m>A^0 A^1 A^2 \cdots</m> be the vertices of <m>\Pi</m>, and
+                <m>B^0 B^1 B^2 \cdots</m> those of <m>\Pi'</m> into which they go. The locus of
+                <m>\sigma_p = A^0 A^1 \cdots A^p</m> is a convex <m>(p + 1)</m>-cell
+                <m>A^0 A^1 \cdots A^p B^0 \cdots B^p</m>. I say that this closed convex cell is
+                the sum of all closed simplexes <m>B^0 B^1 \cdots B^i A^i A^{i+1} \cdots A^p</m>.
+                The statement being obvious for <m>p = 0</m>, let us grant it for <m>p - 1</m>.
+                If <m>P</m> is any point of the cell, its projection from <m>B^0</m> onto the
+                boundary is on <m>\sigma_p</m>, or else on the locus of the face
+                <m>A^1 \cdots A^p</m> since these are the only faces of the
+                <m>(p + 1)</m>-cell of which <m>B^0</m> is not a vertex. In the first case
+                <m>P \subset B^0 \sigma_p</m>, in the second according to what is assumed, the
+                projection of <m>P</m> is on a closed simplex
+                <m>B^1 \cdots B^i A^i \cdots A^p = \overline{\sigma}'_p</m>. Therefore <m>P</m>
+                is on <m>\overline{B^0 \sigma'_p}</m> which is again of the announced type.
+            </p>
+            <!-- page 78 (PDF 94) -->
+            <p>
+                We will define the oriented simplicial components of the convex cell by
+                <md>
+                    \sigma_{p+1}^i = (-1)^{i-1} B^0 B^1 \cdots B^i A^i \cdots A^p.
+                </md>
+                The sequence of cells <m>\sigma_{p+1}^i</m> is such that any two consecutive
+                cells have a single <m>p</m>-face in common and are oppositely related to it.
+                Therefore <m>\sum \sigma_{p+1}^i</m> is merely a normal orientation of the convex
+                cell locus of <m>\sigma_p</m>. We call that chain the <em>deformation cell,</em>
+                <m>\mathfrak{D} \sigma_p</m>, of <m>\sigma_p</m>. The set of all cells
+                <m>\sigma_{p+1}^i</m> plus the cells of <m>\Pi_n</m> and <m>\Pi'_n</m> is an
+                <m>(n + 1)</m>-polyhedron <m>\mathfrak{D} \Pi_n</m>, the <em>deformation
+                polyhedron</em> of <m>\Pi_n</m>. Similarly if we have the subchain of
+                <m>\Pi_n</m>
+                <md>
+                    C_p = \sum x_i\, \sigma_p^i,
+                </md>
+                its deformation chain is by definition the <m>(p + 1)</m>-chain
+                <md>
+                    \mathfrak{D} C_p = \sum x_i\, \mathfrak{D} \sigma_p^i.
+                </md>
+            </p>
+            <p>
+                We pass now to the boundary relations for the deformation chains. Taking again
+                one cell, say <m>\sigma_p = A^0 A^1 \cdots A^p = A^0 \sigma_{p-1}</m> and the
+                notations being as before we find:
+            </p>
+            <p>
+                (a) When <m>\sigma_{p+1}^i</m> is not one of the end cells, its boundary consists
+                of cells such as <m>(-1)^{i-1} B^1 \cdots B^i A^i \cdots A^p</m>, plus two cells
+                that do not appear in the boundary of <m>\mathfrak{D} \sigma_p</m> (namely the
+                two that do not have both <m>A^i</m> and <m>B^i</m> as vertices). (b) In addition
+                <m>F(\sigma_{p+1}^0)</m> and <m>F(\sigma_{p+1}^p)</m> contribute to
+                <m>F(\mathfrak{D} \sigma_p)</m> the respective cells <m>-\sigma_p</m> and
+                <m>\sigma'_p</m>. Therefore
+                <md>
+                    \mathfrak{D} \sigma_p \to \sigma'_p - \sigma_p - \mathfrak{D} F(\sigma_p).
+                </md>
+                Hence
+                <!-- Original: (3) -->
+                <md xml:id="ch2-eq-3" number="yes">
+                    \mathfrak{D} C_p \to C'_p - C_p - \mathfrak{D} F(C_p).
+                </md>
+            </p>
+            <p>
+                In particular let <m>C_p</m> be a cycle mod <m>L</m>, a subcomplex of
+                <m>\Pi_n</m>. Then <m>\mathfrak{D} F(C_p) \subset \mathfrak{D} L</m>. Hence
+                <!-- Original: (4) -->
+                <md xml:id="ch2-eq-4" number="yes">
+                    \mathfrak{D} C_p \to C'_p - C_p \quad \bmod \mathfrak{D} L.
+                </md>
+                As a special case <m>L = 0</m>, the chain is an absolute cycle and
+                <!-- Original: (5) -->
+                <md xml:id="ch2-eq-5" number="yes">
+                    \mathfrak{D} C_p \to C'_p - C_p.
+                </md>
+                <!-- page 79 (PDF 95) -->
+                The analogy with the cylinder and its two bases is quite complete. We can
+                identify one of the bases, <m>C_1</m>, with a one-cycle, and the other
+                <m>C'_1</m>, with that cycle displaced along the generators.
+                <m>\mathfrak{D} C_1</m> is the lateral surface decomposed into the cells of a
+                two-circuit and we have the relation <xref ref="ch2-eq-5" text="custom">(5)</xref>
+                between them, as we should expect.
+            </p>
+        </subsection>
+
+        <!-- Original: article 9 -->
+        <subsection xml:id="ch2-art-9">
+            <title/>
+            <p>
+                All this is now to be translated in terms of singular configurations on the set
+                <m>A</m>. Suppose that we have on <m>A</m> configurations which are the singular
+                images of those just considered. Then the images of <m>\mathfrak{D} C_p</m>,
+                etc. are the singular deformation complexes, chains, etc. for the images of
+                <m>C_p</m>, etc.; and we have a homotopic deformation over <m>A</m> from the
+                image of <m>C_p</m> to that of <m>C'_p</m>. In short we extend to the singular
+                behavior on <m>A</m> the terminology that goes with the associated non-singular
+                situation.
+            </p>
+            <p>
+                Designating now the images themselves by <m>C_p</m>, <m>\mathfrak{D} C_p</m>,
+                <m>C'_p</m>, etc., relations <xref ref="ch2-eq-3" text="custom">(3)</xref>,
+                <xref ref="ch2-eq-4" text="custom">(4)</xref>,
+                <xref ref="ch2-eq-5" text="custom">(5)</xref> continue to hold according to our
+                conventions. In particular if <m>F(C_p) \subset B \subset A</m>, and if
+                <m>F(C_p)</m> is deformed over <m>B</m>, i.e. if
+                <m>\mathfrak{D} F(C_p) \subset B</m>, we shall have from
+                <xref ref="ch2-eq-5" text="custom">(5)</xref>
+                <md>
+                    \mathfrak{D} C_p \to C'_p - C_p \quad \bmod B \text{ on } A,
+                </md>
+                or
+                <!-- Original: (6) -->
+                <md xml:id="ch2-eq-6" number="yes">
+                    C'_p \sim C_p \quad \bmod B \text{ on } A.
+                </md>
+                In particular if <m>C_p</m> is an absolute cycle
+                <!-- Original: (7) -->
+                <md xml:id="ch2-eq-7" number="yes">
+                    C'_p \sim C_p \quad \text{on } A.
+                </md>
+                Similarly of course mod <m>m</m>, or mod <m>(B, m)</m>. We have then the
+                important
+            </p>
+            <!-- Original: THEOREM. (unnumbered, run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-deformation-homology">
+                <statement>
+                    <p>
+                        When a cycle mod <m>B</m> or mod <m>(B, m)</m> is homotopically deformed
+                        over <m>A</m>, while its boundary remains on <m>B</m> (is homotopically
+                        deformed on <m>B</m>), it remains homologous to itself mod <m>B</m> or
+                        mod <m>(B, m)</m> on <m>A</m>. When an absolute cycle, or a cycle mod
+                        <m>m</m>, is deformed over <m>A</m> it remains likewise homologous to
+                        itself, or to itself mod <m>m</m>, on <m>A</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 10 -->
+        <subsection xml:id="ch2-art-10">
+            <title/>
+            <p>
+                A very simple and quite useful operation, <m>T</m>, on a chain <m>C_p</m> is
+                equivalent to a deformation. Let <m>\Gamma_{p-1} = F(C_p)</m> be
+                <!-- page 80 (PDF 96) -->
+                deformed over <m>A</m> into <m>\Gamma'_{p-1}</m> with
+                <m>\mathfrak{D}(\Gamma) \to \Gamma'_{p-1} - \Gamma_{p-1}</m> as the deformation
+                chain. <m>T</m> consists in replacing <m>C_p</m> by
+                <m>C_p + \mathfrak{D}(\Gamma)</m> or <m>T.\ C_p = C_p + \mathfrak{D}(\Gamma)</m>.
+            </p>
+            <p>
+                To show that <m>T</m> is a deformation we first assume <m>C_p</m> simplicial,
+                polyhedral and in <m>S_n</m>, and the deformation of <m>\Gamma</m> a translation
+                in <m>S_n</m>. Let <m>C'_p</m> be the sum of the cells of <m>C_p</m> with a
+                vertex on <m>\Gamma</m>, and set <m>G_{p-1} = F(C') - \Gamma</m>. Replacing if
+                need be <m>C</m> by a suitable subdivision (the second derived), we may so choose
+                the chain that: (a) <m>G \neq 0</m> and does not meet <m>\Gamma</m>; (b) through
+                every point <m>\mu</m> of <m>C'</m> not on <m>G</m> nor on <m>\Gamma</m>, there
+                passes a unique segment <m>M \mu M'</m> with <m>M</m> on <m>G</m>, <m>M'</m> on
+                <m>\Gamma</m>. The construction is exactly the same as will be found in
+                <xref ref="ch2-art-21" text="custom">No. 21</xref>, in connection with the
+                so-called <q>normal</q> neighborhoods. In the sense of
+                <xref ref="ch2-art-21" text="custom">No. 21</xref>, <m>C'</m> is the closure of
+                the <m>C</m>-neighborhood of <m>\Gamma</m>.
+            </p>
+            <!-- Original: Fig. 10. (set in the middle of the paragraph above) -->
+            <figure xml:id="ch2-fig-10">
+                <caption/>
+                <image source="ch2-figure-10" width="60%">
+                    <description>
+                        <p>
+                            A zigzag chain of triangles drawn in heavy lines. The lower vertices
+                            of the triangles lie on a broken line labelled <m>G</m>; the upper
+                            vertices lie on a heavier broken line labelled <m>\Gamma</m>, which
+                            continues at both ends beyond the triangles. A dashed curve labelled
+                            <m>\Gamma'</m> runs above and parallel to <m>\Gamma</m>. From a point
+                            <m>M</m> on <m>G</m> a thin segment rises through a point <m>\mu</m>
+                            to a point <m>M'</m> on <m>\Gamma</m>, and continues as a thin segment
+                            through a point <m>\nu</m> to a point <m>M''</m> on
+                            <m>\Gamma'</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Let now <m>M'</m> be carried by the translation in <m>S_n</m> into <m>M''</m> on
+                <m>\Gamma'</m>. We define a deformation of <m>C_p</m> as follows: Every point
+                <m>\mu</m> of <m>\overline{M M'}</m> goes over into the point <m>\nu</m> of the
+                broken line <m>M M' M''</m> dividing its length in the same ratio as <m>\mu</m>
+                divides <m>M M'</m>; points not on the segments remain fixed. The effect on
+                <m>\Gamma</m> is again to carry it over into <m>\Gamma'</m>, and as for
+                <m>C_p</m>, it is turned into a (singular) chain having
+                <m>C_p + \mathfrak{D}(\Gamma)</m> for subdivision, which proves our assertion in
+                the present instance.
+            </p>
+            <p>
+                If we consider chains on <m>A</m>, there is no formal change in the treatment,
+                the paths and cells being merely singular, hence the final result is the same.
+            </p>
+        </subsection>
+
+        <!-- page 81 (PDF 97) -->
+        <!-- Original: article 11 -->
+        <subsection xml:id="ch2-art-11">
+            <title/>
+            <p>
+                At the end of the preceding section we asserted that deformations would yield a
+                very good intuitive interpretation of homology. It rests on the
+            </p>
+            <!-- Original: THEOREM. (unnumbered, run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-homology-deformation">
+                <statement>
+                    <p>
+                        In order that <m>\Gamma_p \sim 0</m>, on <m>A</m> in any one of the four
+                        senses of the homology, it is necessary and sufficient that by adding to
+                        it a sum of <m>p</m>-cells identically zero, or each taken <m>m</m> times
+                        in the modular case, or also cells on <m>B</m> in the relative cases, it
+                        may be expressed as an algebraic sum of cycles, each of which is
+                        deformable over <m>A</m> into a point, or into a point counted zero times
+                        when <m>p = 0</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This theorem gives a sharp intuitive content to the concept of homology.
+            </p>
+            <p>
+                When the condition is fulfilled we have a <m>\Gamma'_p</m> whose cells must be
+                taken zero times according to our conventions for the chains on <m>A</m>.
+                Therefore <xref ref="ch2-eq-7" text="custom">(7)</xref> gives
+                <m>\Gamma_p \sim 0</m>.
+            </p>
+            <p>
+                Conversely when <m>\Gamma_p \sim 0</m>, say mod <m>B</m>,
+                <md>
+                    A \supset C_{p+1} = \sum t_i\, E_{p+1}^i \to \sum t_i\, F(E_{p+1}^i) = \Gamma_p, \quad \bmod B.
+                </md>
+                Now <m>F(E_{p+1}^i)</m> can be deformed into a point on <m>E_{p+1}^i</m>, hence
+                the chain <m>\sum t_i\, F(E_{p+1}^i)</m> is a sum of cycles each deformable into
+                a point on <m>A</m>. But at worst it differs from <m>\Gamma_p</m> by a sum of
+                cells identically zero or by cells on <m>B</m>, or by <m>m</m> times some chain
+                in the modular case. This completes the proof of the theorem.
+            </p>
+            <p>
+                In the light of the preceding theorem it is plain that the operation on chains
+                that primarily matters in the homology theory is what we may call
+                <em>homological deformation:</em> homotopic deformation combined with the
+                addition at any time of a sum of <m>p</m>-cells
+                <!-- The two ≡ signs of this line are faintly printed; read as ≡. -->
+                <m>\equiv 0</m>, or <m>\equiv 0 \bmod m</m>, or else on <m>B</m>, as the case
+                may be. We have thus four types of homological deformations which may be
+                distinguished when need be by the terms: absolute, mod <m>m</m>, mod <m>B</m>,
+                or mod <m>(B, m)</m>. The above theorem can then be stated more briefly:
+                <em>In order that <m>\Gamma_p \sim 0</m> it is necessary and sufficient that it
+                be homologically deformable (in the proper sense) into a set of points, each
+                taken zero times when <m>p = 0</m>.</em>
+            </p>
+        </subsection>
+
+        <!-- page 82 (PDF 98) -->
+        <!-- Original: article 12, bold run-in heading -->
+        <subsection xml:id="ch2-art-12">
+            <title>The Poincaré group of a set</title>
+            <p>
+                This group introduced by Poincaré
+                <xref ref="bibliography-poincare-2" text="custom">[2</xref>,<xref ref="bibliography-poincare-7" text="custom">7]</xref>
+                depends in an essential manner upon homotopy. It may be said to mark the place
+                where homological deformations become inadequate.
+            </p>
+            <p>
+                We start with a set <m>A</m> which we take to be <em>arc-wise</em> connected:
+                any two points can be joined by an arc on <m>A</m>. Let <m>P</m> be a fixed
+                point of <m>A</m>. The elements of the group <m>G</m> are the oriented arcs with
+                end points coincident with <m>P</m>, singular arcs being allowed. The product
+                <m>\delta \gamma</m> of two elements <m>\delta</m>, <m>\gamma</m> of <m>G</m>,
+                consists of the oriented arc obtained by describing <m>\gamma</m> followed by
+                <m>\delta</m>. The identity consists of the elements that may be shrunk into
+                <m>P</m> over <m>A</m> by a homotopy leaving the end points fixed. Every element
+                <m>\gamma</m> has an inverse <m>\gamma^{-1}</m>, which corresponds to the same
+                arc with its orientation reversed. Therefore the aggregate <m>G</m> is a group.
+                If <m>P</m> is replaced by any other point <m>Q</m> of <m>A</m>, <m>G</m> is
+                merely replaced by a <em>similar</em> group <m>G'</m>, that is by a group
+                abstractly identical with <m>G</m>. It is that abstract group which is the
+                Poincaré group of <m>A</m>. This group is a topological invariant of <m>A</m>.
+            </p>
+            <!-- Original: Fig. 11. (set in the middle of the paragraph above) -->
+            <figure xml:id="ch2-fig-11">
+                <caption/>
+                <image source="ch2-figure-11" width="70%">
+                    <description>
+                        <p>
+                            Two drawings side by side, each with a point <m>P</m> marked by a
+                            heavy dot. In the left drawing two oriented loops leave <m>P</m>: one
+                            rises upward and returns, its arrow on the left side pointing up; the
+                            other runs to the right and back, its arrow on the upper side pointing
+                            right. In the right drawing the same two loops are joined into a
+                            single closed path through <m>P</m>, the corner between them near
+                            <m>P</m> rounded off, with dotted lines from <m>P</m> to the rounded
+                            corner showing where the two loops met.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                In the simplest cases: cells, spheres, Euclidean spaces, <m>G</m> is the
+                identity. For the anchor ring <m>G</m> is a commutative infinite group generated
+                by two independent elements <m>\gamma</m>, <m>\delta</m>. For the surface of the
+                two-sided disk with <m>p</m> holes<mdash/>Clifford's normal form for a two
+                dimensional orientable manifold of genus <m>p</m><mdash/>the group is infinite
+                and generated by <m>2p</m> operations
+                <!-- page 83 (PDF 99) -->
+                <!-- A speck before the i of "i = 1" is dirt. -->
+                <m>\gamma_i, \delta_i, i = 1, 2, \cdots, p</m>, (Riemann's retrosections),
+                between which there is essentially a unique relation
+                <!-- The product sign is printed as an italic capital Pi, the size of the letters. -->
+                <md>
+                    \Pi\, \gamma_i\, \delta_i\, \gamma_i^{-1}\, \delta_i^{-1} = 1.
+                </md>
+                When <m>p = 1</m>, or the anchor ring, this reduces to
+                <m>\gamma \delta = \delta \gamma</m>, so that <m>G</m> is commutative, as
+                asserted.
+            </p>
+            <p>
+                With <m>G</m> we may abstractly associate a new group <m>G_0</m> whose elements
+                correspond term for term to those of <m>G</m>, satisfy all the similar identical
+                relations and in addition are commutative. <m>G_0</m> is nothing more nor less
+                than the group whose elements are the one-cycles of <m>A</m>, the product of two
+                elements being the sum of the corresponding cycles, the identity the cycles
+                <m>\sim 0</m> on <m>A</m>. In short, if homotopy is replaced by homological
+                deformation <m>G</m> reduces to <m>G_0</m>. To sense the difference let us take
+                on the Clifford disk of genus <m>p > 1</m> the element
+                <m>\gamma_1\, \delta_1\, \gamma_1^{-1}\, \delta_1^{-1}</m>. It is not an
+                identical element of <m>G</m> although it represents an identical element of
+                <m>G_0</m>. And in fact it cannot be shrunk into <m>P</m> as demanded for the
+                identity of <m>G</m>, but can evidently be shrunk into it by a homological
+                deformation, since it consists of pairs of opposite arcs.
+            </p>
+            <p>
+                It is clear then that <m>G</m> is a more accurate character of <m>A</m> than
+                <m>G_0</m>. One of the aims of Poincaré was in fact to use <m>G</m> in order to
+                discriminate between manifolds with the same group <m>G_0</m>, i.e. more
+                generally with the same homology characters. He did obtain
+                <xref ref="bibliography-poincare-7" text="custom">[7]</xref> a three-manifold
+                <m>M_3</m> with the homology characters of the sphere but whose <m>G</m> is not
+                the identity, so that <m>M_3</m> is not an <m>H_3</m>. However since then
+                Alexander <xref ref="bibliography-alexander-4" text="custom">[4]</xref> has shown
+                by an example that two three-manifolds may have the same homology characters and
+                the same Poincaré group without being homeomorphic.
+            </p>
+            <p>
+                Recently the Poincaré group has been the object of highly interesting
+                investigations, notably in connection with the theory of knots by Alexander
+                <xref ref="bibliography-alexander-10" text="custom">[10</xref>,
+                <xref ref="bibliography-alexander-20" text="custom">20</xref>,
+                <xref ref="bibliography-alexander-23" text="custom">23]</xref> and Reidemeister
+                <xref ref="bibliography-reidemeister-5" text="custom">[5</xref>,<xref ref="bibliography-reidemeister-6" text="custom">6]</xref>,
+                and with the isolation of fixed points of certain surface transformations by
+                Nielsen <xref ref="bibliography-nielsen-1" text="custom">[1</xref>,
+                <xref ref="bibliography-nielsen-2" text="custom">2</xref>,
+                <xref ref="bibliography-nielsen-3" text="custom">3]</xref> and other manifolds
+                by Hopf <xref ref="bibliography-hopf-5" text="custom">[5]</xref>. The group
+                appears also in disguise in Morse's investigations
+                <xref ref="bibliography-morse-1" text="custom">[1</xref>,
+                <xref ref="bibliography-morse-2" text="custom">2]</xref> on geodesics of open and
+                closed surfaces.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 84 (PDF 100) -->
+    <!-- Original: § 3. -->
+    <section xml:id="ch2-sec-3">
+        <title>The Fundamental Deformation Theorem for Complexes</title>
+
+        <!-- Original: article 13 -->
+        <subsection xml:id="ch2-art-13">
+            <title/>
+            <p>
+                The theorem which we have in view forms the connecting link between the
+                combinatorial and topological numbers of a complex. It was first proved for
+                manifolds by Alexander <xref ref="bibliography-alexander-2" text="custom">[2]</xref>,
+                then extended to complexes by Veblen
+                <xref ref="bibliography-veblen-5" text="custom">[5]</xref>.
+            </p>
+            <p>
+                The general idea of the theorem is intuitively simple enough and will be made
+                clear by an example. Suppose that we have on a <m>K_2</m>
+                (<xref ref="ch2-fig-12" text="custom">Fig. 12</xref>) a singular <m>K_1</m>
+                represented by the dotted lines of the figure, its vertices being the points
+                enclosed in small circles. Then our theorem asserts essentially that a certain
+                subdivision of it can be deformed into a subcomplex of <m>K_2</m>, a statement
+                whose truth seems fairly obvious in the example given. For we have only to
+                project the points of <m>K_1</m> onto the boundaries of the 2-cells on which they
+                lie from suitably chosen points interior to the 2-cells, such as the point
+                <m>A</m> of the figure, and then <q>smooth out</q> the resulting deformation of
+                <m>K_1</m> on the 0- and 1-cells of <m>K_2</m>, introducing new vertices where
+                necessary, so that each 1-cell of the final deformation of
+                <!-- As printed: "K," (a comma, no subscript; K_1 is meant). -->
+                <m>K</m>, covers exactly one 1-cell of <m>K_2</m>. Of course the points
+                <m>A</m> must not lie on <m>K_1</m>. But in the fact that <m>K_1</m> may very
+                well fill the whole of a 2-cell of <m>K_2</m>, as shown by Peano curves, for
+                example, lies a real difficulty which renders the proof not wholly elementary.
+            </p>
+            <!-- Original: Fig. 12. (set in the middle of the paragraph above) -->
+            <figure xml:id="ch2-fig-12">
+                <caption/>
+                <image source="ch2-figure-12" width="60%">
+                    <description>
+                        <p>
+                            A two-dimensional complex <m>K_2</m> drawn in heavy lines: a row of
+                            triangles and quadrilaterals forming a polygonal region, labelled
+                            <m>K_2</m> below. Over it runs a dotted curve, labelled <m>K_1</m>,
+                            winding in several loops across the cells; small circles on the
+                            dotted curve mark its vertices. A point <m>A</m> is marked inside one
+                            of the triangles.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: article 14 -->
+        <subsection xml:id="ch2-art-14">
+            <title/>
+            <p>
+                As before we designate the basic complex by <m>K</m>, its dimension being
+                <m>n</m>, while <m>L</m> is a subcomplex of <m>K</m>.
+            </p>
+            <!-- page 85 (PDF 101) -->
+            <p>
+                Before proceeding with our proof we shall make a few preliminary remarks
+                regarding a singular <m>K_p</m> <m>(p \lesseqgtr n)</m> on <m>K</m>. Let
+                <m>\Pi_p</m> be the polyhedron of which it is the image. A subdivision
+                <m>\Pi'_p</m> of <m>\Pi_p</m> will have for image a subdivision <m>K'_p</m> of
+                <m>K_p</m>. By repeated subdivision <m>\Pi_p</m> can be reduced to a new
+                simplicial polyhedron whose cells are as small as we please. We shall call
+                <em>mesh</em> of <m>K</m> the maximum diameter of its cells. Since each
+                subdivision of <m>\Pi_p</m> has for image a subdivision of <m>K_p</m> and since
+                the correspondence between the two is continuous, we can find a <m>K'_p</m>
+                whose mesh is less than any preassigned <m>\varepsilon</m>.
+            </p>
+            <p>
+                Any point <m>P</m> of <m>\Pi'_p</m> is on a definite cell <m>E_q</m> of
+                <m>\Pi'_p</m> whose image <m>E'_q</m> is a cell of <m>K'_p</m> carrying the image
+                <m>P'</m> of <m>P</m>. The point <m>P</m> had definite barycentric coördinates
+                relative to <m>E_q</m>. These are also taken as the barycentric coördinates of
+                <m>P'</m> with respect to <m>E'_q</m>. Since <m>P'</m> may belong to several
+                cells of <m>K'_p</m> it may have several sets of barycentric coördinates, one set
+                for each of the cells.
+            </p>
+            <p>
+                It is convenient to define a particular type of one-valued continuous
+                transformation of a simplex <m>\overline{\sigma}_p (A^0, A^1, \cdots, A^p)</m>
+                into a simplex <m>\overline{\sigma}_q (B^0, B^1, \cdots, B^q)</m>,
+                <m>p \geq q</m>. Let each vertex of <m>\sigma_p</m> correspond to a single vertex
+                of <m>\sigma_q</m>, in such a way that each vertex <m>B^s</m> is the
+                correspondent of at least one vertex <m>A^r</m>. The coördinates
+                <m>x_0, \cdots, x_p</m> of a point <m>P</m> of <m>\overline{\sigma}_p</m> may be
+                regarded as a set of weights with sum unity, each attached to the corresponding
+                vertex, as <m>x_r</m> to <m>A^r</m>, and so selected that <m>P</m> is the center
+                of gravity of the resulting system. If now we attach to each vertex
+                <!-- The superscript of this B is ill-formed and could be read q; s, as in the next line. -->
+                <m>B^s</m> of <m>\overline{\sigma}_q</m> all weights <m>x_r</m> formerly
+                belonging to those vertices <m>A^r</m> which correspond to <m>B^s</m>, the
+                resulting system of weights on the vertices of <m>\overline{\sigma}_q</m> will
+                form the barycentric coördinates of a single point <m>Q</m> of
+                <m>\overline{\sigma}_q</m>. The transformation of <m>\overline{\sigma}_p</m> into
+                <m>\overline{\sigma}_q</m> thus defined for each point of
+                <m>\overline{\sigma}_p</m> is evidently single-valued and continuous. We shall
+                call it a <em>barycentric transformation</em> (Brouwer
+                <xref ref="bibliography-brouwer-3" text="custom">[3]</xref>). The <m>p + 1</m>
+                weights attached to the <m>q + 1</m> vertices of <m>\overline{\sigma}_q</m> may
+                be regarded as <em>singular barycentric coördinates</em> of
+                <m>\overline{\sigma}_q</m> when <m>p > q</m>.
+            </p>
+            <p>
+                A barycentric transformation of <m>\overline{\sigma}_p</m> into
+                <m>\overline{\sigma}_q</m> evidently determines a barycentric transformation of
+                any face of <m>\overline{\sigma}_p</m> into
+                <!-- page 86 (PDF 102) -->
+                <!-- A speck after this sigma is dirt. -->
+                the face of <m>\overline{\sigma}_q</m> determined by the correspondence of
+                vertices. Hence we may extend the transformation to simplicial complexes and
+                define a barycentric transformation (or deformation) of a simplicial complex
+                <m>K</m> as one in which each cell of <m>K</m> is transformed barycentrically.
+                Note that any continuous transformation of <m>K</m> which is defined by means of
+                a barycentric deformation of each <em>closed</em> cell is a barycentric
+                deformation.
+            </p>
+        </subsection>
+
+        <!-- Original: article 15 -->
+        <subsection xml:id="ch2-art-15">
+            <title/>
+            <!-- Original: THE FUNDAMENTAL DEFORMATION THEOREM. (run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-fundamental-deformation">
+                <title>The Fundamental Deformation Theorem</title>
+                <statement>
+                    <p>
+                        Every chain or complex on <m>K</m> has a subdivision homotopically
+                        deformable over <m>K</m> into a subcomplex or subchain of <m>K</m> in such
+                        manner that no point leaves the closed cell of <m>K</m> that carries it.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The proof being identical for chains and complexes we will take a <m>K_p</m>. We
+                shall show by induction on <m>n</m> that a <m>K_p</m> whose mesh is less than a
+                certain <m>\varepsilon</m> has the required property. Since every <m>K_p</m>
+                possesses a subdivision whose mesh <m>\lt \varepsilon</m> this proves the
+                theorem. As it is obvious for <m>n = 0</m>, we can assume that it holds for the
+                dimension <m>n - 1</m>, in particular for the complex <m>K_{n-1}</m> obtained from
+                <m>K</m> by the removal of its <m>n</m>-cells, the suitable value of
+                <m>\varepsilon</m> being <m>\varepsilon'</m>.
+            </p>
+            <p>
+                Select a point <m>P^i</m> on the cell <m>E_n^i</m> of <m>K</m> and on that cell
+                draw a sphere <m>H_{n-1}^i</m> of center <m>P^i</m>. Let <m>G</m> be a point set
+                exterior to all the spheres and <m>G'</m> its rectilinear projection from the
+                <m>P</m>'s onto <m>K_{n-1}</m>. The points on <m>K_{n-1}</m> remain fixed and
+                those on <m>E_n^i</m> are projected from <m>P^i</m> alone onto the boundary of
+                the cell. For a given diameter <m>\xi</m> of <m>G</m>, the diameter of <m>G'</m>
+                has an upper bound <m>\eta</m> which tends to zero with <m>\xi</m>. Hence
+                <m>\xi</m> can be so chosen that <m>\eta \lt \varepsilon'</m>. We take
+                <m>\varepsilon</m> less than <m>\varepsilon'</m>, <m>\xi</m> and
+                <m>d(\sum H^i; K_{n-1})</m>.
+            </p>
+            <p>
+                Let then <m>K'_p</m> be the sum of all closed cells of <m>K_p</m> which meet
+                <m>K_{n-1}</m>. Under the circumstances no point <m>P^i</m> is on <m>K'_p</m>.
+                Hence the cells of <m>K'_p</m> have well defined projections on <m>K_{n-1}</m> and
+                these projections have for sum a complex of mesh <m>\varepsilon'</m>. This
+                complex is by assumption barycentrically deformable into a subcomplex
+                <m>K''_p</m> of <m>K_{n-1}</m> in such manner that its points do not leave their
+                carrying closed cells of <m>K_{n-1}</m>.
+            </p>
+            <p>
+                Each cell of <m>K_p - K'_p</m>, in particular each vertex of it, is on a unique
+                <m>n</m>-cell of <m>K</m>. Displace each such vertex into
+                <!-- page 87 (PDF 103) -->
+                some vertex of that <m>n</m>-cell. Now if <m>E_q</m> is any cell of
+                <m>K_p - K'_p</m>, lying say on <m>E_n^i</m>, each of its vertices, whether in
+                <m>K_p - K'_p</m> or in <m>K'_p</m>, lies on <m>E_n^i</m>. The deformation of
+                <m>K'_p</m> into <m>K''_p</m> plus the displacement of the vertices of
+                <m>K_p - K'_p</m> has established a displacement of each vertex of <m>E_q</m>
+                into a vertex of <m>E_n</m>. Hence we can deform the cell <m>E_q</m>
+                barycentrically over <m>E_n</m> into the face of <m>E_n</m> determined by the
+                displacement of vertices.
+            </p>
+            <p>
+                Whatever then the cell <m>E_q</m> of <m>K_p</m> we have established a
+                barycentric correspondence between its points and those of a certain cell of
+                <m>K</m>, which is a true or a degenerate <m>\sigma_q</m>. The point pairs
+                <m>P</m>, <m>Q</m>, associated by the correspondence are always on a closed cell
+                of <m>K</m> and hence the segment <m>PQ</m> is uniquely determined. The set of
+                all these segments determines a deformation complex <m>\mathfrak{D} K_p</m> for a
+                deformation of <m>K_p</m> into a subcomplex of <m>K</m>. This proves the
+                theorem.
+            </p>
+            <!-- Original: REMARKS. I. (heading in capitals and small capitals; the two remarks are numbered I, II) -->
+            <remark xml:id="ch2-remark-15-1">
+                <title>I</title>
+                <p>
+                    If <m>K_p</m> has a subcomplex <m>K_q</m> in common with <m>K</m> we may
+                    choose the barycentric deformation such as to leave <m>K_q</m> invariant. All
+                    that is necessary is to carry out the subdivision of <m>K_p</m> in such a
+                    manner as to leave <m>K_q</m> untouched. The restriction as to the diameter
+                    of the cells obviously need not apply to the cells of <m>K_q</m>. Similarly
+                    for <m>C_p</m> in place of <m>K_p</m>.
+                </p>
+            </remark>
+            <!-- Original: II. -->
+            <remark xml:id="ch2-remark-15-2">
+                <title>II</title>
+                <p>
+                    It is important to bear in mind that <em>the dimension <m>p</m> of
+                    <m>K_p</m> or <m>C_p</m> has been in no sense restricted.</em> It may for
+                    example very well exceed the dimension of <m>K</m>.
+                </p>
+            </remark>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ch2-sec-4">
+        <title>Invariance of the Homology Characters</title>
+
+        <!-- Original: article 16 -->
+        <subsection xml:id="ch2-art-16">
+            <title/>
+            <p>
+                Let <m>C_p</m> be a non singular chain and <m>C'_p</m> a subdivision of it. A
+                translation of every vertex of <m>C'_p</m> to one of the vertices of the cell of
+                <m>C_p</m> that carries it defines, as in the proof of the deformation theorem, a
+                barycentric deformation <m>\mathfrak{D}</m> of <m>C'_p</m> into a subchain
+                <m>C''_p</m> of <m>C_p</m>. I say that <m>C''_p = C_p</m>. This being true for
+                <m>p = 0</m> we can assume it for <m>p - 1</m> and prove it for <m>p</m>.
+                Furthermore due to the linearity of the chain symbols and the fact that every
+                <m>p</m>-cell of <m>C'_p</m> is deformed into a multiple (possibly zero times) of
+                the carrying <m>p</m>-cell of <m>C_p</m>,
+                <!-- page 88 (PDF 104) -->
+                it is sufficient to prove that the property in question holds for
+                <m>C_p = E_p</m> a single <m>p</m>-cell.
+            </p>
+            <p>
+                This being the case, <m>F(C'_p)</m> is on <m>F(E_p)</m> and remains on it
+                throughout <m>\mathfrak{D}</m>. Also since the property holds on <m>F(E_p)</m>,
+                <m>F(C''_p) = F(E_p)</m>. But <m>C''_p = t(E_p)</m>. Hence
+                <m>F(C''_p) = t F(E_p)</m>, and therefore <m>t = 1</m>, which proves our
+                assertion.
+            </p>
+            <p>
+                Since the behavior on a singular chain is the singular picture of the behavior
+                on the ordinary chain, and since <m>F(C'_p) \subset F(C_p)</m> throughout
+                <m>\mathfrak{D}</m> we have the
+            </p>
+            <!-- Original: THEOREM. (unnumbered, run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-subdivision-homologous">
+                <statement>
+                    <p>
+                        A cycle of any one of our types is homologous on itself to its own
+                        subdivisions, homology being understood in each case in the appropriate
+                        sense.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 17 -->
+        <subsection xml:id="ch2-art-17">
+            <title/>
+            <p>
+                Combining this with the deformation theorem we have the
+            </p>
+            <!-- Original: THEOREM. (unnumbered, run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-characters-equal">
+                <statement>
+                    <p>
+                        The combinatorial and topological homology characters of the same type
+                        are equal.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The deformation theorem implies that any <m>p</m>-cycle <m>\Gamma_p</m>, of one
+                of our four types, has a subdivision deformable into a subcycle
+                <m>\Gamma'_p</m> of the same type, the boundary on <m>L</m> remaining on
+                <m>L</m>. Hence by that theorem, the one just proved and the theorem of
+                <xref ref="ch2-art-9" text="custom">No. 9</xref>,
+                <m>\Gamma_p \sim \Gamma'_p</m> in the appropriate sense.
+            </p>
+            <p>
+                Let several cycles <m>\Gamma_p^i</m> be thus reduced to subcycles
+                <m>\Gamma_p^{\prime i}</m> and suppose that
+                <md>
+                    \sum t_i\, \Gamma_p^i \sim 0 \quad \bmod L \quad \text{or} \quad (L, m).
+                </md>
+                We shall also have
+                <md>
+                    \sum t_i\, \Gamma_p^{\prime i} \sim 0 \quad \bmod L \quad \text{or} \quad (L, m).
+                </md>
+                Therefore
+                <md>
+                    K \supset C_{p+1} \to \sum t_i\, \Gamma_p^{\prime i} \quad \bmod L \quad \text{or} \quad (L, m).
+                </md>
+                From the deformation theorem applied to <m>C_{p+1}</m> it follows that
+                <m>C_{p+1}</m> may be replaced by a subchain with the same boundary, i.e. we may
+                assume it to be a subchain. Therefore the homology between the cycles
+                <m>\Gamma'</m> may be taken in the combinatorial sense, i.e. as in
+                <xref ref="ch1" text="custom">Ch. I</xref>.
+            </p>
+            <!-- Original: CONCLUSION. (run-in heading in capitals and small capitals) -->
+            <paragraphs xml:id="ch2-conclusion-17">
+                <title>Conclusion</title>
+                <p>
+                    Let homologies between cycles be understood in the topological sense, those
+                    between subcycles in the combinatorial sense. Then there is a one-to-one
+                    homology-<!-- page 89 (PDF 105) -->preserving correspondence between the families of homologous cycles of each
+                    of the two kinds. This proves our theorem.
+                </p>
+            </paragraphs>
+            <p>
+                An immediate consequence is the
+            </p>
+            <!-- Original: FUNDAMENTAL INVARIANCE THEOREM. (run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-fundamental-invariance">
+                <title>Fundamental Invariance Theorem</title>
+                <statement>
+                    <p>
+                        The combinatorial homology characters of a complex are topological
+                        invariants.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: COROLLARY. (unnumbered) -->
+            <corollary xml:id="ch2-cor-finite">
+                <statement>
+                    <p>
+                        The topological homology characters of a complex are finite.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                Incidentally we have proved the very useful
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-bounds-subchain">
+                <statement>
+                    <p>
+                        If a subchain of <m>K</m> is <m>\sim 0</m> in one of the four possible
+                        senses of the homology (absolute, mod <m>L</m>, etc.), it bounds in the
+                        same sense a subchain of <m>K</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                <!-- A speck in the margin before this line is dirt. -->
+                In regard to the invariance proofs see Alexander
+                <xref ref="bibliography-alexander-2" text="custom">[2</xref>,
+                <xref ref="bibliography-alexander-19" text="custom">19]</xref>, Veblen
+                <xref ref="bibliography-veblen-5" text="custom">[5]</xref>. The proof given here
+                is essentially Veblen's and closely related to Alexander's first proof. A second
+                proof by Alexander is based upon a condition for the homeomorphism of two
+                complexes and will be recalled in Ch. 6, § 3.<!-- XREF: Ch. VI, § 3 (entry ch6, ch6-sec-3) -->
+            </p>
+        </subsection>
+
+        <!-- Original: article 18 -->
+        <subsection xml:id="ch2-art-18">
+            <title/>
+            <p>
+                The invariance of the combinatorial <m>n</m>-circuit properties is again obtained
+                by identifying them with the corresponding topological properties
+                (<xref ref="ch2-art-5" text="custom">No. 5</xref>).
+            </p>
+            <p>
+                Suppose then that <m>K</m> is a combinatorial <m>n</m>-circuit mod <m>L</m>. The
+                problem is to show that it is also a topological <m>n</m>-circuit. The Betti
+                number and base conditions are satisfied by what precedes. We have a unique cycle
+                <m>\Gamma_n</m> mod <m>(L, 2)</m>, subchain of <m>K</m>, and we merely have to
+                show that if <m>\Gamma'_n \sim \Gamma_n</m> mod <m>(L, 2)</m> then every point
+                of <m>K - L</m> is also on <m>\Gamma'_n</m>.
+            </p>
+            <p>
+                Suppose that there exists a point <m>P</m> of <m>K - L</m> not on
+                <m>\Gamma'_n</m>. We may replace complexes and chains by subdivisions of
+                arbitrarily small mesh. In particular let the mesh for the subdivision <m>K'</m>
+                of <m>K</m> be less than <m>d(P, \Gamma'_n)</m>. Then a suitable subdivision of
+                <m>\Gamma'_n</m> will have no point on at least one <m>\overline{E}_n</m> of
+                <m>K'</m> and yet come under the deformation theorem. In the linear expression
+                for the corresponding reduced subcycle <m>\Gamma_n^*</m> of <m>K'</m> the cell
+                <m>E_n</m> will not appear at all, hence <m>K'</m> is not an <m>n</m>-circuit. As
+                the <m>n</m>-circuit has been shown to be invariant under subdivision we have here
+                a contradiction. Hence every point of <m>K - L</m> is on <m>\Gamma'_n</m> and
+                <em>the combinatorial <m>n</m>-circuit is also a topological one.</em>
+            </p>
+            <!-- page 90 (PDF 106) -->
+            <p>
+                The invariance of combinatorial orientability depends only upon the
+                Betti-numbers and therefore follows from
+                <xref ref="ch2-art-17" text="custom">No. 17</xref>. For the same reason it
+                coincides with topological orientability.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ch2-sec-5">
+        <title>Invariance under Partial Homeomorphism</title>
+
+        <!-- Original: article 19 -->
+        <subsection xml:id="ch2-art-19">
+            <title/>
+            <p>
+                We have already observed that it is <em>a priori</em> probable that the
+                characters of <m>A</m> mod <m>B</m> are not so much topological invariants of
+                the pair of sets <m>A</m>, <m>B</m> as of their difference <m>A - B</m>. We
+                propose to substantiate this for the following very general case:
+                <!-- Two stray rules on these lines (above "this for the", under "general") repeat the overlines of the formulas on the next line; they are printing artifacts. A speck over the minus of "A - B is open" is dirt. -->
+                <m>A - B</m> is open, <m>\overline{A - B}</m> a complex,
+                <m>L = \overline{A - B} - (A - B)</m> is <em>locally connected,</em> an important
+                property to be defined below, introduced by Alexander.
+            </p>
+            <p>
+                The term <q>partial homeomorphism</q> refers to the fact that we are considering
+                a homeomorphic transformation, not of the whole of <m>K</m> into, say
+                <m>K'</m>, but of its open subset <m>K - L</m> into a similar subset,
+                <m>K' - L'</m>, of <m>K'</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 20 -->
+        <subsection xml:id="ch2-art-20">
+            <title/>
+            <p>
+                We first consider certain properties of neighborhoods.
+            </p>
+            <p>
+                Let <m>A</m> be a compact metric space and <m>B</m>, <m>C</m>, closed subsets of
+                it. If <m>d(B, C) = 0</m>, the sets meet one another. For the set of all pairs of
+                points of which one is on <m>B</m>, the other on <m>C</m> is also closed.
+                Therefore there exists an actual pair whose points are at a distance apart less
+                than any <m>\varepsilon > 0</m>, and therefore coincide.
+            </p>
+            <p>
+                It follows that if <m>N</m> is a neighborhood of <m>B</m>,
+                <m>d(B, A - N) > 0</m>. For otherwise <m>B</m> and <m>A - N</m>, both closed,
+                would meet and so would <m>N</m> and <m>A - N</m>, which is absurd.
+            </p>
+            <p>
+                The number <m>d(P, A - N)</m>, <m>P</m> a point on the boundary of <m>B</m>, has
+                a maximum <m>\varepsilon</m> actually reached for some <m>P</m> since the
+                boundary of <m>B</m> is closed. It is called the <em>width</em> of the
+                neighborhood <m>N</m>. The distances between points of <m>B</m> and points of
+                <m>A - N</m> are therefore included between two positive numbers.
+            </p>
+        </subsection>
+
+        <!-- Original: article 21 -->
+        <subsection xml:id="ch2-art-21">
+            <title/>
+            <p>
+                Let <m>L</m> be a closed set on the complex <m>K</m>, <m>N</m> the set of all
+                cells of <m>K</m> whose closures meet <m>L</m>. The complement <m>K - N</m> of
+                <m>N</m> is the set of all closed cells which do not meet <m>L</m>. It is
+                therefore a complex and in particular a closed subset of <m>K</m>. It follows
+                that <m>N</m> is open and as <m>N \supset L</m> it
+                <!-- page 91 (PDF 107) -->
+                is a neighborhood of <m>L</m> on <m>K</m>. This type of neighborhood, which
+                recurs frequently in the sequel, shall be called the <em><m>K</m>-neighborhood
+                of <m>L</m>.</em> If <m>K'</m> is a simplicial subdivision of <m>K</m> whose mesh
+                is <m>\eta</m>, the <m>K'</m>-neighborhood of <m>L</m> is of width
+                <m>\lt \eta</m>.
+            </p>
+            <p>
+                When <m>L</m> is a subcomplex of <m>K</m>, its <m>K</m>-neighborhood,
+                <m>N^L</m>, consists of all cells of <m>K</m> having vertices in common with
+                <m>L</m>. There are now two possibilities:
+            </p>
+            <p>
+                (a) Whenever a cell has all its vertices on <m>L</m>, it is a cell of <m>L</m>.
+                The neighborhood <m>N^L</m> will then be called <em>normal.</em> In that case if
+                <m>E_p</m> is any cell of <m>N^L - L</m> we have
+                <m>E_p = \sigma_q \sigma_{p-q-1}</m> with <m>\sigma_q</m> on <m>L</m>,
+                <m>\sigma_{p-q-1}</m> on <m>K - L</m> and <m>q \lt p</m>. A normal neighborhood
+                has the following noteworthy and very useful property: Through every point
+                <m>R</m> of <m>E_p</m> there passes a unique segment <m>PQ</m> with <m>P</m> on
+                <m>\sigma_q</m> and <m>Q</m> on <m>\sigma_{p-q-1}</m>. It is the segment that
+                <em>projects</em> <m>R</m> on <m>L</m>.
+            </p>
+            <p>
+                (b) There are cells of <m>N^L - L</m> with all their vertices on <m>L</m>. Then
+                the first derived <m>K'</m> of <m>K</m> will be as in (a), and the associated
+                neighborhood <m>N'^L</m> will be regular.
+            </p>
+            <p>
+                In short either <m>K</m> or its first derived will yield a regular neighborhood
+                with its convenient system of projecting lines. That is quite satisfactory in
+                practise for in general all that is needed is a convenient
+                <m>K^0</m>-neighborhood, where <m>K^0</m> is some subdivision of <m>K</m>.
+            </p>
+            <p>
+                Incidentally we can consider a convex <m>K</m> as falling under (b).
+            </p>
+        </subsection>
+
+        <!-- Original: article 22 -->
+        <subsection xml:id="ch2-art-22">
+            <title/>
+            <p>
+                In deriving the results of the present section it is not necessary to restrict
+                <m>L</m> to a non-singular complex on <m>K</m>. The proofs hold indeed just as
+                readily when <m>L</m> is allowed to be an arbitrary closed subset of <m>K</m>
+                having the property of <em>local connectedness.</em> A metric set
+                <m>\mathfrak{R}</m> is locally connected whenever for every <m>\varepsilon</m>
+                there is an <m>\eta</m> such that every sphere <m>H_p</m> on <m>\mathfrak{R}</m>
+                whose diameter <m>\lt \eta</m> bounds a cell <m>E_{p+1}</m> equally on
+                <m>\mathfrak{R}</m>, whose diameter <m>\lt \varepsilon</m>, where both <m>H</m>
+                and <m>E</m> are allowed to be singular.
+            </p>
+            <p>
+                For <m>p = 0</m> local connectedness was first introduced by Pia Nalli. One might
+                impose connectedness for all values <m>p \leq q</m>, thus obtaining <em>local
+                <m>q</m>-connectedness.</em> <em>The different orders of local connectedness are
+                independent in the following sense. Given any finite set of integers
+                <m>r, s, \cdots, t</m> all positive or
+                <!-- page 92 (PDF 108) -->
+                zero, it is possible to construct a closed point set in <m>S_{t+1}</m> having
+                local connectedness of all orders except <m>r, s, \cdots, t</m>.</em> The
+                following proof is by A. B. Brown. If we can show how to construct a closed point
+                set having all orders of local connectedness except some assigned one, say
+                <m>q</m>, the required point set may be had by taking the sum of point sets for
+                which this integer is <m>r, s, \cdots, t</m>, and which do not meet one another.
+                If <m>q = 0</m> a set of isolated points having a single limit point, plus that
+                limit point, may be taken. For <m>q > 0</m>, we take two line segments <m>L</m>
+                and <m>L'</m>, with end points <m>PA</m> and <m>PA'</m>, making an angle of two
+                degrees in <m>S_{t+1}</m>, and choose some <m>S_{q+1}</m> in <m>S_{t+1}</m>,
+                containing <m>L</m> and <m>L'</m>. Mark the sequence of points
+                <m>B^1 = A, B^2, B^3, \cdots</m>, each half way from its predecessor on <m>L</m>
+                towards <m>P</m>. Corresponding to <m>B^j</m> is taken the <m>q</m>-sphere
+                <m>H_q^j</m> in <m>S_{q+1}</m> with center at <m>B^j</m> and tangent to
+                <m>L'</m>. No two of the spheres <m>H^j</m> have a point in common. The required
+                point set consists of <m>L'</m> and the spheres <m>H_q^j</m>.
+            </p>
+            <!-- Original: REMARK. (unnumbered, heading in capitals and small capitals; statement in italics) -->
+            <remark xml:id="ch2-remark-22">
+                <p>
+                    <em>Local connectedness of any one of the above types is a topologically
+                    invariantive property.</em>
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 23 -->
+        <subsection xml:id="ch2-art-23">
+            <title/>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-complex-locally-connected">
+                <statement>
+                    <p>
+                        Every complex is locally connected.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Given <m>K</m> and <m>\varepsilon > 0</m>, subdivide the complex into <m>K'</m>
+                of mesh <m>\delta \lt \frac{1}{2} \varepsilon</m>. There exists an
+                <m>\eta \lt 2 \delta \lt \varepsilon</m> such that any subset of <m>K</m> whose
+                diameter <m>\lt \eta</m> is on the star of some vertex of <m>K'</m>. For
+                otherwise, whatever <m>\alpha</m>, there would exist pairs of points on two closed
+                cells without a common vertex, yet not more than <m>\alpha</m> apart. Since the
+                set of all such pairs is closed, we could find a limiting pair consisting of two
+                coincident points on two closed cells without a common vertex, which is absurd.
+            </p>
+            <p>
+                If <m>d(H_p) \lt \eta</m>, <m>H_p</m> is carried by the star of some vertex
+                <m>A</m> of <m>K</m>. The segments from <m>A</m> to <m>H_p</m> generate an
+                <m>E_{p+1}</m> on the star, hence of diameter <m>\lt 2 \delta \lt \varepsilon</m>,
+                bounded by <m>H_p</m>, which proves the theorem. It is scarcely necessary to point
+                out that <m>\eta \leq \varepsilon</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 24 -->
+        <subsection xml:id="ch2-art-24">
+            <title/>
+            <!-- Original: THE EXTENDED DEFORMATION THEOREM. (run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-extended-deformation">
+                <title>The Extended Deformation Theorem</title>
+                <statement>
+                    <p>
+                        Let <m>L</m> be a subset of <m>K</m>, both being locally connected and
+                        closed. Then for
+                        <!-- page 93 (PDF 109) -->
+                        every <m>\varepsilon</m> there exists an <m>\eta</m> such that any
+                        singular <m>K_p</m> on <m>K</m> whose points are not farther than
+                        <m>\eta</m> from <m>L</m> is <m>\varepsilon</m>-deformable onto <m>L</m>
+                        on <m>K</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For <m>p = 0</m> the proposition is a direct consequence of the local
+                connectedness of <m>K</m>. Grant it for the dimension <m>p - 1</m> and for a
+                certain <m>\varepsilon' \lt \varepsilon</m>; let <m>\eta'</m> be the <m>\eta</m>
+                of the theorem corresponding to that dimension. Let also <m>K_{p-1}</m> be the
+                complex left on removing the <m>p</m>-cells from <m>K_p</m>.
+            </p>
+            <p>
+                We will assume the points of <m>K_{p-1}</m> within a distance <m>\eta'</m> from
+                <m>L</m> so that it becomes <m>\varepsilon'</m>-deformable into
+                <m>K'_{p-1}</m> on <m>L</m> over <m>K</m>.
+            </p>
+            <p>
+                Let <m>E_p</m> be any cell of <m>K_p</m>, <m>H_{p-1}</m> its boundary sphere,
+                <m>\mathfrak{D}(H_{p-1})</m> its deformation complex, associated with the
+                deformation of <m>K_{p-1}</m> (<xref ref="ch2-sec-2" text="custom">§ 2</xref>).
+                That deformation turns it into a sphere <m>H'_{p-1}</m>, subcomplex of
+                <m>K'_{p-1}</m>.
+            </p>
+            <p>
+                Now <m>d(H')</m> tends to zero with <m>\varepsilon'</m> and with the mesh of
+                <m>K_{p-1}</m> or, if we wish, with <m>\xi</m>, the mesh of <m>K_p</m>. We can
+                replace <m>K_p</m> by a subdivision of mesh as small as we please, i.e. dispose of
+                the magnitude of <m>\xi</m>. Since <m>L</m> is locally connected, we can so choose
+                <m>\varepsilon'</m> and <m>\xi</m> that <m>H'_{p-1}</m> bounds on <m>L</m> an
+                <m>E'_{p-1}</m> whose diameter <m>\lt \zeta</m> assigned, and that furthermore
+                this be the case for all spheres analogous to <m>H'_{p-1}</m>.
+            </p>
+            <p>
+                Now <m>E_p + E'_p + \mathfrak{D}</m> is a singular <m>H_p</m> image of the
+                boundary of the deformation complex of an <m>\overline{E}_p</m>, and
+                <m>d(H_p)</m> tends to zero with <m>\varepsilon', \xi, \zeta</m>. Since <m>K</m>
+                is locally connnected we can so choose these three quantities that <m>H_p</m>
+                bounds on <m>K</m> a cell <m>\mathfrak{E}_{p+1}</m> whose diameter
+                <m>\lt \varepsilon</m>, and that, furthermore, this be the case for all spheres
+                analogous to <m>H_p</m>. The set of all cells <m>\mathfrak{E}</m> plus the
+                deformation complex for <m>K_{p-1}</m> constitutes a deformation complex for
+                <m>K_p</m> into <m>K'_{p-1}</m> plus the sum of all cells <m>E'_p</m> on
+                <m>L</m> and the corresponding deformation of <m>K_p</m> onto <m>L</m> is
+                <m>\varepsilon</m>. Our construction has resulted in assigning an upper bound to
+                <m>\varepsilon'</m>. We choose as <m>\eta</m> the corresponding <m>\eta'</m>.
+                When the points of <m>K_p</m> are not farther than this <m>\eta</m> from
+                <m>L</m> the preceding construction can be carried through. The theorem is
+                therefore proved.
+            </p>
+        </subsection>
+
+        <!-- Original: article 25 -->
+        <subsection xml:id="ch2-art-25">
+            <title/>
+            <!-- Original: REMARKS. I. (heading in capitals and small capitals; the remarks are numbered I-V) -->
+            <remark xml:id="ch2-remark-25-1">
+                <title>I</title>
+                <p>
+                    When <m>K</m> is a complex, <m>\eta</m> can be chosen independent of
+                    <m>p</m>. For designate the <m>\eta</m> of the theorem by
+                    <!-- page 94 (PDF 110) -->
+                    <m>\eta(\varepsilon, p)</m>. We will take for fixed <m>\eta</m> the least of
+                    the numbers <m>\frac{1}{2} \varepsilon</m> and
+                    <m>\frac{1}{2} \eta\, (\frac{1}{2} \varepsilon, q)</m>,
+                    <m>0 \leq q \leq n</m>. By the fundamental deformation theorem any <m>K_p</m>
+                    whatever is <m>\eta</m>-deformable into a subcomplex <m>K_q</m> of a
+                    subdivision of <m>K</m>. If the points of <m>K_p</m> are not farther than
+                    <m>\eta</m> from <m>L</m>, those of <m>K_q</m> will be not farther than
+                    <m>\eta(\frac{1}{2} \varepsilon, q)</m> from <m>L</m>. Hence <m>K_q</m> will be
+                    <m>\frac{1}{2} \varepsilon</m>-deformable onto <m>L</m> and <m>K_p</m>
+                    <m>\varepsilon</m>-deformable onto <m>L</m>.
+                </p>
+            </remark>
+            <!-- Original: II. -->
+            <remark xml:id="ch2-remark-25-2">
+                <title>II</title>
+                <p>
+                    <m>K_p</m> may be replaced everywhere by a <m>C_p</m>.
+                </p>
+            </remark>
+            <!-- Original: III. -->
+            <remark xml:id="ch2-remark-25-3">
+                <title>III</title>
+                <p>
+                    If <m>K_p</m> or <m>C_p</m> have cells on <m>L</m> they may be kept fixed
+                    throughout the deformation.
+                </p>
+            </remark>
+            <!-- Original: IV. -->
+            <remark xml:id="ch2-remark-25-4">
+                <title>IV</title>
+                <p>
+                    If <m>C_p</m> is a cycle mod <m>L</m> or mod <m>(L, m)</m> behaving as in the
+                    theorem, it is <m>\sim 0</m> mod <m>L</m> or mod <m>(L, m)</m> on <m>K</m>.
+                </p>
+            </remark>
+            <!-- Original: V. -->
+            <remark xml:id="ch2-remark-25-5">
+                <title>V</title>
+                <p>
+                    An equivalent form of the theorem is as follows: <em>For every <m>N'^L</m>
+                    there exists <m>N^L \subset N'^L</m> such that every <m>K_p \subset N</m> is
+                    deformable onto <m>L</m> over <m>N'</m>.</em>
+                </p>
+            </remark>
+            <p>
+                This theorem which we first proved in
+                <xref ref="bibliography-lefschetz-14" text="custom">[14]</xref>, may be
+                considered as an extension of Alexander's deformation theorem for manifolds
+                <xref ref="bibliography-alexander-2" text="custom">[2]</xref>, to whose proof it
+                is also very closely related. Alexander's theorem for complexes is obtained if we
+                take for <m>L</m> what is left when the <m>n</m>-cells of <m>K</m> are removed.
+                The special property of manifolds utilized by Alexander, that every point
+                <m>Q</m> has an <m>n</m>-cell for neighborhood, is replaced by the local
+                connectedness of <m>K</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 26 -->
+        <subsection xml:id="ch2-art-26">
+            <title/>
+            <p>
+                Our deformation theorem will enable us to replace the study of cycles mod
+                <m>L</m> by that of cycles mod some <m>N</m>. In order to carry out this idea
+                take three neighborhoods <m>N \subset N' \subset N''</m> of <m>L</m> such that
+                <m>N</m>, <m>N'</m> and <m>N'</m>, <m>N''</m> are related like <m>N</m>,
+                <m>N'</m> in the modified statement of the theorem. Let now <m>\Gamma_p</m> be
+                any <m>p</m>-cycle mod <m>L</m>. We associate with it a <m>p</m>-cycle mod
+                <m>N</m>, say <m>\Delta_p</m>, <em>not meeting <m>L</m>,</em> obtained by
+                removing from <m>\Gamma_p</m>, or from some subdivision of it, a <m>p</m>-chain on
+                <m>N'</m> whose boundary is on <m>N</m>. We obtain, for example, a
+                <m>\Delta_p</m> by subdividing <m>\Gamma_p</m> into a cycle of mesh
+                <m>\lt d(L, K - N)</m> and removing the cells whose closure meets <m>L</m>. Other
+                modes of obtaining a <m>\Delta_p</m> are however by no means excluded.
+            </p>
+            <p>
+                It follows from the deformation theorem that any <m>\Delta_p</m> mod <m>N</m>,
+                not meeting <m>L</m>, is associated with some <m>\Gamma_p</m> mod <m>L</m>. For
+                <m>F(\Delta_p)</m>
+                <!-- page 95 (PDF 111) -->
+                is deformable onto <m>L</m> on <m>N'</m> and its deformation complex plus
+                <m>\Delta_p</m> constitutes precisely a <m>\Gamma_p</m> mod <m>L</m>.
+            </p>
+            <p>
+                We have the following basic properties:
+            </p>
+            <p>
+                (a) <em>If <m>\Delta_p^h</m> is associated with <m>\Gamma_p^h</m> then
+                <m>\sum t_h\, \Delta_p^h</m> is associated with
+                <m>\sum t_h\, \Gamma_p^h</m>.</em>
+            </p>
+            <p>
+                (b) <em>The following homologies are equivalent</em>
+                <md>
+                    \Gamma_p \sim 0 \bmod L, \qquad \Delta_p \sim 0 \bmod N'.
+                </md>
+                We may replace <m>\Gamma_p</m> by the subdivision of which <m>\Delta_p</m> is
+                part, hence assume <m>\Gamma_p = \Delta_p + C_p</m>, <m>C_p \subset N'</m>. If
+                then <m>C_{p+1} \to \Gamma_p</m> we have <m>C_{p+1} \to \Delta_p</m> mod
+                <m>N'</m>, hence the second homology is a consequence of the first.
+            </p>
+            <p>
+                When the second holds there exists a <m>C_{p+1} \to \Delta_p + C'_p</m>,
+                <m>C'_p \subset N'</m>. Hence <m>\Gamma_p + C'_p - C_p \sim 0</m>. But a chain
+                <m>\sim 0</m> is a cycle. Hence
+                <m>F(C_p - C'_p) = F(\Gamma_p) \subset L</m>, or <m>C_p - C'_p</m> is a cycle mod
+                <m>L</m> on <m>N'</m>. By the corollary of the deformation theorem as modified in
+                <xref ref="ch2-art-25" text="custom">No. 25</xref> and applied to the pair of
+                neighborhoods <m>N'</m>, <m>N''</m>, <m>C_p - C'_p \sim 0</m> mod <m>L</m>.
+                Therefore also <m>\Gamma_p \sim 0</m> mod <m>L</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 27 -->
+        <subsection xml:id="ch2-art-27">
+            <title/>
+            <p>
+                <em>Let now <m>K</m> be once more an <m>n</m>-complex.</em> We can choose for one
+                of our neighborhoods sets whose closures are subcomplexes of a subdivision
+                <m>K'</m> of <m>K</m>. Hence there exists a base for the <m>p</m>-cycles mod
+                <m>N</m> consisting in fact of subchains of <m>K'</m>. As a consequence for
+                <m>p > n</m>, <m>\Delta_p \sim 0</m>. From any cycle of that base we may remove
+                the cells whose closure meets <m>L</m> and then we have a base
+                <m>\{\Delta_p^h\}</m>, <m>h = 1, 2, \cdots, r</m>, whose elements are of the type
+                of the <m>\Delta_p</m> considered above. Let <m>\Gamma_p^h</m> be the
+                <m>\Gamma_p</m> associated with <m>\Delta_p^h</m>. Then given any
+                <m>\Gamma_p</m> and the associated <m>\Delta_p</m> we have
+                <md>
+                    \Delta_p \sim \sum t_h\, \Delta_p^h \bmod N, \text{ hence } \bmod N'.
+                </md>
+                Therefore by (a) and (b) combined
+                <md>
+                    \Gamma_p \sim \sum t_h\, \Gamma_p^h \bmod L.
+                </md>
+                Hence the set <m>\{\Gamma_p^h\}</m> is a base for the <m>p</m>-cycles mod
+                <m>L</m>. It is clear that mod <m>L</m> or mod <m>N</m>, <m>\cdots</m> can be
+                replaced throughout by mod <m>(L, m)</m> or mod <m>(N, m) \cdots</m>. Therefore we
+                have proved
+            </p>
+            <!-- page 96 (PDF 112) -->
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-base-mod-l">
+                <statement>
+                    <p>
+                        When <m>K</m> is a complex and <m>L</m> a locally connected subset of
+                        <m>K</m> there exists a base for all cycles mod <m>L</m> or mod
+                        <m>(L, m)</m>. Hence there exist torsion coefficients and all homology
+                        characters mod <m>L</m> or mod <m>(L, m)</m> are finite. For any
+                        dimension <m>> n</m> there are no torsion coefficients and the Betti
+                        numbers are zero.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 28 -->
+        <subsection xml:id="ch2-art-28">
+            <title/>
+            <p>
+                It is now a simple matter to establish invariance under partial homeomorphism,
+                whether <m>K</m> is a complex or otherwise.
+            </p>
+            <p>
+                Let then <m>\mathfrak{K}</m>, <m>\mathfrak{L}</m>, be a pair analogous to
+                <m>K</m>, <m>L</m> with <m>\mathfrak{K} - \mathfrak{L}</m> the homeomorph of
+                <m>K - L</m> under a transformation <m>T</m>. The image of <m>K - N^L</m> is a
+                closed subset of <m>\mathfrak{K}</m>, which does not meet <m>\mathfrak{L}</m>.
+                Its complement <m>\mathfrak{N}^{\mathfrak{L}} \supset \mathfrak{L}</m> and is
+                open, hence it is a neighborhood of <m>\mathfrak{L}</m>. In other words to
+                <m>N^L</m> corresponds
+                <m>\mathfrak{N}^{\mathfrak{L}} = \mathfrak{K} - T(K - N^L)</m>. Conversely, given
+                <m>\mathfrak{N}^{\mathfrak{L}}</m>,
+                <m>N^L = K - T^{-1}(\mathfrak{K} - \mathfrak{N}^{\mathfrak{L}})</m> is a
+                neighborhood of <m>L</m> on <m>K</m>. In short, the complements of the
+                neighborhoods are transformed into one another. It is also clear that if
+                <m>N</m>, <m>N'</m> on <m>K</m> correspond to <m>\mathfrak{N}</m>,
+                <m>\mathfrak{N}'</m> on <m>\mathfrak{K}</m> then <m>N \subset N'</m> implies
+                <m>\mathfrak{N} \subset \mathfrak{N}'</m> and conversely.
+            </p>
+            <p>
+                Let now <m>N</m>, <m>N'</m> be related as in
+                <xref ref="ch2-art-26" text="custom">No. 26</xref>. Then we are not assured that
+                <m>\mathfrak{N}</m>, <m>\mathfrak{N}'</m> will be so related on
+                <m>\mathfrak{K}</m>. However, there exists an <m>\mathfrak{N}^*</m> related to
+                <m>\mathfrak{N}'</m> like <m>N</m> to <m>N'</m>. Let its image on <m>K</m> (in a
+                transparent sense) be <m>N^*</m>. Then <m>N \cdot N^*</m>,
+                <m>\mathfrak{N} \cdot \mathfrak{N}^*</m> are again neighborhoods, images of one
+                another, and respectively related to <m>N'</m>, <m>\mathfrak{N}'</m> in the
+                desired manner. In other words, given <m>N'</m>, we can always choose <m>N</m>
+                related to it as in <xref ref="ch2-art-26" text="custom">No. 26</xref>, such that
+                their images <m>\mathfrak{N}'</m>, <m>\mathfrak{N}</m> will be similarly related
+                on <m>\mathfrak{K}</m>.
+            </p>
+            <p>
+                It follows that we can find a triple <m>N</m>, <m>N'</m>, <m>N''</m> such as in
+                <xref ref="ch2-art-26" text="custom">No. 26</xref>, whose images
+                <m>\mathfrak{N}</m>, <m>\mathfrak{N}'</m>, <m>\mathfrak{N}''</m> are similarly
+                related. Once this is acquired, the correspondence between the chains
+                <m>\Delta_p</m> on <m>K</m> with their images on <m>\mathfrak{K}</m>, is one-one
+                with the homologies mod <m>N'</m> and mod <m>\mathfrak{N}'</m> corresponding to
+                one another. The bases and their fundamental homologies must then likewise
+                correspond to one another. Hence the homology characters are the same.
+            </p>
+        </subsection>
+
+        <!-- Original: article 29 -->
+        <subsection xml:id="ch2-art-29">
+            <title/>
+            <p>
+                We still have to consider the <m>n</m>-circuit and orientability. If the Betti
+                number conditions for one or the other properties are verified as regards one of
+                the two sets <m>K - L</m>, <m>\mathfrak{K} - \mathfrak{L}</m>, they are as regards
+                the other. We merely have to show
+                <!-- page 97 (PDF 113) -->
+                that if every <m>n</m>-cycle mod <m>(L, 2)</m> on <m>K</m> carries every point
+                of <m>K - L</m> the same holds for <m>\mathfrak{K}</m> and <m>\mathfrak{L}</m>.
+                This however follows at once from the fact that the <m>n</m>-cycles on the two
+                sets correspond to one another in such manner that except for neighborhoods of
+                <m>L</m>, <m>\mathfrak{L}</m> as narrow as we please, they are homeomorphic to one
+                another under <m>T</m>. Summing up then we have
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-partial-homeomorphism">
+                <statement>
+                    <p>
+                        Let <m>K</m>, <m>L</m>, <m>\mathfrak{K}</m>, <m>\mathfrak{L}</m>, be
+                        locally connected and closed and let <m>K - L</m> and
+                        <m>\mathfrak{K} - \mathfrak{L}</m> be homeomorphic. Then their homology
+                        characters and their circuit properties are the same.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: REMARK. (unnumbered) -->
+            <remark xml:id="ch2-remark-29">
+                <p>
+                    When <m>K</m> is an orientable <m>n</m>-circuit mod <m>L</m> we have a base
+                    cycle <m>\Gamma_n</m> for all the <m>n</m>-cycles mod <m>L</m> (not merely mod
+                    <m>(L, 2)</m>). In place of <m>\Gamma_n</m> we may also take
+                    <m>-\Gamma_n</m> and to orient <m>K</m> mod <m>L</m> is equivalent to choosing
+                    one of the two opposite cycles. The choice is topologically invariant in this
+                    sense: If <m>\Gamma'_n</m> is any other base cycle then <m>+\Gamma'_n</m> or
+                    <m>-\Gamma'_n \sim \Gamma_n</m> mod <m>L</m>. Of the two opposite cycles
+                    <m>\pm \Gamma'_n</m> we must choose the only one for which the homology is
+                    true and it is unique.
+                </p>
+            </remark>
+        </subsection>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="ch2-sec-6">
+        <title>Invariance of Dimensionality, Regionality and the Simple Circuit</title>
+
+        <!-- Original: article 30 -->
+        <subsection xml:id="ch2-art-30">
+            <title/>
+            <p>
+                In this section we have gathered some invariantive properties of which the most
+                striking are those pertaining to spatial regions due to Brouwer. One of our
+                purposes in taking them up here is to show their intimate connection with the
+                invariance of the homology characters.
+            </p>
+            <!-- Original: THEOREM I. -->
+            <theorem xml:id="ch2-thm-30-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The dimension <m>n</m> of <m>K</m> is the highest integer such that there
+                        exist locally connected subsets <m>L</m> of <m>K</m> for which
+                        <m>R_n(K; L) \neq 0</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The notations being as in <xref ref="ch2-sec-5" text="custom">§ 5</xref>, any
+                <m>\Delta_p</m> can be reduced to <m>\Delta'_p \sim \Delta_p</m> mod <m>N'</m>
+                and subchain of a subdivision of <m>K</m>. When <m>p > n</m>, <m>\Delta'_p</m> is
+                a degenerate <m>p</m>-cycle, hence <m>\sim 0</m>. Therefore
+                <m>R_p(K; L) = 0</m> for <m>p > n</m>. On the other hand let <m>E_n</m> be an
+                <m>n</m>-cell of <m>K</m>, and let <m>L = K - E_n</m>. We have here
+                <m>\alpha_n = 1</m>, <m>\varrho_n = 0</m>, these numbers being as in
+                <xref ref="ch1-art-27" text="custom">Ch. I, No. 27</xref>, hence
+                <!-- page 98 (PDF 114) -->
+                <m>R_n(K; L) = 1</m> and in fact <m>R_n(K; L, m) = 1</m> whatever <m>L</m>.
+                This proves the theorem.
+            </p>
+            <!-- Original: THEOREM II. -->
+            <theorem xml:id="ch2-thm-30-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The dimension <m>n</m> of <m>K</m> is a topological invariant.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This follows from <xref ref="ch2-thm-30-1" text="custom">Theorem I</xref> plus
+                the fact that the <m>L</m>'s have topologically invariant character.
+            </p>
+        </subsection>
+
+        <!-- Original: article 31 -->
+        <subsection xml:id="ch2-art-31">
+            <title/>
+            <p>
+                As a preliminary to the proof of an important lemma we shall make certain simple
+                observations. Let <m>C_p</m> be a non-singular chain on our usual
+                <m>n</m>-complex <m>K</m>. Since <m>C_p</m> and <m>F(C_p)</m> coincide with
+                complexes we can take them as our pair <m>K</m>, <m>L</m> of
+                <xref ref="ch2-sec-5" text="custom">§ 5</xref>. The analogues <m>N^F</m>,
+                <m>N'^F</m> of the neighborhoods figuring in
+                <xref ref="ch2-remark-25-5" text="custom">V of No. 25</xref> may then be taken as
+                neighborhoods on our present fundamental complex <m>K</m> and not merely on
+                <m>C</m>, for it is only the width of <m>N</m> that matters.
+            </p>
+            <p>
+                Observe next that in the equivalence of homologies in
+                <xref ref="ch2-art-26" text="custom">No. 26</xref> it is actually immaterial
+                whether <m>\Delta</m> meets <m>L</m> or not. Since <m>\sim 0</m> mod <m>N</m> is
+                stronger than mod <m>N'</m>, we have this result: There exists an <m>N^F</m> on
+                <m>K</m> such that if a cycle mod <m>F</m> on <m>C</m>, is <m>\sim 0</m> mod
+                <m>N</m>, it is also <m>\sim 0</m> mod <m>F</m>.
+            </p>
+            <p>
+                We shall designate by <m>T^\xi</m> a barycentric <m>\xi</m>-deformation by means
+                of which we reduce a chain or complex on <m>K</m> to a subchain or subcomplex of a
+                subdivision whose mesh is <m>\xi</m>.
+            </p>
+            <!-- Original: LEMMA I. -->
+            <lemma xml:id="ch2-lemma-31-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        For every non singular <m>C_p</m> on <m>K</m> there exists an <m>\eta</m>
+                        such that <m>T^\xi C_p \neq 0</m> when <m>\xi \lt \eta</m>.
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                Let <m>N</m> be the neighborhood of <m>F(C_p)</m> on <m>K</m> considered above
+                and <m>2 \varepsilon</m> the width of <m>N</m>. We take
+                <m>\eta \lt \varepsilon</m> and <m>\lt</m> the <m>\eta</m> of
+                <xref ref="ch2-art-26" text="custom">No. 26</xref> corresponding to
+                <m>\varepsilon</m> and to <m>L = C_p</m>. Suppose that <m>T^\xi C_p = 0</m> for
+                <m>\xi \lt \eta</m> and call <m>D_{p+1}</m> the deformation chain of <m>C_p</m>
+                under <m>T</m>. Since its points are not farther than <m>\eta</m> from
+                <m>C_p</m> it can be <m>\varepsilon</m>-deformed into <m>D'_{p+1}</m> on
+                <m>C_p</m> without displacing any point of its subchain <m>C_p</m>
+                (<xref ref="ch2-art-25" text="custom">No. 25</xref>). The associated deformations
+                impressed upon <m>F</m> never make it leave <m>N</m>. Hence
+                <m>D'_{p+1} \to -C_p</m> mod <m>N</m>, <m>C_p \sim 0</m> mod <m>N</m>, hence mod
+                <m>F</m> on
+                <!-- As printed: "tself" (the i is not printed). -->
+                tself which is impossible since it would have to bound a proper
+                <m>(p + 1)</m>-subchain of itself (<xref ref="ch2-art-17" text="custom">No.
+                17</xref>) and none exists. This proves the lemma.
+            </p>
+        </subsection>
+
+        <!-- page 99 (PDF 115) -->
+        <!-- Original: article 32 -->
+        <subsection xml:id="ch2-art-32">
+            <title/>
+            <!-- Original: COROLLARIES. I. (heading in capitals and small capitals; the corollaries are numbered I-III) -->
+            <corollary xml:id="ch2-cor-32-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        For every non-singular <m>K_p</m> on <m>K</m> there exists an <m>\eta</m>
+                        such that no <m>T^\xi K_p</m>, <m>\xi \lt \eta</m>, is a complex of less
+                        than <m>p</m> dimensions.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                For if this were untrue the lemma would fail to apply to the <m>C_p</m> sum of
+                the <m>p</m>-cells of <m>K_p</m>.
+            </p>
+            <!-- Original: II. -->
+            <corollary xml:id="ch2-cor-32-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        A non-singular <m>C_p</m> or <m>K_p</m> cannot be on <m>K_n</m> when
+                        <m>p > n</m>.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                For every <m>T^\xi C_p = 0</m> and every <m>T^\xi K_p</m> is of dimension
+                <m>\lt p</m>.
+            </p>
+            <!-- Original: III. -->
+            <corollary xml:id="ch2-cor-32-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        A non-singular cell cannot be on one of lower dimension.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                For if <m>E_p \subset E_n</m>, <m>E_p</m> carries a <m>K_p</m>, which is a closed
+                <m>p</m>-cell, on a <m>K_n</m> which is a closed <m>n</m>-cell, and this is
+                impossible when <m>p > n</m>.
+            </p>
+            <!-- Original: REMARK. (unnumbered) -->
+            <remark xml:id="ch2-remark-32">
+                <p>
+                    <xref ref="ch2-lemma-31-1" text="custom">Lemma I</xref> and
+                    <xref ref="ch2-cor-32-1" text="custom">Corollary I</xref> are special cases of
+                    a very general theorem on the deformation of closed sets due to Alexandroff
+                    <xref ref="bibliography-alexandroff-10" text="custom">[10]</xref>, his proof
+                    being quite unlike ours.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 33 -->
+        <subsection xml:id="ch2-art-33">
+            <title/>
+            <!-- Original: INVARIANCE OF DIMENSIONALITY. THEOREM. (run-in headings in capitals and small capitals; the attribution "Brouwer [6]" closes the italic statement) -->
+            <theorem xml:id="ch2-thm-invariance-dimensionality">
+                <title>Invariance of Dimensionality</title>
+                <statement>
+                    <p>
+                        When two spatial regions <m>\mathfrak{R}</m>, <m>\mathfrak{R}'</m>, are
+                        homeomorphic their dimensions are the same. Brouwer
+                        <xref ref="bibliography-brouwer-6" text="custom">[6]</xref>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>\mathfrak{R} \subset S_n</m>, <m>\mathfrak{R}' \subset S_{n'}</m>. We may
+                assume <m>\mathfrak{R}</m> and <m>\mathfrak{R}'</m> bounded, since in any case
+                they have homeomorphic subsets that are bounded regions. Then
+                <m>S_n \supset \sigma_n \supset \mathfrak{R}</m>. Hence there is an
+                <m>n</m>-cell on <m>\mathfrak{R}'</m>, i.e. on <m>S_{n'}</m> and therefore on
+                some <m>\sigma_{n'}</m> of <m>S_{n'}</m>. Hence <m>n' \geq n</m>. Similarly
+                <m>n' \leq n</m>, hence <m>n' = n</m>.
+            </p>
+            <p>
+                We see thus that Brouwer's theorem is a quite rapid corollary of the deformation
+                theorems.
+            </p>
+        </subsection>
+
+        <!-- Original: article 34 -->
+        <subsection xml:id="ch2-art-34">
+            <title/>
+            <!-- Original: LEMMA II. -->
+            <lemma xml:id="ch2-lemma-34-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The situation being as in <xref ref="ch2-lemma-31-1" text="custom">Lemma
+                        I</xref>, let <m>E_p</m> be a cell of <m>C_p</m>, <m>N</m> a neighborhood
+                        of <m>\overline{E}_p</m> on <m>K</m>. There exists an <m>\eta</m> such
+                        that <m>T^\xi C_p</m>, has <m>p</m>-cells on <m>N</m> when
+                        <m>\xi \lt \eta</m>.
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                The proof is exactly as in <xref ref="ch2-lemma-31-1" text="custom">Lemma
+                I</xref>, with <m>F(C_p)</m> replaced by <m>C_p - t E_p</m>, where <m>t</m> is the
+                coefficient of <m>E_p</m> in <m>C_p</m>, and <m>\eta \lt d(E, K - N)</m>.
+            </p>
+            <!-- Original: COROLLARY. (unnumbered) -->
+            <corollary xml:id="ch2-cor-34">
+                <statement>
+                    <p>
+                        <xref ref="ch2-lemma-34-2" text="custom">Lemma II</xref> holds with
+                        <m>E_p</m> replaced by any non-boundary point <m>Q</m> of <m>C_p</m>.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                Subdivide <m>C_p</m> into <m>C'_p</m> with <m>Q</m> as a vertex, and with a
+                <m>p</m>-cell having <m>Q</m> for vertex lying on <m>N^Q</m>. The corollary
+                follows then by applying <xref ref="ch2-lemma-34-2" text="custom">Lemma II</xref>
+                to that <m>p</m>-cell.
+            </p>
+        </subsection>
+
+        <!-- Original: article 35 -->
+        <subsection xml:id="ch2-art-35">
+            <title/>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-open-set">
+                <statement>
+                    <p>
+                        If <m>\overline{E}_n \subset E'_n</m>, <m>E_n</m> is an open set on
+                        <m>E'_n</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 100 (PDF 116) -->
+            <p>
+                We may assume that <m>E'_n</m> is a <m>\sigma_n</m>, and that <m>F(E_n)</m> is an
+                <m>(n - 1)</m>-sphere, since every point of <m>E_n</m> is on an <m>n</m>-cell
+                which is on <m>E_n</m> and whose boundary is such a sphere. Taking any point
+                <m>Q</m> on <m>E_n</m>, we choose as <m>N^Q</m> the interior of a Euclidean
+                sphere of center <m>Q</m> and radius
+                <m>\lt \frac{1}{2} d(Q, F(E_n))</m>. Subdivide <m>\sigma_n</m> into <m>K</m>
+                whose mesh <m>\xi</m> is as small as we please and in any case less than the
+                radius of <m>N</m>, and then reduce <m>E_n</m> by an appropriate <m>T</m> to a
+                subchain <m>C_n</m> of <m>K</m>. From the last Corollary we learn that for
+                suitably small <m>\xi</m>, <m>C_n</m> will have <m>n</m>-cells on
+                <!-- A speck after the period here is dirt. -->
+                <m>N</m>. Let one of them be <m>E_n^1</m>. On the other hand, due to the choice of
+                <m>\xi</m>, <m>F(C_n)</m> does not meet <m>N</m>. Let <m>E_n^2</m> be any other
+                cell of <m>C_n</m> on <m>N</m>. We can join two points of <m>E_n^1</m> and
+                <m>E_n^2</m> by an arc <m>l</m> on <m>N</m> crossing only <m>n</m>- and
+                <m>(n - 1)</m>-cells of <m>K</m>. Since every <m>(n - 1)</m>-cell thus crossed is
+                a non-boundary cell of <m>C_n</m> and is incident with two <m>n</m>-cells of
+                <m>K</m> to which it is oppositely related, if one of the <m>n</m>-cells appears
+                in <m>C_n</m> so does the other. Consequently all <m>n</m>-cells thus crossed
+                belong to <m>C_n</m> and in particular so does <m>E_n^2</m>. Thus every closed
+                <m>n</m>-cell on <m>N</m> is a cell of <m>C_n</m>. Hence <m>C_n</m> carries every
+                point of <m>N</m> at a distance <m>> \xi</m> from the boundary of <m>N</m>. Since
+                <m>C_n = T^\xi E_n</m>, every point of <m>N</m> is at a distance
+                <m>\lt 2 \xi</m> from <m>E_n</m>. But <m>N</m> is fixed and <m>\xi</m>
+                arbitrarily small, hence <m>N \subset E_n</m>, which proves the theorem.
+            </p>
+        </subsection>
+
+        <!-- Original: article 36 -->
+        <subsection xml:id="ch2-art-36">
+            <title/>
+            <!-- Original: INVARIANCE OF REGIONALITY. THEOREM. (run-in headings in capitals and small capitals; the attribution "Brouwer [8,11]" closes the italic statement) -->
+            <theorem xml:id="ch2-thm-invariance-regionality">
+                <title>Invariance of Regionality</title>
+                <statement>
+                    <p>
+                        If <m>\mathfrak{R}</m> is a region of <m>S_n</m> and <m>\mathfrak{R}'</m>
+                        its homeomorph on <m>S'_n</m>, then <m>\mathfrak{R}'</m> is likewise a
+                        region of <m>S'_n</m>. Brouwer
+                        <xref ref="bibliography-brouwer-8" text="custom">[8</xref>,<xref ref="bibliography-brouwer-11" text="custom">11]</xref>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This is an immediate corollary of the preceding theorem: Since
+                <m>\mathfrak{R}'</m> is the homeomorph of <m>\mathfrak{R}</m>, there is a bounded
+                non-singular <m>E_n</m> on <m>\mathfrak{R}'</m> through any point <m>Q</m> of
+                <m>\mathfrak{R}'</m>. As <m>S'_n \supset \sigma_n \supset E_n</m>, <m>E_n</m> is
+                an open set on <m>S'_n</m>. As it is on <m>\mathfrak{R}'</m> and
+                <m>\supset Q</m>, this proves the theorem.
+            </p>
+            <!-- Original: REMARK. (unnumbered) -->
+            <remark xml:id="ch2-remark-36">
+                <p>
+                    A number of proofs of Brouwer's theorems are in existence besides his own. We
+                    may mention those of Lebesgue
+                    <xref ref="bibliography-lebesgue-2" text="custom">[2]</xref> noteworthy owing
+                    to their importance in the dimensionality theory, Alexander
+                    <xref ref="bibliography-alexander-8" text="custom">[8]</xref>, E. Sperner
+                    <xref ref="bibliography-sperner-1" text="custom">[1]</xref>,
+                    Knaster-Kuratowski-Masurkiewicz
+                    <xref ref="bibliography-knaster-1" text="custom">[1]</xref>. Regarding the
+                    proofs for <m>n = 2</m>, see Kerekjartó
+                    <xref ref="bibliography-kerekjarto-10" text="custom">[10]</xref>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- page 101 (PDF 117) -->
+        <!-- Original: article 37 -->
+        <subsection xml:id="ch2-art-37">
+            <title/>
+            <!-- Original: INVARIANCE OF THE SIMPLE CIRCUIT. THEOREM. (run-in headings in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-invariance-simple-circuit">
+                <title>Invariance of the Simple Circuit</title>
+                <statement>
+                    <p>
+                        If <m>K - L</m>, <m>K' - L'</m> are partial homeomorphs and one of them is
+                        a simple circuit, so is the other.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                We designate the image on <m>K' - L'</m> of any configuration of <m>K - L</m> by
+                accenting its symbol. Let <m>G</m> be the sum of all cells of <m>K - L</m> whose
+                dimensions <m>\lt n - 1</m> and <m>E'_{n-1}</m> any <m>(n - 1)</m>-cell of
+                <m>K' - L'</m>. We already know that <m>K' - L'</m> is a circuit
+                (<xref ref="ch2-art-29" text="custom">No. 29</xref>) and it remains to be shown
+                that <m>E'_{n-1}</m> is incident with two <m>n</m>-cells of <m>K' - L'</m>.
+            </p>
+            <p>
+                <!-- A library stamp ("DEPARTMENT OF MATHEMATICS") is printed diagonally across the next seven lines; the words it covers are read through it: "Q" (no prime visible), "is on", "on such", "incident n-cells", "same structure", "S_n, hence". -->
+                In the first place <m>E'_{n-1} \not\subset G'</m>, else
+                <m>E_{n-1} \subset G</m>, which contradicts
+                <xref ref="ch2-cor-32-2" text="custom">No. 32 Corollary II</xref>. Let then
+                <m>Q'</m> be a point of <m>E'_{n-1}</m> not on <m>G'</m>. <m>Q</m> is on an
+                <m>n</m>-cell on <m>K - L</m> which is an <m>N^Q</m>. For when it is on an
+                <m>n</m>-cell of the circuit that is obvious. When it is not on such a cell, it
+                is on an <m>E_{n-1}</m> and that <m>E_{n-1}</m> plus the two incident
+                <m>n</m>-cells form a configuration homeomorphic to one, <m>\mathfrak{R}</m>, of
+                same structure on <m>S_n</m>. But <m>\mathfrak{R}</m> is a convex polyhedral
+                region of <m>S_n</m>, hence an <m>n</m>-cell, and so is the configuration on
+                <m>K - L</m>.
+            </p>
+            <p>
+                Passing then to <m>K' - L'</m>, <m>Q'</m> is on an <m>n</m>-cell, on
+                <m>K' - L'</m> which is an <m>N^{Q'}</m> for <m>K' - L'</m>. It follows that
+                every <m>n</m>-cell through <m>Q'</m> on <m>N^{Q'}</m> is likewise a neighborhood
+                for <m>Q'</m> (<xref ref="ch2-art-35" text="custom">No. 35</xref>). But if
+                <m>E'_{n-1}</m>, the cell of <m>K' - L'</m> that carries <m>Q'</m>, is incident
+                with more than two <m>n</m>-cells of <m>K' - L'</m>, <m>N^{Q'}</m> carries an
+                <m>E_n</m> on only two of the <m>n</m>-cells of <m>K' - L'</m> just mentioned and
+                hence assuredly not a neighborhood of <m>Q'</m>. It follows that
+                <m>E'_{n-1}</m> is incident with only two <m>n</m>-cells of <m>K' - L'</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 38, bold run-in heading -->
+        <subsection xml:id="ch2-art-38">
+            <title>Invariant properties of cells and spheres</title>
+            <p>
+                We list here a number of properties of cells and spheres which are rapid
+                consequences of some of the theorems in this and the preceding section.
+            </p>
+            <!-- Original: I. (italic statement headed by a Roman numeral) -->
+            <proposition xml:id="ch2-prop-38-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The dimension <m>n</m> of <m>E_n</m> or <m>H_n</m> is a topological
+                        invariant.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                For we can take as representative of two homeomorphic cells <m>E_n</m>,
+                <m>E_{n'}</m>, simplexes <m>\sigma_n</m>, <m>\sigma_{n'}</m>. Since these are
+                regions of spaces <m>S_n</m>, <m>S_{n'}</m>, we must have <m>n = n'</m>.
+            </p>
+            <p>
+                As for <m>H_n</m>, the theorem follows from the similar one for <m>K_n</m>.
+            </p>
+            <!-- Original: II. -->
+            <proposition xml:id="ch2-prop-38-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Every <m>H_n</m> is an absolute orientable simple circuit without torsion
+                        coefficients whose Betti numbers are
+                        <!-- page 102 (PDF 118) -->
+                        <md>
+                            R_p(H_n) = \begin{cases} 0 \text{ for } p \neq 0, n, \\ 1 \text{ for } p = 0, n. \end{cases}
+                        </md>
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                For <m>F(\sigma_n)</m> has these properties and since they are invariant they
+                also belong to <m>H_n</m>.
+            </p>
+            <!-- Original: III. -->
+            <proposition xml:id="ch2-prop-38-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Let <m>E_n = K - L</m>, where <m>K</m>, <m>L</m> are as in
+                        <xref ref="ch2-sec-5" text="custom">§ 5</xref>. Then <m>E_n</m> is an
+                        absolute orientable circuit mod <m>L</m> without torsion coefficients, the
+                        Betti numbers being
+                        <md>
+                            R_p(E_n; L) = \begin{cases} 0 \text{ for } p \lt n, \\ 1 \text{ for } p = n. \end{cases}
+                        </md>
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                For these properties are invariant and belong to <m>\sigma_n</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="ch2-sec-7">
+        <title>Extension of Boundary Relations</title>
+
+        <!-- Original: article 39 -->
+        <subsection xml:id="ch2-art-39">
+            <title/>
+            <p>
+                Let <m>K</m> be a circuit mod its subcomplex <m>K_{n-1}</m> and <m>K_{n-1}</m> a
+                circuit mod its subcomplex <m>L</m>. Denote by <m>\Gamma_n</m>,
+                <m>\Gamma_{n-1}</m> cycles of <m>K</m> mod <m>K_{n-1}</m> and of <m>K_{n-1}</m>
+                mod <m>L</m> which form bases for their types.
+            </p>
+            <p>
+                <m>F(\Gamma_n)</m> is an <m>(n - 1)</m>-cycle whose <m>(n - 1)</m>-cells are all
+                cells of <m>K_{n-1}</m>. We can write
+                <md>
+                    F(\Gamma_n) = C_{n-1} + C'_{n-1}
+                </md>
+                where <m>C_{n-1}</m> is a subchain of <m>\Gamma_{n-1}</m> and <m>C'_{n-1}</m> is
+                a subchain of <m>L</m>. Since <m>F(\Gamma_n)</m> has no boundary,
+                <m>F(C_{n-1}) = -F(C'_{n-1})</m>. Hence <m>C_{n-1}</m> is a cycle mod <m>L</m>.
+                But every such cycle, subchain of <m>K_{n-1}</m>, is a multiple of
+                <m>\Gamma_{n-1}</m> mod <m>L</m>. We may assume that <m>\Gamma_{n-1}</m> has no
+                <m>(n - 1)</m>-cell on <m>L</m> since these cells may be neglected. Then
+                <m>C_{n-1} = \eta \Gamma_{n-1}</m>. Finally
+                <md>
+                    \Gamma_n \to \eta \Gamma_{n-1} \quad \bmod L.
+                </md>
+                <em>The integer <m>\eta</m> has an important property of invariance.</em> For
+                let us break up the points of <m>K</m> into the cells of a new complex
+                <m>K^*</m> in such manner that the various complexes and chains become
+                individually similar elements designated by the same letters starred. Thus
+                <m>K_{n-1}</m> has its points decomposed into the cells of a new complex
+                <m>K_{n-1}^*</m>, etc. We assume <m>\Gamma_n^*</m>, <m>\Gamma_{n-1}^*</m>
+                <!-- page 103 (PDF 119) -->
+                oriented like the associated non-starred chains in accordance with
+                <xref ref="ch2-art-29" text="custom">No. 29</xref>. We shall have
+                <md>
+                    <mrow>\Gamma_n^* \sim \Gamma_n \bmod K_{n-1}, \qquad \Gamma_{n-1} \sim \Gamma_{n-1}^* \bmod L,</mrow>
+                    <mrow>\Gamma_n^* \to \eta^* \Gamma_{n-1}^* \bmod L.</mrow>
+                </md>
+                Let us subdivide the starred complexes so as to make it possible to apply the
+                deformation theorem, then deform them into subcomplexes of <m>K</m>. Denote the
+                new complexes by the same symbols as the old. The above relations will continue
+                to hold. This time <m>\Gamma_n^*</m>, subchain of <m>K</m>, being homologous to
+                <m>\Gamma_n</m> mod <m>K_{n-1}</m>, coincides with that cycle and similarly for
+                <m>\Gamma_{n-1}^*</m> and <m>\Gamma_{n-1}</m>. Therefore
+                <md>
+                    \Gamma_n \to \eta^* \Gamma_{n-1} \bmod L.
+                </md>
+                Since the coefficient of every cell of <m>\Gamma_{n-1}</m>, and hence that of
+                <m>\Gamma_{n-1}</m> itself, in such a boundary relation is unique,
+                <m>\eta^* = \eta</m>. Therefore, <m>\eta</m> depends not so much upon the
+                complexes <m>K</m>, <m>K_{n-1}</m>, <m>L</m> as upon their total configuration.
+            </p>
+        </subsection>
+
+        <!-- Original: article 40 -->
+        <subsection xml:id="ch2-art-40">
+            <title/>
+            <p>
+                What we have just brought out can be extended at once to the decomposition of
+                <m>K_{n-1}</m> into <m>q</m> circuits mod <m>L</m>, say
+                <m>K_{n-1}^1, \cdots, K_{n-1}^q</m>. If <m>\Gamma_{n-1}^i</m> is a base cycle for
+                <m>K_{n-1}^i</m> we find
+                <md>
+                    \Gamma_n \to \sum \eta_i\, \Gamma_{n-1}^i \bmod L,
+                </md>
+                the <m>\eta</m>'s being invariant in the same sense as above.
+            </p>
+            <p>
+                A decomposition such as the above is always possible; for example, by taking as
+                <m>K^i</m>'s the closed <m>(n - 1)</m>-cells of <m>K_{n-1}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 41 -->
+        <subsection xml:id="ch2-art-41">
+            <title/>
+            <p>
+                The most interesting case is when <m>K - K_{n-1}</m> and the sets
+                <m>K_{n-1}^i - L</m> are all cells. We designate the corresponding cycles by
+                <m>E_n</m>, <m>E_{n-1}^i</m>. Each is a single circuit mod its boundary. Thus
+                <m>E_n</m> consists of a sum of <m>\sigma_n</m>'s two and only two of them
+                incident with any non-boundary <m>\sigma_{n-1}</m> and similarly for the cells
+                <m>E_{n-1}^i</m>. The boundary relations now take the usual form
+                <md>
+                    E_n \to \sum \eta_i\, E_{n-1}^i
+                </md>
+                with the important modification, however, that the <m>\eta</m>'s need not be
+                <m>\pm 1</m> or <m>0</m>, but may assume arbitrary integral values.
+                <!-- page 104 (PDF 120) -->
+                Furthermore <m>\eta_i</m> may well be zero even when <m>E_{n-1}^i</m> is on the
+                boundary of <m>E_n</m>.
+            </p>
+            <!-- Original: EXAMPLE. (unnumbered) -->
+            <example xml:id="ch2-example-41">
+                <p>
+                    Consider the customary decomposition of the anchor ring into a rectangular
+                    surface with coincident opposite sides. We have here an <m>E_2</m>, the
+                    surface of the rectangle, and a pair of one-cells, <m>E_1^1</m>,
+                    <m>E_1^2</m>, on its boundary. However each one-cell appears in
+                    <m>F(E_2)</m> twice, with opposite orientations, hence
+                    <md>
+                        E_2 \to 0
+                    </md>
+                    that is <m>\eta_1 = \eta_2 = 0</m>.
+                </p>
+                <p>
+                    If two of the opposite sides of the initial rectangle are matched in such
+                    manner as to have a non-orientable Möbius strip we shall have
+                    <!-- A speck before this display is dirt. -->
+                    <md>
+                        E_2 \to E_1^1 + E_1^2 + 2 E_1^3
+                    </md>
+                    where <m>E_1^3</m> is the cell with which the two sides coincide, and
+                    <m>E_1^1</m>, <m>E_1^2</m>, are the free sides of the rectangle, or borders of
+                    the strip with one point out.
+                </p>
+            </example>
+            <p>
+                Let <m>K</m> be the actual homeomorph of a <m>\overline{\sigma}_n</m>, with
+                <m>K_{n-1} = H_{n-1}</m> as the homeomorph of the boundary sphere, and
+                <m>K - K_{n-1} = E_n</m> as the oriented cell. We have here
+                <md>
+                    E_n \to \eta H_{n-1}.
+                </md>
+                Since <m>\eta = \pm 1</m> for the simplex, its value is the same here, or
+                <md>
+                    E_n \to \pm H_{n-1}.
+                </md>
+                When the sign is <m>+</m>, cell and sphere are positively related, they
+                are negatively related otherwise. If <m>E_{n-1}^i</m> are the cells of a
+                decomposition of <m>H_{n-1}</m> and
+                <md>
+                    H_{n-1} = \sum \eta_i\, E_{n-1}^i, \qquad \eta_i = \pm 1,
+                </md>
+                we have
+                <md>
+                    E_n \to \sum \eta_i\, E_{n-1}^i
+                </md>
+                and <m>E_n</m>, <m>E_{n-1}^i</m> are positively or negatively related accordingly
+                as <m>\eta_i = +1</m> or <m>-1</m>. Here of course the cells <m>E_{n-1}^i</m> need
+                not be simplexes.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 105 (PDF 121) -->
+    <!-- Original: § 8. -->
+    <section xml:id="ch2-sec-8">
+        <title>Combinatorial Complexes</title>
+
+        <!-- Original: article 42 -->
+        <subsection xml:id="ch2-art-42">
+            <title/>
+            <p>
+                The preceding results point to the possibility of extending the scope of our
+                combinatorial machinery. To return again to the anchor ring, when our initial
+                rectangle is turned into the ring we have a system consisting of the cells
+                <m>E_0</m>, <m>E_1^1</m>, <m>E_1^2</m>, <m>E_2</m>, with the boundary relations
+                <!-- As printed: the third E has no subscript or superscript (blank space where E_1^2 is meant). A speck under the first comma is dirt. -->
+                <md>
+                    E_0 \to 0, \quad E_1^1 \to 0, \quad E \to 0, \quad E_2 \to 0,
+                </md>
+                whose simplicity is striking. It would be adequate in every way were we assured
+                that all homology relations on the ring are reducible to homology relations
+                between subchains of the above four cells. In short what is wanted is some
+                analogue of Alexander's deformation theorem for the system. Furthermore the
+                generalized aggregate of cells should be susceptible of simplicial subdivision,
+                since we can make but little progress otherwise.
+            </p>
+            <p>
+                <em>What is the broadest class of cellular aggregates having these
+                properties?</em> No answer can be provided to the question at the present time.
+                The best that we are able to do, and this covers all practical needs at the
+                present stage of development of the science, is to provide a degree of generality
+                sufficient for a well rounded out theory of manifolds.
+            </p>
+        </subsection>
+
+        <!-- Original: article 43, bold run-in heading -->
+        <subsection xml:id="ch2-art-43">
+            <title>Combinatorial elements (Alexander)</title>
+            <p>
+                Our first move is to extend the notions of cell and sphere. To allow the boundary
+                relations of <xref ref="ch2-sec-7" text="custom">§ 7</xref> free play the new
+                elements must be circuits. But that is not sufficient and would not enable us,
+                for example, to get a suitable extended deformation theorem for chains on the
+                complex. The correct hint is found in a far reaching remark made to us several
+                years ago (1924) by Alexander and followed up recently with considerable success
+                by van Kampen <xref ref="bibliography-kampen-3" text="custom">[3]</xref>. Another
+                important point in this connection is that given a simplicial <m>K</m> we can
+                ascertain by a purely combinatorial (finite) procedure whether it possesses the
+                homology characters of cells or spheres. On the contrary to determine whether it
+                is a true cell or sphere is a transcendental and as yet unsolved problem. In the
+                <!-- page 106 (PDF 122) -->
+                whole of combinatorial topology scarcely any other properties of cells and
+                spheres were used or needed than the values of their homology characters. As an
+                illustration we may refer to the developments of
+                <xref ref="ch2-sec-7" text="custom">§ 7</xref>. This indicates that we may go far
+                without having occasion to call upon the deeper properties of cells or spheres.
+                Thus since the whole structure deals exclusively with homology and circuit
+                characters, homotopy and isotopy are in the nature of luxuries, and homological
+                deformations amply sufficient. This suggests the following definitions:
+            </p>
+            <!-- Original: Combinatorial n-cell. (italic run-in heading) -->
+            <definition xml:id="ch2-def-combinatorial-cell">
+                <title>Combinatorial <m>n</m>-cell</title>
+                <statement>
+                    <p>
+                        For <m>n = 0</m> it consists of a single point. For <m>n > 0</m> it is a
+                        relative simplicial circuit <m>K - L</m> whose homology characters mod
+                        <m>L</m> are as for the <m>n</m>-simplex. It has no torsion coefficients
+                        mod <m>L</m> and
+                        <md>
+                            R_p(K; L) = \begin{cases} 0 \text{ for } p \neq n, \\ 1 \text{ for } p = n. \end{cases}
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                This implies in particular that <m>K - L</m> is an orientable circuit, but not,
+                for example, that it is a simple circuit.
+            </p>
+            <!-- Original: Combinatorial n-sphere. (italic run-in heading) -->
+            <definition xml:id="ch2-def-combinatorial-sphere">
+                <title>Combinatorial <m>n</m>-sphere</title>
+                <statement>
+                    <p>
+                        For <m>n = 0</m> it consists of two points. For <m>n > 0</m> it is a
+                        simplicial absolute circuit <m>K</m>, with the homology characters of the
+                        <m>n</m>-sphere. There are no torsion coefficients and
+                        <md>
+                            R_p(K) = \begin{cases} 0 \text{ for } p \neq 0, n, \\ 1 \text{ for } p = 0, n. \end{cases}
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                The implication here also is that <m>K</m> is an absolute orientable circuit, not
+                necessarily simple.
+            </p>
+            <p>
+                Ordinary cells and spheres are also combinatorial, and conversely, for
+                <m>n \lt 3</m>.
+                <!-- As printed: "Poinaré". -->
+                Poinaré <xref ref="bibliography-poincare-7" text="custom">[7]</xref>, however,
+                has given an example of a combinatorial <m>H_3</m> which is not an ordinary
+                sphere and from this we can construct any number of others
+                (<xref ref="ch2-art-48" text="custom">No. 48</xref>).
+            </p>
+            <p>
+                Since the homology characters and circuit properties are both subdivision and
+                topological invariants, combinatorial cells and spheres are configurations
+                invariant topologically and under mere subdivision.
+            </p>
+            <!-- page 107 (PDF 123) -->
+            <!-- Original: Combinatorial n-complex. (italic run-in heading) -->
+            <definition xml:id="ch2-def-combinatorial-complex">
+                <title>Combinatorial <m>n</m>-complex</title>
+                <statement>
+                    <p>
+                        An aggregate <m>K</m> of a finite number of non intersecting combinatorial
+                        cells of various dimensions up to and including <m>n</m>, such that:
+                        (a) The closure of any <m>k</m>-cell of the set consists of that cell plus
+                        cells of the set whose dimension <m>\lt k</m>; (b) <m>K</m> possesses a
+                        simplicial subdivision.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                In other words <m>K</m> is merely an ordinary simplicial complex whose simplexes
+                have been regrouped into new aggregates, the combinatorial cells of <m>K</m>.
+                Observe that (a) implies that the boundary of every cell of <m>K</m> is a sum of
+                cells of <m>K</m>.
+            </p>
+            <!-- Original: Combinatorial chains. (italic run-in heading) -->
+            <definition xml:id="ch2-def-combinatorial-chains">
+                <title>Combinatorial chains</title>
+                <statement>
+                    <p>
+                        The definition is as usual except that the cells are now combinatorial.
+                        Let <m>C_p</m> be a combinatorial <m>p</m>-subchain of <m>K</m>,
+                        <m>E_p^i</m> the <m>p</m>-cells of the latter, <m>K'</m> a simplicial
+                        subdivision of <m>K</m>, <m>E_p^{ij}</m> the cells of the subdivision
+                        induced by it on <m>E_p^i</m>. The cell <m>E_p^i</m>, oriented, stands as
+                        in <xref ref="ch2-art-41" text="custom">No. 41</xref> for a certain chain
+                        <m>\sum x_{ij}\, E_p^{ij}</m> and
+                        <md>
+                            C_p = \sum y_i\, E_p^i
+                        </md>
+                        stands for the chain <m>\sum y_i\, x_{ij}\, E_p^{ij} = C'_p</m>. The chain
+                        <m>C'_p</m> is the simplicial subdivision induced on <m>C_p</m> by
+                        <m>K'</m>.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                It is scarcely necessary to point out that combinatorial complexes include all
+                types previously examined.
+            </p>
+            <p>
+                We may also introduce combinatorial elements mod <m>m</m>, mod <m>L</m> or mod
+                <m>(L, m)</m>, i.e. as above except with homology characters mod <m>m</m>, etc.
+                In particular the elements mod <m>2</m> are sufficient in every question where
+                orientation may be disregarded.
+            </p>
+        </subsection>
+
+        <!-- Original: article 44 -->
+        <subsection xml:id="ch2-art-44">
+            <title/>
+            <p>
+                The formal extension of the homology theory on the combinatorial side is based on
+                <xref ref="ch2-sec-7" text="custom">§ 7</xref>. To prove the topological
+                invariance of the new combinatorial characters we need a deformation theorem. In
+                its statement there will occur a new operation on <m>C_p</m>, that of <em>cell
+                annexion,</em> which is merely the inverse of subdivision. More precisely
+                <m>C_p</m> is said to be derived from <m>C'_p</m> by cell annexion whenever
+                <m>C'_p</m> is a subdivision of <m>C_p</m>. This is, for example, the case for the
+                chains so designated in the preceding number.
+            </p>
+        </subsection>
+
+        <!-- Original: article 45 -->
+        <subsection xml:id="ch2-art-45">
+            <title/>
+            <!-- Original: DEFORMATION THEOREM FOR COMBINATORIAL COMPLEXES. (run-in heading in capitals and small capitals) -->
+            <theorem xml:id="ch2-thm-deformation-combinatorial">
+                <title>Deformation Theorem for Combinatorial Complexes</title>
+                <statement>
+                    <p>
+                        Every chain on <m>K</m> is reducible to a subchain of <m>K</m> by the
+                        <!-- page 108 (PDF 124) -->
+                        combined operations of subdivision, cell annexion, homological
+                        deformation. Throughout the deformation no point leaves its closed cell on
+                        <m>K</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The theorem being obvious for a <m>K_0</m>, and for a <m>C_0</m> on <m>K_n</m>, we
+                will prove it by induction. Let us assume it proved for <m>K_{n-i}</m>,
+                <m>i = 1, 2, \cdots, n</m>, and all <m>p</m>; and also proved for <m>K_n</m> and
+                <m>C_{p-i}</m>, <m>i = 1, 2, \cdots, p</m>. The induction will be complete if we
+                can prove it for <m>K_n</m> and <m>C_p</m>.
+            </p>
+            <p>
+                a) <m>p \lt n</m>. Let <m>K_{n-1}</m> denote the complex composed of all cells of
+                <m>K_n</m> of dimensionality lower than <m>n</m>. Now <m>F(C_p)</m> can be
+                deformed onto <m>K_{n-1}</m>, by hypothesis, since the dimensionality of
+                <m>F(C_p)</m> is less than <m>p</m>. It has been proved that the chain obtained by
+                adding the deformation chain of <m>F(C_p)</m> to <m>C_p</m> can be obtained by
+                deforming <m>C_p</m> on the sum (<xref ref="ch2-art-10" text="custom">No.
+                10</xref>). The boundary of the new <m>C_p</m> will then be on <m>K_{n-1}</m>. To
+                save notation let us suppose that <m>F(C_p)</m> is on <m>K_{n-1}</m>.
+            </p>
+            <p>
+                By assumption <m>C_p</m> and <m>K_n</m> have simplicial subdivisions. Hence by
+                the deformation theorem for simplicial complexes, <m>C_p</m> can be deformed into
+                a subchain <m>C'_p</m> of a subdivision <m>K'_n</m> of <m>K_n</m>, in such a
+                manner that <m>F(C_p)</m> remains on <m>K_{n-1}</m>.
+            </p>
+            <p>
+                Let <m>L^i</m> be the point-set boundary of a given <m>n</m>-cell <m>E_n^i</m> of
+                <m>K_n</m>, <m>C_p^i</m> the chain obtained by removing from <m>C'_p</m> the terms
+                corresponding to cells not on <m>E_n^i</m>. Then <m>C_p^i</m> is a cycle mod
+                <m>L^i</m> since <m>F(C'_p)</m> is on <m>K_{n-1}</m>. Therefore
+                <md>
+                    C_p^i \sim 0 \bmod L^i \text{ on } \overline{E}_n^i,
+                </md>
+                as follows from the definition of combinatorial cell. Hence there exists a
+                simplicial chain <m>D_p^i</m> on <m>L^i</m> such that
+                <md>
+                    C_p^i \sim D_p^i \text{ on } \overline{E}_n^i.
+                </md>
+                It has been proved that under these circumstances <m>C_p^i</m> can be deformed
+                homologically into the chain <m>D_p^i</m>
+                (<xref ref="ch2-art-11" text="custom">No. 11</xref>).
+            </p>
+            <p>
+                Now this process, applied to every <m>n</m>-cell of <m>K_n</m>, will convert
+                <m>C'_p</m> into a simplicial chain on <m>K_{n-1}</m>. This chain can be deformed
+                into a subchain of <m>K_{n-1}</m>, by hypothesis of the
+                <!-- page 109 (PDF 125) -->
+                induction, for <m>(n - 1)</m>-complexes. Therefore we have reduced <m>C_p</m> to a
+                subchain of <m>K_n</m>.
+            </p>
+            <p>
+                b) <m>p \geq n</m>. The reduction to a subchain of <m>K_n</m> is as before, hence
+                for <m>p > n</m>, <m>C_p</m> is reduced to zero. When <m>p = n</m> we find this
+                time that <m>C_n^i</m> is a multiple of the unique fundamental cycle on
+                <m>E_n^i</m>. As it is precisely that cycle which we designate by <m>E_n^i</m>
+                (<xref ref="ch2-art-41" text="custom">No. 41</xref>), we have
+                <md>
+                    C_n^i \sim t_i\, E_n^i \bmod L^i.
+                </md>
+                But since <m>L^i</m> is of dimension <m>\lt n</m>, and <m>C_n^i</m> is a subchain
+                of the simplicial subdivision induced by <m>K'_n</m> on <m>E_n^i</m>,
+                <m>C_n^i</m> coincides with <m>t_i\, E_n^i</m> and <m>C'_n</m> with
+                <m>\sum t_i\, E_n^i</m>, so that the initial chain has been reduced to a subchain
+                of <m>K_n</m>, even for <m>p = n</m>.
+            </p>
+            <p>
+                In the reduction to a subchain of <m>K'_n</m> no point leaves its closed cell on
+                <m>K'_n</m>, hence <em>a fortiori</em> not its closed cell on <m>K_n</m> itself.
+                The subsequent operations involve only deformations on <m>K_{n-1}</m> or else on
+                the cells <m>E_n^i</m>, both of the proper type. Therefore the deformations never
+                displace any point from its closed cell on <m>K_n</m> and the proof of the
+                theorem is complete.
+            </p>
+            <p>
+                From this theorem follows at once as before the <em>invariance of the various
+                combinatorial homology characters computed as if one were dealing with ordinary
+                cells.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 46, bold run-in heading -->
+        <subsection xml:id="ch2-art-46">
+            <title>Further properties of combinatorial elements</title>
+            <p>
+                In the sequel the only combinatorial cells encountered will have combinatorial
+                spheres, of one dimension less, for boundaries. A simple property of such cells is
+                that in their definition absolute invariants may replace relative invariants
+                except that now <m>R_0(K) = 1</m>, <m>R_n(K) = 0</m>. The circuit conditions are
+                of course as before. For let <m>\Gamma_r</m> be an absolute cycle with
+                <m>r \neq 0</m>. Under our definition
+                <m>\Gamma_r \sim \Gamma'_r \subset H_{n-1}</m> for <m>r \neq n</m>. If
+                <m>r \lt n - 1</m>, <m>\Gamma'_r \sim 0</m> on <m>H_{n-1}</m>, hence
+                <m>\Gamma_r \sim 0</m> on <m>\overline{E}_n</m>. For <m>r = n - 1</m>,
+                <m>\Gamma'_r = t H_{n-1} = t F(E_n) \sim 0</m>. Since <m>E_n</m> is a circuit mod
+                <m>L</m> every <m>n</m>-cycle on it <m>\sim</m> a multiple of a chain whose
+                boundary is <m>H_{n-1} \neq 0</m>. The reduced chain can only be an absolute cycle
+                if it is <m>\equiv 0</m>, hence the initial absolute <m>n</m>-cycle
+                <m>\sim 0</m>. Thus <m>\Gamma_r \sim 0</m> for every <m>r > 0</m>, the case
+                <m>r > n</m>
+                <!-- page 110 (PDF 126) -->
+                being automatically disposed of, since we are on an <m>n</m>-complex, so that the
+                absolute homology characters are zero for <m>r \neq 0</m>.
+            </p>
+            <p>
+                Conversely let every absolute <m>\Gamma_r \sim 0</m> on <m>\overline{E}_n</m> for
+                every <m>r \neq 0</m>. If <m>\Delta_r</m> is a cycle mod <m>H_{n-1}</m> and
+                <m>\gamma_{r-1} = F(\Delta_r)</m>, we have for <m>r \neq n</m>,
+                <m>\gamma_{r-1} \sim 0</m> on <m>H_{n-1}</m>. This is true even when
+                <m>r - 1 = 0</m>, for <m>\gamma_{r-1}</m> will be of type
+                <m>\sum t_i\, A^i</m>, where the <m>A</m>'s are points and
+                <m>\sum t_i = 0</m>. If <m>A</m> is a fixed point on the sphere and <m>l^i</m> an
+                arc whose end points are <m>A</m>, <m>A^i</m>,
+                <md>
+                    \sum t_i\, l^i \to \sum t_i\, (A^i - A) = \sum t_i\, A^i \sim 0 \text{ on } H_{n-1}.
+                </md>
+                Thus for every <m>r \neq 0</m> or <m>n</m>,
+                <m>H_{n-1} \supset C_r \to \gamma_{r-1}</m> and
+                <m>\Delta_r - C_r \to 0</m>. This absolute cycle of dimension <m>\neq 0</m> is by
+                assumption <m>\sim 0</m> on <m>\overline{E}_n</m>, hence
+                <m>\Delta_r - C_r \sim 0</m> on <m>\overline{E}_n</m>, <m>\Delta_r \sim 0</m> mod
+                <m>H_{n-1}</m> and the relative numbers mentioned in the first definition are
+                actually zero except that <m>R_n(K; L) = 1</m> from the orientable circuit
+                conditions. This proves the equivalence of the two definitions.
+            </p>
+        </subsection>
+
+        <!-- Original: article 47, bold run-in heading -->
+        <subsection xml:id="ch2-art-47">
+            <title>The joins of complexes</title>
+            <p>
+                There exists a noteworthy procedure for deriving new cells and spheres from given
+                cells or spheres. We consider it at length as it occurs frequently later. Thus
+                from Poincaré's combinatorial sphere
+                (<xref ref="ch2-art-43" text="custom">No. 43</xref>) we shall be able to deduce
+                other combinatorial elements that are not homeomorphic to ordinary elements.
+            </p>
+            <p>
+                Let first <m>K</m>, <m>K'</m> be two simplicial complexes, for the present
+                identified with their representations in some <m>S_n</m> and so chosen that
+                segments with end points on <m>K</m> and <m>K'</m> do not meet unless they
+                coincide. If <m>A</m>, <m>A'</m> are two configurations on <m>K</m>, <m>K'</m> any
+                homeomorph of the locus of all closed segments <m>PP'</m>, <m>P \subset A</m>,
+                <m>P' \subset A'</m>, will be called the <em>join</em> of <m>A</m>, <m>A'</m> and
+                designated by <m>(A, A')</m>. Thus from two configurations we obtain a third by a
+                very simple construction first utilized in topology by Poincaré
+                <xref ref="bibliography-poincare-4" text="custom">[4]</xref>, later also by
+                Newman <xref ref="bibliography-newman-1" text="custom">[1]</xref>. There is a close
+                relationship with the <em>products</em> of configurations studied at length in
+                Ch. V.<!-- XREF: Ch. V (entry ch5) -->
+            </p>
+            <p>
+                <!-- A stray rule under "(i + j + 1)" repeats the overline of the next line; a printing artifact. -->
+                The join <m>(\sigma_i, \sigma'_j)</m> of two closed oriented simplexes
+                <m>\overline{\sigma}_i</m>, <m>\overline{\sigma}'_j</m>, is the closed
+                <m>(i + j + 1)</m>-simplex that we have previously designated by
+                <m>\overline{\sigma_i \sigma'_j}</m>. If <m>\sigma_i</m>, <m>\sigma'_j</m> are
+                oriented as written the same is to be true by definition for their join.
+            </p>
+            <!-- page 111 (PDF 127) -->
+            <p>
+                The join of two subchains of <m>K</m>, <m>K'</m>:
+                <md>
+                    C_p = \sum x_i\, \sigma_p^i, \qquad C'_q = \sum y_j\, \sigma_q^{\prime j}
+                </md>
+                is defined as the <m>(p + q + 1)</m>-chain
+                <md>
+                    (C_p, C'_q) = \sum x_i\, y_j\, (\sigma_p^i, \sigma_q^{\prime j}).
+                </md>
+                It is easy to verify that when <m>p</m> and <m>q</m> are both <m>> 0</m>
+                <!-- Original: (8) -->
+                <md xml:id="ch2-eq-8" number="yes">
+                    (\sigma_p, \sigma'_q) \to (F(\sigma_p), \sigma'_q) + (-1)^{p+1} (\sigma_p, F(\sigma'_q)).
+                </md>
+                From this follows:
+                <!-- Original: (9) -->
+                <md xml:id="ch2-eq-9" number="yes">
+                    (C_p, C'_q) \to (F(C_p), C'_q) + (-1)^{p+1} (C_p, F(C'_q)).
+                </md>
+            </p>
+            <p>
+                These boundary relations hold even for <m>p</m> or <m>q</m> zero provided that we
+                make the conventions
+                <md>
+                    (F(\sigma_0), \sigma'_q) = \sigma'_q; \qquad (\sigma_p, F(\sigma'_0)) = \sigma_p.
+                </md>
+                In other words if <m>A</m> is a point
+                <!-- Original: (9'), one label for the two lines joined by a brace -->
+                <md xml:id="ch2-eq-9-prime">
+                    \begin{cases} (C_p, A) \to (F(C_p), A) + (-1)^{p+1} C_p, \\ (A, C'_q) \to C_q + (A, F(C'_q)). \end{cases} \tag{9'}
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 48, bold run-in heading -->
+        <subsection xml:id="ch2-art-48">
+            <title>The joins of closed cells or spheres</title>
+            <p>
+                We will show that they are closed cells or spheres. More precisely let for the
+                present <m>H_p</m> stand for a combinatorial sphere, <m>E_p</m> for a
+                combinatorial cell whose boundary is an <m>H_{p-1}</m>. Then symbolically
+                <!-- Original: (10), one label for the two lines -->
+                <md xml:id="ch2-eq-10" number="yes">
+                    \begin{aligned} (H_p, \overline{E}'_q) = (\overline{E}_p, H'_q) \amp = (\overline{E}_p, \overline{E}'_q) \\ \amp = \overline{E}_{p+q+1}; \quad (H_p, H'_q) = H_{p+q+1}. \end{aligned}
+                </md>
+                The proof will rest on the following
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch2-thm-join-base">
+                <statement>
+                    <p>
+                        Let <m>\{\Gamma_h^i\}</m>, <m>\{\Gamma_k^{\prime j}\}</m> be the minimum bases
+                        for the absolute cycles of two complexes <m>K</m>, <m>K'</m> without torsion
+                        coefficients. The cycles <m>(\Gamma_h^i, \Gamma_k^{\prime j})</m>,
+                        <m>h + k = r - 1</m>, constitute a minimum base for the <m>r</m>-cycles of
+                        <m>(K, K')</m> mod <m>(K + K')</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The proof of this proposition is word for word the same as that of an important
+                similar theorem treated in Ch. V Nos. 11, 13,<!-- XREF: Ch. V, Nos. 11 and 13 (entry ch5) -->
+                with <xref ref="ch2-eq-9" text="custom">(9)</xref> taking the place of formula
+                (6) of Ch. V<!-- XREF: Ch. V, formula (6) (entry ch5) -->
+                <!-- page 112 (PDF 128) -->
+                in the proof. There is then no necessity for giving it explicitly here.
+            </p>
+            <p>
+                The application to <xref ref="ch2-eq-10" text="custom">(10)</xref> is immediate.
+                It will be sufficient to consider one of the joins, say <m>(H_p, H'_q)</m>. The
+                minimum bases for the relative cycles of all dimensions will be composed of the
+                cycles <m>(H_p, H'_q)</m>, <m>(A, H'_q)</m>, <m>(H_p, A')</m>, <m>(A, A')</m>,
+                where <m>A</m>, <m>A'</m> are vertices of <m>H_p</m>, <m>H'_q</m>. Of these chains
+                <m>(H_p, H'_q)</m> is an absolute cycle, and the others are not. An absolute cycle
+                <m>\Gamma_r</m>, <m>r > 0</m>, of <m>(H, H')</m> will be a linear combination of
+                the above chains plus subchains of <m>H</m> and <m>H'</m>. Now we have by
+                <xref ref="ch2-eq-9-prime" text="custom">(9')</xref>
+                <md>
+                    (H_p, A') \to (-1)^{p+1} H_p \sim 0; \quad (A, H'_q) \to H'_q \sim 0.
+                </md>
+                If we compute <m>F(\Gamma_r)</m> by means of
+                <xref ref="ch2-eq-9" text="custom">(9)</xref> or
+                <xref ref="ch2-eq-9-prime" text="custom">(9')</xref>, express the fact that it is
+                <m>\equiv 0</m>, and make use of the preceding homologies, we find
+                <md>
+                    r = p + q + 1, \quad \Gamma_{p+q+1} \sim t(H_p, H'_q).
+                </md>
+                Hence the multiples of the absolute cycle <m>(H_p, H'_q)</m> are the only
+                non-bounding cycles of dimension <m>\neq 0</m>. Since <m>(H_p, H'_q)</m> is
+                connected, its <m>R_0 = 1</m>. Therefore the homology characters of
+                <m>(H_p, H'_q)</m> are as for an <m>H_{p+q+1}</m>. By construction it is the sum
+                of its closed <m>(p + q + 1)</m>-cells, hence it is an absolute circuit and
+                therefore a sphere.
+            </p>
+        </subsection>
+
+        <!-- Original: article 49 -->
+        <subsection xml:id="ch2-art-49">
+            <title/>
+            <p>
+                There remains the question of boundaries. Referring to
+                <xref ref="ch2-eq-9" text="custom">(9)</xref> or else directly we find that,
+                orientations disregarded:
+            </p>
+            <p>
+                I. When <m>E'_q</m> has for boundary an <m>H'_{q-1}</m>, the cell
+                <m>(H_p, \overline{E}'_q)</m> has for boundary the sphere
+                <m>(H_p, H'_{q-1})</m>.
+            </p>
+            <p>
+                II. When <m>E_p</m>, <m>E'_q</m> have for boundaries <m>H_{p-1}</m>,
+                <m>H'_{q-1}</m>, that of their join is
+                <!-- Original: (11) -->
+                <md xml:id="ch2-eq-11" number="yes">
+                    (H_{p-1}, \overline{E}'_q) + (\overline{E}_p, H'_{q-1}) = H_{p+q},
+                </md>
+                a symbolic relation analogous to <xref ref="ch2-eq-10" text="custom">(10)</xref>
+                and of interest for its own sake. The left hand side consists of two combinatorial
+                cells with a common boundary sphere. To prove
+                <xref ref="ch2-eq-11" text="custom">(11)</xref> it is therefore sufficient to show
+                that if <m>E_r</m>, <m>E'_r</m> are combinatorial cells with a common boundary
+                combinatorial sphere <m>H_{r-1}</m>,
+                <!-- page 113 (PDF 129) -->
+                <!-- Original: (12) -->
+                <md xml:id="ch2-eq-12" number="yes">
+                    E_r + E'_r + H_{r-1} = H_r,
+                </md>
+                a combinatorial sphere. The fundamental incidence relations for <m>H_r</m> are
+                those of <m>H_{r-1}</m> plus
+                <md>
+                    E_r \to H_{r-1}, \qquad E'_r \to H_{r-1}.
+                </md>
+                Hence <m>H_{r-1}</m>, the only cycle of dimension <m>> 0</m>,
+                <m>\nsim 0</m> on itself, is <m>\sim 0</m> on <m>H_r</m>. In addition <m>H_r</m>
+                possesses a unique base subcycle <m>E_r - E'_r</m> of the maximum dimension. Hence
+                its homology characters are those of the sphere. As condition (a) of
+                <xref ref="ch1-art-35" text="custom">Ch. I No. 35</xref> for the circuit, is
+                immediately verified, <m>H_r</m> is a sphere, and hence both
+                <xref ref="ch2-eq-11" text="custom">(11)</xref> and
+                <xref ref="ch2-eq-12" text="custom">(12)</xref> are proved. This also completes the
+                proof of <xref ref="ch2-eq-10" text="custom">(10)</xref>.
+            </p>
+            <!-- Original: REMARK. (unnumbered) -->
+            <remark xml:id="ch2-remark-49">
+                <p>
+                    It is possible to invert in a sense the result just proved when one of the
+                    joined elements is a point <m>A</m>. Namely if <m>(A, K)</m> is a closed
+                    <m>E_{p+1}</m> whose boundary is <m>K</m>, <m>K</m> is an <m>H_p</m>. For if
+                    <m>\sigma</m> is a generic cell of <m>K</m>, the incidence relations for the
+                    cells <m>(A, \sigma)</m> of the join are the same as for the cells
+                    <m>\sigma</m> of <m>K</m>. Referring then to the definitions of combinatorial
+                    cells and spheres the required result follows.
+                </p>
+            </remark>
+            <p>
+                <!-- A speck in the margin before this line is dirt. -->
+                It is scarcely necessary to point out that all these proofs are greatly
+                simplified when one of the elements joined is an ordinary cell or sphere.
+            </p>
+        </subsection>
+
+        <!-- Original: article 50, bold run-in heading -->
+        <subsection xml:id="ch2-art-50">
+            <title>Normal cells and complexes</title>
+            <p>
+                The new complexes that we have introduced are actually too general for the theory
+                of manifolds. In that theory no advance can be made unless <m>K</m> is susceptible
+                of being regularly subdivided<mdash/>a property which, so far as we know,
+                combinatorial complexes do not necessarily possess.
+            </p>
+            <p>
+                The minimal type that manifolds demand is the <em>combinatorial normal
+                complex,</em> alone considered in the sequel. It is a combinatorial <m>K</m> such
+                that every one of its cells is the join of a point and a sphere. Cells of that
+                type are said to be <em>normal.</em> They are essentially clusters of simplexes
+                with a common vertex. <m>K</m> has a simplicial first derived <m>K'</m> obtained
+                directly by the second construction of
+                <xref ref="ch1-art-58" text="custom">Ch. I No. 58</xref> which may be applied here
+                without modification.
+            </p>
+            <!-- page 114 (PDF 130) -->
+            <p>
+                <em>By simplicial subdivision of <m>K</m> we shall always understand a simplicial
+                subdivision of its first derived <m>K'</m>.</em>
+            </p>
+            <p>
+                In the future we simplify the language by omitting, so far as possible, the word
+                <q>combinatorial</q> for cells, complexes, manifolds, chains.
+            </p>
+        </subsection>
+
+        <!-- Original: article 51 -->
+        <subsection xml:id="ch2-art-51">
+            <title/>
+            <p>
+                An interesting type of ordinary complex belongs to the class just introduced. It
+                is the type considered exclusively by Veblen in his Colloquium Lectures
+                <xref ref="bibliography-veblen-5" text="custom">[5]</xref> and defined as a closed
+                aggregate of non-intersecting cells whose boundaries are spheres (an
+                <m>H_{p-1}</m> for <m>p</m>-cells). Thus simplicial subdivision is not imposed
+                <em>a priori.</em> It can be proved at once however that <em>such a <m>K</m>
+                possesses a simplicial regular subdivision <m>K'</m>.</em> The construction of
+                <m>K'</m> is carried out by induction as for the simplicial type
+                (<xref ref="ch1-art-58" text="custom">Ch. I, No. 58</xref>). The only difference
+                is that the rays drawn, say on <m>E_p</m>, from the new vertex on it, to the
+                points of its boundary <m>H_{p-1}</m>, are images of segments on the basic
+                <m>\sigma_p</m> corresponding to <m>E_p</m> under the definition of <m>K</m>. It
+                follows that <m>K</m> is a special type of combinatorial complex.
+            </p>
+            <p>
+                We can attach to a polyhedral image of <m>K'</m> a straightness and a metric for
+                <m>K</m>. A segment is then uniquely determined whenever its end points are on the
+                same closed simplex of <m>K'</m>.
+            </p>
+            <p>
+                Another interesting property which follows from the existence of <m>K'</m>, is
+                that <m>K</m> <em>is uniquely determined when the incidences of its cells are
+                specified</em><mdash/>or if we prefer, when its boundary matrices mod <m>2</m> are
+                known. For then those of <m>K'</m> are uniquely determined, hence if two
+                <m>K</m>'s have the same structure, so have their <m>K'</m>'s, the latter are
+                homeomorphic (<xref ref="ch1-art-9" text="custom">Ch. I, No. 9</xref>) and so are
+                the given complexes.
+            </p>
+        </subsection>
+    </section>
 </chapter>
