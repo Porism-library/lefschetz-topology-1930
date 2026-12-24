@@ -1,0 +1,10 @@
+entry: introduction
+decisions:
+  - pdf_page: 21
+    where: "No. 7, property III, d(x, y) \\geq 0"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: the page prints ≧ (double bar under >), the counterpart of the ≦ rule; \\geq is right and is the only \\geq in the entry. Added a ≧ → \\geq rule to conventions.md (see PDF 21)."
+summary: "The claude reviewer found nothing. The one check finding (\\geq not named in the conventions) is no error: the page prints ≧, which the transcription correctly writes as \\geq, and a matching rule now sits beside the ≦ rule in conventions.md. The entry file is unchanged."

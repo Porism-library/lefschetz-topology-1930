@@ -18,3 +18,4 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **long minus**: Minus is printed as a long rule (as long as an em dash) in formulas and in subscripts; it is an ordinary minus. Write: `-`. (see PDF 177)
 - **≠ (vertical stroke) / ± / ‡**: The not-equal sign is an equals sign crossed by a vertical stroke, so it looks like ‡ or like + with two bars. It is \neq, never \pm or \ddagger. Write: `\neq`. (see PDF 333)
 - **≦ (double bar)**: Less-or-equal is printed with a double bar under the <, as ≦ (e.g. the display defining the Hilbert parallelotope, PDF 339). Transcribe as \leq, not \leqq. Write: `\leq`. (see PDF 339)
+- **≧ (double bar)**: Greater-or-equal is printed with a double bar under the >, as ≧ (e.g. 'III. d(x, y) ≧ 0', Introduction No. 7). Like ≦, transcribe as \geq, not \geqq. Write: `\geq`. (see PDF 21)
