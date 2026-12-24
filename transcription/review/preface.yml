@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 10
+    where: "second paragraph, journal names in the parenthesis (Transactions ..., Annals of Mathematics)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page sets both journal names in roman type, unlike the italic book title 'Cambridge Colloquium Lectures: Analysis Situs' on PDF 9 (checked on the zoom). Removed the <pubtitle> wrappers that made them italic; the words are unchanged."
+summary: "The single finding was confirmed: the journal names on PDF 10 are printed in roman, so their <pubtitle> markup was removed. Otherwise the transcription matches the scan."
