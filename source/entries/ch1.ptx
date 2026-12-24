@@ -2599,8 +2599,8 @@
             <p>
                 In the following example, communicated to me by A. B. Brown, the circuit is
                 absolute. From one 2-sphere cut <m>p</m> small circular holes; from a
-                <!-- The page prints "seeond", its c broken to the shape of an e. -->
-                second <m>q</m> holes; where <m>p</m> and <m>q</m> are odd and unequal. Make the
+                <!-- As printed: "seeond" (a whole e, not a damaged c; confirmed on a zoom). -->
+                seeond <m>q</m> holes; where <m>p</m> and <m>q</m> are odd and unequal. Make the
                 boundaries of the holes coincide so that if an orientation is given to the circle
                 of coincidence, the corresponding circles on either sphere are uniformly oriented.
                 The result is a 2-circuit with the same properties as in the example above. The
@@ -3305,14 +3305,15 @@
                     <m>E_p</m> of <m>K_n</m>, we agree to orient it concordantly with <m>E_p</m>.
                     If <m>E'_p</m> is on a cell of more than <m>p</m> dimensions of <m>K_n</m> we
                     orient it in arbitrary manner. Designate now by <m>E_p^i</m> the cells of
-                    <m>K_n</m> and by <m>E_p^{\prime ij}</m> those of <m>K'_n</m> on <m>E_p^i</m>.
+                    <!-- As printed: the cells of K'_n carry no prime here and in the displays below. -->
+                    <m>K_n</m> and by <m>E_p^{ij}</m> those of <m>K'_n</m> on <m>E_p^i</m>.
                     If the incidence relations for <m>K_n</m> are
                     <md>
                         E_p^i \to \sum \eta_{ir}\, E_{p-1}^r,
                     </md>
                     then according to what has just been established,
                     <md>
-                        \sum_j E_p^{\prime ij} \to \sum_{r,s} \eta_{ir}\, E_{p-1}^{\prime rs}.
+                        \sum_j E_p^{ij} \to \sum_{r,s} \eta_{ir}\, E_{p-1}^{rs}.
                     </md>
                     Let then <m>C_p</m> be any subchain of <m>K_n</m>:
                     <md>
@@ -3320,7 +3321,7 @@
                     </md>
                     We associate with <m>C_p</m> the subchain of <m>K'_n</m> defined by
                     <md>
-                        C'_p = \sum_{i,j} t_i\, E_p^{\prime ij},
+                        C'_p = \sum_{i,j} t_i\, E_p^{ij},
                     </md>
                     <!-- page 65 (PDF 81) -->
                     obtained by replacing in <m>C_p</m> every <m>p</m>-cell by the sum of the
@@ -3328,7 +3329,7 @@
                     <em>subdivision</em> of <m>C_p</m> induced by that of <m>K_n</m>. We have at
                     once
                     <md>
-                        C'_p \to \sum_{i,r,s} t_i\, \eta_{ir}\, E_{p-1}^{\prime rs} = C'_{p-1},
+                        C'_p \to \sum_{i,r,s} t_i\, \eta_{ir}\, E_{p-1}^{rs} = C'_{p-1},
                     </md>
                     where <m>C'_{p-1}</m> is the subdivision of <m>C_{p-1}</m> in the sense just
                     defined. Since manifestly the subdivision of <m>\sum t_j\, C_p^j</m> is
