@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 154
+    where: "No. 26, table of indicatrices, last row (E*_{n-p}), exponent of (-1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the sign shows a horizontal bar with a short vertical stub, the same broken-plus type as the subscript p+1 in row 4 of the same table. The text right after the table states the sign as (-1)^{p+1} eta, and (-1)^{p-1} = (-1)^{p+1} in any case. The existing comment before the table already records the broken plus, so p+1 stays."
+summary: "The only finding (a possible minus in an exponent in the PDF 154 table) is rejected: the page shows a broken plus, which the following text confirms and which the file's existing comment already records. The transcription is unchanged."
