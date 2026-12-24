@@ -2,7 +2,2944 @@
 <!-- Original: III. Manifolds and their duality theorems -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Manifolds and their duality theorems</title>
-    <p>
-        Not yet transcribed (printed pages 115-160).
-    </p>
+    <!-- page 115 (PDF 131) -->
+
+    <introduction>
+        <p>
+            The complexes which have been considered in the two preceding chapters were not
+            specialized in any manner. If we take however, say a polyhedral region
+            <m>\mathfrak{R}</m> of <m>S_n</m> and decompose it into simplexes so as to obtain a
+            <m>K_n</m>, we find that the stars of all cells of <m>K</m> interior to
+            <m>\mathfrak{R}</m> are themselves cells. A similar observation holds for Riemann
+            surfaces and their generalizations (in certain important cases). This suggests that
+            complexes, or parts of complexes, whose structures are more or less of the above type,
+            deserve special attention. They are the <em>manifolds</em> (absolute or relative) to
+            which we largely confine our attention henceforth.
+        </p>
+        <p>
+            The present Chapter is strictly combinatorial in scope, and the true topological
+            questions raised will be taken up in Chapter VII. <!-- XREF: Chapter VII (entry ch7) -->
+            We first make a thorough study of the general theory of manifolds, then take up their
+            duality theory. This is a live question and it may not be amiss to recall its present
+            status (1929). There were at first in existence three unrelated groups of relations:
+        </p>
+        <p>
+            (a) Poincaré's formulas for the non-modular homology characters of absolute manifolds
+            (manifolds without boundary)
+            <xref ref="bibliography-poincare-2" text="custom">[2</xref>,
+            <xref ref="bibliography-poincare-3" text="custom">3</xref>,
+            <xref ref="bibliography-poincare-4" text="custom">4]</xref> and their modular
+            extensions by Veblen-Alexander
+            <xref ref="bibliography-alexander-22" text="custom">[22]</xref> and Alexander
+            <xref ref="bibliography-alexander-19" text="custom">[19]</xref>.
+        </p>
+        <p>
+            (b) Alexander's duality relation
+            <xref ref="bibliography-alexander-8" text="custom">[8]</xref> between the Betti
+            numbers mod 2 of <m>L \subset H_n</m> and those of <m>H_n - L</m>.
+        </p>
+        <p>
+            (c) A duality relation for characters similar to the Betti numbers but referring to
+            the dependence between the cycles of a manifold and those of its boundary, Lefschetz
+            <xref ref="bibliography-lefschetz-11" text="custom">[11]</xref>.
+        </p>
+        <!-- page 116 (PDF 132) -->
+        <p>
+            Various extensions have been given in recent years by Alexandroff
+            <xref ref="bibliography-alexandroff-6" text="custom">[6</xref>,
+            <xref ref="bibliography-alexandroff-7" text="custom">7</xref>,
+            <xref ref="bibliography-alexandroff-8" text="custom">8</xref>,
+            <xref ref="bibliography-alexandroff-10" text="custom">10]</xref>, Pontrjagin
+            <xref ref="bibliography-pontrjagin-1" text="custom">[1]</xref>, Frankl
+            <xref ref="bibliography-frankl-1" text="custom">[1]</xref>, van Kampen
+            <xref ref="bibliography-kampen-1" text="custom">[1]</xref>, Morse
+            <xref ref="bibliography-morse-4" text="custom">[4]</xref>, Lefschetz
+            <xref ref="bibliography-lefschetz-12" text="custom">[12</xref>,
+            <xref ref="bibliography-lefschetz-14" text="custom">14]</xref>. In particular, we
+            established the important fact that the two apparently unrelated relations of types
+            (a), (b) for Betti numbers are actually both special cases of a third between absolute
+            and relative invariants. We continue and carry here to completion this work of
+            unification leading to very comprehensive duality theorems. For Betti numbers and the
+            more general characters mentioned in (c) we have now two basic duality relations,
+            <xref ref="ch3-eq-7" text="custom">(7)</xref>,
+            <xref ref="ch3-eq-20" text="custom">(20)</xref>, of which all known duality relations
+            are special cases: groups (a), (b) fall both under
+            <xref ref="ch3-eq-7" text="custom">(7)</xref>, group (c) under
+            <xref ref="ch3-eq-20" text="custom">(20)</xref>.
+        </p>
+        <p>
+            In method we cleave as nearly as possible to the scheme used by Poincaré, Veblen and
+            Alexander for proving relations (a). The chief weapon is a generalized dual complex
+            recently introduced by ourselves
+            <xref ref="bibliography-lefschetz-15" text="custom">[15]</xref> and likewise
+            considered by W. A. Mayer <xref ref="bibliography-mayer-1" text="custom">[1]</xref>.
+        </p>
+        <p>
+            Following Alexander, and more recently van Kampen
+            <xref ref="bibliography-kampen-3" text="custom">[3]</xref>, we have combinatorial
+            cells and spheres throughout, which alone makes it possible to prove the topological
+            invariance of manifolds (van Kampen
+            <xref ref="bibliography-kampen-3" text="custom">[3]</xref>). Except for that all our
+            results will hold for ordinary cells and spheres; the passage from one type to the
+            other requires but minor modifications in some proofs.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch3-sec-1">
+        <title>The Structure of the Stars of a Normal Complex</title>
+
+        <!-- Original: article 1 -->
+        <subsection xml:id="ch3-art-1">
+            <title/>
+            <p>
+                Taking a normal <m>n</m>-complex <m>K</m>
+                (<xref ref="ch2-art-50" text="custom">Ch. II, No. 50</xref>), let us first point
+                out a simple but most useful property of its cells: <em>If the star of
+                <m>E_p</m> includes an <m>E_q</m> it includes cells of all intermediary dimensions
+                from <m>p + 1</m> up to <m>q</m>.</em> This is true for <m>n = 1</m>, suppose that
+                it holds for <m>n - 1</m>. Remove the <m>n</m>-cells from <m>K</m>, leaving a
+                <m>K_{n-1}</m>. The only case to be considered is that of an <m>E_p</m> of
+                <m>K_{n-1}</m>, with <m>p \lt n - 1</m>, on the boundary <m>H_{n-1}</m> of an
+                <m>E_n</m> of <m>K</m>. Our affirmation will evidently follow if we show that
+                <m>E_p</m> is on the boundary of some <m>E_{n-1}</m> of <m>H_{n-1}</m>, hence of
+                <m>K</m>. But that is a consequence of the fact that <m>H_{n-1}</m> is an
+                <!-- page 117 (PDF 133) -->
+                absolute <m>(n - 1)</m>-circuit, hence all its points are on the sum of its closed
+                <m>(n - 1)</m>-cells.
+            </p>
+        </subsection>
+
+        <!-- Original: article 2 -->
+        <subsection xml:id="ch3-art-2">
+            <title/>
+            <p>
+                The first derived complex <m>K'</m> of <m>K</m> will play a most important part in
+                the sequel. It is a simplicial complex with a single vertex on each cell of
+                <m>K</m> (<xref ref="ch2-art-50" text="custom">Ch. II, No. 50</xref>). The cell
+                being designated generically by <m>E_p</m>, we shall denote the vertex of
+                <m>K'</m> on it by <m>A^p</m>. In the rare cases where there are several
+                <m>p</m>-cells, <m>E_p^i</m>, <m>i = 1, 2, \cdots</m>, we can designate the
+                corresponding <m>A</m>'s by <m>A^{ip}</m>.
+            </p>
+            <p>
+                From the fact that <m>K</m> is normal plus an elementary induction based on the
+                second construction given for <m>K'</m> in
+                <xref ref="ch1-art-58" text="custom">Ch. I, No. 58</xref>, we find, that the cells
+                of <m>K'</m> are represented without omission or duplication by all symbols
+                <m>A^p A^q \cdots A^r</m>, <m>p \lt q \cdots \lt r</m>, such that the carrier
+                cells <m>E_p, E_q, \cdots, E_r</m> are mutually incident. The last one,
+                <m>E_r</m>, carries the cell of <m>K'</m> corresponding to the above symbol.
+            </p>
+        </subsection>
+
+        <!-- Original: article 3 -->
+        <subsection xml:id="ch3-art-3">
+            <title/>
+            <p>
+                From the cell symbol it follows that if a cell of <m>K'</m> has just one vertex on
+                <m>E_p</m>, that vertex can only be <m>A^p</m> and the cell symbol must be of type
+                <m>A^p \cdots A^r</m>, hence in particular its dimension <m>\leq r - p</m>. There
+                exists such a cell for every sequence <m>E_p, E_q, \cdots, E_r</m> of mutually
+                incident cells with <m>E_p</m> as its first member. From
+                <xref ref="ch3-art-1" text="custom">No. 1</xref>, we learn in fact that there
+                always exists a sequence <m>E_p, E_{p+1}, \cdots, E_r</m> for any cell <m>E_r</m>
+                of the star of <m>E_p</m>. Therefore if <m>\pi</m> is the maximum dimension of any
+                cell of the star, <m>\pi - p</m> is that of any cell <m>A^p \cdots A^r</m> of
+                <m>K'</m> with the sole vertex <m>A^p</m> on <m>\overline{E}_p</m>, and this
+                maximum is actually reached. The sum of all these cells is an open subcomplex of
+                <m>K'</m> meeting <m>E_p</m> at a single point, which must be <m>A^p</m>. This open
+                <m>(\pi - p)</m>-subcomplex is called <em>transverse complex</em> of <m>E_p</m>
+                and designated by <m>Tv(E_p)</m>, or <m>Tv(E_p)_K</m> if we wish to indicate the
+                complex <m>K</m> relatively to which it is taken.
+                <!-- A short rule printed under this K (PDF 133) is a printing artifact, not transcribed. -->
+                The sum of the cells of <m>\overline{Tv}</m> which do not have <m>A^p</m> for vertex
+                is a <m>K_{\pi-p-1}</m> called the <em>linked complex</em> of <m>E_p</m> and
+                designated by <m>Lk(E_p)</m> or <m>Lk(E_p)_K</m>. <em>The closure of the transverse
+                complex is the join of <m>A^p</m> and the linked complex.</em>
+            </p>
+            <p>
+                When we change the vertices of <m>K'</m> on the carrying cells of <m>K</m>,
+                <m>Lk</m> and <m>Tv</m> are changed but their structure is not.
+                <!-- page 118 (PDF 134) -->
+                Hence their topological characteristics depend solely upon the star of
+                <m>E_p</m>.
+            </p>
+            <p>
+                The case of most importance is when <m>Lk</m> is a sphere and <m>Tv</m> a cell. We
+                return to it later.
+            </p>
+            <p>
+                The situation is clarified by examining what happens for example when <m>K</m>
+                consists of a set of <m>\overline{\sigma}_3</m>'s of <m>S_3</m> having a common
+                edge <m>PQ</m> of which they constitute a complete neighborhood (closed)
+                relatively to <m>S_3</m>. It is then easily verified that <m>Lk</m> is a simple
+                closed polygonal line surrounding <m>PQ</m>, i. e. <em>linking</em> the
+                <em>line</em> <m>PQ</m>, while <m>Tv</m> is a polyhedral 2-cell meeting <m>PQ</m>
+                at a single point, or 2-cell <em>transverse</em> to the one-cell <m>PQ</m>. This
+                justifies also the terms <q>linked, transverse</q> applied to the complexes.
+            </p>
+        </subsection>
+
+        <!-- Original: article 4 -->
+        <subsection xml:id="ch3-art-4">
+            <title/>
+            <p>
+                <em>When <m>K</m> is simplicial and no two of its simplexes have the same vertices,
+                it is not necessary to have recourse to the derived complex <m>K'</m>.</em> Let in
+                fact <m>E_q</m> be a cell of the star of <m>E_p</m> and <m>E_{q-p-1}</m> its face
+                opposite <m>E_p</m>. The two sets of vertices <m>A^q</m>, <m>A^{q-p-1}</m>, of
+                <m>K'</m> are in one-to-one correspondence. Let <m>A^q \cdots A^s</m> be a cell of
+                <m>K'</m> determined by the vertices on the mutually incident cells
+                <m>E_q, \cdots, E_s</m> of the star <m>E_p</m>. Then the cells
+                <m>E_{q-p-1}, \cdots, E_{s-p-1}</m>, opposite to <m>E_p</m> on them, constitute a
+                mutually incident set. Therefore <m>A^{q-p-1} \cdots A^{s-p-1}</m> is a cell of
+                <m>K'</m> of the same dimension as <m>A^q \cdots A^s</m>. Hence the subcomplex of
+                <m>K'</m> whose vertices are the points <m>A^{q-p-1}</m> has the same structure as
+                the one whose vertices are the points <m>A^q</m>, i. e. as the linked complex. It
+                is however merely a regular subdivision of the subcomplex
+                <m>K^*_{\pi-p-1}</m> of <m>K</m>, sum of the cells <m>E_{q-p-1}</m>, or maximal
+                subcomplex of the closed star of <m>E_p</m> having no vertex in common with
+                <m>E_p</m>.
+            </p>
+            <p>
+                There is an interesting application of what we have just found to the case when
+                <m>K</m> is not simplicial. The first derived <m>K'</m> is then of the type just
+                considered. Let <m>E'_p</m> be a cell of <m>K'</m> on an <m>E_p</m> of <m>K</m>,
+                hence a cell of type <m>A^0 A^1 \cdots A^p</m>. If we form the complex
+                <m>K^*_{\pi-p-1}</m> with respect to <m>E'_p</m> and <m>K'</m>, we find that it is
+                exactly the linked complex of <m>E_p</m> relatively to <m>K</m>. By the preceding
+                paragraph the first derived complex of <m>K^*_{\pi-p-1}</m> has the same structure
+                as the linked complex
+                <!-- page 119 (PDF 135) -->
+                of <m>E'_p</m> relative to <m>K'</m>, or: <em>The linked complex of <m>E'_p</m>
+                relatively to <m>K'</m> has the same structure as a first derived complex of the
+                linked complex of <m>E_p</m> relatively to <m>K</m>.</em>
+            </p>
+            <p>
+                Returning to the simplicial case, we can prove, exactly as above, that the
+                transverse complex has the structure of a subdivision of the maximal subcomplex of
+                the closed star having just one given vertex in common with <m>E_p</m>.
+            </p>
+            <p>
+                The same results can be obtained by a more geometric procedure. If <m>P</m> is any
+                point of <m>Lk(E_p)</m> there is a unique <m>\sigma_{p+1}</m> on <m>K</m> with
+                <m>P</m> as vertex and <m>E_p</m> as its face. The notations being as above, if
+                <m>P</m> is on <m>E_q</m>, the space of the simplex meets <m>E_{q-p-1}</m>, hence
+                <m>K^*_{\pi-p-1}</m>, at a unique point <m>P'</m>. The correspondence between
+                <m>P</m> and <m>P'</m> is precisely a homeomorphism between <m>Lk</m> and
+                <m>K^*_{\pi-p-1}</m>. The join of a fixed vertex of <m>E_p</m> and <m>K^*</m>
+                generates the above substitute for the closure of the transverse complex, their
+                homeomorphism being obvious.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ch3-sec-2">
+        <title>Definition of Manifolds and their General Properties</title>
+
+        <!-- Original: article 5 -->
+        <subsection xml:id="ch3-art-5">
+            <title/>
+            <p>
+                In the definitions to follow <m>E</m>, <m>H</m> stand for combinatorial cells and
+                spheres, <m>K</m> is our usual combinatorial normal <m>n</m>-complex while
+                <m>L</m> is a subcomplex of <m>K</m>. As we are solely concerned with <m>K - L</m>
+                we shall assume that <m>K = \overline{K - L}</m>, i. e. that <m>L</m> has no cells
+                that are not cells of <m>\overline{K - L}</m>, a convention to which we adhere
+                throughout the present section.
+                <!-- A stray rule over "solely" (PDF 135) repeats the overline below; a speck over the minus of the first K - L is dirt. -->
+                Another useful convention will be to introduce configurations of dimension
+                <m>-1</m>: <m>K_{-1}</m>, <m>H_{-1}</m> etc. They all stand for the null set. Their
+                purpose is to simplify the recurrence in the definitions. We may say, for example,
+                if <m>E_n</m> is a cell of <m>K</m>, <m>Lk(E_n)</m> is a <m>K_{-1}</m> or an
+                <m>H_{-1}</m>. The part here played by the null set is wholly analogous to that
+                which it plays in the definition of dimensionality by Urysohn-Menger. Another
+                instance of the same thing occurs later (Ch. IV, § 5).
+                <!-- XREF: Ch. IV, § 5 (entry ch4) -->
+            </p>
+            <p>
+                The generic notation for an <m>n</m>-manifold will be <m>M_n</m>.
+            </p>
+            <!-- Original: DEFINITIONS. I. (heading in capitals and small capitals; the definitions are numbered I-IV) -->
+            <definition xml:id="ch3-def-5-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        According to our conventions an absolute <m>M_{-1}</m> is merely the null
+                        set. <m>K - L</m> is an <m>M_n</m> whenever for every cell <m>E_p</m> of
+                        <m>K - L</m>:
+                    </p>
+                    <!-- page 120 (PDF 136) -->
+                    <p>
+                        (a) The boundary sphere of <m>E_p</m> is an absolute <m>M_{p-1}</m>.
+                    </p>
+                    <p>
+                        (b) <m>Lk(E_p)</m> is an <m>H_{n-p-1}</m>.
+                    </p>
+                    <p>
+                        The <m>M_n</m> is <em>open</em> or <em>relative</em> when <m>L \neq 0</m>,
+                        <em>absolute</em> when <m>L = 0</m>. In the first case <m>L</m> is its
+                        <em>boundary.</em>
+                    </p>
+                </statement>
+            </definition>
+            <!-- Original: II. -->
+            <definition xml:id="ch3-def-5-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        <m>E_p</m> is a <em>regular</em> cell of <m>K</m> whenever all cells of its
+                        star (and hence <m>E_p</m> itself) satisfy both conditions (a), (b).
+                    </p>
+                </statement>
+            </definition>
+            <!-- Original: III. -->
+            <definition xml:id="ch3-def-5-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        The boundary <m>L</m> of the open manifold <m>K - L</m> is
+                        <em>regular</em> whenever all its cells satisfy (a) and
+                    </p>
+                    <p>
+                        (c) <m>Lk(E_p) = E_{n-p-1} + H_{n-p-2}</m>
+                    </p>
+                    <p>
+                        where <m>H</m> consists of all closed <m>(n - p - 2)</m>-simplexes of
+                        <m>Lk(E_p)</m> incident with a single <m>(n - p - 1)</m>-simplex of
+                        <m>Lk(E_p)</m>.
+                    </p>
+                </statement>
+            </definition>
+            <!-- Original: IV. -->
+            <definition xml:id="ch3-def-5-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        A cell <m>E_p</m> is <em>semi-regular</em> whenever it satisfies (a) and
+                        (c) and so do some cells of its star, the rest being regular. The star
+                        consists then of regular and semi-regular cells, among the former being
+                        <m>E_p</m> and among the latter the <m>n</m>-cells.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                According to <xref ref="ch2-art-48" text="custom">Ch. II, Nos. 48</xref>,
+                <xref ref="ch2-art-49" text="custom">49</xref>, (b) is equivalent to
+            </p>
+            <p>
+                (b') <m>Tv(E_p)</m> is an <m>(n - p)</m>-cell whose boundary is a sphere.
+            </p>
+            <p>
+                It may likewise be shown by considerations analogous to those of
+                <xref ref="ch2-art-49" text="custom">Ch. II, No. 49</xref> that (c) ist equivalent
+                to
+                <!-- "ist" as printed (PDF 136). -->
+            </p>
+            <p>
+                (c') <m>Tv(E_p) = E_{n-p} + E_{n-p-1}</m> where <m>E_{n-p-1}</m> is on the boundary
+                of <m>E_{n-p}</m> and consists of all <m>(n - p - 1)</m>-simplexes of
+                <m>\overline{E}_{n-p}</m> incident with a single <m>(n - p)</m>-simplex of
+                <m>E_{n-p}</m> and having no vertex on <m>E_p</m>.
+            </p>
+            <p>
+                The <m>(n - p)</m>-cell attached to every regular <m>E_p</m> by virtue of (b') is
+                the <em>dual</em> of <m>E_p</m> and designated by <m>E^*_{n-p}</m>. These dual cells
+                are of the greatest importance for the sequel.
+            </p>
+            <p>
+                Referring to <xref ref="ch3-art-3" text="custom">No. 3</xref> we see that the
+                regular and semi-regular cell properties are properties of the stars of
+                <m>K - L</m> independent of the choice of <m>K'</m>.
+            </p>
+            <p>
+                A further classification of manifolds is possible by specifying that the cells and
+                spheres in the definition are to be understood mod <m>m</m> or mod
+                <m>(L, m)</m>. We then have manifolds mod <m>m</m> or mod <m>(L, m)</m>. In
+                particular, <em>whenever no questions of orientation arise, cells and spheres may be
+                understood mod 2.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 6 -->
+        <subsection xml:id="ch3-art-6">
+            <title/>
+            <p>
+                The absolute <m>M_1</m> consists of a finite number of non-intersecting
+                one-spheres (Jordan curves), the relative <m>M_1</m> of a certain number of
+                one-cells (Jordan arcs). The sum of their end
+                <!-- page 121 (PDF 137) -->
+                points is then <m>L</m>. For <m>n = 0, 1, 2</m>, there is no difference between
+                modular or non-modular manifolds. The absolute (orientable) <m>M_2</m> is merely
+                the homeomorph of a Riemann surface. A more interesting and practical example is
+                that of a <m>\sigma_{n+1}</m> or a convex polyhedral <m>E_{n+1}</m>. We will prove
+                the
+            </p>
+            <!-- Original: THEOREM. (unnumbered, small capitals) -->
+            <theorem xml:id="ch3-thm-convex-cell">
+                <statement>
+                    <p>
+                        The convex polyhedral cell <m>E_{n+1}</m> is an open <m>M_{n+1}</m> with
+                        its boundary <m>H_n</m> as regular manifold boundary. <m>H_n</m> itself is
+                        an absolute <m>M_n</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The proof, elementary for a <m>\sigma</m>, is somewhat more complicated for the
+                general convex polyhedral cell. Let <m>E_p</m> be one of its faces,
+                <m>S_{n-p+1}</m> a subspace of the <m>S_{n+1}</m> of <m>E_{n+1}</m>, meeting
+                <m>E_p</m> at a single point <m>A^p</m>. We can construct the first derived
+                <m>K'</m> of <m>E_{n+1}</m> with <m>A^p</m> as a vertex and with its vertices on
+                the cells of the star of <m>E_p</m> all on <m>S_{n-p+1}</m>. In particular, the
+                vertex <m>A^{n+1}</m> on <m>E_{n+1}</m> itself will also be on
+                <m>S_{n-p+1}</m>. As a consequence, the linked and transverse complexes of
+                <m>E_p</m> relatively to <m>\overline{E}_{n+1}</m> or <m>H_n</m> will be the same
+                as those of <m>A^p</m> relatively to their sections by <m>S_{n-p+1}</m>. These
+                sections form a convex <m>E_{n-p+1}</m> and its boundary, with <m>A^p</m> as a
+                vertex. Therefore we have reduced the situation to one of same type but with
+                <m>p = 0</m>.
+            </p>
+            <p>
+                To simplify matters we will then simply go back to the initial situation with
+                <m>E_p</m> replaced by <m>E_0 = A</m>. Now if <m>H'_n</m> is the first derived of
+                <m>H_n</m> induced by <m>K'</m>, <m>Tv(A)_H</m> is merely the star of <m>A</m>
+                relatively to <m>H'_n</m>, and <m>Lk(A)_H</m> is the boundary of <m>Tv</m>.
+                Project <m>Tv + Lk</m> from <m>A^{n+1}</m> onto an <m>S_n</m> meeting the straight
+                line <m>A^{n+1} A</m> at the single point <m>A</m>. The projection of the sum is the
+                closed star of a vertex of a <m>K_n</m> covering a region of <m>S_n</m>. Such a
+                closed star is readily shown to be a normal <m>E_n</m>. Hence the projection of
+                <m>Lk</m> is a sphere and so is <m>Lk</m> itself, since its structure is the same
+                as that of its projection.
+            </p>
+            <p>
+                Going back to the initial cell <m>E_p</m> it follows that <m>Lk(E_p)_H</m> is an
+                <m>H_{n-p-1}</m> and <m>Lk(E_p)_{\overline{E}_{n+1}}</m>, the join of
+                <m>Lk(E_p)_H</m> and <m>A^{n+1}</m> is then a normal cell. Since the cells are all
+                convex, they fulfill condition (a). According to what precedes, every cell of
+                <m>H_n</m> is then regular for <m>H_n</m>, semi-regular for
+                <m>\overline{E}_{n+1}</m>. This proves the theorem.
+            </p>
+            <!-- page 122 (PDF 138) -->
+            <!-- Original: COROLLARY. (unnumbered, small capitals) -->
+            <corollary xml:id="ch3-cor-6">
+                <statement>
+                    <p>
+                        For a simplicial or convex <m>K - L</m> the manifold conditions are reduced
+                        to (b), (the linked complexes are all spheres).
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                This makes it tempting to limit the whole theory to the simplicial or convex types.
+                Unfortunately, as we have already observed, the duals of such complexes are not
+                even convex in general.
+            </p>
+        </subsection>
+
+        <!-- Original: article 7 -->
+        <subsection xml:id="ch3-art-7">
+            <title/>
+            <p>
+                Various definitions of manifolds have been given equivalent to demanding that the
+                stars be ordinary cells (Poincaré
+                <xref ref="bibliography-poincare-2" text="custom">[2]</xref>, Brouwer
+                <xref ref="bibliography-brouwer-7" text="custom">[7]</xref>, Lefschetz
+                <xref ref="bibliography-lefschetz-5" text="custom">[5</xref>,<xref ref="bibliography-lefschetz-6" text="custom">6]</xref>),
+                but there is as yet no proof of the topological invariance of such manifolds.
+                Veblen <xref ref="bibliography-veblen-6" text="custom">[6]</xref> defines an
+                absolute manifold by the invariant requirement that every point possess a
+                neighborhood which is an <m>n</m>-cell. However no way is known of reducing this
+                condition to a property depending upon the mutual relations of the cells. All these
+                difficulties disappear when, following Alexander and more recently van Kampen
+                <xref ref="bibliography-kampen-3" text="custom">[3]</xref>, we base the definitions,
+                as above, on the combinatorial elements. In particular topological invariance of
+                the combinatorial manifolds has been proved by van Kampen
+                <xref ref="bibliography-kampen-3" text="custom">[3]</xref>.
+            </p>
+            <p>
+                In what may be called the strict combinatorial theory, i. e. with cells and spheres
+                derived from <m>\sigma</m>, <m>F(\sigma)</m>, by a series of elementary
+                subdivisions or their inverses, the definition of manifolds assumes an
+                exceptionally simple form, as shown recently by Alexander
+                <xref ref="bibliography-alexander-21" text="custom">[21]</xref>. For in that theory
+                regularity has to be imposed on the vertices alone and follows then for the other
+                cells.
+            </p>
+        </subsection>
+
+        <!-- Original: article 8 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-8">
+            <title>Elementary properties of regular or semi-regular cells</title>
+            <p>
+                From the relation between the star of <m>E_p</m> and <m>Lk(E_p)</m> plus the
+                properties of the joins of cells and spheres
+                (<xref ref="ch2-art-48" text="custom">Ch. II, Nos. 48</xref>,
+                <xref ref="ch2-art-49" text="custom">49</xref>) we find:
+            </p>
+            <!-- Original: I. (italic statement; the two alternatives are set one above the other in braces) -->
+            <proposition xml:id="ch3-prop-8-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        When <m>E_p</m> is
+                        <m>\left\{\begin{array}{l}\text{regular}\\ \text{semi-regular}\end{array}\right\}</m>
+                        its star is an
+                        <m>\left\{\begin{array}{l}E_n\\ E_n \text{ plus an } E_{n-1} \text{ of its boundary}\end{array}\right.</m>
+                        and the boundary of <m>E_n</m> is an <m>H_{n-1}</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                Since <m>Lk(E_p)</m>, <m>p \lt n</m>, is a <m>K_{n-p-1}</m> the highest dimension of
+                the cells incident with <m>E_p</m> is <m>n</m>, that is its star includes an
+                <m>n</m>-cell. Therefore
+            </p>
+            <!-- page 123 (PDF 139) -->
+            <!-- Original: II. -->
+            <proposition xml:id="ch3-prop-8-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        When <m>K</m> defines an absolute <m>M_n</m>, it is the sum of its closed
+                        <m>n</m>-cells. Similarly for the open <m>M_n</m> the sum being then
+                        <m>\overline{K - L}</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                When <m>E_{n-1}</m> is regular <m>Lk</m> is a zero-sphere, i. e. two points, each
+                corresponding to an incident <m>n</m>-cell. When it is semi-regular the complex is
+                a zero-cell or one point and there is just one incident <m>n</m>-cell.
+            </p>
+            <p>
+                Let now <m>p \lt n - 1</m>, with <m>E_p</m> regular or semi-regular. Any
+                <m>\sigma_{n-p-2}</m> of <m>Lk</m> has a symbol
+                <m>A^{p+1} \cdots A^{q-1} A^{q+1} \cdots A^n</m>, the cells
+                <m>E_p, E_{p+1}, \cdots</m> being mutually incident. If <m>q \lt n</m>,
+                <m>E_{q-1}</m> is a cell of the boundary of <m>E_{q+1}</m> which is an absolute
+                <m>M_q</m>; hence, by the property just brought out, <m>E_{q-1}</m> is a face of
+                two cells <m>E'_q</m>, <m>E''_q</m> of that <m>M_q</m>. If the vertices
+                <m>A'^q</m>, <m>A''^q</m> of <m>K'</m> on the two cells are inserted in the right
+                place in the symbol of <m>\sigma_{n-p-2}</m> we have two
+                <m>\sigma_{n-p-1}</m>'s of <m>Lk</m> incident with it. If <m>q = n</m> there may or
+                may not be two cells <m>E'_n</m>, <m>E''_n</m> incident with <m>E_{n-1}</m>, and
+                <m>Lk</m> is an absolute circuit when and only when the first circumstance always
+                occurs, that is, when and only when every <m>E_{n-1}</m> of the star of <m>E_p</m>
+                is regular. Therefore,
+            </p>
+            <!-- Original: III. -->
+            <proposition xml:id="ch3-prop-8-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        A regular <m>(n - 1)</m>-cell is incident with two <m>n</m>-cells, and when
+                        <m>E_p</m> is regular all the incident <m>(n - 1)</m>-cells have that
+                        property.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: IV. -->
+            <proposition xml:id="ch3-prop-8-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        A semi-regular <m>(n - 1)</m>-cell is incident with a single <m>n</m>-cell.
+                        When <m>E_p</m>, <m>p \lt n - 1</m>, is semi-regular it is a face of such
+                        an <m>(n - 1)</m>-cell, and conversely.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: V. -->
+            <proposition xml:id="ch3-prop-8-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        Whenever all cells of <m>K</m> are regular or semi-regular, the sum of the
+                        semi-regular cells is a subcomplex <m>L</m> of <m>K</m>, and <m>K - L</m>
+                        is an <m>M_n</m> with the regular boundary <m>L</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                When <m>Lk(E_p) = E_{n-p-1} + H_{n-p-2}</m>, a cell plus a sphere (its boundary),
+                the <m>(n - p - 2)</m>-cells on <m>H</m> are characterized by being incident with a
+                single <m>(n - p - 1)</m>-cell of <m>Lk</m>
+                (<xref ref="ch3-art-5" text="custom">No. 5c</xref>). Any one of them is then
+                necessarily of type <m>A^{p+1} \cdots A^{n-1}</m>, with <m>E_{n-1}</m> a cell of
+                the star of <m>E_p</m> and on the boundary of a single <m>n</m>-cell of <m>K</m>.
+                Hence <m>H</m> is the sum of the closed <m>(n - p - 2)</m>-cells of the linked
+                complex that are on <m>L</m> itself. <m>H</m> is therefore <m>Lk(E_p)_L</m>,
+                hence:
+            </p>
+            <!-- Original: VI. -->
+            <proposition xml:id="ch3-prop-8-6">
+                <title>VI</title>
+                <statement>
+                    <p>
+                        When <m>K</m> defines an <m>M_n</m> with regular boundary, the latter is an
+                        absolute <m>M_{n-1}</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- page 124 (PDF 140) -->
+            <p>
+                When <m>E_p</m> is regular or semi-regular its boundary <m>H_{p-1}</m> is an
+                <m>M_{p-1}</m>. Hence if <m>E_q</m> is a face of <m>E_p</m>, <m>Lk(E_q)_H</m> is an
+                <m>H_{p-q-2}</m>. It follows that <m>Lk(E_q)_{\overline{E}_p}</m> which is the join
+                of <m>H_{p-q-2}</m> and the vertex of <m>K'</m> on <m>E_p</m>, is a normal
+                <m>\overline{E}_{p-q-1}</m>. Therefore <m>E_q</m> is semi-regular for <m>E_p</m>.
+                Since <m>E_p</m> is regular for <m>E_p</m> we have
+            </p>
+            <!-- Original: VII. -->
+            <proposition xml:id="ch3-prop-8-7">
+                <title>VII</title>
+                <statement>
+                    <p>
+                        A regular or semi-regular <m>E_p</m> is an <m>M_p</m> having its boundary
+                        sphere for regular boundary.
+                    </p>
+                </statement>
+            </proposition>
+        </subsection>
+
+        <!-- Original: article 9 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-9">
+            <title>Invariance under subdivision. (Combinatorial invariance.)</title>
+            <!-- Original: THEOREM. (unnumbered, small capitals) -->
+            <theorem xml:id="ch3-thm-subdivision">
+                <statement>
+                    <p>
+                        If <m>E_p</m> of <m>K</m> is regular or semi-regular so is any cell of a
+                        simplicial subdivision of <m>K</m> which is on <m>E_p</m>, relatively to
+                        its complex.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The only simplicial subdivisions of a normal <m>K</m> that we undertake to consider
+                are its first derived <m>K'</m> or simplicial subdivisions of <m>K'</m>. Therefore
+                we have to consider the effect of passing from <m>K</m> to <m>K'</m>, then from
+                <m>K'</m> to any simplicial subdivision, or which is the same from a simplicial
+                <m>K</m> to any simplicial subdivision.
+            </p>
+            <p>
+                Since an <m>n</m>-simplex of a <m>K_n</m> is regular and since for an <m>M_1</m>
+                the theorem is obvious we may operate by double induction on <m>p</m> and
+                <m>n</m>. We assume then the theorem correct up to <m>n - 1</m>, and also for
+                <m>n</m> with cells of dimension <m>\gt p</m>, where <m>p \lt n</m>, and prove it
+                for <m>p</m> and <m>n</m>.
+            </p>
+            <p>
+                Let first <m>E'_p</m> of <m>K'</m> be on the regular cell <m>E_p</m> of <m>K</m>.
+                Since <m>Lk(E'_p)_{K'}</m> has the structure of a regular subdivision of
+                <m>Lk(E_p)_K</m>, and since the conditions for spheres are invariant under
+                subdivision, <m>Lk(E'_p)_{K'}</m> is a sphere like the other linked complex.
+                Moreover if <m>E'_p</m> is a face of <m>E'_q</m>, <m>E'_q</m> must be on
+                <m>E_r</m>, <m>r \gt p</m>, of <m>E_p</m>. Hence <m>E'_q</m> is regular by the
+                hypotheses of the induction so that <m>E'_p</m>, which is a <m>\sigma_p</m>,
+                fulfills all conditions for regularity.
+            </p>
+        </subsection>
+
+        <!-- Original: article 10 -->
+        <subsection xml:id="ch3-art-10">
+            <title/>
+            <p>
+                We will now consider a cell <m>E'_q</m>, <m>q \lt p</m>, of <m>K'</m> on
+                <m>E_p</m>, and use induction on <m>q</m>. We assume then that for dimensions
+                <m>\gt q</m> (and <m>\leq p</m>) the cells are regular. We have then
+                <m>E'_q = A^r A^{r+1} \cdots A^s A^t \cdots A^p</m>, where
+                <m>E_r, \cdots, E_p</m> are mutually incident. In the sequence
+                <m>r, \cdots, p</m>, there may be several gaps: we have explicitly indicated one
+                between <m>s</m> and <m>t</m>. The star of <m>E'_q</m> is the sum of the closed
+                <m>n</m>-cells:
+                <!-- page 125 (PDF 141) -->
+                <md>
+                    (A^0 \cdots) A^r A^{r+1} \cdots A^s (A^{s+1} \cdots A^{t-1}) A^t \cdots A^p (A^{p+1} \cdots A^n),
+                </md>
+                the parentheses being filled with vertices in all possible ways, such that the
+                <m>n + 1</m> cells of <m>K</m> corresponding to the total set are all mutually
+                incident. Then <m>Lk(E'_q)_{K'}</m> has the structure of a simplicial subdivision
+                of the sum of all closed <m>(n - q - 1)</m>-simplexes obtained by writing down
+                <em>all</em> vertices in parentheses. Let <m>K_{n-p-1}</m> be that sum. It is
+                obtained as follows: (a) Construct the complex <m>K^i</m> sum of all simplexes
+                obtained by filling in the <m>i</m>-th parenthesis, for example all simplexes
+                <m>(A^{s+1} \cdots A^{t-1})</m>. (b) Take the join <m>(K^1, K^2)</m> then the join
+                of that complex and <m>K^3</m> etc. To show that the ultimate complex, and hence
+                that <m>Lk(E'_q)_{K'}</m> is a sphere it is sufficient to show that every
+                <m>K^i</m> is a sphere. As for the last it is merely <m>Lk(E_p)_K</m>, which is a
+                sphere since <m>E_p</m> is a regular cell of <m>K</m>. Consider now any
+                <m>K^i</m>, for example the sum of all cells <m>(A^{s+1} \cdots A^{t-1})</m>. Let
+                <m>H_{t-1}</m> be the boundary sphere of <m>E_t</m>, or rather the complex into
+                which it is decomposed by the cells of <m>K'</m> on it. Then <m>K^i</m> is the
+                homeomorph of <m>Lk(E_s)_{H_{t-1}}</m> (its substitute in the sense of
+                <xref ref="ch3-art-4" text="custom">No. 4</xref> for a simplicial complex). Since
+                <m>H_{t-1}</m> is an <m>M_{t-1}</m>, <m>K^i</m> is a sphere.
+            </p>
+            <p>
+                We have then shown that <m>Lk(E'_q)_{K'}</m> is a sphere. Now if <m>E'_r</m> of
+                <m>K'</m> is a cell of the star of <m>E'_q</m>, it is on <m>E_p</m> or else on
+                some cell of the star of <m>E_p</m>. Hence by the various hypotheses governing our
+                induction, <m>E'_r</m> is regular. It follows as before that <m>E'_p</m> is
+                regular.
+            </p>
+        </subsection>
+
+        <!-- Original: article 11 -->
+        <subsection xml:id="ch3-art-11">
+            <title/>
+            <p>
+                To complete the proof we have to establish invariance when we pass from any
+                simplicial <m>K</m> to any simplicial subdivision <m>K^0</m>. Actually we shall
+                prove the same result for the case where <m>K</m>, <m>K^0</m> are convex.
+            </p>
+            <p>
+                Let <m>E^0_q</m> of <m>K^0</m> be on <m>E_p</m> of <m>K</m>. The star of
+                <m>E^0_q</m> relatively to <m>K^0</m> is made up of cells that are on those of the
+                star of <m>E_p</m> relatively to <m>K</m>, i. e. of cells that are subdivisions of
+                regular cells of <m>K</m>. Since the cells of <m>K^0</m> are convex, referring to
+                <xref ref="ch3-art-6" text="custom">No. 6</xref> we find that we merely have to
+                show that <m>Lk(E^0_q)_{K^0}</m> is an <m>H_{n-q-1}</m>. Now we have shown
+                (<xref ref="ch1-art-61" text="custom">Ch. I, No. 61</xref>) that <m>K</m> and
+                <m>K^0</m> have a common subdivision by section <m>K^1</m>, obtained
+                <!-- page 126 (PDF 142) -->
+                by successive sections of cells one at a time. We shall then compare <m>K^1</m>
+                with <m>K</m> and <m>K^0</m>, and this will yield the required result.
+            </p>
+            <p>
+                Let us first assume that <m>K^1</m> is obtained from <m>K</m> by section of the
+                single cell <m>E_p</m>. The operation consists in introducing a new convex
+                <m>E'_{p-1}</m> on <m>E_p</m>, whose faces are faces of <m>E_p</m>;
+                <m>E'_{p-1}</m> disconnects <m>E_p</m> into two new convex cells <m>E'_p</m>,
+                <m>E''_p</m> and <m>E_p</m> is replaced by <m>E'_p + E''_p + E'_{p-1}</m>. The
+                first derived <m>K'^1</m> of <m>K^1</m> is to have the same vertices as <m>K'</m>
+                on all cells common to <m>K</m> and <m>K^1</m>. The effect on the linked complexes
+                is as follows: (<m>\alpha</m>) For the cells common to <m>K</m> and <m>K^1</m>,
+                <m>Lk</m> is either unchanged, or if it is, the new <m>Lk</m> has the same
+                structure as the old (for cells that are faces of <m>E_p</m> but not of
+                <m>E'_{p-1}</m>), or else the structure of a subdivision of the old (for the faces
+                of <m>E'_{p-1}</m>). (<m>\beta</m>) Since the stars of <m>E'_p</m>, <m>E''_p</m> as
+                to <m>K^1</m> and of <m>E_p</m> as to <m>K</m> coincide except for the
+                <m>p</m>-cells themselves, their <m>Lk</m>'s are the same. (<m>\gamma</m>) As for
+                <m>E'_{p-1}</m>, if <m>A'</m>, <m>A''</m> are the new vertices of <m>K'^1</m> on
+                <m>E'_p</m>, <m>E''_p</m> we verify directly, with <m>Lk = Lk(E_p)</m>,
+                <md>
+                    Lk(E'_{p-1})_{K^1} = (A', Lk) + (A'', Lk),
+                </md>
+                <!-- The first A of this display is printed upright (PDF 142); written as the italic A' of the text. -->
+                the two terms at the right having only <m>Lk</m> as common subcomplex. In
+                particular if <m>E_p</m> is regular it follows from
+                <xref ref="ch2-art-48" text="custom">Ch. II, Nos. 48</xref>,
+                <xref ref="ch2-art-49" text="custom">49</xref>, that <m>Lk(E'_{p-1})_{K^1}</m> is
+                an <m>H_{n-p}</m>.
+            </p>
+            <p>
+                Let now <m>K^1</m> be the same as before, and <m>E_p</m> regular. As we take
+                repeated sections it follows from (<m>\alpha</m>), (<m>\beta</m>),
+                (<m>\gamma</m>) that only spheres appear among the <m>Lk</m>'s of the cells on
+                <m>E_p</m>. Hence the <m>Lk</m>'s of the cells of <m>K^1</m> on <m>E_p</m> are all
+                spheres.
+            </p>
+            <p>
+                Compare now <m>K^0</m> with <m>K^1</m>. The cell <m>E^0_q</m> being as before a
+                cell of <m>K^0</m> on <m>E_p</m>, the repeated application of (<m>\alpha</m>),
+                (<m>\beta</m>) as between <m>K^0</m> and its sections, shows that the <m>Lk</m> of
+                some <m>q</m>-cell of <m>K^1</m> on <m>E^0_q</m>, and hence on <m>E_p</m>, will
+                have the structure of a subdivision of <m>Lk(E^0_q)</m>. Hence by the above, the
+                latter is a sphere. This completes the proof of our theorem for regularity.
+            </p>
+            <p>
+                The treatment of semi-regular cells differs from the preceding merely in
+                insignificant details and need not be taken up here, the more so since it has no
+                application in the sequel.
+            </p>
+            <!-- page 127 (PDF 143) -->
+            <!-- Original: REMARK. (small capitals) -->
+            <remark xml:id="ch3-remark-11">
+                <p>
+                    From this point on wherever convenient we shall be free to replace <m>K</m> by
+                    any simplicial subdivision, or which is the same, to assume that it is already
+                    simplicial. It will be observed that as much follows already from invariance
+                    under regular subdivision, without the discussion of the present number.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 12 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-12">
+            <title>Orientation</title>
+            <p>
+                It follows from <xref ref="ch3-art-8" text="custom">No. 8</xref>,
+                <xref ref="ch3-prop-8-2" text="custom">II</xref> and
+                <xref ref="ch3-prop-8-3" text="custom">III</xref>, that when <m>M = K - L</m> is
+                connected it is a simple circuit. When <m>M</m> consists of <m>q \gt 1</m>
+                connected sets the subcomplex of <m>K</m> corresponding to each is a simple
+                circuit.
+            </p>
+            <p>
+                <m>M</m> is <em>orientable</em> whenever each of the <m>q</m> connected subsets is
+                orientable mod <m>L</m>, <em>non-orientable</em> otherwise. It is
+                <em>normally</em> oriented whenever each circuit has been so oriented that its
+                fundamental <m>n</m>-cycle is <m>\pm</m> the sum of its oriented <m>n</m>-cells, or
+                (which is the same thing) in such fashion that the sum of the <m>n</m>-cells is a
+                chain whose boundary consists only of cells of <m>L</m>. That chain is temporarily
+                designated also by <m>M_n</m>.
+            </p>
+            <p>
+                Normal orientation in the orientable case is possible in <m>2^q</m> ways. Each mode
+                of normally orienting <m>M_n</m> is determined by assigning an <em>indicatrix</em>
+                on every one of the <m>q</m> circuits, that is an oriented simplex on one cell of
+                some simplicial subdivision of the circuit, or rather of the closure of the sum of
+                its cells, which is an <m>n</m>-complex. This being done, we can determine whether
+                any particular oriented <m>\sigma_n</m> on <m>K</m>, which is on a simplicial
+                subdivision, is oriented concordantly with <m>K</m>, or oppositely to it: We simply
+                compare its orientation with that of the carrying <m>n</m>-cell of <m>K</m>.
+            </p>
+            <!-- Original: italic statement without heading -->
+            <proposition xml:id="ch3-prop-12">
+                <statement>
+                    <p>
+                        If <m>M_n</m> is orientable and its boundary <m>L</m> is regular, it is
+                        likewise orientable. In that case <m>F(M_n)</m> is merely the latter
+                        normally oriented.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                This follows at once from the fact that <m>F(M_n)</m> is a chain without boundary,
+                the sum of the <m>(n - 1)</m>-cells of <m>L</m> each taken with a coefficient
+                <m>\pm 1</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 13 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-13">
+            <title>The duals of the regular or semi-regular cells</title>
+            <p>
+                Let the cell <m>E_p</m> of <m>K</m> be regular. We have seen
+                (<xref ref="ch3-art-5" text="custom">No. 5</xref>) that
+                <m>Tv(E_p) = E^*_{n-p}</m>, a combinatorial cell, the dual of <m>E_p</m>.
+                <m>E^*_{n-p}</m> is
+                <!-- page 128 (PDF 144) -->
+                the sum of all simplexes <m>A^p A^q \cdots A^s</m>, such that
+                <m>E_p, E_q, \cdots, E_s</m> are mutually incident cells of <m>K</m>. The boundary
+                of <m>E^*_{n-p}</m> is a sphere<mdash/>the linked complex <m>Lk(E_p)</m>.
+            </p>
+            <p>
+                Let <m>\sigma = A^q \cdots A^s</m> be an arbitrary cell of <m>Lk</m>. It is
+                uniquely determined by the mutually incident cells <m>E_p, E_q \cdots, E_s</m>, and
+                conversely <m>\sigma</m> determines that set uniquely. Therefore <m>Lk</m> is the
+                sum of cells such as <m>\sigma</m>. On the other hand <m>\sigma</m> is also a
+                component of the uniquely determined dual cell <m>E^*_{n-q}</m> of <m>E_q</m>, and
+                all components <m>\sigma</m> of such dual cells are cells of <m>Lk</m>. Therefore
+                <em><m>Lk</m> is the sum of the duals of the cells of the star of
+                <m>E_p (\neq E_p)</m>.</em> The components of any two such duals are
+                distinct<mdash/>hence no two of them meet. Their sum is closed, since it is the
+                complex <m>Lk</m>. Therefore the <m>E^*_{n-q}</m>'s are the cells of a complex
+                <m>Lk^*(E_p)</m>. Since each cell of the latter is an exact sum of cells of
+                <m>Lk</m> (such as <m>\sigma</m>), it has <m>Lk</m> as subdivision. This
+                subdivision is in fact regular, for <m>Lk</m> has one and only one vertex on each
+                cell of <m>Lk^*</m>. The boundary of <m>E^*_{n-q}</m> is <m>Lk(E_q)</m>, i. e. an
+                <m>(n - q - 1)</m>-sphere. Therefore each closed cell of the new complex is the join
+                of a point and a sphere and hence that new complex is normal.
+            </p>
+            <p>
+                The situation is essentially the same when <m>E_p</m> is semi-regular. The closed
+                dual <m>\overline{Tv} = \overline{\mathfrak{E}}_{n-p}</m> is not a cell however but
+                the join of a point with a cell and its boundary sphere, hence <m>\mathfrak{E}</m>
+                is the sum of two cells <m>E'^*_{n-p}</m> and <m>E''^*_{n-p-1}</m>, where the first
+                is on <m>K - L</m> and the second on <m>L</m>. If <m>E_q</m> is regular
+                <m>E^*_{n-q}</m> is again a cell on the linked complex, but the linked complex is
+                the sum of these cells plus the cells <m>E'^*</m>, <m>E''^*</m>, corresponding to
+                the semi-regular cells of the star of <m>E_p</m>. There results once more an
+                <m>Lk^*</m> whose regular subdivision is <m>Lk</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 14 -->
+        <subsection xml:id="ch3-art-14">
+            <title/>
+            <!-- Original: THEOREM I. (the alternatives are set one above the other in braces) -->
+            <theorem xml:id="ch3-thm-14-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The linked complex of a
+                        <m>\left\{\begin{array}{l}\text{regular}\\ \text{semi-regular}\end{array}\right\}</m>
+                        <m>E_p</m> is an
+                        <m>\left\{\begin{array}{l}\text{absolute } M_{n-p-1}\\ M_{n-p-1} \text{ with regular boundary}\end{array}\right\}</m>
+                        and this property is equivalent with condition
+                        <m>\left\{\begin{array}{l}\text{b}\\ \text{c}\end{array}\right\}</m> of
+                        <xref ref="ch3-art-5" text="custom">No. 5</xref> for
+                        <m>\left\{\begin{array}{l}\text{regular}\\ \text{semi-regular}\end{array}\right\}</m>
+                        cells, as applied to the cells of the star of <m>E_p</m> other than
+                        <m>E_p</m> itself.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 129 (PDF 145) -->
+            <!-- Original: THEOREM II. -->
+            <theorem xml:id="ch3-thm-14-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Invariance under the inverse of subdivision (cell annexion): <m>E_p</m> is
+                        <m>\left\{\begin{array}{l}\text{regular}\\ \text{semi-regular}\end{array}\right\}</m>
+                        whenever the cells of dimension <m>\geq p</m>, of a subdivision on its star
+                        are all
+                        <m>\left\{\begin{array}{l}\text{regular}\\ \text{regular or semi-regular with some of the latter type on } E_p \text{ itself.}\end{array}\right.</m>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                These two propositions will be proved simultaneously. Their verification both for
+                <m>n = 1</m> and that of <xref ref="ch3-thm-14-1" text="custom">Th. I</xref> for
+                <m>p = n - 1</m> is trivial. We assume then that both hold for dimensions
+                <m>\lt n</m>, also that <xref ref="ch3-thm-14-1" text="custom">Th. I</xref> holds
+                for <m>n</m> and <m>q</m>-cells (<m>q \gt p</m>) and prove them for <m>n</m> and
+                <m>p</m>.
+            </p>
+            <p>
+                If <m>K</m> is replaced by its first derived <m>K'</m>, and <m>E'_p</m> is a cell of
+                <m>K'</m> on <m>E_p</m>, <m>Lk(E'_p)_{K'}</m> has the structure of a first derived
+                of <m>Lk(E_p)_K</m>. Since we may assume <m>p \lt n</m>, to prove
+                <xref ref="ch3-thm-14-1" text="custom">Th. I</xref>, under the hypotheses of the
+                induction for <xref ref="ch3-thm-14-2" text="custom">Th. II</xref>, we may replace
+                the second linked complex by the first. In essence this means that to establish
+                <xref ref="ch3-thm-14-1" text="custom">Th. I</xref> we may take <m>K</m>
+                simplicial.
+            </p>
+            <p>
+                Under the circumstances the cells of <m>K'</m> that are on <m>Lk(E_p)</m> and meet
+                <m>E^*_{n-q}</m> of <m>Lk^*</m> (the complex thus designated in
+                <xref ref="ch3-art-13" text="custom">No. 13</xref>) at a single point, necessarily
+                <m>A^q</m>, are all of type <m>A^r \cdots A^s A^q</m>, the cells
+                <m>E_p, E_r, \cdots, E_s, E_q</m> being mutually incident. The sum of the cells
+                <m>A^r \cdots A^s</m> is the linked complex of the face <m>E_p</m> of the simplex
+                <m>E_q</m> relatively to its boundary <m>H_{q-1}</m> and therefore they constitute
+                a <m>(q - p - 2)</m>-sphere. But the sum in question is also the linked complex of
+                <m>E^*_{n-q}</m> relatively to <m>Lk^*</m>. Hence the linked complexes of the cells
+                of <m>Lk^*</m> relative to <m>Lk^*</m> are all spheres. The boundaries of these
+                cells have for regular subdivisions the complexes <m>Lk(E_q)_K</m>, where
+                <m>E_q</m> is a cell of the star of <m>E_p</m> (here <m>\neq E_p</m>) and hence
+                they are absolute manifolds under the hypotheses of the induction. Thus all
+                conditions for regularity are fulfilled and <m>Lk</m> is an absolute
+                <m>M_{n-p-1}</m>. Conversely when that is the case, and since
+                <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> holds for <m>Lk</m> under the
+                hypotheses of the induction, <m>Lk^*</m> is also an absolute <m>M_{n-p-1}</m>.
+                Therefore the boundaries of its cells are spheres, and as they are the linked
+                complexes of the cells of the star of <m>E_p</m>, condition (b) of
+                <xref ref="ch3-art-5" text="custom">No. 5</xref> is fulfilled for that star. This
+                completes the proof of <xref ref="ch3-thm-14-1" text="custom">Th. I</xref> for
+                regular cells.
+            </p>
+        </subsection>
+
+        <!-- page 130 (PDF 146) -->
+        <!-- Original: article 15 -->
+        <subsection xml:id="ch3-art-15">
+            <title/>
+            <p>
+                Regarding <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> we first take for
+                subdivision of <m>K</m> its first derived <m>K'</m> and <m>p = n</m>. Let
+                <m>A^n</m> be a vertex of <m>K'</m> on <m>E_n</m> of <m>K</m>. Then
+                <m>Lk(A^n)_{K'}</m> has for structure that of a first derived of the complex into
+                which <m>K'</m> decomposes <m>F(E_n)</m>. Since <m>A^n</m> must be regular that
+                linked complex is an absolute <m>M_{n-1}</m> by
+                <xref ref="ch3-thm-14-1" text="custom">Th. I</xref>, and therefore under the
+                hypotheses of the induction this is also true for <m>F(E_n)</m>, hence, by
+                <xref ref="ch3-def-5-2" text="custom">II</xref> of
+                <xref ref="ch3-art-5" text="custom">No. 5</xref>, <m>E_n</m> is regular. When we
+                pass from a subdivision of <m>K'</m> back to <m>K'</m> in case <m>p = n</m>, the
+                preceding result holds <em>a priori</em> since <m>K'</m> is simplicial. Therefore
+                <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> is proved for <m>p = n</m>
+                and regularity.
+            </p>
+            <p>
+                Let us now take <m>p \lt n</m> and suppose that
+                <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> (for regularity) has been
+                proved for all cells of dimension <m>\gt p</m>. Then under our hypotheses all cells
+                of the star of <m>E_p</m> are regular. We take again <m>K'</m> as the subdivision.
+                If <m>E'_p</m> is a cell of <m>K'</m> on <m>E_p</m>, <m>Lk(E'_p)_{K'}</m> has the
+                structure of a first derived of <m>Lk(E_p)_K</m>. Hence the latter, like the
+                former, is an <m>(n - p - 1)</m>-sphere, so that condition Ib, of
+                <xref ref="ch3-art-5" text="custom">No. 5</xref> for regularity is verified.
+            </p>
+            <p>
+                Let now <m>E'_{n-p} = A^p A^{p+1} \cdots A^n</m> be a cell of <m>K'</m>, component
+                of the dual of <m>E_p</m>. The <m>n</m>-cells of its star are of type
+                <m>(A^0 \cdots A^{p-1}) A^p \cdots A^n</m>, where the parenthesis represents a
+                component of <m>F(E_p)</m>. Hence <m>F(E_p)</m> has for first derived a complex
+                whose structure is the same as for <m>Lk(E'_{n-p})_{K'}</m>. Since
+                <m>E'_{n-p}</m> is on the star of <m>E_p</m>, it is a regular cell of <m>K'</m>.
+                Therefore the linked complex just named is an absolute manifold. From our hypothesis
+                follows then that <m>F(E_p)</m> is also an absolute manifold. Thus Ia of
+                <xref ref="ch3-art-5" text="custom">No. 5</xref> is likewise fulfilled and
+                <m>E_p</m> is regular.
+            </p>
+            <p>
+                We have thus proved <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> for
+                regularity when we pass from <m>K'</m> to <m>K</m>. Let now <m>K^0</m> be another
+                simplicial subdivision of <m>K</m>. Since it is also a subdivision of <m>K'</m>, it
+                is sufficient to prove our theorem for annexion from <m>K^0</m> to <m>K'</m>, hence
+                for annexion from any simplicial subdivision <m>K^0</m> of a simplicial <m>K</m>
+                back to <m>K</m>. Under the hypotheses of the induction all that is necessary is to
+                show that <m>Lk(E_p)</m> is a sphere. But as an incident result in
+                <xref ref="ch3-art-11" text="custom">No. 11</xref>, we have shown that if
+                <m>E^0_p</m> of <m>K^0</m> is on <m>E_p</m>, <m>Lk(E^0_p)_{K^0}</m> and
+                <m>Lk(E_p)_K</m> have subdivisions
+                <!-- page 131 (PDF 147) -->
+                whose structure is the same. Since the first is a sphere this is likewise the case
+                for the second. This completes the proof of
+                <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> for regularity.
+            </p>
+            <p>
+                The modifications for semi-regularity are again wholly secondary and need not be
+                taken up separately.
+            </p>
+            <p>
+                Combining the theorem of <xref ref="ch3-thm-subdivision" text="custom">No. 9</xref>
+                and <xref ref="ch3-thm-14-2" text="custom">Th. II</xref> of the present number we
+                have:
+            </p>
+            <!-- Original: THEOREM III. -->
+            <theorem xml:id="ch3-thm-15-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        In order that <m>K - L</m> be a manifold it is necessary and sufficient that
+                        some subdivision of it be a manifold.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: An alternative definition of manifolds. (italic run-in heading) -->
+            <paragraphs xml:id="ch3-alternative-definition">
+                <title>An alternative definition of manifolds</title>
+                <p>
+                    The preceding result suggests the following procedure for defining the manifold
+                    <m>K - L</m>: Introduce regular cells for a simplicial <m>K</m> by means of the
+                    conditions of <xref ref="ch3-art-5" text="custom">No. 5</xref>, of which Ia is
+                    naturally satisfied. There follows the definition of the manifold for the
+                    simplicial case. When <m>K - L</m> is not simplicial, it is to be an <m>M</m>
+                    by definition whenever <m>K' - L</m> is an <m>M</m> (<m>K'</m> = the first
+                    derived of <m>K</m> as usual).
+                </p>
+            </paragraphs>
+        </subsection>
+
+        <!-- Original: article 16 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-16">
+            <title>The dual complex</title>
+            <p>
+                Let <m>E_p</m> be a cell of the manifold <m>K - L</m>. Any cell <m>E_q</m> of its
+                star is regular and has boundary points <em>not</em> on <m>L</m>. Since <m>L</m> is
+                a closed set <m>E_q</m> has points not on it, and since <m>L</m> is an exact sum of
+                cells of <m>K</m>, <m>E_q</m> is a cell of <m>K - L</m>. Thus the total star of
+                <m>E_p</m> is on <m>K - L</m>.
+            </p>
+            <p>
+                Since <m>E_p</m> and all cells of its star are regular they all have duals which are
+                cells, and since <m>E^*_{n-p}</m> (the dual cell of <m>E_p</m>) is on the star, it
+                is also on <m>K - L</m>. Furthermore
+                <!-- The bar over the first E is broken but visible at 600 dpi (PDF 147). -->
+                <md>
+                    \overline{E}^*_{n-p} = E^*_{n-p} + K^*_{n-p-1},
+                </md>
+                where the last complex is the sum of the duals of the cells of the star
+                <m>\neq E_p</m>.
+            </p>
+            <p>
+                Consider the sum <m>K^*</m> of all duals of cells of <m>K - L</m>. It has the
+                following properties:
+            </p>
+            <p>
+                (a) <em>No two of its cells meet.</em> For let them be <m>E^*_{n-p}</m> and
+                <m>E^*_{n-q}</m>, <m>q \geq p</m>. They are respectively on the stars of <m>E_p</m>
+                and <m>E_q</m> of <m>K</m>. Hence they can meet only if <m>E_q</m> belongs to the
+                star of <m>E_p</m>. But in that case <m>E^*_{n-q}</m> belongs to
+                <m>F(E^*_{n-p})</m> and hence does not meet <m>E^*_{n-p}</m> itself.
+            </p>
+            <!-- page 132 (PDF 148) -->
+            <p>
+                (b) <em>Every cell of <m>F(E^*_{n-p})</m> is a cell of <m>K^*</m>.</em> For that
+                boundary is precisely <m>K^*_{n-p-1}</m>, the sum of the duals of the cells of the
+                star of <m>E_p</m> other than <m>E_p</m>.
+            </p>
+            <p>
+                (c) <em>The boundary of every cell of <m>K^*</m> is a sphere which is an absolute
+                manifold.</em> For the first derived of <m>K^*_{n-p-1}</m> is <m>Lk(E_p)</m>, which
+                is both a sphere and an absolute manifold since <m>E_p</m> is regular. It follows
+                that <m>K^*_{n-p-1}</m> is likewise a sphere and also an absolute manifold
+                (<xref ref="ch3-thm-14-2" text="custom">No. 14, Th. II</xref>).
+            </p>
+            <!-- Original: Fig. 13. -->
+            <figure xml:id="ch3-fig-13">
+                <caption/>
+                <image source="ch3-figure-13" width="60%">
+                    <description>
+                        <p>
+                            A polygonal region with a thick outline (the boundary L), divided by
+                            thin straight lines into polygonal two-cells. Over it the dual complex
+                            is drawn in dashed lines: small circles as its vertices, joined by
+                            dashed segments that cross the thin interior lines, making a connected
+                            dashed graph inside the region that does not reach the outline.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <p>
+                Since <m>E^*_{n-p}</m> is the join of a point and its boundary sphere, it is
+                normal.
+                <!-- The minus sign in this subscript is too faint to see (PDF 148); read n - p. --> Hence the preceding properties imply
+            </p>
+            <p>
+                (d) <em><m>K^*</m> is a closed normal complex.</em>
+            </p>
+            <p>
+                This closed complex is called the <em>dual</em> of the open complex <m>K - L</m>.
+                <xref ref="ch3-fig-13" text="custom">Fig. 13</xref> illustrates the case
+                <m>n = 2</m>, with the perimeter of the polygon as <m>L</m>.
+            </p>
+            <p>
+                Thus the duality relationship takes place here between the <em>open</em> complex
+                <m>K - L</m> and the ordinary or <em>closed</em> complex <m>K^*</m>. Exception
+                must be made of course when <m>L = 0</m> and <m>K</m> is an absolute <m>M_n</m>.
+                Then both are closed and <m>K^*</m> becomes Poincaré's dual,
+                <xref ref="bibliography-poincare-3" text="custom">[3]</xref>, which he called
+                <q>polyèdre réciproque</q>. The derivation of the duality relations and
+                <!-- page 133 (PDF 149) -->
+                a good part of the intersection theory to be taken up in Ch. IV
+                <!-- XREF: Ch. IV (entry ch4) -->
+                rest on the properties of dual complexes.
+            </p>
+        </subsection>
+
+        <!-- Original: article 17 -->
+        <subsection xml:id="ch3-art-17">
+            <title/>
+            <p>
+                The justification of the term <q>dual</q> is found in a certain symmetry between
+                <m>K - L</m> and <m>K^*</m> relatively to <m>K'</m>. For any vertex,
+                <m>A^{ip}</m>, of <m>K - L</m> is the unique vertex of <m>K'</m> on the cell
+                <m>E^{*i}_{n-p}</m> of <m>K^*</m>. Designate it then by <m>A^{*i,n-p}</m>. As a
+                result each cell of <m>K'</m> on <m>K^*</m> will have a new symbol consisting of
+                <m>A^*</m>'s in the reverse order from that of the corresponding <m>A</m>'s. Now a
+                component cell of the cell <m>E_p</m> of <m>K - L</m> was of type
+                <m>A^r \cdots A^p</m>. Its new symbol will be
+                <m>A^{*n-p} \cdots A^{*n-r}</m>. This shows clearly that <m>E_p</m> is the dual of
+                its dual <m>E^*_{n-p}</m> relatively to <m>K'</m>. <em>Thus the cells of
+                <m>K - L</m> and <m>K^*</m> are one another's duals relatively to <m>K'</m>.</em>
+                The cells of the latter complex whose sum is <m>K^*</m> are the cells of a first
+                derived complex <m>K'^*</m> of <m>K^*</m>. The symmetrical relationship is thus
+                made apparent.
+            </p>
+        </subsection>
+
+        <!-- Original: article 18 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-18">
+            <title>The neighborhood of <m>L</m> when <m>K - L</m> is a manifold</title>
+            <p>
+                Let <m>N</m> be the <m>K'</m>-neighborhood of <m>L</m>. It follows from the
+                properties of the cells of <m>K'</m> that if one of them has all its vertices on
+                <m>L</m> it is on <m>L</m>. Therefore <m>N</m> is a normal neighborhood
+                (<xref ref="ch2-art-21" text="custom">Ch. II, No. 21</xref>). We denote its
+                boundary by <m>\Phi</m>, and as we shall see, <m>N</m> and <m>\Phi</m> are in a
+                remarkable relation to <m>K - L</m> and <m>K^*</m>.
+            </p>
+            <p>
+                Any cell of <m>K^*</m> is a sum of cells of <m>K'</m> of type
+                <m>\sigma = A^p \cdots A^q</m>, where if <m>E_p, \cdots, E_q</m> are the associated
+                mutually incident cells, they are all cells of <m>K - L</m>.
+                <m>\overline{\sigma}</m> being on the star of <m>E_p</m>, is then wholly on
+                <m>K - L</m>. Conversely if <m>\overline{\sigma}</m> is on <m>K - L</m>,
+                <m>\sigma</m> is a component of a <m>Tv(E_p)</m> where <m>E_p</m> is a cell of
+                <m>K - L</m> and hence regular. Therefore <m>Tv = E^*_{n-p}</m>, and hence
+                <m>\sigma</m> is a component of the cell <m>E^*_{n-p}</m> of <m>K^*</m>. Therefore
+                <m>K - K^*</m> consists of all cells of <m>K'</m> with a vertex on <m>L</m>, or
+                <m>K - K^* = N</m>.
+            </p>
+            <p>
+                Let now <m>\sigma</m> be a cell of <m>\Phi</m>. It must be a face of a cell of
+                <m>K'</m> with a single vertex on <m>L</m>. Let <m>A^r</m> be that vertex,
+                <m>E_r</m> the corresponding cell of <m>K</m>. <m>E_r</m> must be a cell of
+                <m>L</m>, since its point <m>A^r</m> is on <m>L</m>. It is also incident with the
+                cells <m>E_p, \cdots, E_q</m>. Since <m>E_p</m> is not on <m>L</m>, <m>E_r</m> can
+                only be a boundary cell of <m>E_p</m>, <m>r \lt p</m>, and the cell of which
+                <m>\sigma</m> is a face, is <m>A^r A^p \cdots A^q</m>.
+                <!-- page 134 (PDF 150) -->
+                This implies that <m>E_p</m>, to whose dual <m>E^*_{n-p}</m>, the cell
+                <m>\sigma</m> belongs, has a vertex on <m>L</m>. Thus <m>\sigma</m> is a cell of
+                <m>K'</m>, component of the dual of a cell of <m>K - L</m> having a vertex on
+                <m>L</m>. Conversely if <m>\sigma</m> is of this nature, and if <m>A^0</m> is a
+                vertex of <m>E_p</m> on <m>L</m>, <m>\sigma</m> is a face of the cell
+                <m>A^0 A^p \cdots A^q</m> of <m>K'</m> having the single vertex <m>A^0</m> on
+                <m>L</m> and <m>\sigma</m> as its opposite face. Hence <m>\sigma</m> belongs to
+                <m>\Phi</m>.
+            </p>
+            <p>
+                Combining our results we have:
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch3-thm-neighborhood">
+                <statement>
+                    <p>
+                        The <m>K'</m>-neighborhood of <m>L</m> coincides with <m>K - K^*</m>. Its
+                        boundary is the sum of the duals of the cells of <m>K - L</m> that have at
+                        least one vertex on <m>L</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: REMARK. -->
+            <remark xml:id="ch3-remark-18">
+                <p>
+                    Since the manifold conditions are invariant under subdivision, when we consider
+                    neighborhoods we are free to replace at any time <m>K</m> by a subdivision. We
+                    shall take advantage of this by assuming wherever need be that <m>K</m> is
+                    simplicial and that the <m>K</m>-neighborhood of <m>L</m> is normal.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 19 -->
+        <subsection xml:id="ch3-art-19">
+            <title/>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch3-thm-19">
+                <statement>
+                    <p>
+                        When <m>K^* - \Phi</m> is not vacuous it is an <m>M_n</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The assumption <m>K^* - \Phi \neq 0</m> is equivalent to assuming that <m>K</m>
+                has at least one vertex not on <m>L</m>. This being granted we take a maximal
+                connected subset of <m>K - L</m> having at least one vertex and all that is
+                necessary is to show that the part of <m>K^*</m> on that subset behaves as
+                asserted. Practically this means that we merely need to prove the theorem under the
+                additional restrictions that <m>K - L</m> is connected and has at least one
+                vertex.
+            </p>
+            <p>
+                Let <m>K'^* = K' - N =</m> the first derived of <m>K^*</m> induced by <m>K'</m>.
+                By <xref ref="ch3-thm-14-2" text="custom">Th. II of No. 14</xref> it is sufficient
+                to show that <m>K'^*</m> is an <m>M_n</m> with the boundary <m>\Phi</m>.
+            </p>
+            <p>
+                Now if <m>E'_p</m> is a cell of <m>K'^* - \Phi</m> so is every cell <m>E'_q</m> of
+                its star. For it cannot be a cell of <m>\Phi</m>, since <m>\Phi</m> is closed and
+                with <m>E'_q</m> every cell of its boundary, hence also <m>E'_p</m>, must be a cell
+                of <m>\Phi</m>. Since <m>K' - L</m> is a manifold <m>E'_p</m> is a regular cell of
+                <m>K'</m>. As a consequence of the preceding property however it is likewise a
+                regular cell of <m>K'^*</m>. This proves our theorem.
+            </p>
+        </subsection>
+
+        <!-- Original: article 20 -->
+        <subsection xml:id="ch3-art-20">
+            <title/>
+            <p>
+                Suppose now that <m>K</m> is simplicial and that the <m>K</m>-neighborhood of
+                <m>L</m> is normal. Then it is possible to proceed a step
+                <!-- page 135 (PDF 151) -->
+                further. For let <m>\Phi^*</m> be the subcomplex of <m>K^*</m> coincident with
+                <m>\Phi</m>, or the decomposition of the point-set <m>\Phi</m> into a sum of cells
+                of <m>K^*</m>. I say that now <em><m>K^*</m> has <m>\Phi^*</m> for regular
+                boundary.</em> For let <m>E^*_{n-p}</m> be a cell of <m>\Phi^*</m>, <m>E_p</m> its
+                dual, <m>A^p</m> the vertex of <m>K'</m> on it. <m>E_p</m> is a simplex of
+                <m>K - L</m> with some, but not all of its vertices on <m>L</m>. Hence
+                <m>E_p = \sigma_q \sigma_{p-q-1}</m>, where <m>\sigma_q</m> has no vertices on
+                <m>L</m> and <m>\sigma_{p-q-1}</m> is on <m>L</m>. Let <m>H_{p-1}</m> be the
+                boundary of <m>E_p</m> as decomposed into cells by <m>K'</m>. It is the first
+                derived of the sum of the faces of <m>E_p</m>. The complex
+                <m>Lk(E^*_{n-p})_{K^*}</m> is merely the sum of the cells of <m>H</m> that have no
+                vertex on <m>\sigma_{p-q-1}</m>. The structure of <m>Lk</m> is actually
+                independent of the choice of vertices of <m>K'</m> on <m>E_p</m>. Let us choose
+                those not on <m>\sigma_q</m> or <m>\sigma_{p-q-1}</m>, on one and the same
+                <m>S_{p-1}</m> of the space of <m>E_p</m>. Then <m>Lk</m> is merely one half of the
+                section of <m>H</m> by that space, which is manifestly the homeomorph of a closed
+                hemisphere of <m>S_p</m>, that is, a closed <m>E_{p-1}</m> with a sphere as
+                boundary. Since we already know that <m>F(E^*)</m> is a manifold and a sphere, the
+                result just obtained together with an elementary recurrence is sufficient to show
+                that <m>E^*_{n-p}</m> is semi-regular and proves our assertion.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ch3-sec-3">
+        <title>Duality Relations for the Homology Characters</title>
+
+        <!-- Original: article 21 -->
+        <subsection xml:id="ch3-art-21">
+            <title/>
+            <p>
+                In the present section we propose to derive certain duality formulas for an
+                orientable manifold <m>K - L</m>. The treatment will apply directly to the
+                characters mod <m>m</m>, the cells and spheres being then likewise taken mod
+                <m>m</m>. To simplify notations we omit all mention of mod <m>m</m>, and write
+                henceforth in general <m>R_p(K)</m>, <m>R_p(K; L)</m> for <m>R_p(K; m)</m> or
+                <m>R_p(K; L, m)</m> as well. In addition when <m>m = 2</m> all orientability
+                conditions may be omitted both as regards <m>K - L</m> and the cells or spheres.
+                All formulas to be derived will hold in this very general sense. In some special
+                cases we shall have occasion to deal with Betti numbers mod 2; the corresponding
+                relations and statements will hold only for that special modulus.
+            </p>
+        </subsection>
+
+        <!-- Original: article 22 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-22">
+            <title>A fundamental matrix equation</title>
+            <p>
+                The duality relations will follow quite readily from a fundamental relation,
+                <!-- page 136 (PDF 152) -->
+                to be established presently, between the incidence matrices of <m>K - L</m> and of
+                its dual <m>K^*</m>.
+            </p>
+            <p>
+                We take <m>K - L</m> normally oriented by means of its decomposition into
+                <m>n</m>-simplexes by the first derived <m>K'</m>. This orients in a definite way
+                the <m>n</m>-cells of <m>K - L</m>. The cells of dimension <m>\lt n</m> are
+                oriented in arbitrary fashion. We shall assign orientations to the dual cells and
+                then the required matrix equation will follow as a result of comparing the
+                incidence relations.
+            </p>
+            <p>
+                Let <m>E_p</m> be a cell of <m>K - L</m>, <m>E^*_{n-p}</m> its dual, the latter
+                oriented in some as yet unspecified way. Let
+                <m>\sigma_p = A^0 A^1 \cdots A^{p-1} A^p = \sigma_{p-1} A^p</m> be a (simplicial)
+                cell of <m>K'</m> on <m>E_p</m>, and
+                <m>\sigma_{n-p} = A^p A^{p+1} \cdots A^n = A^p \sigma_{n-p-1}</m>, a (simplicial)
+                cell of <m>K'</m> on <m>E^*_{n-p}</m>. The vertices <m>A^0, \cdots, A^n</m> are
+                those of a cell <m>\sigma_n = \sigma_{p-1} A^p \sigma_{n-p-1}</m>, of <m>K'</m> on
+                a cell <m>E_n</m> of <m>K - L</m>.
+            </p>
+            <p>
+                Since <m>E_p</m>, <m>E^*_{n-p}</m>, <m>E_n</m> are orientable circuits they can be
+                normally oriented by means of their subdivisions by <m>K'</m>. Assume this done in
+                such a way that these orientations are concordant with the given orientations. Then
+                we may write <m>\beta_p \sigma_p</m>, <m>\beta_{n-p} \sigma_{n-p}</m>,
+                <m>\beta_n \sigma_n</m> as indicatrices of <m>E_p</m>, <m>E^*_{n-p}</m>,
+                <m>E_n</m> (and hence of <m>K - L</m>), respectively. The chief point in
+                introducing the <m>\beta</m>'s (<m>= \pm 1</m>) is that they enable us to take care
+                at one stroke of the exceptional cases <m>p = 0</m> or <m>n</m>, the formulation
+                being thus completely general.
+            </p>
+            <p>
+                We propose to show that the product of the <m>\beta</m>'s obtained as above from a
+                given <m>E_p</m>, is independent of the choice of the cells <m>\sigma_p</m>,
+                <m>\sigma_{n-p}</m>, <m>\sigma_n</m>. In other words, <em>for a given cell
+                <m>E_p</m> of <m>K - L</m>, the number <m>\beta_p \beta_{n-p} \beta_n</m> depends
+                solely on the orientations of <m>E_p</m> and its dual.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 23 -->
+        <subsection xml:id="ch3-art-23">
+            <title/>
+            <p>
+                Consider first the effect of changing <m>\sigma_p</m>, if it is possible (i. e. if
+                <m>p \gt 0</m>), and leaving <m>\sigma_{n-p}</m> fixed. Since <m>E_p</m> is an open
+                <m>M_p</m> and a circuit, it is a simple circuit. It follows that any two
+                <m>p</m>-cells <m>\sigma_p</m>, <m>\sigma'_p</m>, of <m>K'</m> on <m>E_p</m> are
+                the end cells of a Poincaré-chain consisting of <m>p</m>- and
+                <m>(p - 1)</m>-cells of <m>K'</m> on <m>E_p</m>
+                (<xref ref="ch1-art-41" text="custom">Ch. I, No. 41</xref>). Therefore we merely
+                have to prove that the product <m>\beta_p \beta_{n-p} \beta_n</m> is unchanged on
+                passing from a <m>p</m>-cell of the Poincaré-chain to one that follows it, i. e.
+                from any <m>\sigma_p</m> to a <m>\sigma'_p</m>
+                <!-- page 137 (PDF 153) -->
+                having a <m>\sigma_{p-1}</m>, but no interior points, in common with it. Since we
+                deal with a normally oriented simple circuit the two cells, when oriented as
+                indicatrices of <m>E_p</m>, are oppositely related to their common
+                <m>(p - 1)</m>-face. Let <m>A^q</m>, <m>q \lt p</m>, be the sole vertex of
+                <m>\sigma_p</m> that is not also a vertex of <m>\sigma'_p</m>. We have then, say,
+                the two indicatrices
+                <md>
+                    <mrow>\beta_p \sigma_p \amp = \beta_p A^0 A^1 \cdots A^{q-1} A^q A^{q+1} \cdots A^p,</mrow>
+                    <mrow>\beta'_p \sigma'_p \amp = \beta'_p A^0 A^1 \cdots A^{q-1} A'^q A^{q+1} \cdots A^p,</mrow>
+                </md>
+                and therefore by the remark just made <m>\beta'_p = -\beta_p</m>.
+            </p>
+            <p>
+                Now the two simplexes <m>\sigma_p \sigma_{n-p-1}</m> and
+                <m>\sigma'_p \sigma_{n-p-1}</m> are <m>n</m>-simplexes of the manifold
+                <m>K' - L</m> having a common <m>(n - 1)</m>-face. Since they belong to the same
+                connected subset of <m>K' - L</m>, when oriented as indicatrices of
+                <m>K' - L</m>, they must be oppositely related to that face. Therefore,
+                <m>\beta'_n</m> being the analogue of <m>\beta_n</m> for the second simplex, we
+                have as above <m>\beta'_n = -\beta_n</m>. Finally our operation does not alter
+                <m>\beta_{n-p}</m>, i. e. <m>\beta'_{n-p} = \beta_{n-p}</m>. Therefore
+                <md>
+                    \beta_p \beta_{n-p} \beta_n = \beta'_p \beta'_{n-p} \beta'_n.
+                </md>
+            </p>
+            <p>
+                In the same way we can show that this number is independent of the choice of
+                <m>\sigma_{n-p}</m>, and hence of <m>\sigma_p</m> and <m>\sigma_{n-p}</m>. Any
+                change in <m>\sigma_n</m> can be expressed as the result of changes in
+                <m>\sigma_p</m>, <m>\sigma_{n-p}</m>, so that the proof is complete.
+            </p>
+        </subsection>
+
+        <!-- Original: article 24 -->
+        <subsection xml:id="ch3-art-24">
+            <title/>
+            <p>
+                The number <m>\beta_p \beta_{n-p} \beta_n = \pm 1</m> is what we shall designate
+                later (Ch. IV) <!-- XREF: Ch. IV (entry ch4) --> as the <em>Kronecker index</em> of
+                <m>E_p</m> and <m>E^*_{n-p}</m>. We leave aside for the present all questions
+                pertaining to it, contenting ourselves with the little that we need for the
+                immediate sequel. Since this number is fixed any two <m>\beta</m>'s will determine
+                the third. Granting that <m>K - L</m> and <m>E_p</m>, given configurations, are
+                oriented <em>ad libitum</em>, we have assigned values for <m>\beta_n</m> and
+                <m>\beta_p</m>. The value of the product will change with the orientation of
+                <m>E^*_{n-p}</m>, and conversely, when the product is known, an indicatrix is
+                determined for the cell which is thus oriented. <em>We fix the orientation of
+                <m>E^*_{n-p}</m> by imposing the condition</em>
+                <!-- Original: (1) -->
+                <md xml:id="ch3-eq-1" number="yes">
+                    \beta_p \beta_{n-p} \beta_n = 1.
+                </md>
+            </p>
+            <!-- page 138 (PDF 154) -->
+            <p>
+                We have thus assigned a definite orientation to all dual cells.
+            </p>
+        </subsection>
+
+        <!-- Original: article 25 -->
+        <subsection xml:id="ch3-art-25">
+            <title/>
+            <p>
+                When <m>p = 0</m> or <m>n</m> it is convenient to impose the further condition that
+                whichever of the cells <m>E_p</m>, <m>E^*_{n-p}</m> is an <m>n</m>-cell shall be
+                oriented concordantly with the orientation of <m>K - L</m>. In the first case we
+                then have both <m>E^*_{n-p}</m> and <m>E_n</m> oriented by
+                <m>\beta_n A^0 A^1 \cdots A^n</m> so that
+                <m>\beta_o = \beta_n \beta_{n-o} = \beta_n^2 = 1</m>, i. e. every vertex of
+                <m>K</m> is taken with a plus sign. In like manner the case <m>p = n</m> yields the
+                result that the vertices of <m>K^*</m> must be taken with the plus sign.
+                <!-- The subscripts of beta_o and beta_{n-o} are printed as an italic letter o, not the digit 0 (600-dpi zoom, PDF 154); kept as printed. -->
+            </p>
+            <p>
+                In the preceding treatment <em>the orientability of <m>K - L</m> has played a vital
+                role.</em> For it demands that the star of <m>E_p</m> be orientable. Hence in order
+                to be able to apply it throughout <m>K - L</m> the cells must be normally
+                orientable.
+            </p>
+            <p>
+                In the non-orientable case there remains merely the obvious statement that
+                <m>E_p</m> and <m>E^*_{n-p}</m> intersect at a single point.
+            </p>
+        </subsection>
+
+        <!-- Original: article 26 -->
+        <subsection xml:id="ch3-art-26">
+            <title/>
+            <p>
+                We have seen (<xref ref="ch3-art-16" text="custom">No. 16</xref>) that the cells on
+                the boundary of <m>E^*_{n-p}</m> are the duals of the cells of the star of
+                <m>E_p (\neq E_p)</m>. Therefore the incidence relations of <m>K^*</m> are
+                completely determined if we know what they are for a pair <m>E^*_{n-p}</m>,
+                <m>E^*_{n-p-1}</m>, duals of two incident cells <m>E_p</m>, <m>E_{p+1}</m> of
+                <m>K - L</m>.
+            </p>
+            <p>
+                Let then <m>E_p</m> appear in the boundary of <m>E_{p+1}</m> with the coefficient
+                <m>\eta = \pm 1</m> or zero. From what we have just said <m>E^*_{n-p-1}</m> will
+                appear in that of <m>E^*_{n-p}</m> with the coefficient <m>\pm \eta</m> and our
+                present problem is to determine the choice of sign. In so doing we need only
+                consider the case where <m>E_p</m> and <m>E_{p+1}</m> are incident. The answer is
+                obtained by comparing indicatrices which is most easily done by means of a table.
+                Setting
+                <md>
+                    \sigma_{p-1} = A^0 A^1 \cdots A^{p-1}, \qquad \sigma_{n-p-2} = A^{p+2} \cdots A^n
+                </md>
+                we have:
+            </p>
+            <!-- The plus signs in the subscript of the fourth row and in the exponent of the fifth row are broken in the print (PDF 154); read p + 1. -->
+            <tabular top="major" bottom="major" left="major" right="major">
+                <col halign="center" right="minor"/>
+                <col halign="left"/>
+                <row bottom="minor">
+                    <cell>Cells</cell>
+                    <cell halign="center">Indicatrices</cell>
+                </row>
+                <row>
+                    <cell><m>E_{p+1}</m></cell>
+                    <cell><m>\beta_{p+1} \sigma_{p-1} A^p A^{p+1}</m></cell>
+                </row>
+                <row>
+                    <cell><m>E_p</m></cell>
+                    <cell><m>(-1)^{p+1} \eta \beta_{p+1} \sigma_{p-1} A^p</m></cell>
+                </row>
+                <row>
+                    <cell><m>K - L</m></cell>
+                    <cell><m>\beta_n \sigma_{p-1} A^p A^{p+1} \sigma_{n-p-2}</m></cell>
+                </row>
+                <row>
+                    <cell><m>E^*_{n-p-1}</m></cell>
+                    <cell><m>\beta_{p+1} \beta_n A^{p+1} \sigma_{n-p-2}</m></cell>
+                </row>
+                <row>
+                    <cell><m>E^*_{n-p}</m></cell>
+                    <cell><m>(-1)^{p+1} \eta \beta_{p+1} \beta_n A^p A^{p+1} \sigma_{n-p-2}</m></cell>
+                </row>
+            </tabular>
+            <!-- page 139 (PDF 155) -->
+            <p>
+                The orientations of the dual cells are obtained by the rule
+                <xref ref="ch3-eq-1" text="custom">(1)</xref> of
+                <xref ref="ch3-art-24" text="custom">No. 24</xref>. The last column shows that in
+                the expression for the boundary of <m>E^*_{n-p}</m> we must affect
+                <m>E^*_{n-p-1}</m> with the sign <m>(-1)^{p+1} \eta</m>, since
+                <md>
+                    \eta \beta_{p+1} \beta_n A^p A^{p+1} \sigma_{n-p-2} \to \eta \beta_{p+1} \beta_n A^{p+1} \sigma_{n-p-2} + \cdots.
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 27 -->
+        <subsection xml:id="ch3-art-27">
+            <title/>
+            <p>
+                Let <m>E_p^i</m> (<m>i = 1, 2, \cdots, \alpha_p</m>) be the set of <m>p</m>-cells of
+                <m>K - L</m> and denote by <m>E^{*i}_{n-p}</m> the dual of <m>E_p^i</m>. Let the
+                incidence relations for the <m>(p + 1)</m>- and <m>p</m>-cells of <m>K - L</m> be
+                <md>
+                    E_{p+1}^i \to \sum \eta^p_{ij} E_p^j \mod L.
+                </md>
+                We infer from our discussion that the (absolute) incidence relations for the
+                <m>(n - p)</m>- and <m>(n - p - 1)</m>-cells of <m>K^*</m>, the dual of
+                <m>K - L</m>, are
+                <md>
+                    E^{*i}_{n-p} \to (-1)^{p+1} \sum \eta^p_{ji} E^{*j}_{n-p-1}.
+                </md>
+                Therefore if <m>\eta^{*q}</m> designates the incidence matrix for the
+                <m>(q + 1)</m>- and <m>q</m>-cells of <m>K^*</m> we have the <em>fundamental matrix
+                equation</em>
+                <!-- Original: (2) -->
+                <md xml:id="ch3-eq-2" number="yes">
+                    \eta^{*n-p-1} = (-1)^{p+1} (\eta^p)'.
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 28 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-28">
+            <title>Duality relations for absolute manifolds</title>
+            <p>
+                Let <m>K</m> define an absolute <m>M_n</m>, that is, let <m>L</m> be vacuous so
+                that <m>K^*</m> coincides as a point-set with <m>K</m>. Both are then merely
+                different defining complexes of the same manifold. Hence their combinatorial Betti
+                and torsion numbers are the same. Denote by <m>\varrho_p</m>, <m>\varrho^*_p</m>,
+                the ranks of <m>\eta^p</m>, <m>\eta^{*p}</m> and by <m>\alpha_p</m>,
+                <m>\alpha^*_p</m>, the numbers of <m>p</m>-cells of the respective complexes. Then
+                (<xref ref="ch1-art-27" text="custom">Ch. I, No. 27</xref>):
+                <md>
+                    R_p(M) = \alpha_p - \varrho_{p-1} - \varrho_p; \quad R_{n-p}(M) = \alpha^*_{n-p} - \varrho^*_{n-p-1} - \varrho^*_{n-p}.
+                </md>
+                But in view of the matrix equation <xref ref="ch3-eq-2" text="custom">(2)</xref>,
+                <m>\varrho_p = \varrho^*_{n-p-1}</m>, and we know that
+                <m>\alpha_p = \alpha^*_{n-p}</m>, a fact also implied by
+                <xref ref="ch3-eq-2" text="custom">(2)</xref>. Hence
+                <!-- Original: (3) -->
+                <md xml:id="ch3-eq-3" number="yes">
+                    R_p(M) = R_{n-p}(M).
+                </md>
+                From the same matrix equation follows for the torsion coefficients
+                <!-- Original: (4) -->
+                <md xml:id="ch3-eq-4" number="yes">
+                    \theta_i^p(M) = \theta_i^{n-p-1}(M);
+                </md>
+                <!-- page 140 (PDF 156) -->
+                for <m>\eta^p</m> and <m>\eta^{*n-p-1}</m> have the same invariant factors. We have
+                therefore (Poincaré
+                <xref ref="bibliography-poincare-2" text="custom">[2</xref>,
+                <xref ref="bibliography-poincare-3" text="custom">3</xref>,
+                <xref ref="bibliography-poincare-4" text="custom">4]</xref>, Veblen-Alexander
+                <xref ref="bibliography-alexander-22" text="custom">[22]</xref>, Veblen
+                <xref ref="bibliography-veblen-5" text="custom">[5]</xref>):
+            </p>
+            <!-- Original: DUALITY THEOREM FOR AN ABSOLUTE M_n: (capitals and small capitals) -->
+            <theorem xml:id="ch3-thm-duality-absolute">
+                <title>Duality Theorem for an Absolute <m>M_n</m></title>
+                <statement>
+                    <p>
+                        The Betti numbers are the same for <m>p</m> and <m>n - p</m>, and likewise
+                        the torsion coefficients for <m>p</m> and <m>n - p - 1</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: COROLLARY. -->
+            <corollary xml:id="ch3-cor-28">
+                <statement>
+                    <p>
+                        The Euler-Poincaré characteristic of an absolute <m>M_{2n+1}</m> is zero.
+                        (Poincaré <xref ref="bibliography-poincare-2" text="custom">[2]</xref>).
+                    </p>
+                </statement>
+            </corollary>
+        </subsection>
+
+        <!-- Original: article 29 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-29">
+            <title>Fundamental duality relations for the homology characters of open manifolds</title>
+            <p>
+                We return to our manifold <m>K - L</m> with <m>L</m> subcomplex of <m>K</m>, and
+                consider a closed subcomplex <m>L^1</m> of <m>L</m>, setting
+                <m>L^2 = L - L^1 =</m> an open subcomplex of <m>L</m>. The duality relations that
+                we shall derive will be between the characters of <m>K - L^1</m> mod <m>L^2</m>
+                and of <m>K - L^2</m> mod <m>L^1</m>. As we shall see <em>they include all duality
+                relations between the homology characters as special cases.</em> For the present we
+                are dealing exclusively with the characters of <q>polyhedral</q> configurations.
+                The extension to the general case will be found in Ch. VII, § 3.
+                <!-- XREF: Ch. VII, § 3 (entry ch7) -->
+            </p>
+            <p>
+                We have just stated that we have polyhedral configurations throughout, whereas at
+                the outset we appear to have restricted the discussion to <m>K</m> and its
+                subcomplexes. The two statements are easily reconciled: The situation is in no wise
+                affected when <m>K</m> is arbitrarily subdivided, nor are the characters that we
+                shall consider, changed. When the <m>L</m>'s are polyhedral, we can find a
+                subdivision <m>K^0</m> of <m>K</m> such that the <m>L</m>'s have subdivisions
+                induced by <m>K^0</m> related as above, and all that is necessary is to replace
+                <m>K</m> by <m>K^0</m>.
+            </p>
+            <p>
+                We take advantage of the possibility of passing from <m>K</m> to <m>K^0</m>, and
+                choose for <m>K^0</m> a simplicial complex such that the associated neighborhoods
+                of <m>L</m> and <m>L^1</m> are normal. From now on we write <m>K</m> for
+                <m>K^0</m>, and <m>L</m>, <m>L^1</m>, <m>L^2</m> for the subcomplexes of
+                <m>K^0</m> coincident with them. It means, practically, that we assume <m>K</m>
+                simplicial, the <m>L</m>'s subcomplexes of <m>K</m>, and the
+                <m>K</m>-neighborhoods <m>N</m>, <m>N^1</m>, of <m>L</m>, <m>L^1</m>, normal.
+            </p>
+        </subsection>
+
+        <!-- Original: article 30 -->
+        <subsection xml:id="ch3-art-30">
+            <title/>
+            <p>
+                Let <m>\Phi</m> be the sum of the duals of all cells of <m>N^1 - L</m>. If
+                <m>E_p</m> is any cell of <m>N^1 - L</m> so is every cell of its star. But
+                <!-- page 141 (PDF 157) -->
+                the duals of the cells of the star <m>\neq E_p</m> are the boundary cells of
+                <m>E^*_{n-p}</m>, the dual of <m>E_p</m>. Hence when <m>E^*</m> is a cell of
+                <m>\Phi</m> so is every cell of <m>F(E^*)</m>. Therefore <m>\Phi</m> is a closed
+                subcomplex of <m>K^*</m>, the dual of <m>K - L</m>.
+            </p>
+            <p>
+                By construction then the cells of <m>K^* - \Phi</m> and those of
+                <m>K - L - N^1</m> are the duals of one another. Let <m>\mathfrak{F}</m> be the sum
+                of the cells of <m>L</m> (or <m>L^2</m>) that have no vertices on <m>L^1</m> and
+                let <m>\mathfrak{K} = K - N^1</m>. Both <m>\mathfrak{F}</m> and <m>\mathfrak{K}</m>
+                are closed complexes, <m>\mathfrak{F}</m> is a subcomplex of <m>\mathfrak{K}</m> and
+                <m>\mathfrak{K} - \mathfrak{F} = K - L - N^1</m>.
+            </p>
+            <p>
+                Now the cells of the open complexes <m>\mathfrak{K} - \mathfrak{F}</m> and
+                <m>K^* - \Phi</m> are the duals of one another. Furthermore when <m>E_p</m> of
+                <m>K</m>, is a cell of <m>\mathfrak{K} - \mathfrak{F}</m> so is any cell
+                <m>E_{p+1}</m> of its star. Their duals <m>E^*_{n-p}</m>, <m>E^*_{n-p-1}</m> are
+                then incident cells of <m>K^* - \Phi</m> and <em>vice versa.</em> Hence the
+                fundamental matrix equation <xref ref="ch3-eq-2" text="custom">(2)</xref> and the
+                reasoning of <xref ref="ch3-art-29" text="custom">No. 29</xref> are applicable as
+                between the boundary relations of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m> and
+                those of <m>K^*</m> mod <m>\Phi</m>. They yield here
+                <!-- Original: (5), (6) -->
+                <md>
+                    <mrow xml:id="ch3-eq-5" number="yes">R_p(\mathfrak{K}; \mathfrak{F}) \amp = R_{n-p}(K^*; \Phi),</mrow>
+                    <mrow xml:id="ch3-eq-6" number="yes">\theta_i^p(\mathfrak{K}; \mathfrak{F}) \amp = \theta_i^{n-p-1}(K^*; \Phi).</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 31 -->
+        <subsection xml:id="ch3-art-31">
+            <title/>
+            <p>
+                Let <m>C_p</m> be any chain on <m>K - L^1</m>. Since <m>N^1</m> is regular we can
+                draw the usual projecting segments through all points of <m>N^1 - L^1</m> and by
+                sliding the points of <m>C_p</m> on <m>N^1</m> along them, we deform <m>C_p</m>
+                into a chain <m>C'_p</m> on <m>\mathfrak{K}</m>. Since the projecting segments of
+                points on any cell of <m>K</m> are on that cell, the deformation leaves on
+                <m>L^2</m> all points of <m>C_p</m> that it may carry. We then take <m>C'_p</m> and
+                by means of the fundamental deformation theorem for simplicial complexes, applied to
+                <m>\mathfrak{K}</m>, we reduce <m>C'_p</m> to a subchain <m>C''_p</m>. This
+                reduction leaves likewise on <m>L^2</m> the points of the chain that it may carry.
+                Thus on passing from <m>C</m> to <m>C''</m> the points on <m>L^2</m> have remained
+                on <m>L^2</m>. Therefore if <m>C</m> is a cycle of <m>K - L^1</m> mod
+                <m>L^2</m>, <m>C''</m> is a cycle of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m>,
+                since <m>\mathfrak{F}</m> consists of the cells common to <m>\mathfrak{K}</m> and
+                <m>L^2</m>. Finally if <m>C_p \sim 0</m> on <m>K - L^1</m> mod <m>L^2</m>, the same
+                reasoning applied to the <m>C_{p+1}</m> which it bounds mod <m>L^2</m>, shows that
+                <m>C''_p</m> bounds a subchain of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m>. If
+                follows as in <xref ref="ch2-sec-4" text="custom">Ch. II, § 4</xref>, that <em>the
+                homology characters of <m>K - L^1</m> mod <m>L^2</m> and <m>\mathfrak{K}</m> mod
+                <m>\mathfrak{F}</m> are the same.</em>
+                <!-- "If follows" as printed (PDF 157). -->
+            </p>
+        </subsection>
+
+        <!-- page 142 (PDF 158) -->
+        <!-- Original: article 32 -->
+        <subsection xml:id="ch3-art-32">
+            <title/>
+            <p>
+                Designating as usual by <m>K'</m> the first derived of <m>K</m>, let <m>N'</m> be
+                the <m>K'</m>-neighborhood of <m>L</m> and <m>N'^1</m> the sum of the cells of
+                <m>N'</m> with vertices on <m>L^1</m> but not on <m>L^2</m>. Since <m>N'</m> is
+                normal any <m>C_p \subset K - L^2</m> can be deformed into a subchain of
+                <m>K - N' + N'^1 = K^* + N'^1</m>,
+                (<xref ref="ch3-art-18" text="custom">No. 18</xref>). This deformation is of the
+                usual kind, along the projecting segments in the <m>K'</m>-neighborhood of
+                <m>\mathfrak{F}</m>. It follows then exactly as above that the homology characters
+                of <m>K - L^2</m> mod <m>L^1</m> and of <m>K^* + N'^1</m> mod <m>L^1</m> are the
+                same.
+            </p>
+            <p>
+                But <m>K^* + N'^1 = \mathfrak{K}^*</m> is a closed complex <m>\supset L^1</m>, with
+                <m>N'^1</m> as the <m>\mathfrak{K}^*</m>-neighborhood of <m>L^1</m>. Let us compare
+                <m>\mathfrak{K}^*</m> and <m>L^1</m> in the same way as <m>K</m>, <m>L</m> in
+                <xref ref="ch2-sec-5" text="custom">Ch. II, § 5</xref>. Since <m>N'^1</m> is normal
+                the neighborhoods analogous to <m>N</m>, <m>N'</m>, <m>N''</m>, loc. cit., can all
+                be taken coincident with <m>N'^1</m>. The cycles analogous to <m>\Delta</m> loc.
+                cit. are the cycles of <m>K^*</m> mod <m>\Phi</m>. Therefore here the homology
+                characters of <m>K^*</m> mod <m>\Phi</m> and <m>\mathfrak{K}^*</m> mod <m>L^1</m>
+                are equal. But the latter, as already shown, are the same as those of
+                <m>K - L^2</m> mod <m>L^1</m>. Hence finally <em>the homology characters of
+                <m>K - L^2</m> mod <m>L^1</m> and of <m>K^*</m> mod <m>\Phi</m> are the
+                same.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 33 -->
+        <subsection xml:id="ch3-art-33">
+            <title/>
+            <p>
+                Comparing the conclusions of the last three numbers we have then ultimately
+                <!-- Original: (7), (8) -->
+                <md>
+                    <mrow xml:id="ch3-eq-7" number="yes">R_p(K - L^1; L^2) \amp = R_{n-p}(K - L^2; L^1),</mrow>
+                    <mrow xml:id="ch3-eq-8" number="yes">\theta_i^p(K - L^1; L^2) \amp = \theta_i^{n-p-1}(K - L^2; L^1).</mrow>
+                </md>
+                This proves the
+            </p>
+            <!-- Original: FUNDAMENTAL DUALITY THEOREM. (capitals and small capitals) -->
+            <theorem xml:id="ch3-thm-fundamental-duality">
+                <title>Fundamental Duality Theorem</title>
+                <statement>
+                    <p>
+                        Let <m>K</m>, <m>L</m>, <m>L^1</m> be closed complexes, the last two
+                        subcomplexes of their predecessors and let <m>K - L</m> be a manifold. If
+                        <m>L^2 = L - L^1</m> the duality theorem for absolute manifolds holds
+                        between the homology characters of <m>K - L^1</m> mod <m>L^2</m> and those
+                        of <m>K - L^2</m> mod <m>L^1</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 34 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-34">
+            <title>Important special cases</title>
+            <p>
+                I. Let <m>L^1 = L</m>, <m>L^2 = 0</m>. Then we have
+                <!-- Original: (9), (10) -->
+                <md>
+                    <mrow xml:id="ch3-eq-9" number="yes">R_p(K - L) \amp = R_{n-p}(K; L),</mrow>
+                    <mrow xml:id="ch3-eq-10" number="yes">\theta_i^p(K - L) \amp = \theta_i^{n-p-1}(K; L).</mrow>
+                </md>
+                This shows that <em>the duality theorem holds between the absolute characters of
+                <m>K - L</m> and those of <m>K</m> mod <m>L</m></em> (<em><m>L</m> a subcomplex</em>
+                of <m>K</m>, <em><m>K - L</m> a manifold</em>).
+                <!-- "of K," in this parenthesis is printed in roman type (PDF 158). -->
+            </p>
+            <!-- page 143 (PDF 159) -->
+            <p>
+                II. For <m>L = 0 = L^1 = L^2</m> we have an absolute manifold and
+                <xref ref="ch3-eq-7" text="custom">(7)</xref>,
+                <xref ref="ch3-eq-8" text="custom">(8)</xref> reduce to
+                <xref ref="ch3-eq-3" text="custom">(3)</xref>,
+                <xref ref="ch3-eq-4" text="custom">(4)</xref> as they should.
+            </p>
+            <p>
+                III. <em>Alexander's duality relation.</em> The situation being as in I, let this
+                time <m>L \neq 0</m> and <m>K = H_n</m>, a sphere. Assuming first <m>n \gt 1</m>
+                and <m>1 \lt p \lt n</m>, let <m>\Gamma_p</m> be a cycle of <m>H</m> mod <m>L</m>
+                and <m>\gamma_{p-1}</m> its boundary, so that <m>\gamma_{p-1} \sim 0</m> on
+                <m>H</m>. I say now that the two homologies
+                <!-- Original: (11), (12) -->
+                <md>
+                    <mrow xml:id="ch3-eq-11" number="yes">\Gamma_p \amp \sim 0 \mod L \text{ on } H,</mrow>
+                    <mrow xml:id="ch3-eq-12" number="yes">\gamma_{p-1} \amp \sim 0 \text{ on } L,</mrow>
+                </md>
+                are equivalent. For when <xref ref="ch3-eq-11" text="custom">(11)</xref> holds,
+                <m>H \supset C_{p+1} \to \Gamma_p + C_p</m>, <m>C_p \subset L</m>. As a boundary is
+                an absolute cycle, <m>F(\Gamma_p) = -F(C_p) = \gamma_{p-1}</m>, which implies
+                <xref ref="ch3-eq-12" text="custom">(12)</xref>. Conversely when
+                <xref ref="ch3-eq-12" text="custom">(12)</xref> holds,
+                <m>L \supset C_p \to -\gamma_{p-1}</m>, <m>\Gamma_p + C_p</m> is an absolute cycle
+                on <m>H</m>, and since its dimension <m>\neq 1, n</m>, it is <m>\sim 0</m> on
+                <m>H</m>, which implies <xref ref="ch3-eq-11" text="custom">(11)</xref>.
+            </p>
+            <p>
+                Since any linear combination of <m>\Gamma</m>'s corresponds to the same linear
+                combination of <m>\gamma</m>'s and conversely, with association of homologies
+                <xref ref="ch3-eq-11" text="custom">(11)</xref> for one type with homologies
+                <xref ref="ch3-eq-12" text="custom">(12)</xref> for the other, we have
+                <!-- Original: (13) (two lines joined by a brace, with one label) -->
+                <md xml:id="ch3-eq-13" number="yes">
+                    \left.\begin{aligned} R_p(H_n; L) \amp = R_{p-1}(L) \\ \theta_i^p(H_n; L) \amp = \theta_i^{p-1}(L) \end{aligned}\right\} \quad 1 \lt p \lt n.
+                </md>
+                <!-- The original sets braces on both sides of the two lines (PDF 159). -->
+                When <m>p = 1 \lt n</m>, the <m>\gamma_0</m>'s must be cycles <m>\sim 0</m> on
+                <m>H</m>. Since each <m>\gamma_0</m> depends upon a single point of <m>L</m> on
+                <m>H</m>, (<xref ref="ch1-art-28" text="custom">Ch. I No. 28</xref>)
+                <!-- Original: (14) -->
+                <md xml:id="ch3-eq-14" number="yes">
+                    R_1(H_n; L) = R_0(L) - 1,
+                </md>
+                and there are no zero-divisors since <m>L</m> has none of dimension zero. On the
+                other hand, when <m>p = n \gt 1</m>, <xref ref="ch3-eq-12" text="custom">(12)</xref>
+                is to be replaced by <m>\gamma_{n-1} \equiv 0</m>, since <m>L</m> is of dimension
+                <m>\leq n - 1</m>. This merely implies however <m>\Gamma_n = t H_n</m> and
+                conversely. This time then the correspondence between the <m>\gamma</m>'s and
+                <m>\Gamma</m>'s associates a relation <m>\equiv 0</m> for the first with a relation
+                <m>\equiv t H_n</m> for the second and conversely. Hence
+                <!-- Original: (15) -->
+                <md xml:id="ch3-eq-15" number="yes">
+                    R_n(H_n; L) = R_{n-1}(L) + 1,
+                </md>
+                <!-- page 144 (PDF 160) -->
+                and there are no zero-divisors to be considered. We can use the Kronecker symbols
+                <m>\delta</m> to combine <xref ref="ch3-eq-13" text="custom">(13)</xref>,
+                <xref ref="ch3-eq-14" text="custom">(14)</xref>,
+                <xref ref="ch3-eq-15" text="custom">(15)</xref> into a single formula
+                <!-- Original: (16) -->
+                <md xml:id="ch3-eq-16" number="yes">
+                    R_p(H_n; L) = R_{p-1}(L) - \delta_{p1} + \delta_{pn}.
+                </md>
+                We have then in view of <xref ref="ch3-eq-9" text="custom">(9)</xref>,
+                <xref ref="ch3-eq-10" text="custom">(10)</xref> and the properties of the
+                <m>\delta</m>'s the duality relations
+                <!-- Original: (17) -->
+                <md xml:id="ch3-eq-17" number="yes">
+                    R_p(H_n - L) = R_{n-p-1}(L) + \delta_{p0} - \delta_{p,n-1},
+                </md>
+                <!-- Original: (17') -->
+                <md xml:id="ch3-eq-17-prime">
+                    \theta_i^p(H_n - L) = \theta_i^{n-p-2}(L). \tag{17'}
+                </md>
+            </p>
+            <p>
+                When <m>n = 1</m> the verification of
+                <xref ref="ch3-eq-17" text="custom">(17)</xref> is immediate and there are no
+                torsion coefficients, hence our formulas hold without exception.
+            </p>
+            <p>
+                <em>Formula <xref ref="ch3-eq-17" text="custom">(17)</xref>, mod 2, is precisely
+                Alexander's duality relation</em>
+                <xref ref="bibliography-alexander-8" text="custom">[8]</xref>.
+            </p>
+            <!-- Original: Application. (italic run-in heading) -->
+            <paragraphs xml:id="ch3-application-34">
+                <title>Application</title>
+                <p>
+                    For <m>p = 0</m>, <m>R_0(H - L)</m> yields the number of parts into which
+                    <m>L</m> disconnects <m>H</m> and we have from
+                    <xref ref="ch3-eq-17" text="custom">(17)</xref> for that number
+                    <!-- Original: (18) -->
+                    <md xml:id="ch3-eq-18" number="yes">
+                        R_0(H_n - L) = R_{n-1}(L) + 1.
+                    </md>
+                </p>
+            </paragraphs>
+            <!-- Original: REMARK. -->
+            <remark xml:id="ch3-remark-34">
+                <p>
+                    Alexander's complete result holds for any <m>L</m> immersed in <m>H</m> and not
+                    merely for a subcomplex of <m>H</m>. It will be taken up in Ch. VII §§ 3, 4,
+                    <!-- XREF: Ch. VII, §§ 3, 4 (entry ch7) -->
+                    together with the extension of <xref ref="ch3-eq-7" text="custom">(7)</xref>.
+                    It may be pointed out incidentally that <em>no similar extensions for torsion
+                    numbers (i. e. of Formula <xref ref="ch3-eq-17-prime" text="custom">(17')</xref>)
+                    are known.</em> In the passage from a subcomplex of <m>K</m> to a complex
+                    merely immersed in it, or to more general closed subsets, one seems to lose a
+                    certain refinement in the results.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 35 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-35">
+            <title>Application to spheres</title>
+            <p>
+                Let <m>L = H_{n-1}</m>, a combinatorial <m>(n - 1)</m>-sphere. Then
+                <m>R_{n-1}(L) = R_{n-1}(H_{n-1}) = 1</m>, hence from
+                <xref ref="ch3-eq-18" text="custom">(18)</xref>,
+                <m>R_0(H_n - H_{n-1}) = 2</m>. Therefore
+            </p>
+            <!-- Original: THEOREM I. -->
+            <theorem xml:id="ch3-thm-35-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        If <m>H_{n-1}</m> is a subcomplex of an <m>H_n</m> which is an <m>M_n</m>,
+                        it disconnects it into two parts.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This is an extension of a theorem due to Veblen
+                <xref ref="bibliography-veblen-2" text="custom">[2]</xref> on the decomposition of
+                space by a polyhedron. For it will be recalled that <m>H_{n-1}</m> might have been
+                assumed merely to be a polyhedral sphere on <m>H_n</m>. Let <m>E_n</m>,
+                <m>E'_n</m> be the two parts into which <m>H_n</m> is decomposed by
+                <m>H_{n-1}</m>. As we shall see,
+                <!-- page 145 (PDF 161) -->
+                they are cells. Since <m>H_n</m> is a simple circuit, the <m>n</m>- and
+                <m>(n - 1)</m>-cells of <m>E</m> or <m>E'</m> have the incidence properties of the
+                simple circuit. From <xref ref="ch3-eq-16" text="custom">(16)</xref> mod 2,
+                <m>R_n(H_n; H_{n-1}, 2) = 2</m>. Hence <m>E</m>, <m>E'</m> can each contain only
+                one <m>n</m>-circuit. Therefore they are simple circuits
+                (<xref ref="ch1-art-35" text="custom">Ch. I, No. 35</xref>).
+            </p>
+            <p>
+                Let this time <m>p \gt 0</m> and let <m>\Gamma_p</m> of
+                <xref ref="ch3-art-34" text="custom">No. 34</xref> be chosen on <m>E</m>. If
+                <m>p \lt n</m>, <m>\gamma_{p-1} \sim 0</m> on <m>H_{n-1}</m>, so that
+                <m>H_{n-1} \supset C_p \to \gamma_{p-1}</m>. Therefore <m>\Gamma_p - C_p</m> is an
+                absolute cycle of <m>H_n</m>. But as the latter is a sphere,
+                <m>\Gamma_p - C_p \sim 0</m>, <m>\Gamma_p \sim 0</m> mod <m>H_{n-1}</m> on
+                <m>E</m>. Hence the Betti numbers of <m>E</m> mod <m>H_{n-1}</m> for
+                <m>0 \lt p \lt n</m> are all zero and it has no torsion coefficients. Since
+                <m>E</m> is a circuit, it fulfills all conditions for the combinatorial
+                <m>n</m>-cell; similarly of course for <m>E'</m>. Therefore
+            </p>
+            <!-- Original: THEOREM II. -->
+            <theorem xml:id="ch3-thm-35-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The two parts into which <m>H_{n-1}</m> disconnects <m>H_n</m> are both
+                        combinatorial <m>n</m>-cells.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: COROLLARY. -->
+            <corollary xml:id="ch3-cor-35">
+                <statement>
+                    <p>
+                        Let <m>L</m> be an absolute <m>M_{n-1}</m> which is a subcomplex of <m>K</m>
+                        disconnecting it into two parts <m>K' - L</m>, <m>K'' - L</m>. If <m>K</m>
+                        is an absolute <m>M_n</m>, the two parts are <m>n</m>-manifolds with the
+                        common regular boundary <m>L</m> and conversely.
+                    </p>
+                </statement>
+            </corollary>
+            <p>
+                We can take all complexes simplicial. If <m>E_p</m> is any cell of <m>K</m> we have
+                <!-- Original: (19) -->
+                <md xml:id="ch3-eq-19" number="yes">
+                    Lk(E_p)_K = Lk(E_p)_{K'} + Lk(E_p)_{K''},
+                </md>
+                and the two <m>Lk</m>'s at the right intersect in <m>Lk(E_p)_L</m>. When <m>K</m>
+                is an absolute <m>M_n</m> and <m>E_p</m> a cell of <m>L</m>, <m>Lk(E_p)_K</m> and
+                <m>Lk(E_p)_L</m> are respectively an <m>H_{n-p-1}</m> which is a simple circuit,
+                and an <m>H_{n-p-2}</m> separating it. From this and
+                <xref ref="ch3-thm-35-2" text="custom">Th. II</xref> follows that <m>E_p</m>
+                satisfies the condition (c) of <xref ref="ch3-art-5" text="custom">No. 5</xref>
+                for semi-regularity. A ready consequence is that <m>E_p</m> is semi-regular. The
+                cells of <m>K' - L</m> for example, being manifestly regular the direct
+                <xref ref="ch3-cor-35" text="custom">Corollary</xref> is proved. The converse
+                follows from <xref ref="ch3-eq-19" text="custom">(19)</xref> and the result of
+                <xref ref="ch2-art-49" text="custom">Ch. II No. 49</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 36 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-36">
+            <title>A new type of invariants and their duality relations</title>
+            <p>
+                Up to the present time we have always compared chains on a definite configuration
+                <m>A</m> as regards homologies on <m>A</m>. In a number of questions, in
+                particular, in studying manifolds with regular boundaries, there arises the problem
+                of comparing
+                <!-- page 146 (PDF 162) -->
+                the cycles of <m>A</m> with those of <m>\overline{A} - A</m>. We have then a new
+                type of characters by taking as the modulus <m>\mathfrak{M}</m> of the
+                <m>p</m>-cycles, the <m>p</m>-cycles of <m>A</m> alone, and as the corresponding
+                zero-modulus <m>\mathfrak{M}^0</m>, the cycles homologous on <m>A</m> to cycles of
+                <m>\overline{A} - A</m>. Thus the absolute cycles <m>\Gamma_p^i</m> are dependent
+                or not according as we do or do not have <m>\lambda</m>'s not all zero such that
+                <md>
+                    \overline{A} \supset C_{p+1} \to \sum \lambda_i \Gamma_p^i + \Gamma_p, \quad \Gamma_p \subset \overline{A} - A.
+                </md>
+                It will be observed that
+                <md>
+                    \Gamma_p = F(C_{p+1}) - \sum \lambda_i \Gamma_p^i
+                </md>
+                and, as a boundary is an absolute cycle, <m>\Gamma_p</m> is also such a cycle.
+                Hence dependence in the new sense is equivalent to a homology
+                <md>
+                    \sum \lambda_i \Gamma_p^i \sim \text{ on } \overline{A} \text{ to an absolute cycle on } \overline{A} - A.
+                </md>
+            </p>
+            <p>
+                The Betti and torsion numbers should be denoted by <m>R_p(\mathfrak{M})</m>, etc.
+                Actually it will be more suggestive, if less systematic, to designate the Betti
+                numbers by <m>r_p(A)</m>, <m>r_p(A; m)</m>. However, for the reasons given at the
+                beginning of <xref ref="ch3-sec-3" text="custom">§ 3</xref>, we adhere to our
+                omission of <m>m</m>. It is understood that it can be inserted at any time and that
+                when <m>m = 2</m> we may dispense with orientability. Since we have no significant
+                theorems involving the torsion coefficients there is no need to assign special
+                notations for them.
+            </p>
+            <p>
+                It is important to bear in mind that every <m>r</m> is at most equal to the
+                corresponding <m>R</m>, a fact which follows at once from the definition.
+            </p>
+            <!-- Original: EXAMPLES. I. (capitals and small capitals; the examples are numbered I, II) -->
+            <example xml:id="ch3-example-36-1">
+                <title>I</title>
+                <p>
+                    Let <m>\gamma</m> be a circle on an ordinary two-sphere <m>H</m>, and let
+                    <m>A = H - \gamma</m>. It consists of two regions <m>A'</m>, <m>A''</m>
+                    separated by <m>\gamma</m>. Any two points of <m>A'</m> (or <m>A''</m>) are
+                    homologous to one another on <m>A'</m> (or <m>A''</m>), whereas two points, one
+                    on <m>A'</m>, the other on <m>A''</m>, are not. For in the first case, the two
+                    points can be joined by an arc on <m>A</m>, in the second they cannot. Hence
+                    <m>R_0(A) = 2</m>. However, any point of <m>A</m> can be joined by an arc to a
+                    point of <m>\gamma = \overline{A} - A = H - A</m>. Hence every point of
+                    <m>A</m> is <m>\sim 0</m> mod <m>\mathfrak{M}</m> on <m>A</m> and therefore
+                    <m>r_0(A) = 0</m>.
+                </p>
+            </example>
+            <!-- page 147 (PDF 163) -->
+            <!-- Original: II. -->
+            <example xml:id="ch3-example-36-2">
+                <title>II</title>
+                <p>
+                    Let <m>A</m> be the interior of a torus <m>T</m> in ordinary space, so that
+                    <m>\overline{A} = A + T</m>. Any 1-circuit on <m>A</m> is deformable into a
+                    point or into a multiple of the circle <m>\gamma</m>, locus of the center of the
+                    generating circle of <m>T</m>. Hence every 1-circuit <m>\sim t\gamma</m> on
+                    <m>A</m>, and <m>\gamma</m> itself <m>\sim 0</m> mod <m>T</m> on
+                    <m>\overline{A}</m>. Hence <m>r_1(A) = 0</m>. On the other hand it is easily
+                    verified, for example by writing down the incidence matrices for a suitable
+                    defining complex, that <m>R_1(\overline{A}) = 1</m>, which implies
+                    <m>\gamma \nsim 0</m> on <m>\overline{A}</m>.
+                </p>
+            </example>
+            <p>
+                Invariants of the type here defined were first introduced in our papers
+                <xref ref="bibliography-lefschetz-12" text="custom">[12</xref>,
+                <xref ref="bibliography-lefschetz-14" text="custom">14]</xref>, the Betti numbers
+                being there designated by <m>S</m> which we have had to change, as we wish to
+                reserve <m>S</m> for spaces.
+            </p>
+        </subsection>
+
+        <!-- Original: article 37 -->
+        <subsection xml:id="ch3-art-37">
+            <title/>
+            <p>
+                We are particularly interested in the case where <m>K</m> is a complex, <m>L</m> a
+                subcomplex of <m>K</m> with <m>K - L</m> a manifold, and we propose to find the
+                corresponding properties of duality.
+            </p>
+            <p>
+                Let <m>N</m> be, as before, the <m>K</m>-neighborhood of <m>L</m>, <m>K^*</m> the
+                dual of <m>K - L</m>. We choose <m>K</m> simplicial and such that <m>N</m> is
+                normal. Designate by <m>e</m>, <m>E</m> the cells of <m>N - L</m> and
+                <m>K - N</m> respectively and by <m>e^*</m>, <m>E^*</m> their duals.
+                <m>K - K^* = N^*</m> is a neighborhood of <m>L</m> wholly on <m>N</m>, and the
+                boundary of <m>N^*</m> is <m>\Phi = \sum e^*</m>, so that <m>E^*</m> is an
+                arbitrary cell of <m>K^* - \Phi</m>.
+                (<xref ref="ch3-art-18" text="custom">No. 18</xref>.)
+            </p>
+            <!-- Original: Calculation of r_p(K - L). (italic run-in heading) -->
+            <paragraphs xml:id="ch3-calculation-rp">
+                <title>Calculation of <m>r_p(K - L)</m></title>
+                <p>
+                    The incidence matrix of the <m>p</m>- and <m>(p + 1)</m>-cells of <m>K - L</m>
+                    has the following schematic structure:
+                    <!-- The original separates the blocks by dotted rules and encloses the matrix in double bars (PDF 163); written with solid rules. -->
+                    <md>
+                        \begin{array}{c||c|c||} \amp e_p \amp E_p \\ \hline e_{p+1} \amp \boldsymbol{a} \amp \boldsymbol{b} \\ \hline E_{p+1} \amp \mathbf{0} \amp \boldsymbol{c} \end{array}\,.
+                    </md>
+                    Designate by <m>\alpha_p</m>, <m>\beta_p</m> the number of <m>p</m>-cells of the
+                    respective types <m>e</m>, <m>E</m>, and by <m>\varrho_p^a</m>,
+                    <m>\varrho_p^b</m>, <m>\varrho_p^c</m>, <m>\varrho_p</m> the ranks of
+                    <m>\boldsymbol{a}</m>, <m>\boldsymbol{b}</m>, <m>\boldsymbol{c}</m> and of the
+                    total matrix. From the structure of the matrix we can infer at once that the
+                    number of <m>(p + 1)</m>-subcycles of <m>K</m>,
+                    com<!-- page 148 (PDF 164) -->posed of cells <m>E</m> alone, is
+                    <m>\beta_{p+1} - \varrho_p^c</m>, this being the number of linearly independent
+                    combinations <m>\sum t_i E_{p+1}^i</m> without boundary.
+                </p>
+                <p>
+                    For <m>p</m> the corresponding number is <m>\beta_p - \varrho_{p-1}^c</m>. We
+                    must subtract from it the number of linearly independent subcycles combinations
+                    of the <m>E</m>'s alone which are <m>\sim 0</m> mod <m>L</m> on <m>K</m>.
+                </p>
+                <p>
+                    All told there are <m>\varrho_p</m> linearly independent relative subcycles
+                    <m>\sim 0</m> mod <m>L</m>. Among them however we have <m>\varrho_p^a</m>
+                    linearly independent combinations which also include <m>e</m>-cells. Hence
+                    there are <m>\varrho_p - \varrho_p^a</m> relative subcycles <m>\sim 0</m> mod
+                    <m>L</m> and consisting only of <m>E</m> cells. But these <em>relative</em>
+                    cycles are actually <em>absolute</em> cycles. For their boundaries must be on
+                    <m>L</m> and likewise on the closures of the <m>E</m> cells, which however have
+                    no cells on <m>L</m>. We have then exactly <m>\varrho_p - \varrho_p^a</m>
+                    distinct subcycles <m>\sim 0</m> mod <m>L</m>. Therefore
+                    <md>
+                        r_p(K - L) = \beta_p - \varrho_{p-1}^c - \varrho_p + \varrho_p^a.
+                    </md>
+                </p>
+            </paragraphs>
+            <!-- Original: Calculation of r_{n-p}(K - L). (italic run-in heading) -->
+            <paragraphs xml:id="ch3-calculation-rnp">
+                <title>Calculation of <m>r_{n-p}(K - L)</m></title>
+                <p>
+                    Except for a possible change in sign of all terms, the incidence matrix for the
+                    <m>(n - p)</m>- and <m>(n - p - 1)</m>-cells of <m>K^*</m> has the structure
+                    <md>
+                        \begin{array}{c||c|c||} \amp e^*_{n-p-1} \amp E^*_{n-p-1} \\ \hline e^*_{n-p} \amp \boldsymbol{a}' \amp \mathbf{0}' \\ \hline E^*_{n-p} \amp \boldsymbol{b}' \amp \boldsymbol{c}' \end{array}\,.
+                    </md>
+                    It shows that <m>K^*</m> possesses <m>\alpha_p + \beta_p - \varrho_p</m>
+                    distinct <m>(n - p)</m>-subcycles. From this we must subtract the number of
+                    those <m>\sim 0</m> mod <m>\Phi</m> on <m>K^*</m>, since it is also the number
+                    of the cycles <m>\sim 0</m> mod <m>L</m> on <m>K</m>.
+                    <!-- A speck after the first rho_p (PDF 164) is dirt. -->
+                </p>
+                <p>
+                    We have, to begin with, <m>\alpha_p - \varrho_p^a</m> distinct cycles composed
+                    of <m>e</m>-cells alone, hence <m>\sim 0</m> mod <m>\Phi</m>. Therefore there
+                    are only <m>\beta_p - \varrho_p + \varrho_p^a</m> cycles no linear combination
+                    of which is without <m>E^*</m> cells or, what is the same, is on <m>\Phi</m>.
+                    From this we have to subtract the number of distinct cycles of that
+                    <!-- page 149 (PDF 165) -->
+                    type <m>\sim 0</m> mod <m>\Phi</m>. For the dimension <m>n - p - 1</m> our
+                    matrix shows that the number is <m>\varrho_p^c</m>. Therefore for <m>n - p</m>
+                    it is <m>\varrho_{p-1}^c</m>. We conclude then
+                    <md>
+                        r_{n-p}(K - L) = \beta_p - \varrho_p + \varrho_p^a - \varrho_{p-1}^c.
+                    </md>
+                    Hence
+                    <!-- Original: (20) -->
+                    <md xml:id="ch3-eq-20" number="yes">
+                        r_p(K - L) = r_{n-p}(K - L).
+                    </md>
+                </p>
+                <p>
+                    This proves that <em>the numbers <m>r</m> satisfy the same duality relation for
+                    <m>K - L</m> as the Betti numbers.</em>
+                </p>
+                <p>
+                    Due to a certain lack of symmetry in the parts played by the cells <m>e</m>,
+                    <m>e^*</m>, we cannot give any duality relation for the torsion coefficients.
+                </p>
+            </paragraphs>
+        </subsection>
+
+        <!-- Original: article 38 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-38">
+            <title>Further simultaneous invariants of <m>K</m> and <m>L</m> and the relations between them</title>
+            <p>
+                Dropping for the present the condition that <m>K - L</m> is a manifold, consider
+                the following three sets of <m>p</m>-cycles of <m>K</m> mod <m>L</m>:
+            </p>
+            <p>
+                (a) A set composed of cycles on <m>K - L</m> independent mod <m>L</m>. The maximum
+                number of such cycles is <m>r_p(K - L)</m>.
+            </p>
+            <p>
+                (b) A set consisting of true relative cycles, that is actually having boundaries on
+                <m>L</m>, <em>the boundaries being independent on <m>L</m>.</em> These boundaries
+                are independent <m>(p - 1)</m>-cycles on <m>L</m>, but <m>\sim 0</m> on <m>K</m>.
+                Denote by <m>s_{p-1}(L)</m> the maximum number of such cycles, or the maximum
+                number of independent <m>(p - 1)</m>-cycles of <m>L \sim 0</m> on <m>K</m>.
+            </p>
+            <p>
+                (c) A set consisting of <m>t_p(L)</m> relative cycles whose boundaries on <m>L</m>
+                are <m>\sim 0</m> on it, while the cycles themselves are not only independent mod
+                <m>L</m>, but actually independent on <m>K</m> mod <m>L</m> of the cycles on
+                <m>K - L</m>, that is of the cycles of type (a). Let <m>C_p</m> be any such cycle,
+                <m>C_{p-1}</m> its boundary on <m>L</m>. Then <m>L \supset C'_p \to C_{p-1}</m>.
+                Hence <m>C_p - C'_p = \Gamma_p</m> is an absolute <m>p</m>-cycle on <m>K</m>. The
+                condition that we have imposed, however, implies that the cycles in question are
+                independent of the first type or: <em>No linear combination of them is homologous to
+                a cycle on <m>K - L</m>.</em> Or again <em>every cycle depending upon the
+                <m>\Gamma</m>'s meets <m>L</m>.</em> The integer <m>t</m> is the maximum number of
+                such <m>\Gamma</m>'s.
+            </p>
+        </subsection>
+
+        <!-- Original: article 39 -->
+        <subsection xml:id="ch3-art-39">
+            <title/>
+            <p>
+                Let now <m>\{\Gamma_p^{1i}\}</m>, <m>\{\Gamma_p^{2i}\}</m>,
+                <m>\{\Gamma_p^{3i}\}</m> be maximal sets for the three types, the last consisting
+                of absolute cycles (see end
+                <!-- page 150 (PDF 166) -->
+                of <xref ref="ch3-art-38" text="custom">No. 38</xref>). If <m>\Gamma_p</m> is any
+                cycle mod <m>L</m> not a cycle of <m>K - L</m>, we have as a consequence of the
+                definition of the cycles of type (b):
+                <md>
+                    x F(\Gamma_p) - \sum x_i F(\Gamma_p^{2i}) \sim 0 \text{ on } L; \quad x \neq 0.
+                </md>
+                Hence the left hand side bounds a chain <m>C_p</m> on <m>L</m>. Therefore
+                <m>x \Gamma_p - \sum x_i \Gamma_p^{2i} - C_p</m> is an absolute cycle of type (c).
+                From the fact that the set of the <m>\Gamma_p^3</m>'s is maximal follows that there
+                exist integers <m>u</m>, <m>u_i</m> with <m>u \neq 0</m>, such that
+                <m>u x \Gamma_p - u \sum x_i \Gamma_p^{2i} - \sum u_i \Gamma_p^{3i}</m> depends upon
+                the (absolute) cycles of <m>K - L</m> mod <m>L</m>. And since the
+                <m>\Gamma_p^1</m>'s constitute a maximal set, it depends upon them mod <m>L</m>.
+                Therefore every cycle mod <m>L</m> depends upon those of our three maximal sets.
+                Since the latter are independent, their total number is precisely
+                <m>R_p(K; L)</m>. Hence
+                <!-- Original: (21) -->
+                <md xml:id="ch3-eq-21" number="yes">
+                    R_p(K; L) = r_p(K - L) + s_{p-1}(L) + t_p(L).
+                </md>
+                If <m>\Gamma_p</m> is an absolute cycle it depends on the cycles of type (a), (c)
+                mod <m>L</m>, i. e. the corresponding coefficients <m>x_i</m> are zero. It means
+                that it is homologous to a combination of cycles of the first and third sets plus a
+                cycle on <m>L</m>. From this follows
+                <!-- Original: (22) -->
+                <md xml:id="ch3-eq-22" number="yes">
+                    R_p(K) = R_p(K; L) - s_{p-1}(L) + R_p(L) - s_p(L).
+                </md>
+                Formulas <xref ref="ch3-eq-21" text="custom">(21)</xref> and
+                <xref ref="ch3-eq-22" text="custom">(22)</xref> hold even for <m>p = 0</m> with the
+                convention <m>s_{-1} = 0</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 40 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-40">
+            <title>Application to a separation problem</title>
+            <p>
+                Let us assume that <m>K</m> defines a connected absolute manifold, and consider, for
+                the present only boundary relations mod 2. Since <m>K</m> is an <m>n</m>-circuit
+                <md>
+                    R_n(K; 2) = 1.
+                </md>
+            </p>
+            <p>
+                Let us assume in addition that every <m>(n - 1)</m>-cycle mod 2 bounds on <m>K</m>,
+                so that
+                <md>
+                    R_{n-1}(K; 2) = 0.
+                </md>
+                Owing to <xref ref="ch3-eq-3" text="custom">(3)</xref> we have then
+                <md>
+                    R_1(K; 2) = 0,
+                </md>
+                <!-- page 151 (PDF 167) -->
+                hence every one-cycle mod 2 bounds, or every one-cycle mod 2 can be shrunk into a
+                sum of lines taken twice.
+            </p>
+            <p>
+                From <xref ref="ch3-eq-9" text="custom">(9)</xref> and
+                <xref ref="ch3-eq-21" text="custom">(21)</xref> follows
+                <!-- Original: (23), (24) -->
+                <md>
+                    <mrow xml:id="ch3-eq-23" number="yes">R_0(K - L; 2) \amp = R_n(K; L, 2);</mrow>
+                    <mrow xml:id="ch3-eq-24" number="yes">R_n(K; L, 2) \amp = r_n(K - L; 2) + s_{n-1}(L; 2) + t_n(L; 2).</mrow>
+                </md>
+            </p>
+            <p>
+                Since <m>K</m> is an <m>n</m>-circuit every point of <m>K</m> is on every
+                <m>n</m>-subcycle mod 2 of it, hence <m>r_n = 0</m>. From our assumption follows
+                that every <m>(n - 1)</m>-cycle mod 2 of <m>L</m> is <m>\sim 0</m> on <m>K</m>,
+                hence
+                <md>
+                    s_{n-1}(L; 2) = R_{n-1}(L; 2).
+                </md>
+                Every <m>n</m>-cycle mod 2 meets <m>L</m>, hence
+                <md>
+                    t_n(L; 2) = R_n(K; 2) = 1.
+                </md>
+            </p>
+            <p>
+                Adding <xref ref="ch3-eq-23" text="custom">(23)</xref> and
+                <xref ref="ch3-eq-24" text="custom">(24)</xref> we have
+                <!-- Original: (25) -->
+                <md xml:id="ch3-eq-25" number="yes">
+                    R_0(K - L; 2) = R_{n-1}(L; 2) + 1.
+                </md>
+            </p>
+            <p>
+                But the left hand side is merely the number of separate parts into which <m>K</m> is
+                disconnected by <m>L</m>. <em>Under our assumptions the number of parts into which
+                <m>L</m> disconnects <m>K</m> is equal to <m>1 + R_{n-1}(L; 2)</m>. In particular
+                when <m>L</m> is of dimension <m>\lt n - 1</m>, it does not disconnect
+                <m>K</m>.</em> This generalizes the separation property described in
+                <xref ref="ch3-art-34" text="custom">No. 34</xref> in connection with Alexander's
+                duality relation.
+            </p>
+            <p>
+                The last part of the statement follows from the fact that when the dimension of
+                <m>L</m> is <m>\lt n - 1</m>, its <m>(n - 1)</m>-st Betti number is zero.
+            </p>
+        </subsection>
+
+        <!-- Original: article 41 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-41">
+            <title>Remarks on the numbers <m>t_p</m>. Application to manifolds with a boundary</title>
+            <p>
+                The simplest and in a sense the most interesting formulas are those which involve
+                the fewest invariants. We are going to consider a sufficient condition on <m>L</m>
+                in order that <m>t_p(L) = 0</m>. We assume that <m>K</m> is simplicial and that the
+                <m>K</m>-neighborhood of <m>L</m> is normal.
+            </p>
+            <p>
+                Let <m>\sigma_p</m> be any cell of <m>K</m> and let <m>K_{\pi-p-1}</m>, with
+                <m>\pi</m> as in <xref ref="ch3-art-3" text="custom">No. 3</xref>, be the sum of the
+                faces of the cells of the star of <m>\sigma_p</m> which are
+                <!-- page 152 (PDF 168) -->
+                opposite to <m>\sigma_p</m> itself. If <m>C_{q-p-1}</m> is any subchain of
+                <m>K_{\pi-p-1}</m> and <m>C_q</m> its join with <m>\sigma_p</m> we have by
+                <xref ref="ch2-art-47" text="custom">Ch. II, No. 47</xref>,
+                <!-- Original: (26) -->
+                <md xml:id="ch3-eq-26" number="yes">
+                    C_q \to (-1)^{p+1} (\sigma_p, F(C_{q-p-1})) + \cdots
+                </md>
+                the cells omitted being cells not in the star of <m>\sigma_p</m>.
+            </p>
+            <p>
+                Now if <m>D_q</m> is any subchain of <m>K</m>, we may write
+                <m>D_q = C_q + C'_q</m>, where <m>C_q</m> consists of cells of the star of
+                <m>\sigma_p</m> and <m>C'_q</m> has no cell in the star. Therefore
+                <m>C_q = (\sigma_p, C_{q-p-1})</m>, where <m>C_{q-p-1}</m> is as above.
+            </p>
+            <p>
+                The chain <m>C_{q-p-1}</m> is the <em>trace</em> of <m>D_q</m> on
+                <m>K_{\pi-p-1}</m>. We shall find traces of that type very useful in an important
+                connection in Ch. IV, § 6. <!-- XREF: Ch. IV, § 6 (entry ch4) --> We have then
+                <!-- Original: (27) -->
+                <md xml:id="ch3-eq-27" number="yes">
+                    D_q = (\sigma_p, \mathit{trace}\ D_q) + \cdots
+                </md>
+                and therefore
+                <!-- Original: (28) -->
+                <md xml:id="ch3-eq-28" number="yes">
+                    D_q \to (-1)^{p+1} (\sigma_p, F(\mathit{trace}\ D)) + \cdots.
+                </md>
+            </p>
+            <p>
+                The part of the boundary actually written includes all boundary cells that belong to
+                the star of <m>\sigma_p</m>. <em>Therefore, in order that <m>F(D_q)</m> possess no
+                cell in the star of <m>\sigma_p</m>, it is necessary and sufficient that trace
+                <m>D_q</m> be a cycle.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 42 -->
+        <subsection xml:id="ch3-art-42">
+            <title/>
+            <p>
+                Let us now introduce the assumption
+                <!-- Original: (29) -->
+                <md xml:id="ch3-eq-29" number="yes">
+                    R_{q-p-1}(Lk(\sigma_p)) = 0.
+                </md>
+                Then also
+                <md>
+                    R_{q-p-1}(K_{\pi-p-1}) = 0
+                </md>
+                and therefore <m>K_{\pi-p-1}</m> possesses a subchain
+                <m>C_{q-p} \to s\, \mathit{trace}\ D_q</m>, <m>s \neq 0</m>. Hence
+                <!-- Original: (30) -->
+                <md xml:id="ch3-eq-30" number="yes">
+                    \pm (\sigma_p, C_{q-p}) \to s (\sigma_p, \mathit{trace}\ D_q) + \cdots = s D_q - D'_q
+                </md>
+                where <m>D'_q</m> is a chain without cells in the star of <m>\sigma_p</m>. It
+                follows that <m>s D_q \sim D'_q</m>. The chain <m>D'</m> has no cell in common with
+                the star of <m>\sigma_p</m>. Therefore <m>\sigma_p</m> is not a cell of it. Thus as
+                a consequence of <xref ref="ch3-eq-29" text="custom">(29)</xref> <em>every subchain
+                of <m>K</m> to whose boundary <m>\sigma_p</m> does not belong is related by a
+                homology to a subchain of which <m>\sigma_p</m> is not a cell.</em>
+            </p>
+        </subsection>
+
+        <!-- page 153 (PDF 169) -->
+        <!-- Original: article 43 -->
+        <subsection xml:id="ch3-art-43">
+            <title/>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch3-thm-43">
+                <statement>
+                    <p>
+                        Let every cell of <m>L</m> be on the boundary of some cell of dimension
+                        <m>\gt q</m>. Then if <xref ref="ch3-eq-29" text="custom">(29)</xref> holds
+                        for every vertex of <m>L</m>, the invariant <m>t_q(L) = 0</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Let <m>\Gamma_q</m> be any subcycle of <m>K</m>. If it has the cell
+                <m>\sigma_q</m> in common with <m>L</m>, <m>\sigma_q</m> is a face of a
+                <m>\sigma_{q+1}</m> of which it is the only <m>q</m>-face belonging to <m>L</m>. We
+                may assume that <m>\sigma_q</m> and <m>\sigma_{q+1}</m> are positively related to
+                one another.
+            </p>
+            <p>
+                Let <m>\sigma_q</m> enter <m>s</m> times in the expression of <m>\Gamma_q</m>. Then
+                it does not enter at all in that of
+                <md>
+                    \Gamma'_q = \Gamma_q - s F(\sigma_{q+1}) \sim \Gamma_q \text{ on } K.
+                </md>
+                This means that we can suppress step by step the <m>q</m>-cells common to <m>L</m>
+                and <m>\Gamma_q</m>. From <xref ref="ch3-art-42" text="custom">No. 42</xref> and
+                the conditions imposed follows then that from successive subcycles of <m>K</m>,
+                homologous to various multiples of <m>\Gamma_q</m>, we can remove the vertices on
+                <m>L</m>. In other words, <m>\Gamma_q</m> is dependent upon the subcycles of
+                <m>K</m> which do not meet <m>L</m>. Since every cycle on <m>K</m> is homologous to
+                a subcycle of it, the result in question holds for every <m>q</m>-cycle, and our
+                proposition is proved.
+            </p>
+        </subsection>
+
+        <!-- Original: article 44 -->
+        <subsection xml:id="ch3-art-44">
+            <title/>
+            <p>
+                Let the cell <m>\sigma_p</m> be regular or semi-regular. Then the cycles on
+                <m>K_{n-p-1}</m> are all <m>\sim 0</m>,
+                <xref ref="ch3-eq-29" text="custom">(29)</xref> holds for <m>q \lt n</m> and the
+                integer <m>s = 1</m> throughout. Observing that when the cells of <m>L</m> are
+                regular or semi-regular we can replace <m>K</m> by a subdivision without losing
+                that property, and hence choose it such that the <m>K</m>-neighborhood of <m>L</m>
+                is normal, we have therefore
+            </p>
+            <!-- Original: THEOREM I. -->
+            <theorem xml:id="ch3-thm-44-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        When <m>L</m> is of dimension <m>\lt n</m> and its cells are all regular or
+                        semi-regular, all cycles of <m>K</m> whose dimension <m>\lt n</m> are
+                        homologous to cycles on <m>K - L</m>. In particular all cycles of <m>L</m>
+                        are homologous to cycles of <m>K - L</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                We can actually go farther. For let <m>C_p</m> be any chain on <m>K</m> whose
+                boundary <m>\Gamma_{p-1}</m> does not meet <m>L</m>. We can find a subdivision
+                <m>K^0</m> of <m>K</m> such that <m>\Gamma_{p-1}</m> has no points on the
+                <m>K^0</m>-neighborhood of <m>L</m>. Reducing <m>C</m> and <m>\Gamma</m> to
+                subchains <m>C^0</m>, <m>\Gamma^0</m> of <m>K^0</m> by the fundamental deformation
+                theorem, the same situation prevails. The deformation of <m>\Gamma</m> being on
+                <m>K^0 - L</m>, we have <m>\Gamma \sim \Gamma^0</m> on <m>K^0 - L</m>. Since
+                <m>C</m> has no boundary cell on <m>L</m> the same reasoning as above enables us to
+                find a sub<!-- page 154 (PDF 170) -->chain <m>C'^0_p</m> of <m>K^0 - L</m>
+                homologous to <m>C_p</m> on <m>K^0</m>. Since <m>C^0_p - C_p</m> is a cycle,
+                <m>F(C^0_p) = F(C'^0_p) = \Gamma^0_p</m>, and therefore
+                <m>\Gamma^0_p \sim 0</m> on <m>K - L</m>. From this follows that
+                <m>\Gamma_p \sim 0</m> on <m>K - L</m>. This shows that if <m>\Gamma</m> of
+                <m>K - L</m> is <m>\sim 0</m> on <m>K</m>, it is also <m>\sim 0</m> on
+                <m>K - L</m>. The converse is evident. Therefore we have
+            </p>
+            <!-- Original: THEOREM II. -->
+            <theorem xml:id="ch3-thm-44-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Under the same circumstances as in
+                        <xref ref="ch3-thm-44-1" text="custom">Th. I</xref>, the homology relations
+                        between the absolute cycles of <m>K</m> and <m>K - L</m> whose dimensions
+                        are <m>\lt n</m> are the same. This implies that they have the same absolute
+                        homology characters.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Suppose that not all cells of <m>L</m> are regular or semi-regular but only those of
+                <m>L - L'</m>, where <m>L'</m> is a subcomplex of <m>L</m>. Observe in passing that
+                the minimal set <m>L'</m> such that all cells of <m>L - L'</m> are regular or
+                semi-regular, is a closed complex: this follows at once from the definition of
+                regularity or semi-regularity. In any case our whole discussion holds with <m>L</m>
+                replaced by <m>L - L'</m>. Therefore
+            </p>
+            <!-- Original: THEOREM III. -->
+            <theorem xml:id="ch3-thm-44-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Let <m>L'</m> be a subcomplex of <m>L</m> such that all cells of
+                        <m>L - L'</m> are regular or semi-regular and of dimension <m>\lt n</m>. The
+                        homology relations between the cycles of <m>K - L</m> and of <m>K - L'</m>
+                        whose dimensions are <m>\lt n</m>, are the same and their absolute homology
+                        characters are equal.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In short, in evaluating the homology characters of <m>K - L</m>, we can suppress
+                the regular or semi-regular cells of <m>L</m> whose dimension <m>\lt n</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 45 (bold run-in heading) -->
+        <subsection xml:id="ch3-art-45">
+            <title>Application to manifolds with a regular boundary</title>
+            <p>
+                When <m>K</m> defines an <m>M_n</m> with the regular boundary <m>B</m>, the
+                preceding result holds with <m>L = B</m> or even merely a subcomplex of <m>B</m>.
+                We have therefore in view of the duality relations
+                <xref ref="ch3-eq-9" text="custom">(9)</xref>,
+                <xref ref="ch3-eq-10" text="custom">(10)</xref>:
+            </p>
+            <!-- Original: THEOREM I. -->
+            <theorem xml:id="ch3-thm-45-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The homology characters of <m>M</m> and <m>M - B</m> are equal.
+                        Furthermore
+                        <!-- Original: (31), (32) -->
+                        <md>
+                            <mrow xml:id="ch3-eq-31" number="yes">R_p(M) \amp = R_{n-p}(M; B),</mrow>
+                            <mrow xml:id="ch3-eq-32" number="yes">\theta_i^p(M) \amp = \theta_i^{n-p-1}(M; B).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                From <xref ref="ch3-eq-31" text="custom">(31)</xref> follows:
+                <!-- Original: (33) -->
+                <md xml:id="ch3-eq-33" number="yes">
+                    \sum (-1)^p R_p(M) = (-1)^n \sum (-1)^p R_p(M; B).
+                </md>
+            </p>
+            <!-- page 155 (PDF 171) -->
+            <p>
+                Therefore
+            </p>
+            <!-- Original: THEOREM II. -->
+            <theorem xml:id="ch3-thm-45-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The Euler-Poincaré characteristics of <m>M</m> and <m>M - B</m> are in the
+                        ratio <m>(-1)^n</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                When <m>n</m> is even the Euler-Poincaré characteristic result can be obtained
+                directly as follows:
+            </p>
+            <p>
+                (a) Since <m>B</m> is an absolute <m>M_{2n+1}</m>, its characteristic is zero.
+                (<xref ref="ch3-art-28" text="custom">No. 28</xref>).
+            </p>
+            <p>
+                (b) In any case remembering the expression of the characteristic in terms of the
+                numbers of cells:
+                <md>
+                    \mathit{Char}\ M = \mathit{Char}\ B + \mathit{Char}\ M - B.
+                </md>
+            </p>
+            <p>
+                Combining the two when <m>n</m> is even, the required result follows.
+            </p>
+            <p>
+                In a previous paper <xref ref="bibliography-lefschetz-11" text="custom">[11]</xref>
+                we had obtained several duality theorems for a manifold with a regular boundary. We
+                can now show that they are consequences of the various relations obtained so far.
+                We take <m>L = B</m>, the boundary of <m>M_n</m> defined by <m>K</m>. The first two
+                of the theorems in question written in terms of our invariants correspond to the
+                following relations:
+                <!-- Original: I., II. (labels at the left of the two lines) -->
+                <md xml:id="ch3-eq-45-I">
+                    R_p(M - B) - r_p(M - B) = s_{n-p-1}(B), \tag{I}
+                </md>
+                <md xml:id="ch3-eq-45-II">
+                    r_p(M - B) = r_{n-p}(M - B). \tag{II}
+                </md>
+                The third theorem reduces again to
+                <xref ref="ch3-eq-45-II" text="custom">II</xref>, owing to the vanishing of the
+                numbers <m>t_p</m>. Of course <xref ref="ch3-eq-45-II" text="custom">II</xref> is
+                merely <xref ref="ch3-eq-20" text="custom">(20)</xref> written in different form.
+                As for <xref ref="ch3-eq-45-I" text="custom">I</xref> it follows from
+                <xref ref="ch3-eq-9" text="custom">(9)</xref>,
+                <xref ref="ch3-eq-20" text="custom">(20)</xref>, and
+                <xref ref="ch3-eq-21" text="custom">(21)</xref> with the <m>t</m>'s replaced by
+                zero.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ch3-sec-4">
+        <title>Invariance of Manifolds</title>
+
+        <!-- Original: article 46 -->
+        <subsection xml:id="ch3-art-46">
+            <title/>
+            <p>
+                Since the <m>n</m>-cell is topologically invariant, the invariance of manifolds will
+                be proved if we can establish the
+            </p>
+            <!-- Original: THEOREM. (unnumbered) -->
+            <theorem xml:id="ch3-thm-46">
+                <statement>
+                    <p>
+                        In order that <m>K - L</m> be an <m>M_n</m> it is necessary and sufficient
+                        that every point <m>Q</m> of <m>K - L</m> possesses a neighborhood as small
+                        as we please which is an <m>n</m>-cell. (Van Kampen
+                        <xref ref="bibliography-kampen-3" text="custom">[3]</xref>).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This theorem is important in itself for it implies a local invariantive
+                characterization of manifolds.
+            </p>
+            <p>
+                Let us first replace <m>K</m> by some simplicial subdivision <m>K^0</m> (a derived
+                of some order) with <m>Q</m> for vertex, and whose mesh <m>\lt \varepsilon</m>.
+                <!-- page 156 (PDF 172) -->
+                This is permissible since the manifold property is preserved under subdivision.
+            </p>
+            <p>
+                Since <m>Q</m> is a regular cell of <m>K - L</m>, its linked complex is an
+                <m>H_{n-1}</m> and the join <m>(Q, H) - H</m> is the star of <m>Q</m> and therefore
+                a neighborhood of <m>Q</m> as well as an <m>n</m>-cell of diameter
+                <m>\lt 2\varepsilon</m>, (<xref ref="ch3-prop-8-1" text="custom">No. 8, I</xref>).
+                The condition of the theorem is therefore necessary.
+            </p>
+        </subsection>
+
+        <!-- Original: article 47 -->
+        <subsection xml:id="ch3-art-47">
+            <title/>
+            <p>
+                The crux of the proof is really in the second part<mdash/>the sufficiency of the
+                condition. It will be convenient to designate the star of <m>E_p</m> by
+                <m>St(E_p)</m>. We assume then that <m>K - L</m> has the required behavior and show
+                that its cells are regular. From
+                <xref ref="ch3-thm-15-3" text="custom">No. 15, Th. III</xref>, follows that
+                <m>K</m> can be chosen simplicial.
+            </p>
+            <p>
+                There is nothing to prove for the <m>n</m>-cells, since all <m>n</m>-cells of a
+                simplicial <m>K_n</m> are regular. Let <m>p \lt n</m> and let us assume that the
+                required result has been established for all cells of more than <m>p</m>
+                dimensions. Then every cell of <m>St(E_p)</m> is regular so that we merely have to
+                show that <m>Lk(E_p)</m> is an <m>H_{n-p-1}</m>. Since <m>K</m> is simplicial
+                <m>Lk</m> may be replaced by its homeomorph, the complex sum of all faces of the
+                cells of <m>St(E_p)</m> opposite to <m>E_p</m>. In order not to complicate matters
+                we also call that new complex <m>Lk</m> for the present.
+            </p>
+            <p>
+                Our problem is equivalent to the following: <em>To prove that the homology and
+                circuit characters of <m>Lk</m> are the same as those of an
+                <m>H_{n-p-1}</m>.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 48 -->
+        <subsection xml:id="ch3-art-48">
+            <title/>
+            <p>
+                The required result will follow from a study of the relationship between the
+                subchains of <m>\overline{St(E_p)}</m> and their traces on <m>Lk(E_p)</m>
+                (<xref ref="ch3-art-41" text="custom">No. 41</xref>).
+                <!-- A short rule over "from" in this line (PDF 172) is a printing artifact, not transcribed. -->
+            </p>
+            <p>
+                Let then <m>C_r</m> be any subchain of <m>\overline{St}</m> and <m>C_q</m>
+                (<m>q = r - p - 1</m>) its trace on <m>Lk</m> so that <m>C_r = (E_p, C_q)</m> the
+                join of <m>E_p</m> and <m>C_q</m>.
+            </p>
+            <p>
+                Let <m>\Phi = (F(E), Lk) =</m> the boundary of <m>St</m>. The boundary relations
+                for joins (<xref ref="ch2-art-47" text="custom">Ch. II, No. 47</xref>), yield here
+                <!-- Original: (34) -->
+                <md xml:id="ch3-eq-34" number="yes">
+                    (-1)^{p+1} F(C_r) = \left\{\begin{array}{l} (E_p, F(\mathit{trace}\ C_r)), \quad r \gt p + 1 \\ t E_p, \quad r = p + 1 \end{array}\right\} \mod \Phi.
+                </md>
+                From this and the linearity of the trace as a chain function follows at once that
+                <em>the homologies between the chains <m>C_r</m> mod <m>\Phi</m> and trace
+                <m>C_r</m> (absolute) are the same for <m>r \gt p + 1</m>.</em>
+            </p>
+        </subsection>
+
+        <!-- page 157 (PDF 173) -->
+        <!-- Original: article 49 -->
+        <subsection xml:id="ch3-art-49">
+            <title/>
+            <p>
+                Under the assumption of our theorem a point <m>Q</m> of <m>E_p</m> will possess a
+                neighborhood <m>N</m> which is an <m>n</m>-cell, and whose closure
+                <m>\overline{N} \subset St</m>. Since <m>\overline{N}</m> is an <m>n</m>-complex,
+                <m>St</m> includes cells of dimension <m>\geq n</m>
+                (<xref ref="ch2-art-32" text="custom">Ch. II No. 32</xref>), and as <m>n</m> is the
+                maximum dimension of its cells, it includes <m>n</m>-cells. Therefore <m>E_p</m> is
+                the face of an <m>n</m>-cell of <m>K - L</m> and <em><m>\overline{K - L}</m> is the
+                sum of its closed <m>n</m>-cells.</em> Then, if
+                <m>\overline{St - N} = \Psi</m>, a subcycle of <m>\overline{St}</m> mod
+                <m>\Phi</m>, such as <m>C_r</m> above, is also a cycle on <m>\Psi + N</m> mod
+                <m>\Psi</m>. Since <m>r \geq p + 1</m>, necessarily <m>r \geq 1</m>. Since
+                <m>\overline{N}</m> is a complex <m>F(N)</m> is locally connected, hence by
+                reasoning as in <xref ref="ch2-art-26" text="custom">Ch. II, No. 26</xref>, we show
+                that <m>C_r \sim</m> mod <m>\Psi</m> to a cycle of <m>\overline{N}</m> mod
+                <m>F(N)</m> on <m>\overline{St}</m>. Hence if <m>r \lt n</m> and since <m>N</m> is
+                an <m>n</m>-cell, <m>C_r \sim 0</m> mod <m>\Psi</m> and therefore
+                <m>\Psi \supset D_r \sim C_r</m>. It follows that the boundaries of <m>C</m> and
+                <m>D</m> coincide. Hence <m>F(D) \subset \Phi</m>. Since <m>D \not\supset Q</m>
+                there is a unique segment <m>QP</m> from <m>Q</m> to every point <m>P</m> of
+                <m>D</m>. Let <m>R</m> be its intersection with <m>\Phi</m>. We can slide <m>P</m>
+                along <m>QR</m> until it comes to <m>R</m>. This deforms <m>D</m> into
+                <m>D' \subset \Phi</m> with the same boundary. Hence <m>D' \sim D \sim C_r</m>, and
+                finally <m>C_r \sim 0</m> mod <m>\Phi</m>. In other words <em>the
+                <m>r</m>-subcycles of <m>\overline{St}</m> mod <m>\Phi</m>,
+                <m>p + 1 \lt r \lt n</m>, are all <m>\sim 0</m> mod <m>\Phi</m>.</em>
+                <!-- The overline of St - N is one rule over the whole difference (PDF 173). The sign after the second r is > with a single faint bar beneath; written \geq. Short rules under "of K - L" and "n-cells" in this paragraph repeat the overlines and are not transcribed. -->
+            </p>
+        </subsection>
+
+        <!-- Original: article 50 -->
+        <subsection xml:id="ch3-art-50">
+            <title/>
+            <p>
+                Passing to <m>r = n</m>, let first <m>p = n - 1</m>. Since <m>F(N)</m> is locally
+                connected and <m>\not\supset Q</m>, it follows from
+                <xref ref="ch2-art-26" text="custom">Ch. II, No. 26</xref>, and the deformation
+                theorem for simplicial complexes, that the subcycles of
+                <m>\overline{St} (= \Psi + N)</m> mod <m>\Psi</m> are deformable into simplicial
+                subchains of some subdivision <m>K^0</m> of <m>K</m>, their boundaries being at a
+                distance from <m>\Psi</m> that tends to zero with the mesh <m>\xi</m> of
+                <m>K^0</m>. Since <m>N</m> is a circuit, <m>K^0</m> will then carry, for <m>\xi</m>
+                small enough, an <m>n</m>-subchain <m>C_n</m>, whose boundary mod.
+                <!-- "enough": the o is damaged in the print and looks like a q (600-dpi zoom, PDF 173). -->
+                <m>2 \not\supset Q</m>. This implies that the closed <m>(n - 1)</m>-cells of
+                <m>K^0</m> which carry <m>Q</m> are incident with an even number of
+                <m>n</m>-cells. In particular those on <m>E_{n-1}</m> have that property. This can
+                only be if <m>E_{n-1}</m> is itself incident with an even number of <m>n</m>-cells
+                of <m>K</m>. We conclude then: <m>E_{n-1}</m> must be incident with at least two
+                different <m>n</m>-cells, <m>E_n</m>, <m>E'_n</m> of <m>K - L</m>.
+            </p>
+            <p>
+                Let now <m>C_n</m> be a subchain of <m>\overline{St}(E_{n-1})</m>. From
+                <xref ref="ch3-eq-34" text="custom">(34)</xref> follows
+                <md>
+                    (-1)^n C_n \to t E_{n-1} \mod \Phi.
+                </md>
+                Let in addition
+                <md>
+                    E_n \to \varepsilon E_{n-1}, \quad E'_n \to \varepsilon' E_{n-1} \mod \Phi; \qquad \varepsilon, \varepsilon' = \pm 1.
+                </md>
+                <!-- page 158 (PDF 174) -->
+                Then <m>(-1)^n C_n - t\varepsilon E_n</m> and
+                <m>\varepsilon E_n - \varepsilon' E'_n</m> are subcycles of
+                <m>\overline{St}(E_{n-1})</m> mod <m>\Phi</m> and hence they are cycles of
+                <m>\Psi + N</m> mod <m>\Psi</m>. Since <m>N</m> is an <m>n</m>-cell, we have, as
+                in a similar case <xref ref="ch3-art-49" text="custom">No. 49</xref>, that the two
+                cycles must be dependent. Therefore we have
+                <md>
+                    \alpha C_n + \beta E_n + \gamma E'_n \sim 0 \mod \Phi.
+                </md>
+                Since <m>n</m> is the maximum dimension of all cells and we are dealing only with
+                subchains of <m>\overline{St}</m> this homology reduces to
+                <md>
+                    \alpha C_n + \beta E_n + \gamma E'_n \equiv 0.
+                </md>
+                <!-- The bars over St on this page (PDF 174) are faint and broken but visible. -->
+            </p>
+            <p>
+                As the cells <m>E</m>, <m>E'</m> are distinct, we cannot have <m>\alpha = 0</m>.
+                Therefore <m>C_n</m> is necessarily a linear combination of <m>E</m>, <m>E'</m>. In
+                other words <m>\overline{St}(E_{n-1})</m> consists of two closed <m>n</m>-cells,
+                i. e. <em>it is a simple circuit.</em> It follows from this and
+                <xref ref="ch3-art-49" text="custom">No. 49</xref>:
+            </p>
+            <p>
+                (a) <em><m>E_{n-1}</m> is regular.</em>
+            </p>
+            <p>
+                (b) <em><m>K - L</m> itself is a sum of a finite number of simple circuits.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 51 -->
+        <subsection xml:id="ch3-art-51">
+            <title/>
+            <p>
+                We are now ready to draw conclusions regarding <m>Lk(E_p)</m>. Since
+                <m>p = n - 1</m> has already been treated we can take <m>p \lt n - 1</m>.
+            </p>
+            <p>
+                Now the incidence relations between the <m>(i + 1)</m>- and <m>i</m>-cells of
+                <m>St(E_p)</m> are the same as for the <m>(i - p)</m>- and
+                <m>(i - p - 1)</m>-cells of <m>Lk</m>. Therefore from
+                <xref ref="ch3-art-49" text="custom">Nos. 49</xref>,
+                <xref ref="ch3-art-50" text="custom">50</xref> follows that <m>Lk</m> is the sum of
+                its closed <m>(n - p - 1)</m>-cells and that every <m>(n - p - 2)</m>-cell of
+                <m>Lk</m> is incident with two <m>(n - p - 1)</m>-cells. Therefore <m>Lk</m> is a
+                sum of simple circuits. To prove that it is a sphere it is only necessary to show
+                that <em>the homology relations between its cycles are as for the sphere.</em> For
+                the cycles of dimension <m>q \neq 0, n - p - 1</m>, that follows from
+                <xref ref="ch3-art-48" text="custom">Nos. 48</xref>,
+                <xref ref="ch3-art-49" text="custom">49</xref>.
+            </p>
+            <p>
+                In view of <xref ref="ch3-eq-34" text="custom">(34)</xref>,
+                <m>R_{n-p-1}(Lk) = R_n(St; \Phi)</m>. Now if <m>C_n</m>, <m>C'_n</m> are any two
+                cycles of <m>St</m> mod <m>\Phi</m>, passing as in
+                <xref ref="ch3-art-49" text="custom">No. 49</xref> through their homologies mod
+                <m>\Psi</m> we shall find this time a homology
+                <md>
+                    t C_n + t' C'_n \sim 0 \mod \Phi.
+                </md>
+                Hence there is at most one independent <m>n</m>-cycle and
+                <m>R_n(\overline{St}; \Phi) \leq 1</m>. On the other hand, let <m>D_n</m> be the
+                fundamental <m>n</m>-cycle of the cell <m>N</m>. We will assume that it is already
+                reduced to a simplicial chain after the manner of
+                <xref ref="ch3-art-50" text="custom">No. 50</xref>. The sum of the closed
+                <m>n</m>-cells of <m>D_n</m> which meet <m>Q</m>
+                <!-- page 159 (PDF 175) -->
+                is a chain <m>D_n^0 \neq 0</m>. Since <m>F(D_n) \not\supset Q</m>, it can be
+                deformed as in <xref ref="ch3-art-49" text="custom">No. 49</xref> onto
+                <m>\Phi</m>. If we add its deformation chain to <m>D_n</m> we have a new chain
+                <m>D'_n</m> which is a cycle of <m>\overline{St}</m> mod <m>\Phi</m>, that we may
+                assume to be simplicial. Now if the initial mesh of <m>D_n</m> has been chosen
+                small enough, and since the various operations involved in passing from <m>D_n</m>
+                to <m>D'_n</m> are on cells sufficiently far from <m>Q</m>, the sum of the closed
+                cells of <m>D'_n</m> meeting <m>Q</m> will still be <m>D_n^0 \neq 0</m>. Therefore
+                <m>D'_n</m> is a proper cycle of <m>\overline{St}</m> mod <m>\Phi</m>, and
+                <m>R_n(\overline{St}; \Phi) \geq 1</m>. Hence
+                <m>R_n(\overline{St}; \Phi) = 1 = R_{n-p-1}(Lk)</m>, <m>Lk</m> is an orientable
+                simple circuit and as it is connected, <m>R_0(Lk) = 1</m>. <em>Therefore <m>Lk</m>
+                is a sphere.</em> This completes the proof of van Kampen's theorem.
+            </p>
+        </subsection>
+
+        <!-- Original: article 52 -->
+        <subsection xml:id="ch3-art-52">
+            <title/>
+            <!-- Original: REMARKS. I. (small capitals; the remarks are numbered I-IV) -->
+            <remark xml:id="ch3-remark-52-1">
+                <title>I</title>
+                <p>
+                    At the end of <xref ref="ch3-art-49" text="custom">No. 49</xref> we had
+                    recourse to the invariance of dimensionality in order to show that
+                    <m>\overline{K - L}</m> is the sum of its closed <m>n</m>-cells. Actually this
+                    follows independently from the fact just proved that
+                    <m>R_n(\overline{St}; \Phi) = 1</m>.
+                </p>
+            </remark>
+            <!-- Original: II. -->
+            <remark xml:id="ch3-remark-52-2">
+                <title>II</title>
+                <p>
+                    The same mode of proof establishes the invariance of manifolds mod <m>m</m>.
+                </p>
+            </remark>
+            <!-- Original: III. -->
+            <remark xml:id="ch3-remark-52-3">
+                <title>III</title>
+                <p>
+                    What has actually been established is the invariance of what might be called
+                    the <em>manifold of grade <m>p</m></em>, i. e. of a <m>K - L</m> whose cells
+                    of dimension <m>\geq p</m> are regular. For <m>p = n - 1</m> it is a sum of
+                    simple circuits. In particular our result implies the invariance of the simple
+                    circuit, already proved in another manner,
+                    <xref ref="ch2-art-37" text="custom">Ch. II, No. 37</xref>.
+                </p>
+            </remark>
+            <!-- Original: IV. -->
+            <remark xml:id="ch3-remark-52-4">
+                <title>IV</title>
+                <p>
+                    Van Kampen's proof published in his thesis
+                    <xref ref="bibliography-kampen-3" text="custom">[3]</xref> is substantially
+                    along the following lines: He defines as a <em><m>p</m>-cycle at a point
+                    <m>Q</m></em> on <m>K</m>, any <m>C_p</m> whose boundary
+                    <m>\not\supset Q</m>. The cycle <m>\sim 0</m> at <m>Q</m> when
+                    <m>C_p \sim C'_p \not\supset Q</m>. This enables him to define homology
+                    characters at <m>Q</m> which are simultaneous topological invariants of
+                    <m>K</m> and <m>Q</m>. It is then shown that when these characters are the same
+                    as for an <m>H_{n-1}</m> we have a manifold. The similarity between the two
+                    proofs is evident. Our <m>C_r</m>'s are the cycles at <m>Q</m> of van Kampen,
+                    and to his homologies at <m>Q</m> correspond the relative homologies on
+                    <m>N</m> that we had. I am advised by Alexander that an unpublished proof which
+                    he obtained several years ago, was practically the same as van Kampen's.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- page 160 (PDF 176) -->
+        <!-- Original: article 53 -->
+        <subsection xml:id="ch3-art-53">
+            <title/>
+            <p>
+                We will now prove the <em>topological invariance of the manifold with regular
+                boundary.</em> Let <m>K</m> be a simplicial <m>n</m>-complex and <m>A</m> the set
+                of all points of <m>K</m> having the property of possessing an arbitrarily small
+                <m>n</m>-cell for neighborhood. An inner point of <m>A</m> will be called a
+                <em>regular</em> point of <m>K</m>.
+            </p>
+            <p>
+                According to <xref ref="ch3-art-46" text="custom">No. 46</xref> every point of a
+                regular <m>E_p</m> is a point of <m>A</m>. But with <m>E_p</m> every cell of its
+                star is regular, hence when <m>E_p</m> is regular <m>St(E_p) \subset A</m>, and as
+                <m>St</m> is a neighborhood for every point of <m>E_p</m>, every point of
+                <m>E_p</m> is regular.
+            </p>
+            <p>
+                Conversely let <m>Q</m> be a regular point of <m>E_p</m>. The reasoning of the
+                preceding numbers shows that <m>Lk(E_p)</m> is then a sphere. But when <m>Q</m> is
+                regular every cell of <m>St</m> also carries regular points. Hence the linked
+                complexes of all cells of <m>St</m> are spheres and since <m>K</m> is simplicial,
+                <m>E_p</m> is regular. Therefore the set <m>B</m> of all regular points coincides
+                with the sum of all regular cells.
+            </p>
+            <p>
+                Now if <m>E_p</m> is irregular so is every face of <m>E_p</m>. Hence the sum of all
+                irregular cells is a closed subcomplex <m>L</m> of <m>K</m> and
+                <m>B = K - L</m>. Since <m>B</m> is characterized by a topological property, the
+                same holds for <m>L</m>.
+            </p>
+            <p>
+                Suppose that <m>K - L</m> is an <m>M_n</m> with the regular boundary <m>L</m>. Let
+                <m>K^0</m> be a copy of <m>K</m> and bring into coincidence the points of <m>L</m>
+                with their images on <m>K^0</m>, thus obtaining a new complex <m>K + K^0</m>. We
+                now have the following properties:
+            </p>
+            <p>
+                (a) <m>L</m> is the set of all irregular cells of <m>K</m>.
+            </p>
+            <p>
+                (b) <m>L</m> is an absolute <m>M_{n-1}</m> which disconnects <m>K + K^0</m> into
+                two parts <m>K - L</m>, <m>K^0 - L</m>.
+            </p>
+            <p>
+                (c) <m>K + K^0</m> is an absolute <m>M_n</m>.
+            </p>
+            <p>
+                The first two are true by assumption or construction, while (c) is a consequence of
+                (b), (<xref ref="ch3-cor-35" text="custom">No. 35 Corollary</xref>). These three
+                properties, which are topological, jointly imply that <m>K - L</m> is an
+                <m>M_n</m> whose boundary <m>L</m> is regular. For (a) implies that <m>L</m> is a
+                closed subcomplex of both <m>K</m> and <m>K^0</m> and (b), (c) that <m>K - L</m>
+                behaves as asserted (<xref ref="ch3-cor-35" text="custom">No. 35 Corollary</xref>).
+                Since the property of being an <m>M_n</m> with regular boundary is a consequence of
+                three topological properties, it is itself topological.
+            </p>
+        </subsection>
+    </section>
 </chapter>
