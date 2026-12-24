@@ -262,7 +262,8 @@
             <!-- Original: Fig. 1 (set in the middle of the sentence "at a point R / on a 2-cell", PDF 28) -->
             <figure xml:id="ch1-fig-1">
                 <caption/>
-                <image source="ch1-figure-1" width="55%">
+                <image width="55%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A hemispherical surface drawn in perspective: the circular rim, a heavy
@@ -275,6 +276,79 @@
                             point <m>R</m> and continues, dashed, to <m>Q</m> inside.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-1-diagram">
+                        <diagram dimensions="(967,717)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,967,717)">
+                            <definition>A0=(282,442)</definition>
+                            <definition>A1=(193,55)</definition>
+                            <definition>A2=(848,210)</definition>
+                            <definition>A3=(688,434)</definition>
+                            <definition>CL=(23,138)</definition>
+                            <definition>CR=(944,327)</definition>
+                            <definition>T=(276,651)</definition>
+                            <definition>R=(589,212)</definition>
+                            <definition>P=(835,56)</definition>
+                            <definition>Q=(399,332.5)</definition>
+
+                            <spline at="cap-outline" stroke="black" thickness="9"
+                              points="(CL,(14,200),(14,260),(22,320),(37,380),(62,440),(98,500),(147,560),(220,620),(292,660),(400,693.5),(485,701.5),(580,691.5),(677,660),(760,612),(820,559.5),(880,483.5),(920,404.5),CR)"/>
+
+                            <spline at="front-rim" stroke="black" thickness="9"
+                              points="(CL,(46,120),(80,100),(119,80),(167,60),(193,52),(240,38),(300,27),(400,20.5),(480,27),(560,42.5),(640,70),(700,99),(780,150),(848,207),(879,240),(913,280),CR)"/>
+
+                            <spline at="back-rim" stroke="black" thickness="5" dash="8 6"
+                              points="(CL,(60,189),(100,233),(140,277),(200,321),(260,358),(320,388),(400,417),(460,432),(540,441),(600,440.5),A3,(780,409),(860,377.5),(900,357),CR)"/>
+
+                            <spline at="arc-A0-A1" stroke="black" thickness="7"
+                              points="(A0,(270,420),(249,380),(233,340),(220,300),(210,260),(202,220),(196,180),(193,140),(192,100),A1)"/>
+
+                            <spline at="arc-A0-A2" stroke="black" thickness="6"
+                              points="(A0,(360,443.5),(440,437.5),(520,421.5),(600,392),(680,350),(760,293),(820,239),A2)"/>
+
+                            <spline at="arc-A0-A3-front" stroke="black" thickness="7"
+                              points="(A0,(266,480),(253,520),(246,560),(246,590),(255,620),T)"/>
+
+                            <spline at="arc-A0-A3-back" stroke="black" thickness="5" dash="7 6"
+                              points="((284,652),(320,651.8),(400,632),(480,598),(560,549),(640,486),A3)"/>
+
+                            <line at="segment-A0-A1" endpoints="((285,435),(198,62))" thickness="4" dash="4 6"/>
+
+                            <line at="segment-QR" endpoints="(Q,R)" thickness="3.5" dash="6 7"/>
+                            <line at="segment-RP" endpoints="(R,P)" thickness="4"/>
+                            <point at="point-R" p="R" size="4" fill="black"/>
+
+                            <label at="label-A0" anchor="(252,450)" alignment="c" scale="2"><m>A^0</m></label>
+                            <label at="label-A1" anchor="(192,22)" alignment="c" scale="2"><m>A^1</m></label>
+                            <label at="label-A2" anchor="(862,198)" alignment="c" scale="2"><m>A^2</m></label>
+                            <label at="label-A3" anchor="(715,458)" alignment="c" scale="2"><m>A^3</m></label>
+                            <label at="label-Q" anchor="(400.5,362.5)" alignment="c" scale="2"><m>Q</m></label>
+                            <label at="label-R" anchor="(607.5,232.5)" alignment="c" scale="2"><m>R</m></label>
+                            <label at="label-P" anchor="(844,36)" alignment="c" scale="2"><m>P</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A hemispherical surface, the complex K two, drawn in perspective: a spherical cap above a circular rim. A point A zero on the cap is joined by arcs to three points of the rim, A one, A two and A three. A dotted segment joins A zero straight to A one. A segment from P outside the surface meets it at R and continues, dashed, to Q inside.">
+                              <annotation ref="cap-outline" text="The heavy outline of the spherical cap, from the left end of the rim over the top to its right end."/>
+                              <annotation ref="front-rim" text="The near half of the circular rim, a heavy curve along the bottom, passing through A one and A two."/>
+                              <annotation ref="back-rim" text="The far half of the circular rim, dashed because it lies behind the surface, passing through A three."/>
+                              <annotation ref="arc-A0-A1" text="A heavy arc on the cap from A zero down to A one on the rim."/>
+                              <annotation ref="arc-A0-A2" text="A heavy arc on the cap from A zero to A two on the rim at the lower right."/>
+                              <annotation ref="arc-A0-A3-front" text="The visible part of the arc from A zero to A three: heavy, rising from A zero to the outline of the cap at the upper left."/>
+                              <annotation ref="arc-A0-A3-back" text="The hidden part of the arc from A zero to A three, dashed, running over the far side of the cap down to A three on the far rim."/>
+                              <annotation ref="segment-A0-A1" text="The dotted straight segment A zero A one, which together with K two forms a new K two."/>
+                              <annotation ref="segment-QR" text="The part of segment P Q from R to Q, dashed, inside the surface."/>
+                              <annotation ref="segment-RP" text="The part of segment P Q from P, outside the figure at the lower right, to R on the surface."/>
+                              <annotation ref="point-R" text="The point R, a dot where segment P Q meets a two-cell of K two."/>
+                              <annotation ref="label-A0" text="Label A zero."/>
+                              <annotation ref="label-A1" text="Label A one."/>
+                              <annotation ref="label-A2" text="Label A two."/>
+                              <annotation ref="label-A3" text="Label A three."/>
+                              <annotation ref="label-Q" text="Label Q."/>
+                              <annotation ref="label-R" text="Label R."/>
+                              <annotation ref="label-P" text="Label P."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </subsection>
@@ -293,7 +367,8 @@
             <!-- Original: Fig. 2, PDF 29 (cited in No. 10) -->
             <figure xml:id="ch1-fig-2">
                 <caption/>
-                <image source="ch1-figure-2" width="65%">
+                <image width="65%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A large circle <m>\gamma^1</m> contains two smaller circles,
@@ -305,6 +380,84 @@
                             round <m>\gamma^2</m> and one round <m>\gamma^3</m>.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-2-diagram">
+                        <diagram dimensions="(1125,1125)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1125,1125)">
+                            <definition>L=(20,556)</definition>
+                            <definition>T=(501,1102)</definition>
+                            <definition>R=(1100,641)</definition>
+                            <definition>Bt=(723,46)</definition>
+                            <definition>A=(366.3,926.9)</definition>
+                            <definition>B=(832.5,878.8)</definition>
+                            <definition>C=(716.5,717.5)</definition>
+                            <definition>D=(319,709)</definition>
+                            <definition>E=(331,388.5)</definition>
+                            <definition>F=(513.8,456)</definition>
+                            <definition>G=(533.5,501)</definition>
+                            <definition>H=(932.5,625)</definition>
+
+                            <circle at="gamma-one" center="(563.7,563.6)" radius="544" stroke="black" thickness="10"/>
+                            <circle at="gamma-two" center="(371,549)" radius="164" stroke="black" thickness="9"/>
+                            <circle at="gamma-three" center="(827,675)" radius="112" stroke="black" thickness="9"/>
+
+                            <spline at="arc-LA" stroke="black" thickness="5.5" points="(L,(50,632),(100,715.5),(150,777),(200,825),(250,863),(300,894),A)"/>
+                            <spline at="arc-AC" stroke="black" thickness="5.5" points="(A,(400,922),(450,910),(500,892),(550,868),(600,836),(650,795),(683,760),C)"/>
+                            <spline at="arc-TAD" stroke="black" thickness="5.5" points="(T,(474,1075),(450,1050),(429,1025),(411,1000),(394,975),(380,950),A,(347,875),(339.5,850),(333,825),(328,800),(321,750),D)"/>
+                            <spline at="arc-TC" stroke="black" thickness="5.5" points="(T,(552,1050),(591.5,1000),(625,950),(652,900),(674.5,850),(693,800),(708,750),C)"/>
+                            <spline at="arc-TB" stroke="black" thickness="5.5" points="(T,(574,1075),(624,1050),(667,1025),(703,1000),(765,950),(815,900),B)"/>
+                            <spline at="arc-BR" stroke="black" thickness="5.5" points="(B,(872.5,855),(900,837),(950,800),(1000,756),(1050,702),(1075,670),R)"/>
+                            <spline at="arc-B-hug" stroke="black" thickness="5.5" points="(B,(872.5,853),(900,819),(931,775),(942,750),(949,725),(951.5,700),(950,675),(940,645))"/>
+                            <line at="seg-B-top" endpoints="(B,(827,791))" thickness="5.5"/>
+                            <spline at="arc-B-left" stroke="black" thickness="5.5" points="(B,(812.5,850),(790,825),(771,800),(752.5,775),(745,762))"/>
+                            <spline at="arc-LC" stroke="black" thickness="5.5" points="(L,(50,583),(100,622),(150,652),(200,676),(250,693),(300,706),(350,720),(400,733.5),(450,742),(500,746),(550,745.5),(600,741),(650,733),(690,723),C)"/>
+                            <spline at="arc-LE" stroke="black" thickness="5.5" points="(L,(50,517),(100,468),(150,434),(200,410),(250,395),(300,386.5),E)"/>
+                            <spline at="arc-CG" stroke="black" thickness="5.5" points="(C,(680,675),(628.5,625),(587,575),(552,525),G)"/>
+                            <spline at="arc-FH" stroke="black" thickness="5.5" points="(F,(550,447.5),(600,442),(650,443.5),(700,452),(750,468),(800,492),(850,527.5),(880,557),(905,587),H)"/>
+                            <spline at="arc-HR" stroke="black" thickness="5.5" points="(H,(975,636),(1025,641),(1075,639.5),R)"/>
+                            <spline at="arc-FBt" stroke="black" thickness="5.5" points="(F,(550,432),(600,392),(650,335.5),(700,242),(723,150),(725,75),Bt)"/>
+                            <spline at="arc-HBt" stroke="black" thickness="5.5" points="(H,(934,550),(931,475),(918,400),(897.8,325),(867.8,250),(826,175),(771,100),(749,75),Bt)"/>
+                            <spline at="arc-EBt" stroke="black" thickness="5.5" points="(E,(334,350),(346.5,300),(366.8,250),(396.5,200),(439,150),(503,100),(552,75),(600,58),(675,47),Bt)"/>
+
+                            <spline at="dashed-path" stroke="black" thickness="5.5" dash="22 13" points="(A,(336,900),(287,850),(229,775),(168,675),(134,575),(120.5,487),(127,400),(156,325),(198,275),(270,229),(375,213),(484,225),(543,275),(586,325),(616.5,375),(630,437),(623,500),(611,575),(600,650),(596,725),(607,807),(653,886),(700,926.5),(764,947),(825,941),(875,921),(957,875),(1000,809),(1026,700),(1031,650),(1021,575),(1000,506.5),(950,437.5),(894,409),(838,406),(786,424),(729,463),(688,522),(660,600),(650,675),(660,750),(684.5,800),(725,836),(791,871),B)"/>
+
+                            <label at="label-A" anchor="(352.5,945)" alignment="c" scale="2"><m>A</m></label>
+                            <label at="label-B" anchor="(841,901)" alignment="c" scale="2"><m>B</m></label>
+                            <label at="label-gamma-one" anchor="(386,77.5)" alignment="c" scale="2"><m>\gamma^1</m></label>
+                            <label at="label-gamma-two" anchor="(252.5,482.5)" alignment="c" scale="2"><m>\gamma^2</m></label>
+                            <label at="label-gamma-three" anchor="(769,615)" alignment="c" scale="2"><m>\gamma^3</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A large heavy circle gamma one containing two smaller heavy circles exterior to each other, gamma two on the left and gamma three on the upper right. Arcs joining points of the three circles cut the region between them into curvilinear triangles, and a dashed path runs from the point A round gamma two and round gamma three to the point B.">
+                              <annotation ref="gamma-one" text="The heavy outer circle gamma one."/>
+                              <annotation ref="gamma-two" text="The heavy circle gamma two, on the left inside gamma one."/>
+                              <annotation ref="gamma-three" text="The heavy circle gamma three, on the upper right inside gamma one."/>
+                              <annotation ref="arc-LA" text="An arc from the leftmost point of gamma one up to the point A."/>
+                              <annotation ref="arc-AC" text="An arc from A down to the right, to a point on the left of gamma three."/>
+                              <annotation ref="arc-TAD" text="An arc from the top point of gamma one down through A to the top of gamma two."/>
+                              <annotation ref="arc-TC" text="An arc from the top point of gamma one down to the point on the left of gamma three."/>
+                              <annotation ref="arc-TB" text="An arc from the top point of gamma one down to the right, to the point B."/>
+                              <annotation ref="arc-BR" text="An arc from B down to the right, to a point on the right of gamma one."/>
+                              <annotation ref="arc-B-hug" text="An arc from B running close round the right side of gamma three and meeting it."/>
+                              <annotation ref="seg-B-top" text="A short segment from B down to the top of gamma three."/>
+                              <annotation ref="arc-B-left" text="A segment from B down to the left, to the upper left of gamma three."/>
+                              <annotation ref="arc-LC" text="A long arc from the leftmost point of gamma one, touching the top of gamma two, to the point on the left of gamma three."/>
+                              <annotation ref="arc-LE" text="An arc from the leftmost point of gamma one to the bottom of gamma two."/>
+                              <annotation ref="arc-CG" text="An arc from the point on the left of gamma three down to the right side of gamma two."/>
+                              <annotation ref="arc-FH" text="An arc from the lower right of gamma two, below gamma three, to the lower right of gamma three."/>
+                              <annotation ref="arc-HR" text="An arc from the lower right of gamma three to the point on the right of gamma one."/>
+                              <annotation ref="arc-FBt" text="An arc from the lower right of gamma two down to a point at the bottom of gamma one."/>
+                              <annotation ref="arc-HBt" text="An arc from the lower right of gamma three down to the same point at the bottom of gamma one."/>
+                              <annotation ref="arc-EBt" text="An arc from the bottom of gamma two down to the same point at the bottom of gamma one."/>
+                              <annotation ref="dashed-path" text="A dashed path from A, round the left and bottom of gamma two, up between the circles, over the top, right side and bottom of gamma three, and up its left side to B."/>
+                              <annotation ref="label-A" text="The label A."/>
+                              <annotation ref="label-B" text="The label B."/>
+                              <annotation ref="label-gamma-one" text="The label gamma one, at the bottom of the outer circle."/>
+                              <annotation ref="label-gamma-two" text="The label gamma two, on the lower left of gamma two."/>
+                              <annotation ref="label-gamma-three" text="The label gamma three, on the lower left of gamma three."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -2261,7 +2414,8 @@
             <!-- Original: Fig. 3, set at the left of the preceding paragraph's last lines (PDF 62) -->
             <figure xml:id="ch1-fig-3">
                 <caption/>
-                <image source="ch1-figure-3" width="35%">
+                <image width="35%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-3.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Two closed curves, one inside the other, like the outline of an annulus
@@ -2271,6 +2425,25 @@
                             closed 1-cell.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-3-diagram">
+                        <diagram dimensions="(521,467)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,521,467)">
+                            <definition>C=(251.5,438.7)</definition>
+                            <definition>T=(251,365)</definition>
+                            <spline at="outer" stroke="black" thickness="3.5"
+                              points="(C,(240,445.8),(220,456.8),(200,462.2),(180,463),(160,460),(140,452.5),(117.2,440),(91.8,420),(73.2,400),(57.8,380),(45.5,360),(35.8,340),(28.5,320),(22.5,300),(17,260),(16.8,240),(18.2,220),(21.2,200),(26,180),(32.5,160),(41.5,140),(52.8,120),(66.8,100),(84.8,80),(107.2,60),(136.5,40),(160,28.8),(182.5,20),(200,15.2),(220,11.8),(240,9.5),(260,9.2),(280,10.8),(300,14.2),(322.8,20),(340,26.5),(368.5,40),(398.8,60),(421,80),(438.5,100),(452.8,120),(464,140),(472.8,160),(479.5,180),(484.2,200),(487.8,220),(489.2,240),(488.8,260),(486.8,280),(483,300),(477.8,320),(470.2,340),(460.5,360),(448.2,380),(433.8,400),(414.8,420),(390.8,440),(380,447.5),(360,456.5),(340,462.5),(320,464),(300,462.2),(280,455.8),(260,444.5),C)"/>
+                            <circle at="inner" center="(253.3,246.8)" radius="117.8" stroke="black" thickness="3.5"/>
+                            <line at="segment" endpoints="(C,T)" thickness="3.5"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A torus with a meridian circle pinched to a closed 1-cell, seen from above: an outer closed curve that dips to a point at the top, an inner circle, and a short vertical segment joining them.">
+                              <annotation ref="outer" text="The outer closed curve, roughly round, dipping inward to a point at the top."/>
+                              <annotation ref="inner" text="The inner circle, centred inside the outer curve."/>
+                              <annotation ref="segment" text="A short vertical segment from the point at the top of the outer curve down to the top of the inner circle: the pinched meridian, a closed 1-cell."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -2553,7 +2726,8 @@
             <!-- Original: Fig. 4, PDF 67 -->
             <figure xml:id="ch1-fig-4">
                 <caption/>
-                <image source="ch1-figure-4" width="80%">
+                <image width="80%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-4.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Two plane regions bounded by polygons. On the left a wide region shaped
@@ -2567,6 +2741,77 @@
                             side below <m>B</m>, and a point <m>D</m> on its left side.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-4-diagram">
+                        <diagram dimensions="(1292,508)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1292,508)">
+                            <polygon at="k2" closed="yes" stroke="black" thickness="7"
+                              points="((29.8,459.0),(179.8,459.3),(179.0,321.0),(330.2,321.3),(331.0,460.2),(482.7,460.5),(481.8,322.0),(633.3,322.2),(633.7,463.2),(781.9,463.8),(782.0,42.0),(634.0,41.5),(633.8,187.8),(481.3,187.6),(481.5,40.5),(330.8,39.8),(330.0,187.3),(179.2,187.3),(179.7,37.8),(31.8,37.0))"/>
+                            <polygon at="k2-prime" closed="yes" stroke="black" thickness="7"
+                              points="((1084.8,464.5),(1233.6,464.5),(1234.0,44.5),(1084.8,44.5))"/>
+
+                            <group at="marks">
+                              <line at="tick-c" endpoints="((20,252),(38,252))" thickness="6"/>
+                              <line at="tick-h1" endpoints="((170,414),(189,414))" thickness="6"/>
+                              <line at="tick-k1" endpoints="((170,372),(189,372))" thickness="6"/>
+                              <line at="tick-h2" endpoints="((472,416),(491,416))" thickness="6"/>
+                              <line at="tick-k2" endpoints="((471,372),(493,372))" thickness="6"/>
+                              <line at="tick-h3" endpoints="((771,414.5),(793,414.5))" thickness="6"/>
+                              <line at="tick-k3" endpoints="((773,371),(791,371))" thickness="6"/>
+                              <line at="tick-h4" endpoints="((1223,413.5),(1244,413.5))" thickness="6"/>
+                              <line at="tick-k4" endpoints="((1225,372),(1242,372))" thickness="6"/>
+                              <line at="tick-d" endpoints="((1075,254),(1093,254))" thickness="6"/>
+                            </group>
+
+                            <group at="labels">
+                              <label anchor="(28,483)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(177,483)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(327,483)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(479,483)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(638,483)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(778,483)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(33,19)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(177,19)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(337,21)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(481,21)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(638,21)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(782,24)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(10,250)" alignment="c" scale="1.6"><m>C</m></label>
+                              <label anchor="(203,417)" alignment="c" scale="2"><m>H</m></label>
+                              <label anchor="(202,367)" alignment="c" scale="2"><m>K</m></label>
+                              <label anchor="(506,417.5)" alignment="c" scale="2"><m>H</m></label>
+                              <label anchor="(507.5,370.5)" alignment="c" scale="2"><m>K</m></label>
+                              <label anchor="(807.5,415.5)" alignment="c" scale="2"><m>H</m></label>
+                              <label anchor="(808,370)" alignment="c" scale="2"><m>K</m></label>
+                              <label anchor="(1091,483)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(1239,483)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(1086,24)" alignment="c" scale="2"><m>B</m></label>
+                              <label anchor="(1231,25)" alignment="c" scale="2"><m>A</m></label>
+                              <label anchor="(1257.5,414)" alignment="c" scale="2"><m>H</m></label>
+                              <label anchor="(1258,370)" alignment="c" scale="2"><m>K</m></label>
+                              <label anchor="(1059,254)" alignment="c" scale="2"><m>D</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Two plane regions bounded by polygons, the 2-circuits K two and K two prime, whose arcs lettered alike are to be brought into coincidence.">
+                              <annotation ref="k2" text="On the left, K two: a wide region shaped like a comb, with three teeth upward and three teeth downward. Along its top the tooth corners are lettered A, B, three times; along its bottom, B, A, three times, so that each tooth end is an arc A B. The left side runs the full height and carries a point C; the right side of the third upper tooth continues down to the bottom right corner."/>
+                              <annotation ref="k2-prime" text="On the right, K two prime: a tall rectangle with corners A, B at the top and B, A at the bottom, a point D on its left side, and points H and K on its right side below B."/>
+                              <annotation ref="marks" text="Short cross marks on the boundaries locating the points C, D, H and K.">
+                                <annotation ref="tick-c" text="The point C, about halfway up the left side of K two."/>
+                                <annotation ref="tick-h1" text="The point H on the right side of the first upper tooth, below B."/>
+                                <annotation ref="tick-k1" text="The point K on the right side of the first upper tooth, below H; the arc H K."/>
+                                <annotation ref="tick-h2" text="The point H on the right side of the second upper tooth, below B."/>
+                                <annotation ref="tick-k2" text="The point K on the right side of the second upper tooth, below H."/>
+                                <annotation ref="tick-h3" text="The point H on the right side of the third upper tooth, below B."/>
+                                <annotation ref="tick-k3" text="The point K on the right side of the third upper tooth, below H."/>
+                                <annotation ref="tick-h4" text="The point H on the right side of the rectangle, below B."/>
+                                <annotation ref="tick-k4" text="The point K on the right side of the rectangle, below H."/>
+                                <annotation ref="tick-d" text="The point D, about halfway up the left side of the rectangle."/>
+                              </annotation>
+                              <annotation ref="labels" text="The letters A, B, C, D, H, K naming the corners and marked points."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -2641,7 +2886,8 @@
             <!-- Original: Fig. 5, PDF 69 (cited in No. 42) -->
             <figure xml:id="ch1-fig-5">
                 <caption/>
-                <image source="ch1-figure-5" width="45%">
+                <image width="45%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-5.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A triangle <m>ABC</m>, with <m>A</m> at the top, <m>C</m> at the lower
@@ -2654,12 +2900,90 @@
                             <m>Y</m> to the lower right and <m>X</m> straight down.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-5-diagram">
+                        <diagram dimensions="(800,792)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,800,792)">
+                            <definition>A=(398,495.5)</definition>
+                            <definition>B=(535.5,251.5)</definition>
+                            <definition>C=(257.5,252.5)</definition>
+                            <group at="triangle">
+                              <polygon at="triangle-ABC" points="(A,B,C)" closed="yes" stroke="black" thickness="6"/>
+                            </group>
+                            <group at="rays-A">
+                              <line at="A-X" endpoints="(A,(397.5,750))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="A-Y" endpoints="(A,(226,593))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="A-Z" endpoints="(A,(575,598.4))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                            </group>
+                            <group at="rays-C">
+                              <line at="C-Y" endpoints="(C,(84,353.7))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="C-Z" endpoints="(C,(45,128.6))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="C-X" endpoints="(C,(258.3,54))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                            </group>
+                            <group at="rays-B">
+                              <line at="B-Z" endpoints="(B,(707.5,353.6))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="B-Y" endpoints="(B,(748.5,131.8))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                              <line at="B-X" endpoints="(B,(536,53.5))" thickness="5.5" arrows="1" arrow-width="2.2"/>
+                            </group>
+                            <group at="labels">
+                              <label at="label-A" anchor="(393,455)" alignment="c"><m>A</m></label>
+                              <label at="label-B" anchor="(510,265)" alignment="c"><m>B</m></label>
+                              <label at="label-C" anchor="(285,265)" alignment="c"><m>C</m></label>
+                              <label at="label-X-top" anchor="(396,766)" alignment="c"><m>X</m></label>
+                              <label at="label-Y-upper-left" anchor="(210,605)" alignment="c"><m>Y</m></label>
+                              <label at="label-Z-upper-right" anchor="(590,600)" alignment="c"><m>Z</m></label>
+                              <label at="label-Y-left" anchor="(65,360)" alignment="c"><m>Y</m></label>
+                              <label at="label-Z-lower-left" anchor="(28,118)" alignment="c"><m>Z</m></label>
+                              <label at="label-X-bottom-left" anchor="(256,37.5)" alignment="c"><m>X</m></label>
+                              <label at="label-X-bottom-right" anchor="(532.5,38.5)" alignment="c"><m>X</m></label>
+                              <label at="label-Y-lower-right" anchor="(762,122)" alignment="c"><m>Y</m></label>
+                              <label at="label-Z-right" anchor="(731,357)" alignment="c"><m>Z</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="The projective plane drawn in the Euclidean plane: a triangle A B C, with A at the top, C at the lower left and B at the lower right, and from each vertex three rays running out to points at infinity, each ray ending in an arrowhead lettered X, Y or Z.">
+                              <annotation ref="triangle" text="The triangle A B C.">
+                                <annotation ref="triangle-ABC" text="Triangle with A at the top, B at the lower right and C at the lower left; side C B is horizontal."/>
+                              </annotation>
+                              <annotation ref="rays-A" text="Three rays from A.">
+                                <annotation ref="A-X" text="Ray from A straight up, to X."/>
+                                <annotation ref="A-Y" text="Ray from A to the upper left, to Y."/>
+                                <annotation ref="A-Z" text="Ray from A to the upper right, to Z."/>
+                              </annotation>
+                              <annotation ref="rays-C" text="Three rays from C.">
+                                <annotation ref="C-Y" text="Ray from C to the left, rising, to Y."/>
+                                <annotation ref="C-Z" text="Ray from C to the lower left, to Z."/>
+                                <annotation ref="C-X" text="Ray from C straight down, to X."/>
+                              </annotation>
+                              <annotation ref="rays-B" text="Three rays from B.">
+                                <annotation ref="B-Z" text="Ray from B to the right, rising, to Z."/>
+                                <annotation ref="B-Y" text="Ray from B to the lower right, to Y."/>
+                                <annotation ref="B-X" text="Ray from B straight down, to X."/>
+                              </annotation>
+                              <annotation ref="labels" text="The letters: A, B, C at the vertices, and X, Y, Z at the ends of the rays.">
+                                <annotation ref="label-A" text="A, just below the top vertex."/>
+                                <annotation ref="label-B" text="B, inside the triangle at the lower right vertex."/>
+                                <annotation ref="label-C" text="C, inside the triangle at the lower left vertex."/>
+                                <annotation ref="label-X-top" text="X, above the upward ray from A."/>
+                                <annotation ref="label-Y-upper-left" text="Y, at the end of the upper left ray from A."/>
+                                <annotation ref="label-Z-upper-right" text="Z, at the end of the upper right ray from A."/>
+                                <annotation ref="label-Y-left" text="Y, at the end of the left ray from C."/>
+                                <annotation ref="label-Z-lower-left" text="Z, at the end of the lower left ray from C."/>
+                                <annotation ref="label-X-bottom-left" text="X, below the downward ray from C."/>
+                                <annotation ref="label-X-bottom-right" text="X, below the downward ray from B."/>
+                                <annotation ref="label-Y-lower-right" text="Y, at the end of the lower right ray from B."/>
+                                <annotation ref="label-Z-right" text="Z, at the end of the right ray from B."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <!-- Original: Fig 6, PDF 69 (cited in No. 42) -->
             <figure xml:id="ch1-fig-6">
                 <caption/>
-                <image source="ch1-figure-6" width="38%">
+                <image width="38%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-6.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A circle with a triangle <m>ABC</m> at its centre, <m>A</m> at the top.
@@ -2672,6 +2996,84 @@
                             <m>Y</m> and the bottom <m>X</m>, cutting the disk into triangles.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-6-diagram">
+                        <diagram dimensions="(646,712)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,646,712)">
+                            <definition>O=(320.8,358.5)</definition>
+                            <definition>A=(321,474.5)</definition>
+                            <definition>B=(422,298.5)</definition>
+                            <definition>C=(219,300)</definition>
+                            <definition>Xt=(323,667)</definition>
+                            <definition>Xb=(318.3,50)</definition>
+                            <definition>Yul=(63,528)</definition>
+                            <definition>Zur=(585,517)</definition>
+                            <definition>Zll=(57,201)</definition>
+                            <definition>Ylr=(581,195)</definition>
+
+                            <circle at="boundary" center="O" radius="307.2" stroke="black" thickness="3.5"/>
+
+                            <group at="triangle">
+                              <line at="side-AB" endpoints="(A,B)" thickness="3.5"/>
+                              <line at="side-BC" endpoints="(B,C)" thickness="3.5"/>
+                              <line at="side-CA" endpoints="(C,A)" thickness="3.5"/>
+                            </group>
+
+                            <group at="segments-A">
+                              <line at="A-X" endpoints="(A,Xt)" thickness="3.5"/>
+                              <line at="A-Y" endpoints="(A,Yul)" thickness="3.5"/>
+                              <line at="A-Z" endpoints="(A,Zur)" thickness="3.5"/>
+                            </group>
+                            <group at="segments-C">
+                              <line at="C-Y" endpoints="(C,Yul)" thickness="3.5"/>
+                              <line at="C-Z" endpoints="(C,Zll)" thickness="3.5"/>
+                              <line at="C-X" endpoints="(C,Xb)" thickness="3.5"/>
+                            </group>
+                            <group at="segments-B">
+                              <line at="B-Z" endpoints="(B,Zur)" thickness="3.5"/>
+                              <line at="B-Y" endpoints="(B,Ylr)" thickness="3.5"/>
+                              <line at="B-X" endpoints="(B,Xb)" thickness="3.5"/>
+                            </group>
+
+                            <group at="labels">
+                              <label at="label-A" anchor="(320,445)" alignment="c"><m>A</m></label>
+                              <label at="label-B" anchor="(393,318)" alignment="c"><m>B</m></label>
+                              <label at="label-C" anchor="(242,316)" alignment="c"><m>C</m></label>
+                              <label at="label-X-top" anchor="(321,688)" alignment="c"><m>X</m></label>
+                              <label at="label-X-bottom" anchor="(318,24)" alignment="c"><m>X</m></label>
+                              <label at="label-Y-upper-left" anchor="(47,537)" alignment="c"><m>Y</m></label>
+                              <label at="label-Z-upper-right" anchor="(602,527)" alignment="c"><m>Z</m></label>
+                              <label at="label-Z-lower-left" anchor="(40,192)" alignment="c"><m>Z</m></label>
+                              <label at="label-Y-lower-right" anchor="(593,187)" alignment="c"><m>Y</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="The projective plane represented as a circular disk whose diametrically opposite boundary points are identified. A triangle A B C sits in the middle; segments from its vertices to six lettered boundary points, X, Z, Y, X, Z, Y in order round the circle from the top, cut the disk into triangles.">
+                              <annotation ref="boundary" text="The boundary circle; diametrically opposite points of it coincide."/>
+                              <annotation ref="triangle" text="The triangle A B C, with A at the top, C at the lower left and B at the lower right.">
+                                <annotation ref="side-AB" text="Side A B."/>
+                                <annotation ref="side-BC" text="Side B C, horizontal."/>
+                                <annotation ref="side-CA" text="Side C A."/>
+                              </annotation>
+                              <annotation ref="segments-A" text="Three segments from A to the boundary.">
+                                <annotation ref="A-X" text="Segment from A straight up to X at the top of the circle."/>
+                                <annotation ref="A-Y" text="Segment from A to Y at the upper left."/>
+                                <annotation ref="A-Z" text="Segment from A to Z at the upper right."/>
+                              </annotation>
+                              <annotation ref="segments-C" text="Three segments from C to the boundary.">
+                                <annotation ref="C-Y" text="Segment from C to Y at the upper left."/>
+                                <annotation ref="C-Z" text="Segment from C to Z at the lower left."/>
+                                <annotation ref="C-X" text="Segment from C to X at the bottom of the circle."/>
+                              </annotation>
+                              <annotation ref="segments-B" text="Three segments from B to the boundary.">
+                                <annotation ref="B-Z" text="Segment from B to Z at the upper right."/>
+                                <annotation ref="B-Y" text="Segment from B to Y at the lower right."/>
+                                <annotation ref="B-X" text="Segment from B to X at the bottom of the circle."/>
+                              </annotation>
+                              <annotation ref="labels" text="The letters: A, B, C at the vertices of the triangle; X at the top and bottom, Y at the upper left and lower right, Z at the upper right and lower left of the circle."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -3002,7 +3404,8 @@
             <!-- Original: Fig. 7, set in the middle of the sentence "and then / combining", PDF 75 -->
             <figure xml:id="ch1-fig-7">
                 <caption/>
-                <image source="ch1-figure-7" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-7.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Two triangles side by side, drawn in heavy lines. In the left one a
@@ -3014,6 +3417,46 @@
                             segment runs from that point straight down to the base.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-7-diagram">
+                        <diagram dimensions="(983,338)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,983,338)">
+                            <definition>A1=(24.5,13.2)</definition>
+                            <definition>B1=(473.5,14.8)</definition>
+                            <definition>C1=(249.4,315)</definition>
+                            <definition>M1=(249.2,13.8)</definition>
+                            <definition>P1=(249.2,111.5)</definition>
+                            <definition>A2=(507.5,15.3)</definition>
+                            <definition>B2=(957,15.5)</definition>
+                            <definition>C2=(736.8,314)</definition>
+                            <definition>P2=(735,121)</definition>
+                            <definition>M2=(734.3,15.4)</definition>
+
+                            <polygon at="left-triangle" points="(A1,B1,C1)" closed="yes" stroke="black" thickness="6.5"/>
+                            <line at="left-median" endpoints="(C1,M1)" thickness="6.5"/>
+                            <line at="left-dotted-a" endpoints="(A1,P1)" thickness="7" dash="14 6"/>
+                            <line at="left-dotted-b" endpoints="(B1,P1)" thickness="7" dash="14 6"/>
+
+                            <polygon at="right-triangle" points="(A2,B2,C2)" closed="yes" stroke="black" thickness="6.5"/>
+                            <line at="right-join-a" endpoints="(A2,P2)" thickness="6.5"/>
+                            <line at="right-join-b" endpoints="(B2,P2)" thickness="6.5"/>
+                            <line at="right-join-apex" endpoints="(P2,C2)" thickness="6.5"/>
+                            <line at="right-dotted" endpoints="(P2,M2)" thickness="6" dash="10 3"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Two triangles side by side, two different complexes representing the triangle, drawn in heavy lines, with dotted lines subdividing them.">
+                              <annotation ref="left-triangle" text="The left triangle, drawn heavy."/>
+                              <annotation ref="left-median" text="A heavy vertical segment from the apex of the left triangle to the midpoint of its base, cutting it into two triangles."/>
+                              <annotation ref="left-dotted-a" text="A dotted line from the left end of the base to a point on the vertical segment, about a third of the way up."/>
+                              <annotation ref="left-dotted-b" text="A dotted line from the right end of the base to the same point on the vertical segment."/>
+                              <annotation ref="right-triangle" text="The right triangle, drawn heavy."/>
+                              <annotation ref="right-join-a" text="A heavy segment from the left end of the base to a point inside the right triangle."/>
+                              <annotation ref="right-join-b" text="A heavy segment from the right end of the base to the same interior point."/>
+                              <annotation ref="right-join-apex" text="A heavy vertical segment from the interior point up to the apex, so that the right triangle is cut into three triangles."/>
+                              <annotation ref="right-dotted" text="A dotted segment from the interior point straight down to the base."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -3399,7 +3842,8 @@
             <!-- Original: Fig. 8, set at the right of the end of No. 56 and the start of No. 57 (PDF 81) -->
             <figure xml:id="ch1-fig-8">
                 <caption/>
-                <image source="ch1-figure-8" width="30%">
+                <image width="30%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-8.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A simple 2-complex in solid lines: a rectangle with a triangle attached
@@ -3409,6 +3853,32 @@
                             as centre.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-8-diagram">
+                        <diagram dimensions="(496,233)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,496,233)">
+                            <definition>TL=(18,208.5)</definition>
+                            <definition>TR=(317.5,204.5)</definition>
+                            <definition>BR=(317,6.5)</definition>
+                            <definition>BL=(18,6.2)</definition>
+                            <definition>C=(472.5,107)</definition>
+                            <definition>A=(317.5,105.5)</definition>
+                            <polygon at="rectangle" points="(TL,TR,BR,BL)" closed="yes" stroke="black" thickness="6"/>
+                            <polygon at="triangle" points="(TR,C,(400,58.5),BR)" stroke="black" thickness="7"/>
+                            <line at="dotted-upper" endpoints="((24,204),(308,106.5))" thickness="5" dash="10 9"/>
+                            <line at="dotted-lower" endpoints="((26,11),(310,106))" thickness="5" dash="10 8"/>
+                            <line at="dotted-right" endpoints="((324,105.5),(466,107))" thickness="5" dash="12 6"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A simple 2-complex in solid lines, a rectangle with a triangle attached to its right side, and in dotted lines an elementary subdivision with centre at a point A at the middle of the common side.">
+                              <annotation ref="rectangle" text="The rectangle, a 2-cell of the complex, drawn in solid lines; its right side is shared with the triangle."/>
+                              <annotation ref="triangle" text="The triangle, a second 2-cell, attached to the right side of the rectangle, with its vertex pointing right."/>
+                              <annotation ref="dotted-upper" text="A dotted segment from the point A on the common side to the upper left corner of the rectangle."/>
+                              <annotation ref="dotted-lower" text="A dotted segment from the point A on the common side to the lower left corner of the rectangle."/>
+                              <annotation ref="dotted-right" text="A dotted segment from the point A on the common side to the right vertex of the triangle."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </subsection>
@@ -3436,7 +3906,8 @@
             <!-- Original: Fig. 9, set in the middle of the sentence "We can then / form", PDF 82 -->
             <figure xml:id="ch1-fig-9">
                 <caption/>
-                <image source="ch1-figure-9" width="75%">
+                <image width="75%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch1-figure-9.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Three drawings of the same 2-complex, a rectangle with a triangle attached
@@ -3450,6 +3921,76 @@
                             the triangle.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch1-figure-9-diagram">
+                        <diagram dimensions="(1192,658)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1192,658)">
+                            <!-- Drawing 1, top left -->
+                            <definition>A1=(19,503.5)</definition>
+                            <definition>B1=(178,635.5)</definition>
+                            <definition>C1=(179,381)</definition>
+                            <definition>D1=(567.5,637.5)</definition>
+                            <definition>E1=(565,382.5)</definition>
+                            <!-- Drawing 2, top right -->
+                            <definition>B2=(632,637)</definition>
+                            <definition>C2=(632.5,381)</definition>
+                            <definition>D2=(1014.5,639.5)</definition>
+                            <definition>E2=(1014.5,383.5)</definition>
+                            <definition>A2=(1173,511.5)</definition>
+                            <definition>R2=(825,508.5)</definition>
+                            <definition>T2=(1065,510.5)</definition>
+                            <!-- Drawing 3, bottom -->
+                            <definition>B3=(326,278)</definition>
+                            <definition>C3=(328,19)</definition>
+                            <definition>D3=(708,283)</definition>
+                            <definition>E3=(709,22)</definition>
+                            <definition>A3=(876,155.5)</definition>
+                            <definition>R3=(518,150)</definition>
+                            <definition>T3=(778,155)</definition>
+                            <definition>MU3=(807,206)</definition>
+                            <definition>ML3=(807,104)</definition>
+
+                            <polygon at="complex-one" points="(B1,D1,E1,C1,A1)" closed="yes" stroke="black" thickness="6"/>
+                            <line at="common-side-one" endpoints="(B1,C1)" thickness="6"/>
+
+                            <group at="complex-two">
+                              <polygon points="(D2,B2,C2,E2,A2)" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="(D2,E2)" thickness="6"/>
+                            </group>
+                            <group at="subdivision-two">
+                              <line endpoints="(C2,D2)" thickness="5" dash="18 9"/>
+                              <line endpoints="(B2,E2)" thickness="5" dash="18 9"/>
+                              <line endpoints="(T2,D2)" thickness="5" dash="18 9"/>
+                              <line endpoints="(T2,E2)" thickness="5" dash="18 9"/>
+                              <line endpoints="(T2,A2)" thickness="5" dash="18 9"/>
+                            </group>
+
+                            <group at="complex-three">
+                              <polygon points="(D3,B3,C3,E3,A3)" closed="yes" stroke="black" thickness="6"/>
+                              <line endpoints="(D3,E3)" thickness="6"/>
+                              <line endpoints="(B3,E3)" thickness="5"/>
+                              <line endpoints="(C3,(708,277))" thickness="5"/>
+                              <line endpoints="(T3,D3)" thickness="6"/>
+                              <line endpoints="(T3,E3)" thickness="6"/>
+                              <line endpoints="(T3,A3)" thickness="6"/>
+                            </group>
+                            <group at="subdivision-three">
+                              <line endpoints="((518,281),(518,20))" thickness="5" dash="18 9"/>
+                              <line endpoints="((329,147),T3)" thickness="5" dash="18 9"/>
+                              <polygon points="(MU3,T3,ML3)" stroke="black" thickness="5" dash="15 9"/>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Three drawings of the same simple 2-complex, a rectangle with a triangle attached along one short side. Solid lines are cells, dashed lines a subdivision.">
+                              <annotation ref="complex-one" text="Top left: the complex alone, a rectangle with the triangle attached on its left side."/>
+                              <annotation ref="common-side-one" text="The side shared by the rectangle and the triangle."/>
+                              <annotation ref="complex-two" text="Top right: the same complex drawn with the triangle on the right."/>
+                              <annotation ref="subdivision-two" text="Dashed lines from the centre of the rectangle to its four corners, and from the centre of the triangle to its three vertices: the subdivision using the stars of the two 2-cells."/>
+                              <annotation ref="complex-three" text="Bottom: the complex with those lines now solid, the rectangle cut by its two diagonals and the triangle joined from its centre to its three vertices."/>
+                              <annotation ref="subdivision-three" text="Dashed lines subdividing the stars of the 1-cells: a vertical line through the centre of the rectangle from the midpoint of the top to the midpoint of the bottom, a horizontal line from the midpoint of the left side through the centre of the rectangle and the midpoint of the common side to the centre of the triangle, and lines from the centre of the triangle to the midpoints of its two slanting sides."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

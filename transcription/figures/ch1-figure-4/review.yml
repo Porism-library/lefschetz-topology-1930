@@ -1,0 +1,9 @@
+figure: ch1-figure-4
+findings:
+  - kind: label
+    severity: minor
+    where: "label C at the left side of K two, near (10, 250)"
+    scan_shows: "C set at the same size as the other corner and point letters (A, B, D, H, K)."
+    redraw_shows: "C set at scale 1.6 while every other label is scale 2, so it reads visibly smaller than D, its counterpart on the rectangle."
+    confidence: medium
+summary: "The redraw matches the scan closely: both polygons, all ten cross marks for C, D, H and K, and all 26 labels sit in the right places with the right letters, and the annotations are correct. The only difference is that the C label is drawn smaller than the others."

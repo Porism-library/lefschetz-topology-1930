@@ -607,7 +607,8 @@
             <!-- Original: Fig. 14 (set at the left of the preceding paragraph; label only, no caption) -->
             <figure xml:id="ch4-fig-14">
                 <caption/>
-                <image source="ch4-figure-14" width="55%">
+                <image width="55%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch4-figure-14.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A closed region, shaded with horizontal lines and labeled with a
@@ -619,6 +620,84 @@
                             are marked with dots, so that the entries and the exits can be counted.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch4-figure-14-diagram">
+                        <diagram dimensions="(658,517)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,658,517)">
+                            <definition>A=(46,40)</definition>
+                            <definition>B=(419,18)</definition>
+                            <definition>X1=(110,177)</definition>
+                            <definition>X2=(356,116)</definition>
+                            <definition>X3=(438,132)</definition>
+                            <definition>X4=(603,245)</definition>
+                            <definition>X5=(461,458)</definition>
+                            <definition>X6=(360,438)</definition>
+                            <definition>S=(437,73)</definition>
+
+                            <group at="hatching">
+                              <line endpoints="((348,433.8),(572,433.8))" thickness="3.5"/>
+                              <line endpoints="((76,414.8),(175,414.8))" thickness="3.5"/>
+                              <line endpoints="((307,413.8),(594,413.8))" thickness="3.5"/>
+                              <line endpoints="((56,395.8),(213,395.6))" thickness="3.5"/>
+                              <line endpoints="((275,395.6),(608,396))" thickness="3.5"/>
+                              <line endpoints="((46,377.2),(617,377.2))" thickness="3.5"/>
+                              <line endpoints="((40,359.2),(624,359.2))" thickness="3.5"/>
+                              <line endpoints="((36,341.5),(628,340.6))" thickness="3.5"/>
+                              <line endpoints="((36,320.5),(197,319.4))" thickness="3.5"/>
+                              <line endpoints="((264,319.6),(628,320.8))" thickness="3.5"/>
+                              <line endpoints="((38,302.8),(202,301.4))" thickness="3.5"/>
+                              <line endpoints="((264,301.2),(625,301.8))" thickness="3.5"/>
+                              <line endpoints="((42,285),(620,283))" thickness="3.5"/>
+                              <line endpoints="((48,265.4),(613,265.8))" thickness="3.5"/>
+                              <line endpoints="((56,247.2),(602,246.2))" thickness="3.5"/>
+                              <line endpoints="((67,227.8),(590,227.3))" thickness="3.5"/>
+                              <line endpoints="((81,209),(575,209.3))" thickness="3.5"/>
+                              <line endpoints="((96,190.8),(555,190))" thickness="3.5"/>
+                              <line endpoints="((110,171.2),(528,171.2))" thickness="3.5"/>
+                              <line endpoints="((152,152.6),(496,152.6))" thickness="3.5"/>
+                              <line endpoints="((190,134.5),(444,134.5))" thickness="3.5"/>
+                            </group>
+
+                            <spline at="boundary" closed="yes" stroke="black" thickness="6"
+                              points="((33.5,320),(35,300),(39,282),(46,264),(55,246),(65,228),(78,209),(95,192),X1,(124,165),(150,150.5),(175,139),(200,131),(225,123),(250,118.8),(275,116.2),(300,115.5),(325,115.5),X2,(375,118.8),(400,122.8),(425,127.2),X3,(475,141.8),(500,153.2),(525,168.5),(550,186.2),(575,206.5),X4,(613,262),(620,277),(626,300),(630.5,320),(631,340),(627,357),(620.5,375),(608,399),(590.5,420),(569,435),(541.5,447),(500,453.8),X5,(425,453.5),(400,449.2),(375,442.8),X6,(325,424.2),(300,411.2),(275,397),(250,390.8),(225,393),(200,403.2),(175,416.2),(150,425.2),(125,427.5),(100,426),(75,416.2),(61,405),(52,393),(45,377),(38,358),(34,340),(33.5,320))"/>
+
+                            <spline at="arc" stroke="black" thickness="5.5"
+                              points="(A,(57,66),(71,99),(81,120),(97,150),X1,(128,201),(151,225),(172,237),(203,244.5),(234,237),(254,225),(277,201),(306,165),(324,147),X2,(371,105),(388,93),(410,81),S,(470,66),(500,65.5),(525,69),(550,79),(575,98),(593,120),(603,140),(609,165),(611.5,190),(609.5,210),(606,228),X4,(592,264),(574,291),(557.5,318),(535,354),(511.5,390),(490,420),(473,441),X5,(454,468),(442,480),(431,486),(413,490.5),(400,486),(384,477),(376.5,468),(370.5,459),(366,450),X6,(358.5,420),(358.5,390),(361.2,372),(365.2,354),(370.5,336),(377.5,315),(385.2,294),(392.8,276),(399.8,258),(406.8,240),(413.5,222),(419.8,204),(426,186),(431.8,168),(435.5,150),X3,(440,110),(439,85),S,(429.2,45),(424.8,33),B)"/>
+
+                            <group at="arrowheads">
+                              <line endpoints="((76,110),(83,125))" thickness="3" arrows="1" arrow-width="3.5"/>
+                              <line endpoints="((268,212),(280,198))" thickness="3" arrows="1" arrow-width="3.5"/>
+                              <line endpoints="((395,272),(401,254))" thickness="3" arrows="1" arrow-width="3.5"/>
+                              <line endpoints="((597,123),(604,141))" thickness="3" arrows="1" arrow-width="3.5"/>
+                              <line endpoints="((420,490.5),(402,489.5))" thickness="3" arrows="1" arrow-width="3.5"/>
+                            </group>
+
+                            <group at="crossings">
+                              <point p="X1" size="5" fill="black"/>
+                              <point p="X2" size="5" fill="black"/>
+                              <point p="X3" size="5" fill="black"/>
+                              <point p="X4" size="5" fill="black"/>
+                              <point p="X5" size="5" fill="black"/>
+                              <point p="X6" size="5" fill="black"/>
+                            </group>
+
+                            <label at="label-A" anchor="(65,47)" alignment="c"><m>A</m></label>
+                            <label at="label-B" anchor="(443,27)" alignment="c"><m>B</m></label>
+                            <label at="label-R" anchor="(231,312)" alignment="c"><m>\mathfrak{R}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A kidney-shaped region, fraktur R, shaded with horizontal lines, and an arc from A to B, both outside the region, which enters and leaves the region several times; the crossings with the boundary are marked with dots and small arrowheads show the arc's sense.">
+                              <annotation ref="boundary" text="The boundary of the region fraktur R, a closed curve shaped like a kidney, with a dent at the top left of centre."/>
+                              <annotation ref="hatching" text="Horizontal lines shading the region fraktur R."/>
+                              <annotation ref="arc" text="The arc A B. From A at the lower left it rises and enters the region, arches over and leaves through the bottom, swings round below and to the right, enters again at the right, leaves at the top in a small loop above the region, enters again, runs down through the region and leaves through the bottom, crossing its own earlier part, to end at B."/>
+                              <annotation ref="arrowheads" text="Small arrowheads along the arc showing the sense in which a point describes it, from A to B."/>
+                              <annotation ref="crossings" text="Six dots where the arc crosses the boundary of the region: three entries and three exits."/>
+                              <annotation ref="label-A" text="A, the start of the arc, outside the region."/>
+                              <annotation ref="label-B" text="B, the end of the arc, outside the region."/>
+                              <annotation ref="label-R" text="Fraktur R, the region."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <!-- Original: unnumbered Definition, page 170 -->

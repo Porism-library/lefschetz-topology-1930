@@ -1,0 +1,9 @@
+figure: ch2-figure-12
+findings:
+  - kind: missing
+    severity: minor
+    where: "small isolated speck at about (536, 266), right of the dotted Y-branch that ends at the vertex (494, 271), inside the quadrilateral cell"
+    scan_shows: "a single small dot, about the size of one dot of the dotted line, standing alone about 10 units from any strand of K_1 and not joined to the curve"
+    redraw_shows: "nothing there"
+    confidence: low
+summary: "Faithful. All ten vertices and nineteen edges of K_2, all 31 vertex dots of K_1, the routing of every dotted strand (including the self-crossings near (235,246), (437,241), (317,110), (668,272)), the dots lying on edges, point A with its label below, and the K_1 and K_2 labels all match the scan. The only difference is an isolated speck near (536,266), which is almost certainly a printing blemish."

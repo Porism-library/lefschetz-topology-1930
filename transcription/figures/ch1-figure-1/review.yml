@@ -1,0 +1,15 @@
+figure: ch1-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "hidden part of the arc A0 A3, from the top of the outline near (290,652) down to A3 at (688,434)"
+    scan_shows: "This back arc is drawn mostly in small round dots, with a short dash here and there. It is visibly finer and more dotted than the back rim, which is drawn in longer dashes."
+    redraw_shows: "The back arc is dashed (dash=\"7 6\", thickness 5), almost the same as the back rim (dash=\"8 6\", thickness 5), so the two hidden curves look alike."
+    confidence: medium
+  - kind: extra
+    severity: minor
+    where: "isolated speck near (538,177), left of segment RP and below R"
+    scan_shows: "A tiny dot of ink, much smaller than the dot at R. It is not on any line and the text does not mention it, so it is almost certainly a printing speck. A small blob on arc A0 A2 near (730,312) is the same kind of thing."
+    redraw_shows: "No dot (correctly, if it is a speck). Noted only so that leaving it out is a deliberate choice."
+    confidence: low
+summary: "The redraw matches the scan closely: all curves, crossings, end points, the dot at R and the seven labels are in place, and the annotations are correct. The only real difference is that the hidden part of arc A0 A3 is dashed like the back rim, where the scan draws it finer and dotted."

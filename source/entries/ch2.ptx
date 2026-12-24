@@ -499,7 +499,8 @@
             <!-- Original: Fig. 10. (set in the middle of the paragraph above) -->
             <figure xml:id="ch2-fig-10">
                 <caption/>
-                <image source="ch2-figure-10" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-10.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A zigzag chain of triangles drawn in heavy lines. The lower vertices
@@ -513,6 +514,80 @@
                             <m>\Gamma'</m>.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-10-diagram">
+                        <diagram dimensions="(925,383)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,925,383)">
+                            <definition>A0=(101,0)</definition>
+                            <definition>U1=(143.5,132.5)</definition>
+                            <definition>U2=(223,221)</definition>
+                            <definition>U3=(378,304)</definition>
+                            <definition>Mp=(478,260)</definition>
+                            <definition>U4=(505.9,247.8)</definition>
+                            <definition>U5=(706,258)</definition>
+                            <definition>U6=(797,124)</definition>
+                            <definition>A7=(865,117)</definition>
+                            <definition>L1=(302.3,32.5)</definition>
+                            <definition>M=(421.5,61)</definition>
+                            <definition>L3=(612.4,30)</definition>
+                            <definition>mu=(462.5,212)</definition>
+                            <definition>nu=(529.3,288.4)</definition>
+                            <definition>Mpp=(566.4,309)</definition>
+
+                            <spline at="gamma-prime" stroke="black" thickness="4" dash="14 8"
+                              points="((49,6),(75,88),(100,152),(125,191.5),(150,226),(200,271.5),(250,305),(300,330),(350,346),(390,350.5),(450,340),(500,325),(550,310),(600,308.8),(650,309),(700,305.5),(725,298),(750,279),(775,248),(800,216),(825,190),(858,169))"/>
+
+                            <polygon at="gamma" stroke="black" thickness="10"
+                              points="(A0,U1,U2,U3,U4,U5,U6,A7)"/>
+                            <polygon at="G" stroke="black" thickness="5"
+                              points="(U1,L1,M,L3,U6)"/>
+
+                            <group at="triangles">
+                              <line endpoints="(L1,U2)" thickness="6"/>
+                              <line endpoints="(L1,U3)" thickness="6"/>
+                              <line endpoints="(U3,M)" thickness="6"/>
+                              <line endpoints="(M,U4)" thickness="6"/>
+                              <line endpoints="(U4,L3)" thickness="6"/>
+                              <line endpoints="(L3,U5)" thickness="6"/>
+                            </group>
+
+                            <line at="segment-MMp" endpoints="(M,Mp)" thickness="3"/>
+                            <line at="segment-MpMpp" endpoints="(Mp,Mpp)" thickness="3"/>
+                            <point at="point-mu" p="mu" size="3" fill="black"/>
+                            <point at="point-nu" p="nu" size="3" fill="black"/>
+                            <point at="point-Mpp" p="Mpp" size="3" fill="black"/>
+
+                            <label at="label-M" anchor="(398,73)" alignment="c"><m>M</m></label>
+                            <label at="label-G" anchor="(536,25)" alignment="c"><m>G</m></label>
+                            <label at="label-Mp" anchor="(483,279)" alignment="c"><m>M'</m></label>
+                            <label at="label-mu" anchor="(442,205)" alignment="c"><m>\mu</m></label>
+                            <label at="label-nu" anchor="(546,277)" alignment="c"><m>\nu</m></label>
+                            <label at="label-Mpp" anchor="(583,326)" alignment="c"><m>M''</m></label>
+                            <label at="label-gamma-prime" anchor="(702,325)" alignment="c"><m>\Gamma'</m></label>
+                            <label at="label-gamma" anchor="(757,207)" alignment="c"><m>\Gamma</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A zigzag chain of triangles. Their lower vertices lie on the broken line G, their upper vertices on the heavier broken line Gamma, which runs on beyond the triangles at both ends. A dashed curve Gamma prime runs above Gamma. From the point M on G a thin segment rises through mu to M prime on Gamma, and goes on through nu to M double prime on Gamma prime.">
+                              <annotation ref="gamma" text="The heavy broken line Gamma, through the upper vertices of the triangles and through M prime, continuing beyond the triangles at both ends."/>
+                              <annotation ref="G" text="The broken line G, through the lower vertices of the triangles, including M, and joining Gamma at the two end vertices."/>
+                              <annotation ref="triangles" text="The edges of the chain of triangles, zigzagging between G below and Gamma above."/>
+                              <annotation ref="gamma-prime" text="The dashed curve Gamma prime, into which Gamma is translated, running above Gamma."/>
+                              <annotation ref="segment-MMp" text="The thin segment M M prime, from M on G to M prime on Gamma, through the point mu."/>
+                              <annotation ref="segment-MpMpp" text="The thin segment M prime M double prime, from M prime on Gamma to M double prime on Gamma prime, through the point nu."/>
+                              <annotation ref="point-mu" text="The point mu on the segment M M prime."/>
+                              <annotation ref="point-nu" text="The point nu on the segment M prime M double prime."/>
+                              <annotation ref="point-Mpp" text="The point M double prime on Gamma prime."/>
+                              <annotation ref="label-M" text="Label M."/>
+                              <annotation ref="label-G" text="Label G."/>
+                              <annotation ref="label-Mp" text="Label M prime."/>
+                              <annotation ref="label-mu" text="Label mu."/>
+                              <annotation ref="label-nu" text="Label nu."/>
+                              <annotation ref="label-Mpp" text="Label M double prime."/>
+                              <annotation ref="label-gamma-prime" text="Label Gamma prime."/>
+                              <annotation ref="label-gamma" text="Label Gamma."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -619,7 +694,8 @@
             <!-- Original: Fig. 11. (set in the middle of the paragraph above) -->
             <figure xml:id="ch2-fig-11">
                 <caption/>
-                <image source="ch2-figure-11" width="70%">
+                <image width="70%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-11.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Two drawings side by side, each with a point <m>P</m> marked by a
@@ -632,6 +708,69 @@
                             corner showing where the two loops met.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-11-diagram">
+                        <diagram dimensions="(1146,425)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1146,425)">
+                            <definition>P1=(130,56)</definition>
+                            <definition>P2=(690,58)</definition>
+                            <definition>A1=(52.5,235)</definition>
+                            <definition>A2=(317.5,147.5)</definition>
+                            <definition>A3=(630,219)</definition>
+                            <definition>A4=(923,152)</definition>
+                            <definition>C1=(711,124)</definition>
+                            <definition>C2=(748,96)</definition>
+
+                            <!-- left drawing -->
+                            <group at="left-drawing">
+                              <spline at="left-gamma-a" stroke="black" thickness="8" arrows="1" arrow-width="3"
+                                      points="(P1,(122,70),(105,100),(90,130),(77,160),(65,190),A1)"/>
+                              <spline at="left-gamma-b" stroke="black" thickness="8"
+                                      points="(A1,(44,262),(41.2,300),(48.2,340),(68.8,370),(90,376.5),(115,370),(134.8,350),(145,320),(151.2,280),(153,250),(151.2,200),(148,160),(143.8,120),(139,90),P1)"/>
+                              <spline at="left-delta-a" stroke="black" thickness="8" arrows="1" arrow-width="3"
+                                      points="(P1,(160,73),(200,95),(250,119),(290,136.5),A2)"/>
+                              <spline at="left-delta-b" stroke="black" thickness="8"
+                                      points="(A2,(360,161),(400,170),(450,174.5),(490,170),(520,157),(534,135),(531,110),(520,95),(500,79),(460,63),(400,51),(340,45),(280,42),(230,42.5),(180,46),(150,51),P1)"/>
+                              <point at="left-P" p="P1" size="10" fill="black"/>
+                              <label at="left-P-label" anchor="(115,30)" alignment="c"><m>P</m></label>
+                            </group>
+
+                            <!-- right drawing -->
+                            <group at="right-drawing">
+                              <spline at="right-path-a" stroke="black" thickness="8" arrows="1" arrow-width="3"
+                                      points="(P2,(683,70),(673,100),(657.5,140),(642.5,180),A3)"/>
+                              <spline at="right-path-b" stroke="black" thickness="8" arrows="1" arrow-width="3"
+                                      points="(A3,(621,265),(618.5,300),(625,350),(641,380),(660,386),(676,380),(697,360),(712,330),(720,300),(724.5,260),(723.2,210),(719.5,170),(716,140),(717,122),(728,108),(748,100),(770,105),(820,122.5),(860,135),A4)"/>
+                              <spline at="right-path-c" stroke="black" thickness="8"
+                                      points="(A4,(960,157),(985,158),(1020,153),(1050,140),(1066,120),(1071,100),(1066,80),(1050,58),(1020,44.5),(980,37),(920,32),(870,31),(820,33),(780,38),(740,45),(710,52),P2)"/>
+                              <line at="right-dots-1" endpoints="((697,74),C1)" thickness="3" dash="2.5 4"/>
+                              <line at="right-dots-2" endpoints="((704,67),C2)" thickness="3" dash="2.5 4"/>
+                              <point at="right-P" p="P2" size="10" fill="black"/>
+                              <label at="right-P-label" anchor="(673,32)" alignment="c"><m>P</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Two drawings side by side illustrating the product of two closed oriented arcs at a point P, for the Poincare group.">
+                              <annotation ref="left-drawing" text="Left drawing: two oriented loops leaving the point P.">
+                                <annotation ref="left-P" text="The fixed point P, a heavy dot, where both loops begin and end."/>
+                                <annotation ref="left-P-label" text="The label P, below and left of the dot."/>
+                                <annotation ref="left-gamma-a" text="The upward loop leaves P along its left side, with an arrowhead pointing up."/>
+                                <annotation ref="left-gamma-b" text="The upward loop turns over at the top and comes down its right side back to P."/>
+                                <annotation ref="left-delta-a" text="The rightward loop leaves P along its upper side, with an arrowhead pointing right."/>
+                                <annotation ref="left-delta-b" text="The rightward loop turns at the far right and returns along its lower side to P."/>
+                              </annotation>
+                              <annotation ref="right-drawing" text="Right drawing: the two loops joined into one closed oriented path through P, the corner between them rounded off.">
+                                <annotation ref="right-P" text="The point P, a heavy dot."/>
+                                <annotation ref="right-P-label" text="The label P, below and left of the dot."/>
+                                <annotation ref="right-path-a" text="The path leaves P going up the left side of the upper loop, with an arrowhead pointing up."/>
+                                <annotation ref="right-path-b" text="The path turns over the top, comes down, rounds the corner near P without returning to it, and runs right along the upper side of the second loop, with an arrowhead pointing right."/>
+                                <annotation ref="right-path-c" text="The path turns at the far right and returns along the lower side to P."/>
+                                <annotation ref="right-dots-1" text="A dotted line from P to the rounded corner, on its upper loop side."/>
+                                <annotation ref="right-dots-2" text="A dotted line from P to the rounded corner, on its rightward loop side; the two dotted lines show where the loops met at P."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>
@@ -737,7 +876,8 @@
             <!-- Original: Fig. 12. (set in the middle of the paragraph above) -->
             <figure xml:id="ch2-fig-12">
                 <caption/>
-                <image source="ch2-figure-12" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-12.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A two-dimensional complex <m>K_2</m> drawn in heavy lines: a row of
@@ -748,6 +888,128 @@
                             of the triangles.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch2-figure-12-diagram">
+                        <diagram dimensions="(883,408)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,883,408)">
+                            <!-- vertices of the complex K_2 -->
+                            <definition>V1=(40,184)</definition>
+                            <definition>V2=(150,19.5)</definition>
+                            <definition>V3=(185,320)</definition>
+                            <definition>V4=(351,371)</definition>
+                            <definition>V5=(277,187)</definition>
+                            <definition>V6=(476,82)</definition>
+                            <definition>V7=(576.5,295)</definition>
+                            <definition>V8=(796.5,324.5)</definition>
+                            <definition>V9=(796.5,25.5)</definition>
+                            <definition>V10=(682,154.5)</definition>
+
+                            <group at="complex">
+                              <line endpoints="(V1,V2)" thickness="5.5"/>
+                              <line endpoints="(V1,V3)" thickness="5.5"/>
+                              <line endpoints="(V2,V3)" thickness="5.5"/>
+                              <line endpoints="(V3,V4)" thickness="5.5"/>
+                              <line endpoints="(V3,V5)" thickness="5.5"/>
+                              <line endpoints="(V2,V5)" thickness="5.5"/>
+                              <line endpoints="(V4,V5)" thickness="5.5"/>
+                              <line endpoints="(V4,V6)" thickness="5.5"/>
+                              <line endpoints="(V4,V7)" thickness="5.5"/>
+                              <line endpoints="(V5,V6)" thickness="5.5"/>
+                              <line endpoints="(V2,(477,80.5))" thickness="5.5"/>
+                              <line endpoints="((478.5,82.5),(578,295.5))" thickness="5.5"/>
+                              <line endpoints="(V6,V10)" thickness="5.5"/>
+                              <line endpoints="(V6,V9)" thickness="5.5"/>
+                              <line endpoints="(V7,V8)" thickness="5.5"/>
+                              <line endpoints="(V7,V10)" thickness="5.5"/>
+                              <line endpoints="(V8,V10)" thickness="5.5"/>
+                              <line endpoints="(V10,V9)" thickness="5.5"/>
+                              <line endpoints="(V8,V9)" thickness="5.5"/>
+                            </group>
+
+                            <group at="curve">
+                              <spline points="((105,170),(130,194),(150,210),(174,226))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((174,226),(202,237),(235,246),(272,253),(305,254),(326,248),(334,236),(328,221),(305,202))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((305,202),(280,187),(260,175),(244,162),(237,147),(240,134),(249,122))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((249,122),(262,115),(290,106),(315,111),(330,117))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((330,117),(355,132),(375,152),(395,177),(405,189))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((405,189),(422,212),(436,237),(441,262),(436,279))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((436,279),(425,290),(410,297),(390,304),(365,307))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((365,307),(335,305),(305,300),(281,290))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((281,290),(260,274),(242,256),(235,246),(227,236),(212,212))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((212,212),(204,187),(199,160),(198,140),(206,115))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((206,115),(220,92),(240,79),(265,74),(292,81))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((292,81),(311,97),(320,120),(324,145),(331,170))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((331,170),(347,192),(365,212),(387,231))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((387,231),(412,241),(437,240),(462,225),(471,200),(462,174))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((462,174),(449,150),(443,135),(447,127),(459,125))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((459,125),(471,134),(487,149),(497,164),(503,176))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((503,176),(517,200),(530,220))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((530,220),(548,242),(562,254),(595,264),(619,269))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((619,269),(634,270),(652,270.5),(667,270),(681,269),(695,267),(710,262))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((698,281),(720,279),(740,271),(758,253),(761,236),(758,225))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((758,225),(768,201),(773,179),(773,161),(765,142),(759,136))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((759,136),(741,120),(724,108.5))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((724,108.5),(705,101),(685,97),(670,96))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((670,96),(645,96),(624,105),(609,119),(599,137),(599,156))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((599,156),(607,174),(623,190),(649,199),(668,204))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((668,204),(704,206),(734,211),(758,225))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((758,225),(746,241),(722,255),(710,262))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((698,281),(684,279),(675,276.5),(667,273.5),(655.5,266.5),(649,261.5),(642,256),(627,244))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((627,244),(602,219),(577,197),(564,193),(550,198),(530,220))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                              <spline points="((530,220),(517,238),(503,258),(494,271))" stroke="black" thickness="3.5" dash="4 3.5"/>
+                            </group>
+
+                            <group at="curve-vertices">
+                              <point p="(105,170)" size="4" fill="black"/>
+                              <point p="(174,226)" size="4" fill="black"/>
+                              <point p="(235,246)" size="4" fill="black"/>
+                              <point p="(272,253)" size="4" fill="black"/>
+                              <point p="(305,202)" size="4" fill="black"/>
+                              <point p="(249,122)" size="4" fill="black"/>
+                              <point p="(330,117)" size="4" fill="black"/>
+                              <point p="(405,189)" size="4" fill="black"/>
+                              <point p="(436,279)" size="4" fill="black"/>
+                              <point p="(365,307)" size="4" fill="black"/>
+                              <point p="(281,290)" size="4" fill="black"/>
+                              <point p="(212,212)" size="4" fill="black"/>
+                              <point p="(206,115)" size="4" fill="black"/>
+                              <point p="(292,81)" size="4" fill="black"/>
+                              <point p="(331,170)" size="4" fill="black"/>
+                              <point p="(387,231)" size="4" fill="black"/>
+                              <point p="(462,174)" size="4" fill="black"/>
+                              <point p="(459,125)" size="4" fill="black"/>
+                              <point p="(503,176)" size="4" fill="black"/>
+                              <point p="(530,220)" size="4" fill="black"/>
+                              <point p="(619,269)" size="4" fill="black"/>
+                              <point p="(698,281)" size="4" fill="black"/>
+                              <point p="(758,225)" size="4" fill="black"/>
+                              <point p="(759,136)" size="4" fill="black"/>
+                              <point p="(724,108.5)" size="4" fill="black"/>
+                              <point p="(670,96)" size="4" fill="black"/>
+                              <point p="(599,156)" size="4" fill="black"/>
+                              <point p="(668,204)" size="4" fill="black"/>
+                              <point p="(710,262)" size="4" fill="black"/>
+                              <point p="(627,244)" size="4" fill="black"/>
+                              <point p="(494,271)" size="4" fill="black"/>
+                            </group>
+
+                            <point at="point-A" p="(560.5,160.5)" size="3" fill="black"/>
+                            <label at="label-A" anchor="(551.5,137)" alignment="c" scale="2"><m>A</m></label>
+                            <label at="label-K1" anchor="(409,155)" alignment="c" scale="2"><m>K_1</m></label>
+                            <label at="label-K2" anchor="(413,45)" alignment="c" scale="2"><m>K_2</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A two-dimensional complex K two in heavy lines, made of triangles and quadrilaterals, with a singular K one drawn over it as a dotted curve winding in loops across the cells; its vertices are marked by small circles. A point A lies inside one of the cells.">
+                              <annotation ref="complex" text="The complex K two: heavy straight edges bounding a row of triangular and quadrilateral two-cells, from a left vertex to a vertical right edge."/>
+                              <annotation ref="curve" text="The singular K one, a dotted curve starting at the left, winding in several loops over the two-cells of K two and crossing itself and the edges of K two many times."/>
+                              <annotation ref="curve-vertices" text="The vertices of K one, small circles on the dotted curve, some lying on edges of K two."/>
+                              <annotation ref="point-A" text="The point A, interior to a two-cell and not on K one, from which points of K one in that cell are projected onto its boundary."/>
+                              <annotation ref="label-A" text="The label A, just below the point A."/>
+                              <annotation ref="label-K1" text="The label K one, next to the dotted curve in the middle of the figure."/>
+                              <annotation ref="label-K2" text="The label K two, below the bottom edge of the complex."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </subsection>

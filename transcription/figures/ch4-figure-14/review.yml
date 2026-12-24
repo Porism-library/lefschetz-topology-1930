@@ -1,0 +1,21 @@
+figure: ch4-figure-14
+findings:
+  - kind: style
+    severity: minor
+    where: "the six crossing dots X1 (110,177), X2 (356,116), X3 (438,132), X4 (603,245), X5 (461,458), X6 (360,438)"
+    scan_shows: "Heavy round dots about 12-14 units across, clearly wider than the 6-unit strokes, so the crossings stand out to be counted"
+    redraw_shows: "Dots of size 5, only a little wider than the boundary and arc strokes; at reading size they hardly show at X2, X5 and X6"
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the boundary and the arc throughout, most visible on the upper-left lobe (x 50-200, y 400-430) and the top loop (x 380-450, y 460-495)"
+    scan_shows: "Smooth curves"
+    redraw_shows: "In redraw.png the curves look like polygons, with small corners at the spline points. This may come from how this machine rasterises the spline and not from the source"
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "top of the small loop above the region, near x = 405, y = 492"
+    scan_shows: "Top of the loop at about x = 402, with the leftward arrowhead right at the top"
+    redraw_shows: "Top of the loop at about x = 412, about 10 units to the right; the arrowhead (402-420, 490) still points left"
+    confidence: low
+summary: "Faithful in structure: same kidney boundary and hatching (including the gap around the Fraktur R), the same arc path with six marked boundary crossings, the self-crossing below at (437,73), five arrowheads in the right places and pointing the right way, and correct labels and annotations. The remaining differences are small: the crossing dots are undersized, the curves may look faceted, and the top of the loop is slightly off."
