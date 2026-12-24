@@ -2,7 +2,2833 @@
 <!-- Original: VI. Transformations of manifolds, their coincidences and fixed points -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Transformations of manifolds, their coincidences and fixed points</title>
-    <p>
-        Not yet transcribed (printed pages 244-290).
-    </p>
+    <!-- page 244 (PDF 260) -->
+
+    <introduction>
+        <p>
+            In the study of transformations of manifolds a fundamental problem is the
+            determination of the number of <em>signed coincidences</em> or <em>fixed
+            points</em>. It was first treated by Brouwer
+            [<xref ref="bibliography-brouwer-1" text="custom">1</xref>,
+            <xref ref="bibliography-brouwer-2" text="custom">2</xref>,
+            <xref ref="bibliography-brouwer-7" text="custom">7</xref>] and solved by him for
+            cells, spheres and projective spaces. In recent papers
+            [<xref ref="bibliography-lefschetz-8" text="custom">8</xref>,
+            <xref ref="bibliography-lefschetz-9" text="custom">9</xref>] we have studied
+            transformations of absolute manifolds or manifolds with regular boundary, and arrived
+            at explicit formulas for the numbers in question. The method there used, wholly
+            unrelated to Brouwer's, is here applied to arbitrary manifolds, then to arbitrary
+            complexes, with the result that we have a central formula,
+            <xref ref="ch6-eq-22" text="custom">(22)</xref>, which includes all known similar
+            formulas as special cases. The extension to arbitrary compact metric spaces will be
+            given in Ch. VII, § 6<!-- XREF: Ch. VII, section 6 (ch7-sec-6) -->.
+        </p>
+        <p>
+            An elementary example will serve to illustrate the problem and its solution. A
+            transformation <m>T</m> of the segment <m>0 \leq x \leq 1</m> into the segment
+            <m>0 \leq y \leq 1</m> is represented by
+            <md>
+                <mrow>f(x, y) = 0, \qquad 0 \leq x, y \leq 1,</mrow>
+            </md>
+            that is, by a point-set in a certain square of the <m>xy</m> plane. Let <m>T</m> be
+            so restricted that the point-set is an arc <m>\gamma</m>, and let <m>T'</m> be
+            another transformation of same type with <m>\delta</m> as its representative arc.
+            The intersections of <m>\gamma</m> and <m>\delta</m> correspond to the
+            <em>coincidences</em> of <m>T</m> and <m>T'</m>, or places <m>x</m> such that
+            <m>T' \cdot x = T \cdot x</m>.
+            <!-- page 245 (PDF 261) -->
+            Their number is the number of crossings of the two arcs and it is clear that the
+            slightest modification of the transformations may change it. Not so however for the
+            Kronecker index <m>(\gamma \cdot \delta)</m>, and it is therefore that index, or the
+            number of <em>signed coincidences</em>, which one will naturally seek to determine.
+        </p>
+        <p>
+            Replace the segments by two manifolds <m>M</m>, <m>M'</m>, the square by
+            <m>M \times M'</m>, the arcs by cycles, and there arises the exact situation studied
+            at length in the present chapter.
+        </p>
+        <p>
+            When the <q>signed</q> numbers are <m>\neq 0</m> there is at least one coincidence
+            or fixed point, as the case may be. In certain important cases a greater lower bound
+            may be assigned to the number of geometrically distinct fixed points. Regarding this
+            question, not considered at all here, we shall merely refer the reader to the work of
+            Birkhoff [<xref ref="bibliography-birkhoff-1" text="custom">1</xref>,
+            <xref ref="bibliography-birkhoff-3" text="custom">3</xref>], Nielsen
+            <xref ref="bibliography-nielsen-6" text="custom">[6]</xref> and Hopf
+            <xref ref="bibliography-hopf-6" text="custom">[6]</xref>.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch6-sec-1">
+        <title>Position of the Problem</title>
+
+        <!-- Original: article 1 -->
+        <subsection xml:id="ch6-art-1">
+            <title/>
+            <p>
+                It is convenient for the sequel to start with two sets <m>A = \{a\}</m>,
+                <m>B = \{b\}</m>, and a transformation <m>T</m> carrying over the subset
+                <m>A'</m> of <m>A</m> into the subset <m>B'</m> of <m>B</m>. If
+                <m>a \subset A'</m> and <m>b</m> is one of the elements <m>T \cdot a</m>, the pair
+                <m>(a, b)</m> determines a unique element <m>a \times b</m> of the product set
+                <m>A \times B</m>. The totality of pairs <m>(a, b)</m> is a subset <m>G</m> of the
+                product set, uniquely determined by <m>T</m>. Conversely, given any subset
+                <m>G = \{a \times b\}</m> of <m>A \times B</m>, there is an associated
+                transformation <m>T</m> between the set <m>A'</m> of all projections on <m>A</m>
+                of the points <m>a \times b \subset G</m> into the set <m>B'</m> of their
+                projections on <m>B</m>. Thus there is a one-to-one correspondence between the
+                subsets of <m>A \times B</m> and the transformations <m>T</m>.
+            </p>
+            <p>
+                Let <m>G</m>, <m>G'</m> be the subsets of <m>A \times B</m> corresponding to two
+                different transformations <m>T</m>, <m>T'</m>. The <em>coincidences</em> or pairs
+                <m>(a, b)</m> such that <m>b = T \cdot a = T' \cdot a</m>, are represented on
+                <m>A \times B</m> by the intersection <m>G \cdot G'</m> of the two sets <m>G</m>,
+                <m>G'</m>. For to each coincidence there corresponds an element <m>a \times b</m>
+                common to both, and conversely.
+            </p>
+            <!-- page 246 (PDF 262) -->
+            <p>
+                A similar representation holds for transformations <m>T</m> of subsets of
+                <m>A</m> into subsets of <m>A</m> itself. We then take for <m>B</m> a duplicate of
+                <m>A</m>, and if <m>a' = T \cdot a \subset A</m>, we take the image <m>b</m> of
+                <m>a'</m> on <m>B</m>, and associate with the couple <m>(a, a')</m> the element
+                <m>a \times b</m> of <m>A \times B</m>. If <m>G</m> is the image of <m>T</m> on
+                <m>A \times B</m> and <m>I</m> that of the identity, the <em>fixed elements</em> of
+                <m>T</m> correspond to the intersection <m>G \cdot I</m> of <m>G</m> with
+                <m>I</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 2 -->
+        <subsection xml:id="ch6-art-2">
+            <title/>
+            <p>
+                To leave the domain of generalities let us assume forthwith that <em>the two sets
+                <m>A</m>, <m>B</m>, are connected, orientable manifolds <m>K - L</m>,
+                <m>K' - L'</m></em> where the notations are as in
+                <xref ref="ch5" text="custom">Ch. V</xref>. Then, <m>\mathcal{A}</m> being as in
+                that Chapter, <m>K \times K' - \mathcal{A}</m> is likewise a connected orientable
+                manifold, and the problem of coincidences and fixed elements is reduced to a
+                question already considered: to determine if two subsets of a manifold (here
+                <m>G</m>, <m>G'</m>, or <m>G</m>, <m>I</m>), do or do not intersect. We have given
+                a set of necessary conditions in order that intersections be wholly absent
+                (<xref ref="ch4-sec-7" text="custom">Ch. IV, § 7</xref>). Properly translated they
+                will result in necessary conditions in order that fixed elements or coincidences do
+                not occur. <em>When these conditions fail to be fulfilled we can affirm that
+                coincidences of <m>T</m> and <m>T'</m>, or fixed points of <m>T</m>, occur, as the
+                case may be.</em>
+            </p>
+            <!-- Original: Remarks. I., II., page 246 -->
+            <remark xml:id="ch6-remark-2">
+                <title>Remarks</title>
+                <p>
+                    I. The assumption that all manifolds are connected, or what is the same, that
+                    they are simple circuits is only mildly restrictive. For example, it is easy to
+                    pass from that case to that where every component circuit of one of the
+                    manifolds is transformed into a subset of a unique component circuit of the
+                    other. In fact even more general situations can be treated just as easily. For
+                    the present, however, there is something to be gained in making simplifying
+                    assumptions, the more so as all such restrictions are removed later
+                    (<xref ref="ch6-sec-7" text="custom">§ 7</xref>).
+                </p>
+                <p>
+                    II. Since the part of <m>L</m> which is not on <m>\overline{K - L}</m> does not
+                    play any role whatever in the theory, we may remove it, and similarly for
+                    <m>L'</m> and <m>K' - L'</m>. <!-- PDF 262: "K' - L'" is printed here with no
+                    bar over it, unlike the other two. --> We make therefore the explicit assumption
+                    that <m>K = \overline{K - L}</m>, <m>K' = \overline{K' - L'}</m>, which will be
+                    frequently found advantageous. In short, we assume that <m>K</m> is the closure
+                    of a simple circuit which is an <m>M_n</m>, and similarly for <m>K'</m>.
+                </p>
+            </remark>
+        </subsection>
+    </section>
+
+    <!-- page 247 (PDF 263) -->
+    <!-- Original: § 2. -->
+    <section xml:id="ch6-sec-2">
+        <title>Representative Cycles of the Transformations. The Signed Coincidences and Fixed Points</title>
+
+        <!-- Original: article 3 -->
+        <subsection xml:id="ch6-art-3">
+            <title/>
+            <p>
+                The principle of the intersection method of
+                <xref ref="ch4" text="custom">Ch. IV</xref> is as follows: To determine whether two
+                subsets <m>G</m>, <m>G'</m> of a manifold <m>K - L</m> intersect or not, we look for
+                a pair of cycles <m>\Gamma_h \subset G</m>, <m>\Gamma_k \subset G'</m> whose
+                intersection <m>\Gamma_h \cdot \Gamma_k \not\sim 0</m>, or, when
+                <m>h + k - n = 0</m>, whose Kronecker index
+                <m>(\Gamma_h \cdot \Gamma_{n-h}) \neq 0</m>. When such cycles can be found we are
+                able to affirm that <m>G</m> and <m>G'</m> meet on <m>K - L</m>.
+            </p>
+            <p>
+                The situation is particularly simple when <m>\Gamma_h</m>, <m>\Gamma_k</m> may be
+                chosen in some intrinsically unique way, for then the intersection cycle or the
+                index are topological invariants of the pair of sets <m>G</m>, <m>G'</m> and the
+                condition for intersection assumes the following form: <em>A certain invariant
+                cycle (number) must be <m>\not\sim 0</m> (<m>\neq 0</m>).</em>
+            </p>
+            <p>
+                The application to our problem is obvious. The manifold is here
+                <m>K \times K' - \mathcal{A}</m> and the cycles must be cycles on the images
+                <m>G</m>, <m>G'</m> of the transformations. The simplest possible situation is when
+                <m>p = q = h = k = n</m>, and it is possible to assign unique <m>n</m>-cycles
+                <m>\Gamma_n</m>, <m>\Gamma'_n</m> to <m>G</m> and <m>G'</m>. We then have a
+                numerical topological invariant of the two transformations, the index
+                <m>(\Gamma_n \cdot \Gamma'_n)</m>, called <em>the number of signed coincidences of
+                the two transformations</em>. When we deal with transformations of <m>K - L</m> into
+                itself and <m>T' = I</m>, the identity, we have <em>the number of signed fixed
+                points of <m>T</m></em>.
+            </p>
+            <p>
+                In the sequel we shall consider exclusively transformations in the special
+                situation just described, as it is only for these that anything like a general
+                theory can be developed. We shall then treat the
+            </p>
+            <!-- Original: Fundamental Problem (run-in heading in capitals and small capitals), page 247 -->
+            <problem xml:id="ch6-problem-fundamental">
+                <title>Fundamental Problem</title>
+                <statement>
+                    <p>
+                        <em>To determine the number of signed coincidences of a pair of
+                        transformations of one manifold into another, or into itself. This
+                        includes, as a special case, the determination of the signed fixed points
+                        of a transformation of a manifold into itself.</em>
+                    </p>
+                </statement>
+            </problem>
+        </subsection>
+
+        <!-- Original: article 4 -->
+        <subsection xml:id="ch6-art-4">
+            <title/>
+            <p>
+                The problem as just proposed is still too general. For by reference to
+                <xref ref="ch5-art-30" text="custom">Ch. V, No. 30</xref>, it will be seen that a
+                concrete
+                <!-- page 248 (PDF 264) -->
+                numerical solution can be obtained only when the cycles are considerably
+                restricted. This is also quite clear when we remember that explicit formulas can
+                only be expected for pairs of cycles taken out of some extensive classes. In view of
+                the properties of the index (Ch. IV, §§ <xref ref="ch4-sec-3" text="custom">3</xref>,
+                <xref ref="ch4-sec-4" text="custom">4</xref>), we must have pairs of classes such
+                that <em>the cycles of one class never meet the boundaries of those of the
+                other</em>.
+            </p>
+            <p>
+                As in <xref ref="ch5-sec-3" text="custom">Chapter V, § 3</xref>, let <m>K</m>,
+                <m>K'</m> be our two closed complexes, whose dimensions are now both <m>n</m>. Let
+                <m>L</m>, <m>L'</m> be closed subcomplexes of <m>K</m>, <m>K'</m> and <m>L^1</m>,
+                <m>L'^1</m> closed subcomplexes of <m>L</m>, <m>L'</m> with <m>L^2 = L - L^1</m>,
+                <m>L'^2 = L' - L'^1</m>. We set again
+                <m>\mathcal{A} = K \times L' + L \times K'</m>, and consider the following three
+                possible choices for <m>\mathcal{A}^1</m>, <m>\mathcal{A}^2</m>:
+                <md>
+                    <mrow>\left.\begin{aligned} \amp \textit{Case } \text{A. } \mathcal{A}^1 = K \times L'^1 + L^1 \times K' \\ \amp \textit{Case } \text{B. } \mathcal{A}^1 = K \times L' \end{aligned}\right\} \mathcal{A}^2 = \mathcal{A} - \mathcal{A}^1</mrow>
+                    <mrow>\textit{Case } \text{C. } \mathcal{A}^2 = L \times K', \ \mathcal{A}^1 = \mathcal{A} - \mathcal{A}^2.</mrow>
+                </md>
+                In the first two cases <m>\mathcal{A}^1</m> is closed and <m>\mathcal{A}^2</m> open;
+                in the third case it is the reverse.
+            </p>
+            <p>
+                We now make the following
+            </p>
+            <!-- Original: Assumptions. I., II. (run-in heading in capitals and small capitals), page 248 -->
+            <assumption xml:id="ch6-assumption-4">
+                <title>Assumptions</title>
+                <statement>
+                    <p>
+                        I. <em>The representative image of any transformation under consideration
+                        coincides with an <m>n</m>-cycle mod <m>\mathcal{A}^i</m> on
+                        <m>K \times K' - \mathcal{A}^j</m>, <m>i, j = 1, 2</m>; <m>i \neq j</m>;
+                        where the choice of the <m>\mathcal{A}</m>'s corresponds to one of the cases
+                        A, B, C.</em>
+                    </p>
+                    <p>
+                        II. <em>All <m>n</m>-cycles on the particular representative image
+                        mentioned in I are <m>\approx</m> to multiples of a unique cycle mod
+                        <m>\mathcal{A}^i</m> on <m>K \times K' - \mathcal{A}^j</m>.</em>
+                    </p>
+                </statement>
+            </assumption>
+            <p>
+                When both assumptions are satisfied the transformation is said to be of the first
+                or second kind accordingly as <m>i = 1</m> or <m>2</m>. We will denote the
+                transformations and cycles by <m>T_{ia}</m>, <m>\Gamma^{ia}_n</m>, <m>\cdots</m>
+                accordingly as they are of kind <m>i</m> and fall under case <m>A \cdots</m>.
+            </p>
+            <p>
+                We are now able to state the precise problem to be solved:
+            </p>
+            <!-- Original: The Restricted Problem (run-in heading in capitals and small capitals), page 248 -->
+            <problem xml:id="ch6-problem-restricted">
+                <title>The Restricted Problem</title>
+                <statement>
+                    <p>
+                        <em>To determine the number of signed coincidences of a pair of
+                        transformations <m>(T_{1a}, T_{2a})</m>, <m>(T_{1b}, T_{2b})</m>,
+                        <m>(T_{1c}, T_{2c})</m>.</em>
+                    </p>
+                </statement>
+            </problem>
+            <!-- Original: Remarks. I., II., III., pages 248-250 -->
+            <remark xml:id="ch6-remark-4">
+                <title>Remarks</title>
+                <p>
+                    I. <em>For absolute manifolds there is only one type, as the six considered
+                    coincide.</em>
+                </p>
+                <!-- page 249 (PDF 265) -->
+                <p>
+                    II. While we have been concerned so far solely with restricting the
+                    transformations we can avail ourselves of a very simple property to enlarge
+                    their range in an important direction. We are proposing to apply our
+                    intersection theory to pairs of cycles which do not meet each other's
+                    boundaries. Now a cycle mod <m>\mathcal{A}^i</m> on
+                    <m>K \times K' - \mathcal{A}^j</m> is uniquely determined when we know it mod a
+                    certain neighborhood of <m>\mathcal{A}^i</m>
+                    (<xref ref="ch2-sec-5" text="custom">Ch. II, § 5</xref>). <em>Therefore we can
+                    choose the transformations <m>T_1</m>, <m>T_2</m> such that, after a suitable
+                    modification in sufficiently narrow neighborhoods of <m>\mathcal{A}^1</m>,
+                    <m>\mathcal{A}^2</m>, they become permissible associated pairs.</em> As we shall
+                    see this remark is of great practical value.
+                </p>
+                <p>
+                    III. Referring to <xref ref="ch5-art-29" text="custom">Ch. V, No. 29</xref>, it
+                    is seen that case <m>B</m> is a special case of <m>A</m>, obtained by making
+                    <m>L^1 = L'^2 = 0</m>, <m>L^2 = L</m>, <m>L'^1 = L'</m>. Similarly <m>C</m>
+                    corresponds to <m>L'^1 = L^2 = 0</m>, <m>L^1 = L</m>, <m>L'^2 = L'</m> and
+                    interchanging <m>\mathcal{A}^1</m> and <m>\mathcal{A}^2</m>. Thus <m>A</m> is all
+                    inclusive. It so happens, however, that the corresponding very general classes
+                    of transformations are not very interesting, and that the interesting classes
+                    all come under <m>B</m> or <m>C</m>. This is the justification for carrying them
+                    along throughout as special cases.
+                    <!-- page 250 (PDF 266) -->
+                    An important practical consequence is that we shall have a unique coincidence
+                    formula for all cases (formula <xref ref="ch6-eq-22" text="custom">(22)</xref>).
+                </p>
+            </remark>
+            <!-- Original: Fig. 15, page 249 (set at the right of Remarks II and III; label only, no caption) -->
+            <figure xml:id="ch6-fig-15">
+                <caption/>
+                <image source="ch6-figure-1" width="45%">
+                    <description>
+                        <p>
+                            Three schematic diagrams, one above another, each a rectangle standing
+                            for the product <m>K \times K'</m> of two segments, with the segment
+                            <m>K</m> drawn below it and the segment <m>K'</m> drawn at its left.
+                            Some sides of each rectangle are drawn heavy and some light; in each
+                            diagram the label <m>\mathcal{A}^1</m> stands under the bottom side and
+                            the label <m>\mathcal{A}^2</m> beside the right side. Two curves inside each rectangle, labeled
+                            <m>\Gamma^1_n</m> and <m>\Gamma^2_n</m>, cross each other. In the top
+                            diagram the ends of <m>K</m> are labeled <m>L^1</m> and <m>L^2</m> and
+                            those of <m>K'</m> are labeled <m>L'^1</m> (below) and <m>L'^2</m>
+                            (above); the left side and the bottom side are heavy. In the middle
+                            diagram both ends of <m>K</m> are labeled <m>L</m> and both ends of
+                            <m>K'</m> are labeled <m>L'</m>; the top and bottom sides are heavy. In
+                            the bottom diagram the ends are labeled in the same way, and the left
+                            and right sides are heavy, so that here <m>\mathcal{A}^2</m> marks a
+                            heavy side and <m>\mathcal{A}^1</m> a light one.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: article 5 -->
+        <subsection xml:id="ch6-art-5">
+            <title/>
+            <p>
+                On the geometric side we have the following characterizations:
+            </p>
+            <p>
+                <em>Case</em> A. <m>L'^1</m> carries no transform of a point of <m>K</m> by
+                <m>T_2</m>. The set <m>T_2 \cdot L^1</m> is vacuous.
+            </p>
+            <p>
+                <em>Case</em> B. <m>T_1 \cdot L \subset L'</m> unless it is vacuous. <m>L'</m>
+                carries no transform point of <m>K</m> by <m>T_2</m>.
+            </p>
+            <p>
+                <em>Case</em> C. <m>T_1 \cdot L</m> is vacuous. The only points of
+                <m>T_2 \cdot K</m> on <m>L'</m> come from <m>L</m>.
+            </p>
+            <p>
+                The figure constructed with <m>n = 1</m>, gives a good schematic representation. The
+                complexes are segments and their product a rectangle. Whenever a vertex is on a
+                heavy line it is to be counted in with it, but not with the light line to which it
+                may also belong.
+            </p>
+            <!-- Original: Remark, page 250 -->
+            <remark xml:id="ch6-remark-5">
+                <p>
+                    Here, as everywhere else, all our developments are valid for modular cycles. In
+                    particular, when the modulus is <em>two</em> orientability may be dispensed
+                    with.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 6 -->
+        <subsection xml:id="ch6-art-6">
+            <title/>
+            <p>
+                While our assumptions will be adhered to until further notice, it is important to
+                bear in mind that they are pure assumptions and nothing more. Moreover:
+            </p>
+            <p>
+                (a) Even under our assumptions we do not know as yet how to attach a unique cycle
+                to <m>T</m>. For if <m>\Gamma_n</m> is a suitable cycle, so is <m>t\Gamma_n</m>,
+                whatever the non-zero integer <m>t</m>.
+            </p>
+            <p>
+                (b) Assumption II is not fulfilled even by certain simple types of transformations.
+                Thus, let the representative image carry several independent cycles
+                <m>\Gamma^i_n</m>, <m>i = 1, 2, \cdots, r</m>, and let it coincide with the sum of
+                their points. Then, for arbitrary <m>t</m>'s, all cycles
+                <m>\sum t_i \Gamma^i_n</m> are cycles <m>\Gamma_n</m> that might be chosen as images
+                for <m>T</m>. This case is easily realized: Take for <m>K</m>, <m>K'</m>, absolute
+                manifolds (<m>L = L' = 0</m>) and let <m>T^1</m>, <m>T^2</m> be two distinct
+                single-valued transformations of <m>K</m> into <m>K'</m>, the corresponding images
+                being two cycles <m>\Gamma^1_n</m>, <m>\Gamma^2_n</m>. Define <m>T</m> as the
+                two-valued transformation assigning to every point <m>x</m> of <m>K</m> the two
+                points <m>T_1 \cdot x</m> and <m>T_2 \cdot x</m>. The image of <m>T</m> coincides
+                with the points of any cycle of the double infinity
+                <m>t_1 \Gamma^1_n + t_2 \Gamma^2_n</m>.
+            </p>
+        </subsection>
+
+        <!-- page 251 (PDF 267) -->
+        <!-- Original: article 7 -->
+        <subsection xml:id="ch6-art-7">
+            <title/>
+            <p>
+                As clearly shown by <xref ref="ch6-fig-15" text="custom">fig. 15</xref>, the six
+                types selected include the most important transformations of manifolds. We consider
+                a few special cases.
+            </p>
+            <p>
+                (a) <em>A single-valued continuous transformation <m>T</m> of <m>K - L</m> into a
+                subset of <m>K' - L'</m>, such that <m>T(\overline{K - L}) \subset K' - L'</m> can
+                be extended into a <m>T_{2b}</m>.</em>
+            </p>
+            <p>
+                The assumption is that we have a transformation of <m>K - L</m> alone, nothing
+                being said or known concerning the points of <m>L</m>. Since <m>T</m> is
+                single-valued and continuous its image <m>G</m> on <m>K \times K'</m> is a
+                homeomorph of <m>K - L</m>, and by hypothesis
+                <m>G \subset K \times (K' - L')</m>. Taking the situation as in case B, we have then
+                <m>\overline{G} \subset K \times K' - \mathcal{A}^1</m>.
+            </p>
+            <p>
+                Let us suppose at first that <m>G</m> coincides with a complex and
+                <m>\overline{G} - G = D</m> with a subcomplex of <m>G</m>. Then since <m>G</m> is a
+                homeomorph of a connected orientable <m>M_n</m>, it is itself such an <m>M_n</m>. It
+                follows that <m>\overline{G}</m> is an <m>n</m>-circuit and consequently it
+                coincides with an <m>n</m>-cycle mod <m>D</m>, <m>\Gamma_n</m>, which is a base for
+                all <m>n</m>-cycles mod <m>D</m> on <m>G</m>. Now when the point
+                <m>A \times A'</m> of <m>G</m> tends to <m>D</m> on <m>G</m>, its projection
+                <m>A</m> can only tend to <m>L</m>, since otherwise <m>A \times A'</m> would tend to
+                some point of <m>G</m>. Therefore
+                <m>D \subset L \times (K' - L') = \mathcal{A}^2</m> and <m>\Gamma_n</m> is a cycle of
+                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m>, i.e. it is a
+                <m>\Gamma^{2b}_n</m> so that the given transformation has been extended to a
+                <m>T_{2b}</m>.
+            </p>
+            <p>
+                Suppose now that we merely know that
+                <m>\overline{G} \subset K \times K' - \mathcal{A}^1</m>. Let us replace <m>K</m> by a
+                simplicial subdivision <m>K^0</m>, remove from <m>K^0</m> the
+                <m>K^0</m>-neighborhood <m>N^0</m> of <m>L</m>, and let
+                <m>B = T \cdot (K^0 - N^0)</m>. If the mesh <m>\eta</m> of <m>K^0</m> is small
+                enough, <m>F(B)</m> will be as near as we please to <m>\mathcal{A}</m> and also on
+                <m>\overline{G}</m>. But since <m>\overline{G}</m> does not meet
+                <m>\mathcal{A}^1</m>, that boundary is then as near as we please to
+                <m>\mathcal{A}^2</m> and at a distance exceeding a certain <m>\xi > 0</m> from
+                <m>\mathcal{A}^1</m>. Let us now deform the chain <m>F(B)</m> onto
+                <m>\mathcal{A}^2</m> after the manner of
+                <xref ref="ch2-art-25" text="custom">Ch. II, No. 25</xref>, add the deformation
+                chain to <m>B</m> and thus change <m>B</m> into a cycle mod <m>\mathcal{A}^2</m>,
+                <m>\Gamma_n</m>. Owing to what has just been said, for <m>\eta</m> small enough,
+                <m>\Gamma_n</m> will be on <m>K \times K' - \mathcal{A}^1</m>. Since all
+                <m>n</m>-cycles on <m>\Gamma_n</m> differ from a multiple of <m>B</m> merely by a
+                chain very near <m>\mathcal{A}^2</m>, they are all multiples of <m>\Gamma_n</m> mod
+                <m>\mathcal{A}^2</m> on <m>K \times K' - \mathcal{A}^1</m>. <m>\Gamma_n</m> is then
+                here also a <m>\Gamma^{2b}_n</m>. Therefore in
+                <!-- page 252 (PDF 268) -->
+                the sense of the extension of No. 5, Remark II<!-- As printed: the extension is that of No. 4, Remark II -->,
+                the transformation is again a <m>T_{2b}</m>.
+            </p>
+            <p>
+                (b) <em>Under the same circumstances as in</em> (a), <em>if</em>
+                <md>
+                    <mrow>\overline{T \cdot (K - L)} \not\subset K' - L',</mrow>
+                </md>
+                <em>the transformation is a <m>T_{2c}</m>.</em>
+            </p>
+            <p>
+                The treatment is exactly the same and we omit the details.
+            </p>
+        </subsection>
+
+        <!-- Original: article 8 -->
+        <subsection xml:id="ch6-art-8">
+            <title/>
+            <p>
+                Let us suppose that we have identified certain cycles with our transformations.
+                Then if we have a pair <m>T_1</m>, <m>T_2</m> falling under the same case A, B or C,
+                with <m>\Gamma^i_n</m> corresponding to <m>T_i</m>, we can find
+                <m>(\Gamma^1_n \cdot \Gamma^2_n)</m> by <xref ref="ch5-eq-30" text="custom">(30)</xref>
+                of <xref ref="ch5" text="custom">Ch. V</xref>. We shall have here
+                <m>p = q = n = r</m>,
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch6-eq-1" number="yes">\left\{\begin{aligned} \Gamma^1_n \amp \approx \sum \varepsilon^s_{ij} a^i_s \times b'^j_{n-s}, \\ \Gamma^2_n \amp \approx \sum \eta^s_{ij} b^i_s \times a'^j_{n-s}. \end{aligned}\right.</mrow>
+                </md>
+            </p>
+            <p>
+                The matrices <m>\boldsymbol{\varepsilon}</m>, <m>\boldsymbol{\eta}</m> are evidently
+                important characters of the transformations. It is interesting to see to what
+                extent they depend upon the particular bases chosen. If we pass from the sets
+                <m>\{a^i_s\}</m>, <m>\{b'^i_{n-s}\}</m> to new sets such that
+                <md>
+                    <mrow>a^i_s \amp \approx \sum \lambda_{ij} A^j_s,</mrow>
+                    <mrow>b'^i_{n-s} \amp \approx \sum \mu_{ij} B'^j_{n-s}; \quad \boldsymbol{\lambda}, \boldsymbol{\mu} \text{ unimodular,}</mrow>
+                </md>
+                <m>\boldsymbol{\varepsilon}^s</m> is replaced by
+                <m>\boldsymbol{\lambda}' \boldsymbol{\varepsilon}^s \boldsymbol{\mu}</m>. The
+                invariants of <m>\boldsymbol{\varepsilon}^s</m> under all these transformations are
+                its rank and its invariant factors. These are then topological invariants of
+                <m>T_1</m> and similarly for <m>T_2</m> and <m>\boldsymbol{\eta}^s</m>.
+            </p>
+            <p>
+                By <xref ref="ch5-eq-30" text="custom">(30)</xref> of
+                <xref ref="ch5" text="custom">Ch. V</xref> we have then, for the number of signed
+                coincidences of <m>T_1</m> and <m>T_2</m>,
+                <md>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch6-eq-2" number="yes">\begin{gathered} (\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n(s+1)} \mathit{trace}\, \boldsymbol{\eta}^{n-s} \boldsymbol{\beta}^s (\boldsymbol{\varepsilon}^s)' \boldsymbol{\alpha}^s, \\ \alpha^s_{ij} = (a^i_s \cdot b^j_{n-s}); \qquad \beta^s_{ij} = (a'^i_s \cdot b'^j_{n-s}). \end{gathered}</mrow>
+                </md>
+                When the bases on <m>K</m> and <m>K'</m> are canonical we have the simpler formula
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch6-eq-3" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n(s+1)} \mathit{trace}\, \boldsymbol{\eta}^{n-s} (\boldsymbol{\varepsilon}^s)'.</mrow>
+                </md>
+                <!-- page 253 (PDF 269) -->
+                The two formulas <xref ref="ch6-eq-2" text="custom">(2)</xref>,
+                <xref ref="ch6-eq-3" text="custom">(3)</xref>, are then explicit solutions of the
+                problem proposed. They are however incomplete since, even for the simplest
+                transformations, such as the identity, we have not shown how to calculate the
+                matrices <m>\boldsymbol{\varepsilon}</m>, <m>\boldsymbol{\eta}</m>. The point is
+                that, while these matrices are essential characters of the transformations, they
+                are likely to be their least available characters.
+            </p>
+            <p>
+                What is then <em>a priori</em> the most natural information, of a topological
+                nature, concerning a transformation? Since we are dealing with transformations of
+                complexes, the basic information must be the effect on the cycle moduli, which are
+                the simplest and the first topological attributes of a complex. There arises then
+                the following problem: <em>To determine the matrices <m>\boldsymbol{\varepsilon}</m>,
+                <m>\boldsymbol{\eta}</m> in terms of the transformations induced by <m>T_1</m> and
+                <m>T_2</m> on the cycles of <m>K - L</m>.</em> This question will be taken up in
+                <xref ref="ch6-sec-4" text="custom">§ 4</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 9 -->
+        <subsection xml:id="ch6-art-9">
+            <title>The degree of a transformation (Brouwer)</title>
+            <p>
+                Let for the present <m>K</m> also designate one of its own fundamental
+                <m>n</m>-cycles mod <m>L</m> (sum of the <m>n</m>-cells normally oriented), and
+                similarly for <m>K'</m> and the <m>n</m>-cycles mod <m>L'</m>. Let us confine our
+                attention to a single transformation <m>T</m>. Among the product-cycles that appear
+                in the expression of its fundamental <m>\Gamma_n</m>, there may be found a cycle
+                <m>K \times A'</m>, where <m>A'</m> is a point of <m>K' - L'</m>. This can only
+                occur when <m>T</m> is a <m>T_{2b}</m> or <m>T_{2c}</m>. Similarly, a possible cycle
+                <m>A \times K'</m> occurs only in a <m>T_{1b}</m> or <m>T_{1c}</m>. Let us write then
+                generically,
+                <md>
+                    <mrow>\Gamma_n \approx \boldsymbol{\varepsilon}^0 A \times K' + \boldsymbol{\varepsilon}^n K \times A' + \cdots.</mrow>
+                </md>
+                Since the manifolds <m>K - L</m>, <m>K' - L'</m> are connected, no other terms than
+                the two written will have a vertex for factor. Hence <m>\boldsymbol{\varepsilon}^0</m>,
+                <m>\boldsymbol{\varepsilon}^n</m> are themselves the matrices
+                <m>\boldsymbol{\varepsilon}^p</m> for <m>p = 0</m> or <m>n</m>. We now distinguish two
+                cases:
+            </p>
+            <p>
+                (a) <m>\boldsymbol{\varepsilon}^n \neq 0</m>. Then Brouwer's degree of <m>T</m> is
+                defined as <m>\boldsymbol{\varepsilon}^0</m> if <m>\boldsymbol{\varepsilon}^n</m> is
+                positive, <m>-\boldsymbol{\varepsilon}^0</m> if <m>\boldsymbol{\varepsilon}^n</m> is
+                negative.
+            </p>
+            <p>
+                (b) <m>\boldsymbol{\varepsilon}^n = 0</m>. Then the degree is defined as
+                <m>|\boldsymbol{\varepsilon}^0|</m>.
+            </p>
+            <p>
+                Another way of introducing the degree is as follows: Since <m>\Gamma_n</m> and
+                <m>-\Gamma_n</m> are equally suitable as representatives of <m>T</m>,
+                <!-- page 254 (PDF 270) -->
+                when <m>\boldsymbol{\varepsilon}^n \neq 0</m> we choose the cycle such that
+                <m>\boldsymbol{\varepsilon}^n > 0</m>. When <m>\boldsymbol{\varepsilon}^n = 0</m>
+                we take it such that <m>\boldsymbol{\varepsilon}^0 > 0</m>. Then in all cases
+                <m>\boldsymbol{\varepsilon}^0</m> is the degree.
+            </p>
+            <p>
+                The degree is then equal to the index <m>(\Gamma_n \cdot K \times A')</m>, or the
+                number of signed points <m>T^{-1} \cdot A'</m>, the signature being understood in a
+                reasonably obvious sense. We shall see later
+                (<xref ref="ch6-art-22" text="custom">No. 22</xref>) that it represents also the
+                number of times that <m>T \cdot K</m> covers <m>K'</m>, i. e. the integer such that
+                <md>
+                    <mrow>T \cdot K - \boldsymbol{\varepsilon}^0 K' \sim 0 \text{ mod } L'.</mrow>
+                </md>
+                When the manifolds are absolute, the degree is the number of times that
+                <m>T \cdot K</m> covers <m>K'</m> itself, and this is substantially the definition
+                given for it by Brouwer <xref ref="bibliography-brouwer-7" text="custom">[7]</xref>.
+                The degree thus appears as the simplest and most important of the invariants
+                connected with the matrices <m>\boldsymbol{\varepsilon}^p</m>, and it is natural
+                that it should have played a most important part in the investigations of Brouwer
+                and others.
+            </p>
+            <p>
+                An entirely analogous interpretation can be given for
+                <m>\boldsymbol{\varepsilon}^n</m> and the inverse transformation <m>T^{-1}</m>. As a
+                matter of fact, when <m>K</m>, <m>K'</m> are algebraic curves (Riemann surfaces),
+                and <m>T</m> is an algebraic correspondence between them,
+                <m>\boldsymbol{\varepsilon}^0</m> and <m>\boldsymbol{\varepsilon}^n</m> are merely
+                the noted <em>indices</em> of the correspondence, which appear, for example, in the
+                Chasles-De Jonquières coincidence formula. Each represents the number of points of
+                one of the curves that correspond to a single point of the other. In the theory of
+                algebraic correspondences, these integers have been considered at least as far back
+                as the middle of the nineteenth century.
+            </p>
+        </subsection>
+
+        <!-- Original: article 10 -->
+        <subsection xml:id="ch6-art-10">
+            <title/>
+            <p>
+                Brouwer has defined a <em>class of transformations</em> of an absolute <m>M_n</m>
+                into another <m>M'_n</m>, as a family of single valued transformations depending
+                upon a certain number of continuous parameters. From the present point of view, a
+                more or less equivalent definition of the class is as follows: It is a set of
+                continuous single-valued transformations <m>\{T\}</m> such that the representative
+                cycles on <m>M \times M'</m> are homotopic to one another. The problem arises of
+                finding all the topological invariants of a class. Brouwer proved
+                <xref ref="bibliography-brouwer-7" text="custom">[7]</xref> that the degree is a
+                class invariant.
+                <!-- page 255 (PDF 271) -->
+                Now if we refer to the classification of deformations in
+                <xref ref="ch2-sec-2" text="custom">Ch. II, § 2</xref>, it becomes clear that the
+                transformations may be subdivided into classes in different ways according to the
+                type of deformation chosen. The type best adapted to the homology theory developed
+                in the present book is not homotopy, but homological deformation.
+            </p>
+            <!-- Original: Definition, page 255 -->
+            <definition xml:id="ch6-def-10">
+                <statement>
+                    <p>
+                        Two transformations of one manifold into another are said to be in the same
+                        homology class, whenever they are of the same type
+                        <m>T_{1a}, \cdots, T_{2c}</m>, and moreover their representative cycles are
+                        <m>\approx</m> to one another in the sense appropriate to the type.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Thus if <m>T</m>, <m>T'</m> are both of type <m>T_{2b}</m>, and have representative
+                cycles <m>\Gamma_n</m>, <m>\Gamma'_n</m>, they belong to the same homology class
+                whenever
+                <md>
+                    <mrow>\Gamma_n \approx \Gamma'_n \text{ on } K \times K' - \mathcal{A}^1 \text{ mod } \mathcal{A}^2.</mrow>
+                </md>
+                This is the extension of the classification which we gave in
+                <xref ref="bibliography-lefschetz-8" text="custom">[8]</xref> for transformations of
+                an absolute manifold into itself. From the definition follows the important
+            </p>
+            <!-- Original: unnumbered Theorem, page 255 -->
+            <theorem xml:id="ch6-thm-10">
+                <statement>
+                    <p>
+                        The arithmetical invariants of the matrices <m>\boldsymbol{\varepsilon}</m>
+                        or <m>\boldsymbol{\eta}</m>, as the case may be, are topological invariants
+                        of the homology classes, and so are the numbers of signed fixed points or
+                        coincidences. In particular, the degree of a transformation is an invariant
+                        of its homology class.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ch6-sec-3">
+        <title>Approximations to Transformations of Complexes</title>
+
+        <!-- Original: article 11 -->
+        <subsection xml:id="ch6-art-11">
+            <title/>
+            <p>
+                In the present section the complexes need not be manifolds. We take <m>K</m>,
+                <m>K'</m> simplicial, and consider a correspondence <m>T</m> between them. We assume
+                concerning <m>T</m> that its image on <m>K \times K'</m> coincides with a
+                non-singular complex <m>G</m>. We shall now consider the approximation of <m>T</m>
+                by a <em>polyhedral transformation</em>, i. e. with a polyhedral <m>G</m>.
+            </p>
+            <p>
+                Let <m>P \times P'</m> be any point of <m>G</m>. The correspondences between that
+                point and its projections <m>P</m>, <m>P'</m> on <m>K</m>, <m>K'</m>, determine on
+                them singular images <m>g</m>, <m>g'</m> of <m>G</m>. Since the meshes of the
+                <m>g</m>'s tend to zero with that of <m>G</m>, and since <m>G</m>
+                <!-- page 256 (PDF 272) -->
+                may be replaced by any subdivision, we can assume it such that <m>g</m>, <m>g'</m>
+                are barycentrically deformable, without change of type, into subchains or
+                subcomplexes of <m>K</m>, <m>K'</m> respectively.
+            </p>
+            <p>
+                Let <m>P \times P'</m> be confined for the present to the cell <m>E_h</m> of
+                <m>G</m>. Then <m>P</m>, <m>P'</m> are on cells <m>e_h</m>, <m>e'_h</m> on <m>K</m>,
+                <m>K'</m>. Apply now the fundamental deformation theorem
+                <xref ref="ch2-art-15" text="custom">Ch. II, No. 15</xref>. <m>P</m> and
+                <m>P'</m> go over into <m>Q</m>, <m>Q'</m> on simplexes <m>\sigma</m>,
+                <m>\sigma'</m> of <m>K</m>, <m>K'</m> whose dimensions <m>\leq h</m>. Since the
+                correspondences between the point pairs <m>P \times P'</m> and <m>P</m> or
+                <m>P'</m>, <m>P</m> and <m>Q</m>, <m>P'</m> and <m>Q'</m> are all barycentric, the
+                simplexes <m>\sigma</m>, <m>\sigma'</m> are in a barycentric correspondence in which
+                <m>Q</m>, <m>Q'</m> are associated pairs.
+            </p>
+            <p>
+                By the deformation theorem, <m>Q</m>, <m>Q'</m> are on the closures of the cells of
+                <m>K</m>, <m>K'</m> that carry <m>P</m>, <m>P'</m>. Hence <m>Q \times Q'</m> is on
+                the closure of the cell of <m>K \times K'</m> that carries <m>P \times P'</m>. Since
+                that cell is convex there is a uniquely defined segment
+                <m>\overline{P \times P' \; Q \times Q'}</m> on <m>K \times K'</m>. The set of all
+                these segments represents a deformation of <m>G</m> into <m>G'</m>. It coincides
+                with a deformation complex for the deformation just mentioned, which I say is
+                polyhedral. For let the simplexes
+                <md>
+                    <mrow>\sigma = A^0 A^1 \cdots A^h, \qquad \sigma' = B^0 B^1 \cdots B^h,</mrow>
+                </md>
+                where the <m>A</m>'s and <m>B</m>'s are not necessarily all different, but those
+                with the same superscript correspond to one another in the barycentric
+                correspondence <m>(Q, Q')</m>. By passing to the coördinates in the spatial
+                representations as in <xref ref="ch5-art-4" text="custom">Ch. V, No. 4</xref>, we
+                find that <m>Q \times Q'</m> has for locus the simplex
+                <md>
+                    <mrow>\sigma^* = A^0 \times B^0 \; A^1 \times B^1 \cdots A^h \times B^h,</mrow>
+                </md>
+                whose dimension is one less than the number of distinct vertices
+                <m>A^i \times B^i</m>. We have therefore shown that <em><m>G</m> may be
+                barycentrically deformed into a simplicial <m>G'</m>, in such manner that no point
+                leaves its closed cell on <m>K \times K'</m> throughout the deformation.</em>
+            </p>
+            <p>
+                As an example, when the factor cells are one-cells, we have for their product a
+                rectangle, and <m>\sigma^*</m>, when its dimension is one, is a side or a diagonal
+                of the rectangle.
+            </p>
+            <!-- page 257 (PDF 273) -->
+            <p>
+                A transformation <m>T</m> which carries over every simplex of <m>K</m> into a set of
+                simplexes of <m>K'</m> is said to be <em>simplicial</em>. This is evidently the case
+                with <m>T'</m> whose image is <m>G'</m>. Therefore
+            </p>
+            <!-- Original: unnumbered Theorem, page 257 -->
+            <theorem xml:id="ch6-thm-11-1">
+                <statement>
+                    <p>
+                        A transformation <m>T</m>, whose image is a complex, can be indefinitely
+                        approximated by a simplicial transformation.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Suppose in particular that <m>g</m> or <m>g'</m> have polyhedral parts. Then we may
+                assume <m>K</m>, <m>K'</m>, <m>G</m>, <m>G'</m>, <m>g</m>, <m>g'</m> so subdivided
+                that those polyhedral parts will be subcomplexes or subchains of the subdivisions.
+                Referring again to the deformation theorem, these polyhedral parts (possibly
+                subdivided) will appear unchanged in the complexes or chains derived from <m>g</m>,
+                <m>g'</m>. As a special case, <m>g</m> or <m>g'</m> may coincide with <m>K</m> or
+                <m>K'</m>, and then they are fixed throughout the deformation.
+            </p>
+            <!-- Original: Application. (run-in heading in capitals and small capitals), page 257 -->
+            <paragraphs xml:id="ch6-application-11">
+                <title>Application</title>
+                <p>
+                    Let the transformation be single-valued. Then <m>g</m> coincides with <m>K</m>,
+                    so that we can take <m>Q = P</m>. The displacement from <m>P \times P'</m> to
+                    <m>P \times Q'</m> is in <m>P \times K'</m>, which insures that <m>G'</m>, like
+                    <m>G</m>, meets every <m>P \times K'</m> at a single point<mdash/>namely
+                    <m>Q'</m>. This means that the approximating transformation is likewise
+                    single-valued. Therefore the theorem of
+                    <xref ref="ch6-art-11" text="custom">No. 11</xref> reduces to the following
+                    proposition due to Alexander
+                    <xref ref="bibliography-alexander-19" text="custom">[19]</xref>:
+                </p>
+            </paragraphs>
+            <!-- Original: unnumbered Theorem, page 257 -->
+            <theorem xml:id="ch6-thm-11-2">
+                <statement>
+                    <p>
+                        A single-valued transformation can be indefinitely approximated by a
+                        single-valued simplicial transformation of a subdivision of <m>K</m> into
+                        <m>K'</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Observe that it was not necessary to subdivide <m>K'</m>, for as a result of
+                single-valuedness, a subdivision of <m>K</m> impresses one on <m>G</m>, whose mesh
+                tends to zero with that of <m>K</m>.
+            </p>
+            <!-- Original: Remarks. I., II., page 257 -->
+            <remark xml:id="ch6-remark-11">
+                <title>Remarks</title>
+                <p>
+                    I. As far as the preceding results are concerned it is immaterial whether
+                    <m>K</m>, <m>K'</m> are of the same dimension or not.
+                </p>
+                <p>
+                    II. Suppose that <m>T</m> were single-valued only over <m>K - L</m>, <m>L</m> a
+                    locally connected subset of <m>K</m>. Then we could treat all but a neighborhood
+                    of <m>L \times K'</m> on <m>G</m> as we have treated <m>G</m> itself, and apply
+                    Alexander's theorem. The new transformation would then be simplicial over all
+                    but any assigned neighborhood of <m>L</m> on <m>K - L</m>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 12 -->
+        <subsection xml:id="ch6-art-12">
+            <title>Conditions for the homeomorphism of two complexes (Alexander)</title>
+            <p>
+                This is the proper place to bring
+                <!-- page 258 (PDF 274) -->
+                up a fundamental proposition proved by Alexander in the paper just quoted,
+                <xref ref="bibliography-alexander-19" text="custom">[19]</xref>, giving necessary
+                and sufficient conditions for homeomorphism between two complexes <m>K</m> and
+                <m>K'</m>. We shall merely describe the theorem without proof, first because it
+                does not enter into any ulterior argument, next because it is really the first
+                theorem in an alternate treatment of combinatorial topology.
+            </p>
+            <p>
+                The theorem is expressed in terms of <em>subdivision sequences</em> and
+                <em>pseudo-identical</em> transformations which we first define.
+            </p>
+            <p>
+                A subdivision sequence <m>\{K^i\}</m> of a complex <m>K</m>, is an infinite sequence
+                of subdivisions of <m>K</m>, such that <m>K^{i+1}</m> is a subdivision of
+                <m>K^i</m>, and that the mesh of <m>K^i</m> tends to zero with <m>1/i</m>.
+            </p>
+            <p>
+                Let <m>K'</m> be a simplicial subdivision of the simplicial complex <m>K</m>. A
+                pseudo-identical transformation <m>T</m> of <m>K'</m> into <m>K</m>, is a
+                single-valued simplicial transformation, such that every simplex of <m>K'</m> is
+                transformed into a face of the simplex of <m>K</m> that carries it, or else into
+                that simplex itself. It is easy to see that <m>T</m> is an approximation to the
+                identical transformation in the sense of
+                <xref ref="ch6-art-11" text="custom">No. 11</xref>. We are now in position to state
+            </p>
+            <!-- Original: Alexander's Theorem, page 258 -->
+            <theorem xml:id="ch6-thm-alexander">
+                <title>Alexander's Theorem</title>
+                <statement>
+                    <p>
+                        In order that <m>K</m>, <m>K'</m> be homeomorphic, it is necessary and
+                        sufficient that there exist an infinite sequence of complexes
+                        <m>\{K^i\}</m> and transformations <m>T^i</m>, such that: (a)
+                        <m>\{K^{2i}\}</m> and <m>\{K^{2i+1}\}</m> are respective subdivision
+                        sequences of <m>K</m> and <m>K'</m>. (b) <m>T^i</m> is a single-valued
+                        simplicial transformation of <m>K^{i+1}</m> into <m>K^i</m>. (c)
+                        <m>T^{2i} T^{2i+1}</m> is a pseudo-identical transformation of
+                        <m>K^{2i+2}</m> into <m>K^{2i}</m>, and this for every <m>i</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="ch6-sec-4">
+        <title>Transformations of the Cycles</title>
+
+        <!-- Original: article 13 -->
+        <subsection xml:id="ch6-art-13">
+            <title/>
+            <p>
+                We now return to the question as it was left at the end of
+                <xref ref="ch6-art-8" text="custom">No. 8</xref>. We confine our attention to
+                transformations that satisfy our assumptions. For a <m>T</m> of that nature, there
+                exists a characteristic <m>\Gamma_n</m> of appropriate type, such that all
+                <m>n</m>-cycles in coincidence with it, are homologous to a multiple of it in a
+                sense already defined. Given then <m>T</m>, we have to choose a definite cycle
+                <m>t\Gamma_n</m>. It is natural to take <m>t = \pm 1</m>, and to consider more
+                especially one of the two
+                <!-- page 259 (PDF 275) -->
+                cycles <m>\pm \Gamma_n</m> as the cycle representing <m>T</m>. There still remains
+                the choice of sign. We shall obtain a natural selection of it as a result of a
+                closer study of the effect of <m>T</m> on the cycles of the manifolds.
+            </p>
+        </subsection>
+
+        <!-- Original: article 14 -->
+        <subsection xml:id="ch6-art-14">
+            <title>Single-valued transformations</title>
+            <p>
+                These transformations, highly interesting in themselves, give us the key to the
+                whole situation.
+            </p>
+            <p>
+                We take again a manifold <m>K - L</m>, and subject it to a single-valued
+                transformation <m>T</m> into a subset of <m>K' - L'</m>, whose closure
+                <m>\subset K' - L'</m>, so that <m>T</m> is a <m>T_{2b}</m>.
+            </p>
+            <p>
+                We have seen that the image <m>G</m> of <m>T</m> on <m>K \times K'</m>, carries a
+                characteristic fundamental <m>\Gamma_n</m>, the homeomorph of the
+                <m>\Gamma^0_n</m> by which the circuit <m>K - L</m> is oriented. This
+                <m>\Gamma_n</m> is then the representative <m>n</m>-cycle of <m>T</m>. We have the
+                choice between <m>\Gamma_n</m> and <m>-\Gamma_n</m>, but of course in this case there
+                is no hesitation: The cycle to be taken is the image of
+                <m>T \cdot \Gamma^0_n</m> itself, <em>orientation included</em>; <m>\Gamma_n</m> is
+                a certain <m>n</m>-circuit, and its indicatrix is the image of an indicatrix of
+                <m>\Gamma^0_n</m>. To be precise, we may assume that <m>G</m> is decomposed into the
+                very cells which are the images of those of <m>K</m> or, here, are projected into
+                those of <m>K</m>. Then the indicatrix of <m>\Gamma_n</m> has for projection that
+                of <m>\Gamma^0_n</m>. Adopting permanently the convention of
+                <xref ref="ch6-art-9" text="custom">No. 9</xref>, we shall designate in the sequel
+                by <m>K</m>, in chain and cycle relations, the circuit <m>\Gamma^0_n</m> and by
+                <m>K'</m> the similar circuit for the second manifold. Then if
+                <md>
+                    <!-- Original: (4) -->
+                    <mrow xml:id="ch6-eq-4" number="yes">K = \sum E^i_n,</mrow>
+                </md>
+                we shall have
+                <md>
+                    <!-- Original: (5) -->
+                    <mrow xml:id="ch6-eq-5" number="yes">\Gamma_n = \sum \mathfrak{E}^i_n,</mrow>
+                </md>
+                where <m>\mathfrak{E}^i_n</m> has for projection <m>E^i_n</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 15 -->
+        <subsection xml:id="ch6-art-15">
+            <title/>
+            <p>
+                We have already considered a first polyhedral approximation in
+                <xref ref="ch6-art-11" text="custom">No. 11</xref>. It had the advantage of being
+                simplicial, and above all, of representing likewise a single-valued transformation.
+                Unfortunately the representative cycle, say <m>\Gamma'_n</m>, was not a subcycle of
+                <m>K \times K'</m>. For our immediate purpose it is imperative to have a
+                representation by a subcycle.
+            </p>
+            <p>
+                As usual when we deal with that type of question, we may have to replace <m>K</m>,
+                <m>K'</m> by simplicial subdivisions whose
+                <!-- page 260 (PDF 276) -->
+                meshes are small. To avoid complications, let us agree to denote at any time by
+                <m>K</m>, <m>K'</m> arbitrary simplicial subdivisions of the initial complexes. We
+                shall designate by <m>\varepsilon</m> the corresponding mesh of
+                <m>K \times K'</m>, and remember that under the circumstances it can be chosen
+                arbitrarily small. We recall also that under our choice of metric for the product,
+                the meshes of <m>K</m> and <m>K'</m> are also at most <m>\varepsilon</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 16 -->
+        <subsection xml:id="ch6-art-16">
+            <title/>
+            <p>
+                As we have seen then, we have for suitable <m>K</m>, <m>K'</m>, the simplicial
+                approximation
+                <md>
+                    <!-- Original: (6) -->
+                    <mrow xml:id="ch6-eq-6" number="yes">\Gamma'_n = \sum \mathfrak{E}'^i_n,</mrow>
+                </md>
+                where <m>\mathfrak{E}'^i_n</m> is a simplex on a closed cell
+                <m>\overline{E}^i_n \times \overline{E}'^i_n</m> of <m>K \times K'</m>, projected on
+                <m>E^i_n</m> into <m>K</m>. As for <m>\Gamma'_n</m>, it is derived from
+                <m>\Gamma_n</m> by a certain <m>\varepsilon</m> deformation, such that the
+                projections of all points of <m>\Gamma_n</m> on <m>K</m> remain fixed. Let
+                <m>A^i \times A'^i</m> be one of the vertices of <m>\mathfrak{E}'^i_n</m>, and
+                therefore of the carrying cell <m>E^i_n \times E'^i_n</m> of <m>K \times K'</m>. The
+                cell <m>E^i_n \times A'^i</m> is then a face of <m>E^i_n \times E'^i_n</m>, and its
+                projection is likewise <m>E^i_n</m>. If <m>P</m> is any point of
+                <m>\overline{E}^i_n</m>, there correspond to it points <m>P \times A'^i</m> and
+                <m>P \times Q</m> on <m>\overline{E}^i_n \times A'^i</m> and
+                <m>\overline{\mathfrak{E}}'^i_n</m> projected into it, and therefore on the same
+                <m>P \times K'</m>. Furthermore, as <m>A'^i</m> and <m>Q</m> are both on
+                <m>\overline{E}'^i_n</m>, there is a unique segment <m>A'^i Q</m> on <m>K'</m>, and
+                therefore a unique segment <m>\overline{P \times A'^i \; P \times Q}</m> on
+                <m>K \times K'</m>. The set of all these segments defines a deformation of
+                <m>E^i_n \times A'^i</m> into <m>\mathfrak{E}'^i_n</m>, again leaving the
+                projections of all points undisturbed. The deformation chain <m>D^i_n</m> of the
+                boundary of <m>E^i_n \times A'^i</m>, is on <m>F(E^i_n \times E'^i_n)</m>, and we
+                have
+                <md>
+                    <mrow>\mathfrak{E}'^i_n \amp \sim E^i_n \times A'^i + D^i_n,</mrow>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch6-eq-7" number="yes">\Gamma'_n \amp \sim \sum E^i_n \times A'^i + \sum D^i_n.</mrow>
+                </md>
+            </p>
+            <p>
+                The cycle at the right is reducible to a subcycle of <m>K \times K'</m>, in
+                accordance with the deformation theorem for combinatorial complexes,
+                <xref ref="ch2-art-45" text="custom">Ch. II, No. 45</xref>. This is done without
+                displacing the cells in the first sum which are already cells of the product. As for
+                the second sum, its elements undergo deformations during which they never leave
+                their closed cells on <m>K \times K'</m>. Therefore they remain constantly on cells
+                of types <m>\overline{E}_{n-1} \times \overline{E}'_n</m>.
+                <!-- page 261 (PDF 277) -->
+                The deformation introduces then no cell of type <m>E_n \times A'</m>, so that
+                finally
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch6-eq-8" number="yes">\Gamma'_n \sim \sum E^i_n \times A'^i + \sum_{k \lt n} t^k_{ij} E^i_k \times E'^j_{n-k} = \Delta_n.</mrow>
+                </md>
+            </p>
+            <p>
+                Again let <m>P</m> be any point of <m>K - L</m>, <m>P \times Q</m> the unique
+                corresponding point of <m>\Gamma'</m> with the same projection <m>P</m>,
+                <m>P \times R</m> any point whatever of <m>\Delta</m> with that projection. Owing to
+                the mode of deriving <m>\Delta</m> from <m>\Gamma'</m>, <m>R</m> and <m>Q</m> are
+                again on the closure of a cell of <m>K'</m>, and there are uniquely defined segments
+                <m>RQ</m> and <m>\overline{P \times R \; P \times Q}</m> on <m>K'</m> and
+                <m>K \times K'</m>. <em>Therefore <m>\Delta</m> is likewise deformable into
+                <m>\Gamma'</m>, hence also into <m>\Gamma</m>, by an <m>\varepsilon</m> deformation
+                <m>\mathfrak{D}^{\varepsilon}</m> (<m>\varepsilon</m> for no point leaves its closed
+                cell), leaving all projections on <m>K</m> invariant.</em> This is the basic
+                property of <m>\Delta</m> for our purpose.
+            </p>
+        </subsection>
+
+        <!-- Original: article 17 -->
+        <subsection xml:id="ch6-art-17">
+            <title/>
+            <p>
+                Let now <m>C_p</m> be any chain on <m>K</m>. It is the projection of a chain
+                <m>\mathfrak{C}_p</m>, which is the image on <m>\Gamma_n</m> of
+                <m>T \cdot C_p</m>. The transform <m>C'_p = T \cdot C_p</m> is the projection of
+                <m>\mathfrak{C}_p</m> on <m>K'</m>.
+            </p>
+            <p>
+                Let in particular <m>C_p</m> be an absolute cycle <m>\subset K - L</m>. Then
+                <m>C'_p</m> is likewise an absolute cycle, and since the projection of a chain is in
+                any case a singular image of it, <m>C'_p</m> is again an absolute cycle. We propose
+                to determine both <m>\mathfrak{C}_p</m> and <m>C'_p</m> in terms of the cycle
+                <m>C_p</m>.
+            </p>
+            <p>
+                Consider now the two chains <m>\Gamma_n</m> and <m>C_p \times K'</m>. The first is
+                an <m>n</m>-cycle on <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m>,
+                the second an <m>(n + p)</m>-cycle on <m>K \times K' - \mathcal{A}^2</m> mod
+                <m>\mathcal{A}^1</m>. Therefore their geometric intersection, which coincides with
+                <m>\mathfrak{C}_p</m>, <m>\subset K \times K' - \mathcal{A}</m>. Hence they have a
+                well defined intersection <m>\Gamma_p</m>, which is an absolute cycle. That
+                intersection is defined as a family of cycles homologous about the geometric
+                intersection, that is about <m>\mathfrak{C}_p</m>
+                (<xref ref="ch4-sec-3" text="custom">Ch. IV, § 3</xref>).
+            </p>
+            <p>
+                Let <m>\{\Gamma^i_p\}</m> be one of the constituent polyhedral sequences of the
+                homologous set, and <m>\mathfrak{N}</m> a neighborhood of <m>\mathfrak{C}_p</m> on
+                <m>K \times K'</m>. I say that for <m>i</m> above a certain value
+                <md>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="ch6-eq-9" number="yes">\Gamma^i_p \sim \pm \mathfrak{C}_p \text{ on } \mathfrak{N}.</mrow>
+                </md>
+                More precisely: Except for its sign, <m>\mathfrak{C}_p</m> is homologous on all its
+                neighborhoods to cycles of the homologous family about <m>\mathfrak{C}_p</m> which
+                defines the intersection cycle <m>\Gamma_n \cdot C_p \times K'</m>.
+            </p>
+        </subsection>
+
+        <!-- page 262 (PDF 278) -->
+        <!-- Original: article 18 -->
+        <subsection xml:id="ch6-art-18">
+            <title/>
+            <p>
+                Let us deform <m>C_p</m> homologically into a subcycle <m>C^*_p</m> of <m>K^*</m>,
+                the dual of <m>K - L</m>. As a consequence we have the approximation
+                <m>C^*_p \times K'^*</m> to <m>C_p \times K'</m>, and it is a subcycle of the dual
+                <m>K^*_{2n}</m> of <m>K \times K' - \mathcal{A}^1</m>. It is understood of course
+                that <m>K'^*</m> is the dual of <m>K' - L'</m>. The deformation in this case is
+                <m>2\varepsilon</m>. It follows that <m>\Delta_n \cdot C^*_p \times K'^*</m> is an
+                appropriate approximation to <m>\Gamma_n \cdot C_p \times K'</m>. If the complexes
+                <m>K</m>, <m>K'</m> run through a sequence of subdivisions of the initial complexes,
+                whose meshes tend to zero, the corresponding sequence of the cycles
+                <m>\Delta_n \cdot C^* \times K'^*</m> is a sequence <m>\{\Gamma^i_p\}</m> of our
+                homologous set about <m>\mathfrak{C}_p</m>. Therefore the proof of
+                <xref ref="ch6-eq-9" text="custom">(9)</xref> is reduced to that of
+                <md>
+                    <!-- Original: (10) -->
+                    <mrow xml:id="ch6-eq-10" number="yes">\Delta_n \cdot C^*_p \times K'^* \sim \pm \mathfrak{C}_p \text{ on } \mathfrak{N},</mrow>
+                </md>
+                for <m>\varepsilon</m> sufficiently small.
+            </p>
+            <p>
+                From <xref ref="ch5-eq-21" text="custom">(21)</xref> of
+                <xref ref="ch5" text="custom">Ch. V</xref>, we have now,
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="ch6-eq-11" number="yes">\begin{aligned} \amp \Delta_n \cdot C^*_p \times K' \\ \amp \quad = \sum E^i_n \cdot C^*_p \times A'^i \cdot K' + \sum t^k_{ij} E^i_k \cdot C^*_p \times E'^j_{n-p} \cdot K'^*. \end{aligned}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 19 -->
+        <subsection xml:id="ch6-art-19">
+            <title/>
+            <p>
+                Let us apply to <m>\Delta</m> the deformation <m>\mathfrak{D}^{\varepsilon}</m>
+                reducing it to <m>\Gamma</m>. As a consequence each chain at the right goes over
+                into a chain on <m>\Gamma</m> whose projection on <m>K</m> is the same. The
+                projections of the cells in the second sum are the cells
+                <m>E^i_k \cdot C^*_p</m>, whose dimension <m>k + p - n \lt p</m>. Therefore the
+                second sum is deformed into a zero-chain. As for the first, its projection on
+                <m>K</m> is <m>K \cdot C^*_p = C^*_p</m>. Therefore it goes over into the chain
+                <m>\mathfrak{C}^*_p</m> on <m>\Gamma_n</m> whose projection is <m>C^*_p</m>. But
+                associated with the reduction of <m>C_p</m> to <m>C^*_p</m> on <m>K</m>, there is a
+                parallel one on <m>\Gamma_n</m> which amounts, say, to an <m>\eta</m> deformation,
+                where <m>\eta</m> tends to zero with <m>\varepsilon</m>. Hence the cycle at the left
+                in <xref ref="ch6-eq-10" text="custom">(10)</xref> is
+                <m>(2\varepsilon + \eta)</m>-deformable into <m>\mathfrak{C}_p</m>. Since
+                <m>2\varepsilon + \eta</m> is as small as we please,
+                <xref ref="ch6-eq-10" text="custom">(10)</xref> holds, with the sign <m>+</m>, and
+                therefore likewise <xref ref="ch6-eq-9" text="custom">(9)</xref> with the sign
+                <m>+</m>. The sign <m>-</m> would prevail if <m>\Gamma_n</m> were projected into the
+                circuit <m>-K</m>, i. e. if its indicatrix were projected into an inverted
+                indicatrix of <m>K</m>. The sign is then in any case that of the Kronecker index
+                <m>(\Gamma_n \cdot A \times K')</m>, where <m>A</m> is
+                <!-- page 263 (PDF 279) -->
+                any point of <m>K - L</m>. Let <m>A^*</m> be a vertex of <m>K^*</m> nearest to
+                <m>A</m>, and let it be on <m>E^i_n</m>. Then, with <m>\Gamma_n</m> oriented as
+                agreed,
+                <md>
+                    <mrow>(\Gamma_n \cdot A \times K') = (\Delta_n \cdot A^* \times K'^*) = (+ E^i_n \times A'^i \cdot A^* \times K'^*) = +1.</mrow>
+                </md>
+                If <m>\Delta_n</m> is oriented in opposite fashion the index is <m>-1</m>.
+                Therefore in all cases,
+                <md>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="ch6-eq-12" number="yes">\Gamma_n \cdot C_p \times K' \amp \sim \eta \mathfrak{C}_p \text{ on } \mathfrak{N};</mrow>
+                    <!-- Original: (13) -->
+                    <mrow xml:id="ch6-eq-13" number="yes">\eta \amp = (\Gamma_n \cdot A \times K'), \qquad C_p = \mathit{Proj}_K \mathfrak{C}_p.</mrow>
+                </md>
+            </p>
+            <!-- Original: Remark, page 263 -->
+            <remark xml:id="ch6-remark-19">
+                <p>
+                    To simplify matters we have taken for <m>C_p</m> an absolute cycle. But it is
+                    evident that we might equally well have allowed it to be a cycle mod <m>L</m>.
+                    The attending modifications are insignificant, the chief one being that
+                    <m>\mathfrak{C}_p</m>, like <m>\Gamma_n</m> itself, is now a cycle mod
+                    <m>\mathcal{A}^2</m> on <m>K \times K' - \mathcal{A}^1</m>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 20 -->
+        <subsection xml:id="ch6-art-20">
+            <title>The general case</title>
+            <p>
+                When <m>T</m> is not single-valued, given <m>C_p</m> it is not possible in general
+                to determine a unique <m>\mathfrak{C}_p</m> of <m>\Gamma_n</m> whose projection on
+                <m>K</m> is <m>C_p</m>. For there may exist points of <m>K</m> which are the
+                projections of an infinite number of points of <m>\Gamma_n</m>. That happens
+                whenever there are points of <m>K</m> having an infinity of transforms. Thus
+                <m>\Delta_n</m> of the preceding discussion is the image of a <m>T</m> transforming
+                certain points into cells of dimension <m>> 0</m>. <m>T</m> is single-valued on the
+                <m>n</m>-cells of <m>K - L</m> but not necessarily elsewhere.
+            </p>
+            <p>
+                For the general case then we define <m>\mathfrak{C}_p</m> by means of a relation
+                analogous to <xref ref="ch6-eq-12" text="custom">(12)</xref>, with
+                <m>\eta = \pm 1</m> accordingly as <m>(\Gamma_n \cdot A \times K')</m> is <m>+</m>
+                or <m>-</m>. The elements <m>\Gamma</m>, <m>C</m>, will have to be interpreted in
+                suitable manner.
+            </p>
+            <p>
+                <em>When the index <m>(\Gamma_n \cdot A \times K') \neq 0</m>, we shall agree to
+                orient <m>\Gamma_n</m> in such manner that this index be positive; when it is zero,
+                in such manner that <m>(\Gamma_n \cdot K \times A') \geq 0</m>.</em> Then
+                <m>\mathfrak{C}_p</m> is defined by means of
+                <md>
+                    <mrow xml:id="ch6-eq-12p">\Gamma_n \cdot C_p \times K' \sim \mathfrak{C}_p \text{ on } \mathfrak{N}, \tag{12'}</mrow>
+                </md>
+                where <m>\mathfrak{N}</m> is now a neighborhood of the geometric intersection of
+                <m>\Gamma_n</m> and <m>C_p \times K'</m>.
+            </p>
+            <p>
+                A restriction that we impose on <m>C_p</m> is that it must be such as to enable us
+                to determine <em>the intersection cycle at the left in
+                <!-- page 264 (PDF 280) -->
+                accordance with the procedure</em> of
+                <xref ref="ch4-sec-3" text="custom">Ch. IV, § 3</xref>. This restrictive condition
+                merely requires that <m>\Gamma_n</m> and <m>C_p \times K'</m> do not meet each
+                other's boundaries on <m>K \times K' - \mathcal{A}</m>. As in all applications to be
+                made of <xref ref="ch6-eq-12p" text="custom">(12')</xref> in the sequel,
+                <m>\Gamma_n</m> and <m>C_p \times K'</m> will always be cycles of two dual types (on
+                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m> and
+                <m>K \times K' - \mathcal{A}^2</m> mod <m>\mathcal{A}^1</m> or <em>vice versa</em>),
+                the condition in question will always be naturally fulfilled.
+            </p>
+            <p>
+                We have just defined <m>\mathfrak{C}_p</m> by analogy with the case of single-valued
+                transformations. However, we can justify our definition on stronger grounds. Suppose
+                that <m>T</m> is a single-valued transformation of a certain open subset <m>G</m> of
+                <m>K - L</m> into a subset of <m>K' - L'</m>. We can approximate <m>G</m> as closely
+                as we please by a manifold <m>K - L^0 \subset G</m>, where <m>L \subset L^0</m> and
+                furthermore <m>L^0</m> is a subcomplex of a subdivision of <m>K</m>. Then <m>T</m>
+                is a single-valued transformation of the manifold <m>K - L^0</m> into a subset of
+                <m>K' - L'</m>. Its representative chain <m>\Gamma^0_n</m>, as a transformation of
+                <m>K - L^0</m>, is a subchain of <m>\Gamma_n</m>. Let <m>C^0_p</m>,
+                <m>\mathfrak{C}^0_p</m> be the parts of <m>C_p</m> and <m>\mathfrak{C}_p</m> on
+                <m>K - L^0</m> and <m>\Gamma^0_n</m>, respectively. <m>\mathfrak{C}^0_p</m> is then
+                the image of <m>T \cdot C^0_p</m> on <m>(K - L^0) \times K'</m>. Given any
+                neighborhood <m>\mathfrak{N}^0</m> of <m>\mathfrak{C}^0_p</m>, we can find a
+                representative of the left hand side in
+                <xref ref="ch6-eq-12p" text="custom">(12')</xref> such that
+                <md>
+                    <!-- Original: (14) -->
+                    <mrow xml:id="ch6-eq-14" number="yes">\Gamma_n \cdot C^0_p \times K' \sim \eta \mathfrak{C}^0_p \text{ mod } (K \times L' + L^0 \times K') \text{ on } \mathfrak{N}^0;</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="ch6-eq-14p">\eta = (\Gamma^0_n \cdot A \times K'). \tag{14'}</mrow>
+                </md>
+                Thus except for the sign of <m>\eta</m>, the parts of <m>\mathfrak{C}_p</m>
+                corresponding to the images of what may be described as <q>single-valued
+                portions</q> of <m>\Gamma_n</m>, bear the correct relation to the projections on
+                <m>K</m>.
+            </p>
+            <p>
+                We are not able to insure that <m>\eta = +1</m> everywhere, and in fact, it is easy
+                to show by an example that such a choice would be inadvisable. Suppose indeed that
+                <m>T</m> is polyhedral, and let
+                <m>\Gamma_n = \Gamma^0_n + \Gamma^1_n + \cdots</m>, the rest of <m>\Gamma_n</m>
+                representing transforms of points not on <m>K - L^0</m>. Let <m>\Gamma^0_n</m>,
+                <m>\Gamma^1_n</m> have a common <m>(n - 1)</m>-cell <m>E_{n-1}</m>, <em>not</em> on
+                the boundary of <m>\Gamma_n</m>. Furthermore, let both represent single-valued
+                transformations (as regards local elements) over <m>K - L^0</m>. It may then very
+                well happen that they both carry cells <m>E^0_n</m>, <m>E^1_n</m> with the same
+                <!-- page 265 (PDF 281) -->
+                projection, <m>E_n</m>, on <m>K</m>. The two cells will have to be oppositely related
+                to <m>E_{n-1}</m>, else <m>\Gamma_n</m> would have a boundary cell on
+                <m>K \times K' - \mathcal{A}</m>. Hence their projections on <m>E_n</m> will be
+                oppositely oriented. From this it is easy to deduce that if <m>A</m> is a point on
+                <m>E_n</m>,
+                <md>
+                    <mrow>(\Gamma^0_n \cdot A \times K') \amp = (E^0_n \cdot A \times K') = -(E^1_n \cdot A \times K')</mrow>
+                    <mrow>\amp = -(\Gamma^1_n \cdot A \times K').</mrow>
+                </md>
+                As a consequence, if <m>C^*_p</m> is a subchain of <m>K^*</m> on <m>E_n</m>,
+                <md>
+                    <mrow>\Gamma^0_n \cdot C^*_p \times K' \sim \pm \mathfrak{C}^0_p, \quad \Gamma^1_n \cdot C^*_p \times K' \sim \mp \mathfrak{C}^1_p,</mrow>
+                </md>
+                where <m>\mathfrak{C}^0</m> and <m>\mathfrak{C}^1</m> have the same projection
+                <m>C^*_p</m> on <m>K</m>. The signs have to be taken oppositely in order that
+                <m>\mathfrak{C}^0_p - \mathfrak{C}^1_p</m> be without boundary cells on
+                <m>E_{n-1}</m>. <xref ref="ch6-fig-16" text="custom">Fig. 16</xref>, which
+                corresponds to <m>n = 1</m>, illustrates the situation.
+            </p>
+            <!-- Original: Fig. 16, page 265 (set at the right of the preceding paragraph; label only, no caption) -->
+            <figure xml:id="ch6-fig-16">
+                <caption/>
+                <image source="ch6-figure-2" width="35%">
+                    <description>
+                        <p>
+                            A horizontal segment labeled <m>K</m> at the bottom and a vertical
+                            segment labeled <m>K'</m> at the left. Two straight segments, one coming
+                            down from a point labeled <m>\Gamma^0_n</m> at the upper left and one
+                            going up from a point labeled <m>\Gamma^1_n</m> at the lower left, meet
+                            at a point on the right labeled <m>E_{n-1}</m>, forming an angle that
+                            opens to the left. A dot on each segment marks a cell, labeled
+                            <m>E^0_n</m> on the upper segment and <m>E^1_n</m> on the lower one. On
+                            <m>K</m>, between two dots below these cells, the common projection is
+                            labeled <m>E_n</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: article 21 -->
+        <subsection xml:id="ch6-art-21">
+            <title/>
+            <p>
+                What is left from now on, is largely a matter of working out a few formulas.
+            </p>
+            <p>
+                Consider the cycles <m>\Gamma^1_n</m>, <m>\Gamma^2_n</m> of
+                <xref ref="ch6-art-8" text="custom">No. 8</xref>. They stand for a pair of cycles
+                <m>\Gamma^{1a}</m>, <m>\Gamma^{2a}</m>; <m>\cdots</m>, according to the
+                interpretation given to the symbols <m>a, \cdots</m>. The formal relationship is the
+                same for the three cases A, B, C. We propose to apply
+                <xref ref="ch6-eq-12p" text="custom">(12')</xref> to the determination of the
+                constants <m>\varepsilon</m>, <m>\eta</m> in
+                <xref ref="ch6-eq-1" text="custom">(1)</xref>. To determine the
+                <m>\varepsilon</m>'s we take <m>\Gamma_n = \Gamma^1_n</m> and <m>C_p = b^h_p</m>;
+                for the <m>\eta</m>'s, on the contrary, we take <m>\Gamma_n = \Gamma^2_n</m>,
+                <m>C_p = a^h_p</m>.
+            </p>
+            <p>
+                We have then from <xref ref="ch6-eq-1" text="custom">(1)</xref> and
+                <xref ref="ch5-eq-21" text="custom">(21)</xref> of
+                <xref ref="ch5" text="custom">Ch. V</xref>,
+                <md>
+                    <mrow>\Gamma^1_n \cdot b^h_p \times K' \amp \approx \sum \varepsilon^{\mu}_{ij} \overline{a^i_\mu \times b'^j_{n-\mu}} \cdot \overline{b^h_p \times K'}</mrow>
+                    <mrow>\amp \approx \sum \varepsilon^{\mu}_{ij} \overline{a^i_\mu \cdot b^h_p} \times \overline{b'^j_{n-\mu} \cdot K'}.</mrow>
+                </md>
+                But <m>b'^j \times K' = b'^j</m><!-- PDF 281: a dot is printed above this equals sign; read as a speck. -->,
+                hence
+                <md>
+                    <!-- Original: (15) -->
+                    <mrow xml:id="ch6-eq-15" number="yes">\Gamma^1_n \cdot b^h_p \times K' \approx \sum \varepsilon^{\mu}_{ij} \overline{a^i_\mu \cdot b^h_p} \times b'^j_{n-\mu}.</mrow>
+                </md>
+                <!-- page 266 (PDF 282) -->
+                We have then from <xref ref="ch6-eq-12p" text="custom">(12')</xref>, <m>T_1</m>
+                being the transformation whose image is <m>\Gamma^1_n</m>,
+                <md>
+                    <mrow>T_1 \cdot b^h_p \approx \mathit{Proj}_{K'} \sum \cdots.</mrow>
+                </md>
+                But the term explicit in the sum in <xref ref="ch6-eq-15" text="custom">(15)</xref>
+                is a chain whose projection on <m>K'</m> is <m>b'^j_{n-\mu}</m>. When
+                <m>n - \mu \lt p</m>, that chain is not to be counted in <m>T_1 \cdot b^h_p</m>; when
+                it is <m>> p</m>, <m>\mu + p - n \lt 0</m> and <m>a^i_\mu \cdot b^h_p = 0</m>.
+                Therefore
+                <md>
+                    <mrow>T_1 \cdot b^h_p \approx \mathit{Proj}_{K'} \sum \varepsilon^{n-p}_{ij} \overline{a^i_{n-p} \cdot b^h_p} \times b'^j_p.</mrow>
+                </md>
+                But
+                <md>
+                    <mrow>\mathit{Proj}_{K'} \overline{a^i_{n-p} \cdot b^h_p} \times b'^j_p = (a^i_{n-p} \cdot b^h_p) b'^j,</mrow>
+                </md>
+                since the barred intersection consists merely of a certain number of points each
+                taken with a <m>+</m> or <m>-</m> sign, the total number being the index that appears
+                at the right.
+            </p>
+            <p>
+                From this follows finally,
+                <md>
+                    <!-- Original: (16) -->
+                    <mrow xml:id="ch6-eq-16" number="yes">T_1 \cdot b^h_p \approx \sum \varepsilon^{n-p}_{ij} (a^i_{n-p} \cdot b^h_p) b'^j_p.</mrow>
+                </md>
+                As our problem has been formulated (<xref ref="ch6-art-8" text="custom">No. 8</xref>),
+                the effect of <m>T_1</m> on the <m>b</m>'s must be considered as known. Therefore we
+                have a set of known homologies
+                <md>
+                    <!-- Original: (17) -->
+                    <mrow xml:id="ch6-eq-17" number="yes">T_1 \cdot b^h_p \approx \sum f^p_{hj} b'^j_p,</mrow>
+                </md>
+                in the proper relative sense depending upon the case. Hence
+                <md>
+                    <!-- Original: (18) -->
+                    <mrow xml:id="ch6-eq-18" number="yes">\begin{gathered} \sum \varepsilon^{n-p}_{ij} (a^i_{n-p} \cdot b^h_p) = \sum \varepsilon^{n-p}_{ij} \alpha^{n-p}_{ih} = f^p_{hj}, \\ \alpha^{n-p}_{ih} = (a^i_{n-p} \cdot b^h_p). \end{gathered}</mrow>
+                </md>
+            </p>
+            <p>
+                As for the <m>\boldsymbol{\alpha}</m>'s, they are also known numbers<mdash/>the
+                indices for the cycles of two complementary bases <m>\{a^i_{n-p}\}</m>,
+                <m>\{b^h_p\}</m>. Therefore <m>\boldsymbol{\alpha}^{n-p}</m>,
+                <m>\boldsymbol{f}^p</m> are known matrices. Furthermore, when the two bases just
+                mentioned are not vacuous (i. e. when the Betti number <m>R_{n-p}</m> for the cycles
+                <m>a_{n-p}</m> is <m>\neq 0</m>), <m>|\boldsymbol{\alpha}^{n-p}| = \pm 1</m>,
+                (<xref ref="ch4-art-17" text="custom">Ch. IV, No. 17</xref>), hence
+                <m>\boldsymbol{\alpha}^{n-p}</m> has an inverse. From
+                <xref ref="ch6-eq-18" text="custom">(18)</xref> we find then,
+                <md>
+                    <!-- Original: (19) -->
+                    <mrow xml:id="ch6-eq-19" number="yes">\begin{aligned} (\boldsymbol{\alpha}^{n-p})' \boldsymbol{\varepsilon}^{n-p} \amp = \boldsymbol{f}^p, \\ \boldsymbol{\varepsilon}^{n-p} \amp = ((\boldsymbol{\alpha}^{n-p})')^{-1} \cdot \boldsymbol{f}^p. \end{aligned}</mrow>
+                </md>
+                <!-- page 267 (PDF 283) -->
+                In the exceptional case there are no cycles of type <m>a_{n-p} \times b'_p</m>, nor
+                cycles <m>b_p</m>. Therefore we may define <m>\boldsymbol{\varepsilon}^{n-p}</m> and
+                <m>\boldsymbol{f}^p</m> as both zero. Hence the second relation
+                <xref ref="ch6-eq-19" text="custom">(19)</xref> holds, provided that we make this
+                convention, to be adhered to in the sequel: <em>Whenever the Betti numbers (both
+                equal) for the types <m>a_{n-p}</m>, <m>b_p</m> are zero,
+                <m>\boldsymbol{\alpha}^{n-p}</m> is to be replaced by the scalar multiplier unity,
+                and likewise for its inverse.</em>
+            </p>
+            <p>
+                Similarly, if <m>T_2</m> corresponds to <m>\Gamma^2_n</m>, and
+                <md>
+                    <!-- Original: (20) -->
+                    <mrow xml:id="ch6-eq-20" number="yes">T_2 \cdot a^h_p \approx \sum g^p_{hj} a'^j_p,</mrow>
+                </md>
+                we find
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="ch6-eq-21" number="yes">\begin{aligned} (-1)^{(n+1)p} \boldsymbol{\alpha}^p \boldsymbol{\eta}^{n-p} \amp = \boldsymbol{g}^p \\ \boldsymbol{\eta}^{n-p} \amp = (-1)^{(n+1)p} (\boldsymbol{\alpha}^p)^{-1} \cdot \boldsymbol{g}^p. \end{aligned}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 22 -->
+        <subsection xml:id="ch6-art-22">
+            <title/>
+            <p>
+                The extreme cases <m>p = 0</m>, <m>n</m> are highly instructive when we have a
+                <m>T_b</m> or <m>T_c</m>. The extreme matrices <m>\boldsymbol{\alpha}</m>,
+                <m>\boldsymbol{\beta}</m>, <m>\boldsymbol{\varepsilon}</m>,
+                <m>\boldsymbol{\eta}</m>, <m>\boldsymbol{f}</m>, <m>\boldsymbol{g}</m> are then of
+                order zero or one. We designate the only term then present by
+                <m>\boldsymbol{\alpha}^0</m>, <m>\boldsymbol{\beta}^n</m> etc., respectively. The
+                first two reduce to <m>+1</m> whenever <m>K</m>, <m>K'</m> themselves can be taken as
+                fundamental sets, absolute or mod <m>L</m>, <m>L'</m>, for the dimension <m>n</m>.
+            </p>
+            <p>
+                We first observe that <m>K \times A'</m> is an <m>n</m>-cycle of type
+                <m>\Gamma^{2b}_n</m> or <m>\Gamma^{2c}_n</m>, while <m>A \times K'</m> is a
+                <m>\Gamma^{1b}_n</m> or <m>\Gamma^{1c}_n</m>. Therefore, in view of
+                <xref ref="ch6-eq-19" text="custom">(19)</xref>, <m>\varepsilon^0 = f^n</m>, hence
+                <md>
+                    <mrow>\Gamma^{1b}_n \text{ or } \Gamma^{1c}_n \approx f^n A \times K' + \cdots.</mrow>
+                </md>
+                Similarly by <xref ref="ch6-eq-21" text="custom">(21)</xref>, <m>\eta^n = g^0</m>,
+                so that
+                <md>
+                    <mrow>\Gamma^{2b}_n \text{ or } \Gamma^{2c}_n \approx g^0 K \times A' + \cdots.</mrow>
+                </md>
+            </p>
+            <p>
+                Referring to <xref ref="ch6-art-9" text="custom">No. 9</xref>, and the conventions in
+                <xref ref="ch6-art-20" text="custom">No. 20</xref>, we find that <m>f^n</m> is
+                Brouwer's degree. It is, in fact, the degree exactly as he defined it: the algebraic
+                number of times that <m>T \cdot K</m> covers <m>K'</m> mod <m>L'</m>, which is
+                precisely the definition of <m>f^n</m>. Let <m>T'</m> be the polyhedral
+                approximation transforming simplexes of <m>K</m> (or of a subdivision of it still
+                called <m>K</m>) into simplexes of <m>K'</m>. Any <m>\sigma_n</m> of <m>K' - L'</m>
+                will be covered with <m>r</m> transforms of positive <m>n</m>-simplexes of
+                <m>K - L</m> oriented like <m>\sigma_n</m>, and <m>m</m> oriented oppositely, and
+                <m>r - m</m> is the
+                <!-- page 268 (PDF 284) -->
+                degree. In particular, for a <m>T_{2b}</m> or <m>T_{2c}</m>, <m>r = m</m> and the
+                degree is equal to zero.
+            </p>
+            <p>
+                When the degree <m>> 0</m> the transformation is <em>sense-preserving</em>; when it
+                is <m>\lt 0</m> the transformation is <em>sense-reversing</em>.
+            </p>
+            <p>
+                Both cases are merged when we deal with transformations of absolute manifolds into
+                one another. Since the cycles are all absolute, we take <m>b^i_p = a^i_p</m>;
+                <m>b'^i_p = a'^i_p</m>, and write
+                <md>
+                    <mrow>\Gamma_n \approx \sum \varepsilon^p_{ij} a^i_p \times a'^j_{n-p}.</mrow>
+                </md>
+                We have this time
+                <md>
+                    <mrow>T \cdot a^i_p \amp \approx \sum g^p_{ij} a'^j_p,</mrow>
+                    <mrow>\boldsymbol{g}^p \amp = (\boldsymbol{\alpha}^{n-p})' \boldsymbol{\varepsilon}^{n-p},</mrow>
+                    <mrow>\varepsilon^n \amp = g^0, \quad \varepsilon^0 = g^n,</mrow>
+                    <mrow>\Gamma_n \amp \approx g^n A \times K' + g^0 K \times A' + \cdots,</mrow>
+                </md>
+                and the degree is <m>g^n</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ch6-sec-5">
+        <title>The Numbers of Signed Coincidences and Fixed Points</title>
+
+        <!-- Original: article 23 -->
+        <subsection xml:id="ch6-art-23">
+            <title/>
+            <p>
+                Let us substitute the expressions found for the <m>\varepsilon</m>'s and
+                <m>\eta</m>'s in <xref ref="ch6-eq-2" text="custom">(2)</xref>, with <m>s</m>
+                replaced everywhere by <m>p</m>. There results the following <em>fundamental
+                coincidence formula:</em>
+                <md>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="ch6-eq-22" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n-p} \mathit{trace}\, (\boldsymbol{\alpha}^p)^{-1} \boldsymbol{g}^p \boldsymbol{\beta}^p (\boldsymbol{f}^{n-p})'.</mrow>
+                </md>
+            </p>
+            <p>
+                This very compact relation is valid for all choices of bases on <m>K</m>,
+                <m>K'</m>. If the bases are <em>canonical</em>, that is, if
+                <m>\boldsymbol{\alpha}^p = 1</m>, <m>\boldsymbol{\beta}^p = 1</m>, the coincidence
+                formula, after replacing <m>p</m> by <m>n - p</m>, assumes the simpler form,
+                <md>
+                    <!-- Original: (23) -->
+                    <mrow xml:id="ch6-eq-23" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^p \mathit{trace}\, \boldsymbol{g}^{n-p} (\boldsymbol{f}^p)'.</mrow>
+                </md>
+            </p>
+            <p>
+                The coincidence formula can also be put in another form, which is sometimes more
+                convenient. Instead of the matrices <m>\boldsymbol{f}</m>, <m>\boldsymbol{g}</m>,
+                introduce the matrices <m>\boldsymbol{\varphi}</m>, <m>\boldsymbol{\gamma}</m> of the
+                indices of the transformed cycles and the cycles <m>b'</m>, <m>a'</m> or
+                <md>
+                    <mrow>\varphi^p_{ij} \amp = (a'^i_{n-p} \cdot T_1 b^j_p),</mrow>
+                    <mrow>\gamma^p_{ij} \amp = (T_2 a^i_p \cdot b'^j_{n-p}).</mrow>
+                </md>
+                <!-- page 269 (PDF 285) -->
+                From <xref ref="ch6-eq-17" text="custom">(17)</xref> and
+                <xref ref="ch6-eq-20" text="custom">(20)</xref> we find readily,
+                <md>
+                    <mrow>(\boldsymbol{f}^p)' = (\boldsymbol{\beta}^{n-p})^{-1} \cdot \boldsymbol{\varphi}^p; \qquad \boldsymbol{g}^p = (\boldsymbol{\gamma}^p) (\boldsymbol{\beta}^p)^{-1}.</mrow>
+                </md>
+                Substituting in <xref ref="ch6-eq-22" text="custom">(22)</xref> we have this time
+                <md>
+                    <!-- Original: (24) -->
+                    <mrow xml:id="ch6-eq-24" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n-p} \mathit{trace}\, (\boldsymbol{\alpha}^p)^{-1} \boldsymbol{\gamma}^p (\boldsymbol{\beta}^p)^{-1} \boldsymbol{\varphi}^{n-p}.</mrow>
+                </md>
+            </p>
+            <!-- Original: Remarks. I., II., page 269 -->
+            <remark xml:id="ch6-remark-23">
+                <title>Remarks</title>
+                <p>
+                    I. In comparing formulas of the preceding type with one another, it is well to
+                    keep in mind the different forms which they may assume, owing to the following
+                    properties:
+                    <md>
+                        <mrow>\text{(a) } \mathit{trace}\, \boldsymbol{a} \boldsymbol{b} \amp = \mathit{trace}\, \boldsymbol{b}' \boldsymbol{a}'</mrow>
+                        <mrow>\text{(b) } \mathit{trace}\, \boldsymbol{a} \boldsymbol{b} \boldsymbol{a}^{-1} \amp = \mathit{trace}\, \boldsymbol{b}.</mrow>
+                    </md>
+                    From this follows
+                    <md>
+                        <mrow>\mathit{trace}\, \boldsymbol{a} \boldsymbol{b} \cdots \boldsymbol{c} = \mathit{trace}\, \boldsymbol{b} \cdots \boldsymbol{c} \boldsymbol{a}, \text{ etc.}</mrow>
+                    </md>
+                    Therefore in the matrix products at the right of all our formulas the cyclic
+                    order of the terms alone matters.
+                </p>
+                <p>
+                    (c) Since the summations are from <m>0</m> to <m>n</m> for <m>p</m>, we may
+                    substitute everywhere <m>n - p</m>, for <m>p</m>.
+                </p>
+                <p>
+                    II. In the derivation of our formulas we have assumed that <m>K - L</m>,
+                    <m>K' - L'</m> are connected. When they are not connected, any continuous
+                    transformation of one into the other is equivalent to a set of transformations
+                    between the connected parts. From this follows readily that the formulas hold
+                    also in this case.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 24 -->
+        <subsection xml:id="ch6-art-24">
+            <title/>
+            <p>
+                While the same formula holds for the three cases A, B, C, the symbols have different
+                meanings. The following tables summarize the situation:
+            </p>
+            <tabular top="major" bottom="major" left="major" right="major">
+                <col halign="center" right="minor"/>
+                <col halign="center" right="minor"/>
+                <col halign="center" right="minor"/>
+                <col halign="center" right="minor"/>
+                <col halign="center"/>
+                <row bottom="minor">
+                    <cell>Cycle</cell>
+                    <cell><m>a</m></cell>
+                    <cell><m>a'</m></cell>
+                    <cell><m>b</m></cell>
+                    <cell><m>b'</m></cell>
+                </row>
+                <row bottom="minor">
+                    <cell>Case A</cell>
+                    <cell><line>on <m>K - L^2</m></line><line>mod <m>L^1</m></line></cell>
+                    <cell><line>on <m>K' - L'^1</m></line><line>mod <m>L'^2</m></line></cell>
+                    <cell><line>on <m>K - L^1</m></line><line>mod <m>L^2</m></line></cell>
+                    <cell><line>on <m>K' - L'^2</m></line><line>mod <m>L'^1</m></line></cell>
+                </row>
+                <row>
+                    <cell><line>Cases</line><line>B, C</line></cell>
+                    <cell><line>absolute</line><line>cycle on</line><line><m>K - L</m></line></cell>
+                    <cell><line>absolute</line><line>cycle on</line><line><m>K' - L'</m></line></cell>
+                    <cell><line>on</line><line><m>K</m> mod <m>L</m></line></cell>
+                    <cell><line>on</line><line><m>K'</m> mod <m>L'</m></line></cell>
+                </row>
+            </tabular>
+            <!-- page 270 (PDF 286) -->
+            <p>
+                <md>
+                    <mrow>\Gamma^i_n = \text{a cycle on } K \times K' - \mathcal{A}^j \text{ mod } \mathcal{A}^i, \qquad i \neq j = 1, 2.</mrow>
+                    <mrow>\mathcal{A} = K \times L' + L \times K'.</mrow>
+                </md>
+            </p>
+            <!-- PDF 286: the table prints L × K'^1 in the definition of A^1 for Case A (No. 4 has L^1 × K'). Kept as printed. -->
+            <tabular top="major" bottom="major" left="major" right="major">
+                <col halign="right" right="minor"/>
+                <col halign="left"/>
+                <row bottom="minor">
+                    <cell>Case A</cell>
+                    <cell><line><m>L^2 = L - L^1</m>, <m>L'^2 = L' - L'^1</m>;</line><line><m>\mathcal{A}^1 = K \times L'^1 + L \times K'^1</m>; <m>\mathcal{A}^2 = \mathcal{A} - \mathcal{A}^1</m>.</line></cell>
+                </row>
+                <row bottom="minor">
+                    <cell>B</cell>
+                    <cell><m>\mathcal{A}^1 = K \times L'</m>; <m>\mathcal{A}^2 = \mathcal{A} - \mathcal{A}^1</m>.</cell>
+                </row>
+                <row>
+                    <cell>C</cell>
+                    <cell><m>\mathcal{A}^2 = L \times K'</m>; <m>\mathcal{A}^1 = \mathcal{A} - \mathcal{A}^2</m>.</cell>
+                </row>
+            </tabular>
+        </subsection>
+
+        <!-- Original: article 25 -->
+        <subsection xml:id="ch6-art-25">
+            <title/>
+            <p>
+                The coincidence formulas which we have just derived include as special cases all
+                those of our papers on the question
+                [<xref ref="bibliography-lefschetz-8" text="custom">8</xref>,
+                <xref ref="bibliography-lefschetz-9" text="custom">9</xref>]. This will be shown
+                explicitly below. The greater generality of our present result is largely due to the
+                more general duality relations obtained in
+                <xref ref="ch3" text="custom">Ch. III</xref>. The method followed here is
+                substantially the same as in our papers, with the improvement due to Hopf
+                <xref ref="bibliography-hopf-7" text="custom">[7]</xref>, that in deriving
+                <xref ref="ch6-eq-19" text="custom">(19)</xref> and
+                <xref ref="ch6-eq-21" text="custom">(21)</xref> we make use of projections. In our
+                paper, we rested the derivation of the relations in question, on the following
+                formula, quite interesting in itself:
+                <md>
+                    <!-- Original: (25) -->
+                    <mrow xml:id="ch6-eq-25" number="yes">(\Gamma_n \cdot C_p \times C'_{n-p})_{K \times K'} = (-1)^p (TC_p \cdot C'_{n-p})_{K'},</mrow>
+                </md>
+                where <m>C_p</m>, <m>C'_{n-p}</m> are suitably restricted chains. In particular, we
+                may choose <m>C_p = a^h_p</m> or <m>b^h_p</m>, with
+                <m>C'_{n-p} = a'^j_{n-p}</m>, <m>b'^j_{n-p}</m> respectively. Except for the
+                notations, <xref ref="ch6-eq-25" text="custom">(25)</xref> is the same as (59.2) of
+                <xref ref="bibliography-lefschetz-8" text="custom">[8]</xref>.
+            </p>
+            <p>
+                As for <xref ref="ch6-eq-24" text="custom">(24)</xref>, it extends and includes the
+                relation [40.5] of <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref>,
+                which in turn generalized a similar formula derived for the two-dimensional case by
+                Alexander <xref ref="bibliography-alexander-9" text="custom">[9]</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 26 -->
+        <subsection xml:id="ch6-art-26">
+            <title>Transformations of a manifold <m>K - L</m> into itself</title>
+            <p>
+                We first take cases B, C, and apply our results by choosing for <m>K'</m> another
+                copy of <m>K</m>, with <m>L'</m> as the image of <m>L</m>. It is then natural to
+                choose for the bases on <m>K'</m> the images of those on <m>K</m>, or
+                <m>a'^i_p</m>, <m>b'^i_p</m> as the images of <m>a^i_p</m>, <m>b^i_p</m>. We shall
+                have then <m>\boldsymbol{\alpha}^p = \boldsymbol{\beta}^p</m>, and in place of
+                <xref ref="ch6-eq-22" text="custom">(22)</xref>,
+                <md>
+                    <!-- Original: (26) -->
+                    <mrow xml:id="ch6-eq-26" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n-p} \mathit{trace}\, (\boldsymbol{\alpha}^p)^{-1} \boldsymbol{g}^p \boldsymbol{\alpha}^p (\boldsymbol{f}^{n-p})',</mrow>
+                </md>
+                while <xref ref="ch6-eq-23" text="custom">(23)</xref> remains as before.
+            </p>
+            <!-- page 271 (PDF 287) -->
+            <p>
+                In case A, we can take for <m>b'^i_p</m>, <m>a'^j_p</m> the images of
+                <m>a^i_p</m>, <m>b^j_p</m>. Then
+                <m>\boldsymbol{\beta}^p = (-1)^{p(n+1)} (\boldsymbol{\alpha}^{n-p})'</m>, and we have
+                this time:
+                <md>
+                    <!-- Original: (27) -->
+                    <mrow xml:id="ch6-eq-27" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^{n(p+1)} \mathit{trace}\, (\boldsymbol{\alpha}^p)^{-1} \boldsymbol{g}^p (\boldsymbol{\alpha}^{n-p})' (\boldsymbol{f}^{n-p})'.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 27 -->
+        <subsection xml:id="ch6-art-27">
+            <title>Fixed point formulas</title>
+            <p>
+                By taking the identity <m>I</m> as one of our transformations we obtain the number of
+                signed fixed points of a <m>T</m> in cases B or C.
+            </p>
+            <p>
+                Let <m>\Gamma^0_n</m> be the cycle corresponding to <m>I</m>. To have consistent
+                definitions, if <m>\Gamma_n</m> corresponds to <m>T</m>, we shall define the
+                <em>number of signed fixed points</em> as the index
+                <m>(\Gamma_n \cdot \Gamma^0_n)</m>.
+            </p>
+            <p>
+                The identity unmodified can be considered as a <m>T_{1b}</m> or <m>T_{2c}</m>. Hence
+                we have the possibility of obtaining the number of signed fixed points, or
+                coincidences with <m>I</m>, for a <m>T_{2b}</m> or a <m>T_{1c}</m>, directly from our
+                formulas.
+            </p>
+            <p>
+                By means of an additional device it is likewise possible to find the required number
+                for <m>T_{1b}</m> or <m>T_{2c}</m>. It is based on the following observation in line
+                with Remark II of <xref ref="ch6-art-4" text="custom">No. 4</xref>: We are only
+                interested in the case where <m>T</m> has a finite number of fixed points on
+                <m>K - L</m>. Hence we may assume that there exists a neighborhood <m>N</m> of
+                <m>L</m>, without fixed points of <m>T</m>. If we slightly modify <m>I</m> on
+                <m>N</m> we shall add no new fixed points, and if we can thus turn <m>I</m> into a
+                <m>T_{2b}</m> or <m>T_{1c}</m> we shall be able to apply our formulas once more.
+            </p>
+            <p>
+                Replacing <m>K</m>, if necessary, by a subdivision of sufficiently small mesh, still
+                to be called <m>K</m>, we can assume that <m>N</m> is the <m>K</m>-neighborhood of
+                <m>L</m>, and that it is normal.
+            </p>
+            <p>
+                Let <m>\Phi</m> be the boundary of <m>N</m>. Since <m>N</m> is normal, through every
+                point <m>R</m> of <m>N - L</m>, there passes a unique segment <m>PQ</m>, with
+                <m>P</m> on <m>L</m> and <m>Q</m> on <m>\Phi</m>. We define a single-valued
+                transformation <m>I^*</m> of <m>K - L</m>, which is a <m>T_{2b}</m>, modification of
+                <m>I</m>, as follows: On <m>K - N</m> it coincides with the identity; any point
+                <m>R</m> of <m>N - L</m> is transformed into the point <m>R'</m> of the
+                corresponding segment <m>PQ</m> such that <m>QR' = \frac{1}{2} QR</m>. The
+                coincidences of this modified identity with <m>T_{1b}</m>, will yield the fixed
+                points of the latter. For the fixed points of <m>T_{2c}</m>, we take
+                <m>I^{*-1}</m> as the associated modification of the identity.
+            </p>
+            <!-- page 272 (PDF 288) -->
+            <p>
+                We verify at once that: (a) When <m>T_{1b}</m> or <m>T_{1c}</m> is <m>I</m> or
+                <m>I</m> modified, every <m>\boldsymbol{f}^p = \boldsymbol{1}</m>. (b) When
+                <m>T_{2b}</m> or <m>T_{2c}</m> is <m>I</m> or <m>I</m> modified, every
+                <m>\boldsymbol{g}^p = \boldsymbol{1}</m>. Designating by <m>\Gamma^0_n</m> the cycle
+                corresponding to <m>I</m> or <m>I</m> modified, we have from
+                <xref ref="ch6-eq-26" text="custom">(26)</xref> the number of signed fixed points:
+            </p>
+            <p>
+                For <m>T_{1b}</m> or <m>T_{1c}</m>,
+                <md>
+                    <!-- Original: (28) -->
+                    <mrow xml:id="ch6-eq-28" number="yes">(\Gamma^1_n \cdot \Gamma^0_n) = \sum (-1)^p \mathit{trace}\, \boldsymbol{f}^p.</mrow>
+                </md>
+                For <m>T_{2b}</m> or <m>T_{2c}</m>,
+                <md>
+                    <!-- Original: (29) -->
+                    <mrow xml:id="ch6-eq-29" number="yes">(\Gamma^2_n \cdot \Gamma^0_n) = \sum (-1)^p \mathit{trace}\, \boldsymbol{g}^p.</mrow>
+                </md>
+            </p>
+            <p>
+                We recall that the <m>\boldsymbol{g}</m>'s correspond to the transformations of the
+                cycles of <m>K - L</m>, the <m>\boldsymbol{f}</m>'s to those of the cycles of
+                <m>K</m> mod <m>L</m>.
+            </p>
+            <!-- Original: Application. (run-in heading in capitals and small capitals), page 272 -->
+            <paragraphs xml:id="ch6-application-27">
+                <title>Application</title>
+                <p>
+                    Let <m>T</m> be a deformation of <m>\overline{K - L}</m> into a subset of
+                    <m>K - L</m> (interior subset). Such a transformation is a <m>T_{2b}</m> whose
+                    effect on the absolute cycles is the same as the identity. Therefore, for the
+                    fixed points we have to apply <xref ref="ch6-eq-29" text="custom">(29)</xref>
+                    with <m>\boldsymbol{g}^p = \boldsymbol{1}</m> for every <m>p</m>. But in that
+                    case the trace of <m>\boldsymbol{g}^p</m> is equal to its order, which is
+                    <m>R_p(K - L) = R_{n-p}(K; L)</m>,
+                    (<xref ref="ch3-art-34" text="custom">Ch. III, No. 34</xref>). Therefore this
+                    time
+                    <md>
+                        <!-- Original: (30) -->
+                        <mrow xml:id="ch6-eq-30" number="yes">(\Gamma^2_n \cdot \Gamma^0_n) = (-1)^n \sum (-1)^p R_p(K; L).</mrow>
+                    </md>
+                    This proves the
+                </p>
+            </paragraphs>
+            <!-- Original: unnumbered Theorem, page 272 -->
+            <theorem xml:id="ch6-thm-27">
+                <statement>
+                    <p>
+                        The number of signed fixed points of a deformation of the orientable
+                        manifold <m>\overline{K - L}</m> into an interior subset of itself, is equal
+                        to <m>(-1)^n</m> times its Euler-Poincaré characteristic.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 28 -->
+        <subsection xml:id="ch6-art-28">
+            <title>Absolute manifolds and manifolds with regular boundaries</title>
+            <p>
+                Our results include all those for fixed points obtained in our papers
+                [<xref ref="bibliography-lefschetz-8" text="custom">8</xref>,
+                <xref ref="bibliography-lefschetz-9" text="custom">9</xref>] for these manifolds,
+                as very special cases. When we have an absolute <m>M_n</m>, we may choose
+                <m>a^p_i = b^p_i</m>; <m>a'^p_i = b'^p_i</m>, if the sets are not canonical, and
+                then
+                <md>
+                    <mrow>(\boldsymbol{\alpha}^p)' = (-1)^{p(n+1)} \boldsymbol{\alpha}^{n-p}, \qquad (\boldsymbol{\beta}^p)' = (-1)^{p(n+1)} \boldsymbol{\beta}^{n-p}.</mrow>
+                </md>
+                Hence <xref ref="ch6-eq-22" text="custom">(22)</xref> can be put in the form
+                <md>
+                    <!-- Original: (31) -->
+                    <mrow xml:id="ch6-eq-31" number="yes">(\Gamma^1_n \cdot \Gamma^2_n) = \sum (-1)^p \mathit{trace}\, \boldsymbol{\beta}^p (\boldsymbol{g}^{n-p})' (\boldsymbol{\alpha}^p)^{-1} \boldsymbol{f}^p</mrow>
+                </md>
+                <!-- page 273 (PDF 289) -->
+                which, except for the notations, is the same as (39.1) of
+                <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref>. The coincidence
+                formula (10.4) loc. cit., for the transformations of <m>M_n</m> into itself, is
+                obtained by taking <m>\boldsymbol{\beta}^p = \boldsymbol{\alpha}^p</m>. As all the
+                coincidence formulas for an absolute <m>M_n</m>, are reducible to these two, the
+                identification is complete for the absolute <m>M_n</m>.
+            </p>
+            <p>
+                For an <m>M_n</m> with a regular boundary <m>L</m>, the identification of (35.3) of
+                <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref>, the basic
+                coincidence formula, with our <xref ref="ch6-eq-22" text="custom">(22)</xref> offers
+                little more difficulty and need not be taken up here. The fixed point formula (36.2)
+                of <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref> is actually a
+                special case of the present fixed point formula
+                <xref ref="ch6-eq-29" text="custom">(29)</xref>. It is true that the matrices which
+                figure in (36.2) of <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref>
+                are the transformation matrices for the absolute cycles of <m>K</m> itself, whereas
+                in <xref ref="ch6-eq-29" text="custom">(29)</xref> there appear only the same
+                matrices for the absolute cycles of <m>K - L</m>. It follows however from
+                <xref ref="ch3-art-44" text="custom">Ch. III, No. 44</xref>, that when the boundary
+                <m>L</m> is regular, every cycle of <m>K</m> is homologous to a cycle of
+                <m>K - L</m>. Therefore, when the boundary <m>L</m> is regular,
+                <xref ref="ch6-eq-29" text="custom">(29)</xref> is identical with the formula of our
+                paper.
+            </p>
+            <p>
+                We have given as an expression for the number of signed fixed points of a
+                deformation (loc. cit., formula (37.1)), the Euler-Poincaré characteristic of
+                <m>K</m> itself, whereas above, we merely assert that it is <m>(-1)^n</m> times the
+                Euler-Poincaré characteristic of <m>K - L</m> alone. However, when <m>L</m> is
+                regular, we have shown in <xref ref="ch3-art-45" text="custom">Ch. III, No. 45</xref>,
+                that the characteristics of <m>K</m> and <m>K - L</m> are equal. The extraneous
+                factor <m>(-1)^n</m> is due to a reversal in the order of the cycles
+                <m>\Gamma_n</m>, <m>\Gamma^0_n</m>. Thus the discrepancy is only apparent.
+            </p>
+        </subsection>
+
+        <!-- Original: article 29 -->
+        <subsection xml:id="ch6-art-29">
+            <title>Cells and spheres</title>
+            <p>
+                Let <m>T</m> be a single-valued transformation of a cell <m>E_n</m> into itself, the
+                cell being assumed to be a manifold with regular boundary. The formula to be applied
+                is <xref ref="ch6-eq-29" text="custom">(29)</xref>. Since the only absolute cycle
+                <m>\not\sim 0</m> is a point, <m>g^0 = 1</m>, <m>g^p = 0</m> for <m>p > 0</m>.
+                Hence
+                <md>
+                    <mrow>(\Gamma_n \cdot \Gamma^0_n) = g^0 = 1.</mrow>
+                </md>
+            </p>
+            <p>
+                For a single-valued transformation <m>T</m> of an <m>H_n</m> which is an
+                <m>M_n</m>, the situation is the same, save that now a point and <m>H_n</m> itself
+                are <m>\not\sim 0</m>, hence the degree <m>g^n</m> also comes in; we still have
+                <m>g^0 = 1</m>. Hence
+                <!-- page 274 (PDF 290) -->
+                <md>
+                    <mrow>(\Gamma_n \cdot \Gamma^0_n) = 1 + (-1)^n g^n.</mrow>
+                </md>
+                We have therefore
+            </p>
+            <!-- Original: Theorem I., page 274 -->
+            <theorem xml:id="ch6-thm-29-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The number of signed fixed points of a single-valued continuous
+                        transformation of a closed cell into itself, is one; for the
+                        <m>n</m>-sphere it is <m>1 + (-1)^n g^n</m>, where <m>g^n</m> is the degree
+                        of the transformation.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Theorem II., page 274 -->
+            <theorem xml:id="ch6-thm-29-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The following single-valued continuous transformations leave at least one
+                        point invariant: (a) Transformation of <m>\overline{E}_n</m> into itself.
+                        (b) Sense preserving (reversing) transformation of <m>H_{2n}</m>
+                        (<m>H_{2n+1}</m>) into itself. (c) Transformation of <m>H_n</m> into itself
+                        whose degree is <m>\neq 1</m> in absolute value.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 30 -->
+        <subsection xml:id="ch6-art-30">
+            <title/>
+            <p>
+                The preceding results were given for ordinary (non-combinatorial) cells and spheres
+                by Brouwer <xref ref="bibliography-brouwer-7" text="custom">[7]</xref>. He also
+                derived from them analogous propositions for projective spaces. A good exposition
+                of his work along that line has been given by Feigl
+                <xref ref="bibliography-feigl-2" text="custom">[2]</xref>.
+            </p>
+            <p>
+                Brouwer <xref ref="bibliography-brouwer-7" text="custom">[7]</xref> has shown that
+                the fixed point theorem for <m>\overline{E}_n</m> follows from
+                <xref ref="ch6-thm-29-2" text="custom">Th. II c</xref> for the sphere. His
+                reasoning is as follows: Take another copy <m>\overline{E}'_n</m> of
+                <m>\overline{E}_n</m> and bring into coincidence the points of the boundaries that
+                are the images of one another. The sum of the two closed cells is then an
+                <m>H_n</m> which is an <m>M_n</m>
+                (<xref ref="ch2-art-49" text="custom">Ch. II, No. 49</xref>;
+                <xref ref="ch3-art-35" text="custom">Ch. III, No. 35</xref>). Let <m>T</m> be a
+                continuous single-valued transformation of <m>\overline{E}_n</m> into itself. We
+                associate with it a continuous single-valued transformation <m>T'</m> of
+                <m>H_n</m>, such that if <m>A</m> is a point of <m>\overline{E}_n</m> and <m>A'</m>
+                its image on <m>\overline{E}'_n</m>, <m>T' \cdot A' = T' \cdot A = T \cdot A</m>.
+                If <m>g^n</m> is the degree of <m>T'</m>, we must have
+                <m>T' \cdot H_n \approx g^n H_n</m>. But <m>T' \cdot H_n \subset \overline{E}_n</m>,
+                and hence <m>\sim 0</m> mod <m>H_n</m>. Therefore <m>g^n = 0</m>, hence <m>T'</m>
+                leaves at least one point of <m>H_n</m> invariant. But
+                <m>T' \cdot E'_n \subset \overline{E}_n</m>. Hence only points of
+                <m>\overline{E}_n</m> can be left invariant, and as <m>T'</m> coincides with
+                <m>T</m> over <m>\overline{E}_n</m>, <m>T</m> has a fixed point on
+                <m>\overline{E}_n</m>.
+            </p>
+            <p>
+                The preceding method is the one which we used in our paper
+                <xref ref="bibliography-lefschetz-9" text="custom">[9]</xref> to reduce the
+                coincidence and fixed point problem for an <m>M_n</m> with regular boundary to the
+                same problem for an absolute <m>M_n</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 31 -->
+        <subsection xml:id="ch6-art-31">
+            <title>Vector distributions</title>
+            <p>
+                Suppose that we have given a distribution <m>\mathfrak{D}</m> of directed segments
+                or vectors over <m>K - L</m>,
+                <!-- page 275 (PDF 291) -->
+                continuous and single-valued functions of their initial points. We can associate
+                with <m>\mathfrak{D}</m> a small deformation, such that if <m>V</m> is the vector
+                applied at <m>P</m>, the point <m>P</m> undergoes a translation
+                <m>\varepsilon V</m>, where <m>\varepsilon</m> is a continuous function of
+                <m>P</m>, which remains very small. If the vectors along <m>L</m> all point towards
+                <m>K - L</m>, or if the reverse holds, we agree to choose <m>\varepsilon</m> such
+                that <m>\varepsilon V</m> points towards <m>K - L</m> along <m>L</m>. Finally, where
+                the vector is indeterminate, we take <m>\varepsilon = 0</m>, but it is not to be
+                zero elsewhere. The deformation thus defined, has for fixed points the points of
+                indetermination of the vectors. Therefore, the problem of finding the points of
+                indetermination of a vector distribution on a manifold, falls under the category
+                just treated. We can treat it by our method only when the vectors all point towards
+                <m>K - L</m>, or away from it, along <m>L</m>. The deformation is then a
+                <m>T_{2c}</m>. Therefore when the vectors along <m>L</m> point alike, the number of
+                signed indeterminate positions of the vector distribution is equal to <m>\pm</m> the
+                Euler-Poincaré characteristic of <m>K - L</m>. When <m>L</m> is a regular boundary
+                for the manifold <m>M</m>, the number in question is equal to <m>\pm</m> the
+                Euler-Poincaré characteristic of <m>M</m>.
+            </p>
+            <p>
+                Suppose that we have two vector distributions <m>\mathfrak{D}</m>,
+                <m>\mathfrak{D}'</m> such that: (a) The vectors of both <m>\mathfrak{D}</m> and
+                <m>\mathfrak{D}'</m> point inward, or else outward, along <m>L</m>. (b) They are
+                never collinear along <m>L</m>. (c) Their positions of indetermination are distinct.
+                Then we can ask for the positions on <m>K - L</m> where their vectors are parallel.
+                To answer the question we choose the corresponding multipliers, such as
+                <m>\varepsilon</m> above, equal at all points except those of small neighborhoods of
+                the positions of indetermination and near <m>L</m>. Then the required positions are
+                the coincidences of the associated deformations. Let us designate the deformations
+                likewise by <m>\mathfrak{D}</m>, <m>\mathfrak{D}'</m>. Now, keeping
+                <m>\mathfrak{D}</m> fixed, we may modify <m>\mathfrak{D}'</m> near <m>L</m> (taking
+                its <m>\varepsilon</m> equal to zero along <m>L</m>) so as to reduce its
+                representative cycle to the type <m>\Gamma^{1b}_n</m>. For evident reasons of
+                continuity, the modified deformation <m>\mathfrak{D}''</m> belongs to the homology
+                class of the identity considered also as a <m>T_{1b}</m>. Therefore the number of
+                signed coincidences of <m>\mathfrak{D}</m>, <m>\mathfrak{D}''</m> is also given by
+                <xref ref="ch6-eq-30" text="custom">(30)</xref>. But the reduction of
+                <m>\mathfrak{D}'</m>
+                <!-- page 276 (PDF 292) -->
+                to <m>\mathfrak{D}''</m> can be accomplished without modifying the coincidences.
+                Hence the number of signed positions of indetermination of the two given vector
+                distributions is again <m>(-1)^n</m> times the Euler-Poincaré characteristic.
+            </p>
+        </subsection>
+
+        <!-- Original: article 32 -->
+        <subsection xml:id="ch6-art-32">
+            <title/>
+            <p>
+                In combination with the degree, systems of vectors have been found very useful in
+                defining an index for the fixed points of a transformation. Let <m>K - L</m> have
+                the property that each point has for neighborhood an ordinary <m>n</m>-cell, and
+                consider a single-valued transformation <m>T</m> of the manifold <m>K - L</m> into
+                itself, having an isolated fixed point <m>P</m> on <m>K - L</m>. We will take as a
+                picture of an <m>n</m>-cell neighborhood on <m>P</m>, a region <m>\mathfrak{R}</m>
+                of <m>S_n</m>, and assume <m>P \subset \mathfrak{R}</m>. Let us then choose a very
+                small (Euclidean) sphere <m>H_{n-1}</m> surrounding <m>P</m>. If <m>Q</m> is any
+                point of <m>H_{n-1}</m>, its transform by <m>T</m> will have an image <m>Q'</m>
+                (<m>\neq Q</m>) on <m>S_n</m>. The ray from <m>P</m> parallel to the directed
+                segment <m>QQ'</m>, meets <m>H_{n-1}</m> at a point <m>Q''</m>, and the
+                correspondence between <m>Q</m> and <m>Q''</m> is a continuous single-valued
+                transformation <m>U</m> of <m>H_{n-1}</m> into itself. We orient the <m>E_n</m>
+                bounded by <m>H_{n-1}</m> as an indicatrix of <m>\mathfrak{R}</m>, hence of the
+                initial manifold, then <m>H_{n-1}</m> in such manner that
+                <m>E_n \to + H_{n-1}</m>. Under the circumstances, <m>U</m> has a uniquely defined
+                degree <m>\tau</m>, describing the algebraic number of times that <m>Q''</m> covers
+                <m>H_{n-1}</m> when <m>Q</m> covers it once. It is not difficult to show that
+                <m>\tau</m> is a topological character of <m>T</m> (Brouwer
+                <xref ref="bibliography-brouwer-7" text="custom">[7]</xref>). The number
+                <m>\tau</m>, introduced by Poincaré
+                <xref ref="bibliography-poincare-1" text="custom">[1]</xref>, is called the
+                <em>index</em> of the fixed point <m>P</m>.
+            </p>
+            <p>
+                Suppose that <m>T</m> has a finite number of isolated fixed points
+                <m>P^1, \cdots, P^r</m> on <m>K - L</m>. Then we have an index <m>\tau_i</m> for
+                <m>P^i</m>, and we can calculate the sum
+                <md>
+                    <mrow>\zeta = \sum \tau_i.</mrow>
+                </md>
+                If the fixed points are not isolated, we modify <m>T</m> slightly into a simplicial
+                approximation <m>T'</m> whose <m>\zeta</m> is then considered as the <m>\zeta</m> of
+                <m>T</m> itself. It turns out that <m>\zeta</m> <em>is an invariant of the homotopy
+                class of <m>T</m></em>, (Brouwer
+                <xref ref="bibliography-brouwer-7" text="custom">[7]</xref>).
+            </p>
+            <p>
+                It is not difficult to identify <m>\zeta</m> with the number of signed fixed points.
+                From its mode of definition follows almost at
+                <!-- page 277 (PDF 293) -->
+                once that we can assume that the cycles <m>\Gamma_n</m>, <m>\Gamma^0_n</m>,
+                respective images of <m>T</m> and of the identity, intersect at isolated points on
+                <m>n</m>-cells of the cycles and on <m>2n</m>-cells of <m>K \times K'</m>, each point
+                counting only for <m>\pm 1</m> in the Kronecker index
+                <m>(\Gamma_n \cdot \Gamma^0_n)</m>. But then if <m>P</m> is a fixed point,
+                <m>T</m> behaves in the neighborhood of <m>P</m> like an affine transformation. If
+                <m>T</m> is a repulsion from <m>P</m>, the transformation of <m>H_{n-1}</m> is the
+                identity and <m>\tau = +1</m>. If <m>T</m> is an attraction towards <m>P</m>, each
+                point of <m>H_{n-1}</m> is transformed into its antipode, hence
+                <m>UH_{n-1} = (-1)^n H_{n-1}</m> and <m>\tau = (-1)^n</m>. Taking coördinate
+                systems, after the manner considered in more detail in Ch. VIII, § 2<!-- XREF: Ch. VIII, section 2 (ch8-sec-2) -->,
+                or else as in our paper <xref ref="bibliography-lefschetz-8" text="custom">[8]</xref>,
+                No. 60, we find, by the simplest possible calculation, that the respective
+                contributions to the Kronecker index, are respectively <m>(-1)^n</m> and
+                <m>+1</m>. Therefore
+                <md>
+                    <mrow>(-1)^n \zeta = (\Gamma_n \cdot \Gamma^0_n,)</mrow>
+                </md>
+                <!-- As printed: a comma inside the closing parenthesis of this display (PDF 293, confirmed at 600 dpi). -->
+                or more accurately: <em>When the fixed points are isolated, the contribution of each
+                to <m>(\Gamma_n \cdot \Gamma^0_n)</m> is equal to <m>(-1)^n</m> times its
+                index.</em>
+            </p>
+            <p>
+                Suppose that we have a continuous vector distribution <m>\mathfrak{D}</m> over
+                <m>K - L</m>, and also a local coördinate system about any point <m>P</m>. Then if
+                <m>P</m> is any point of indetermination, we can draw as above an <m>H_{n-1}</m>
+                with center <m>P</m>. If <m>Q</m> is any point of <m>H_{n-1}</m>, we draw from
+                <m>P</m> the ray parallel to the vector of <m>\mathfrak{D}</m> through <m>Q</m>. If
+                it meets the sphere at the point <m>R</m>, the transformation from <m>Q</m> to
+                <m>R</m> is again a continuous single-valued transformation of <m>H_{n-1}</m> into
+                itself. Its degree <m>\tau</m> is called the <em>index</em> of the indetermination
+                point <m>P</m>. We can again calculate the sum <m>\zeta</m> of the indices as above.
+                When the vectors along <m>L</m> all point inwards, <m>\zeta</m> is <m>(-1)^n</m>
+                times the number of signed fixed points of the deformation associated with
+                <m>\mathfrak{D}</m>, and by <xref ref="ch6-art-28" text="custom">No. 28</xref>
+                <m>\zeta =</m> the Euler-Poincaré characteristic of <m>K - L</m>. When the vectors
+                point outwards along <m>L</m>, the distribution obtained by reversing them all, is
+                of the preceding type, and has its <m>\zeta</m> as just stated. But the reversal of
+                vectors changes <m>\tau</m> into <m>-\tau</m>, hence <m>\zeta</m> into
+                <m>-\zeta</m>, and therefore, in this instance, the sum of indices is minus the
+                Euler-Poincaré characteristic. The indetermination in sign of
+                <xref ref="ch6-art-31" text="custom">No. 31</xref> is thus removed.
+            </p>
+            <!-- page 278 (PDF 294) -->
+            <p>
+                Let <m>T</m> be a transformation into itself of an <m>n</m>-manifold <m>K - L</m>,
+                which is a subset of <m>S_n</m>. If <m>Q</m> is the transform of any point <m>P</m>,
+                the directed segments <m>PQ</m> determine a vector distribution whose <m>\zeta</m> is
+                precisely equal to <m>(-1)^n</m> times the number of signed fixed points. With that
+                particular type of manifold, the coincidence problem comes down to the same question
+                of vectors. For if <m>Q = T \cdot P</m>, <m>Q' = T' \cdot P</m>, we have the field of
+                all vectors <m>QQ'</m>, and their indeterminations correspond to the coincidences of
+                <m>T</m> and <m>T'</m>.
+            </p>
+            <p>
+                For further information concerning the properties of vector distributions, and their
+                relation to the fixed point problem, see the summary by Feigl
+                <xref ref="bibliography-feigl-2" text="custom">[2]</xref>, where quite complete
+                references will also be found, notably to some recent work by Hopf. See also
+                Ch. VIII, No. 15<!-- XREF: Ch. VIII, article 15 (ch8-art-15) -->.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="ch6-sec-6">
+        <title>Special Properties of Single-Valued Transformations</title>
+
+        <!-- Original: article 33 -->
+        <subsection xml:id="ch6-art-33">
+            <title/>
+            <p>
+                In a recent note <xref ref="bibliography-hopf-8" text="custom">[8]</xref> Hopf has
+                obtained a noteworthy relation between the matrices <m>\boldsymbol{\varepsilon}</m>
+                or <m>\boldsymbol{\eta}</m> of a cycle <m>\Gamma_n</m>, image of a single-valued
+                transformation <m>T</m>, from which certain highly interesting results follow.
+            </p>
+            <p>
+                Without committing ourselves for the present, let us observe that <m>T</m> is a
+                <m>T_{1b}</m>, <m>T_{2b}</m> or <m>T_{2c}</m>. In any case the degree
+                <m>\delta</m> of <m>T</m> is the coefficient of <m>A \times K'</m> in
+                <m>\Gamma_n</m>, or the number of times that <m>T \cdot K</m> covers <m>K'</m>. Let
+                <m>T'</m> be a polyhedral approximation transforming simplexes of <m>K</m> or of a
+                suitable subdivision (called <m>K</m> in any case) into simplexes of <m>K'</m>. When
+                <m>T</m> is single-valued so is <m>T'</m>, but for the present single-valuedness
+                need not be assumed. <m>\delta = r - m</m>, where <m>r</m>, <m>m</m> are as at the
+                end of <xref ref="ch6-art-22" text="custom">No. 22</xref>. Any cell
+                <m>\pm E'_n</m> of <m>K' - L'</m> is the projection of <m>r + m</m> simplexes
+                <m>\mathfrak{E}^i_n</m> of <m>\Gamma'_n</m>, the cycle representing <m>T'</m>, of
+                which, say the first <m>r</m>, are projected on <m>K</m> into <m>+E'</m> and the
+                others into <m>-E'</m>. It follows then, essentially from
+                <xref ref="ch6-sec-4" text="custom">§ 4</xref>, that if <m>\sigma'_p</m> is any
+                simplex on <m>E'_n</m> it is the transform of <m>r + m</m> simplexes
+                <m>\sigma^j</m> on <m>K - L</m>, each on one of the cells transformed into
+                <m>E'_n</m>, and that among the <m>\sigma^j</m>'s, <m>r</m> are transformed into
+                <m>\xi \sigma'_p</m> and <m>m</m> into <m>-\xi \sigma'_p</m>, where
+                <m>\xi = \pm 1</m> and depends solely upon
+                <!-- page 279 (PDF 295) -->
+                <m>n</m> and <m>p</m>. As we shall see, its value is determined without difficulty.
+            </p>
+            <p>
+                <em>Let now <m>K</m>, <m>K'</m> be absolute manifolds and <m>T</m>
+                single-valued.</em> Then <m>T'</m> is likewise single-valued. Owing to the
+                single-valuedness, <m>\sigma'_p</m> is the sole transform of all simplexes
+                <m>\sigma^j_p</m>. Hence
+                <md>
+                    <mrow>T' T'^{-1} \cdot \sigma'_p \amp = \xi \delta \sigma'_p,</mrow>
+                    <mrow>T' T'^{-1} \cdot C'_p \amp = \xi \delta C'_p.</mrow>
+                </md>
+                When we pass to the cycles we may replace <m>T'</m> by <m>T</m> provided that we
+                substitute <m>\approx</m> for <m>=</m>. Hence
+                <md>
+                    <!-- Original: (32) -->
+                    <mrow xml:id="ch6-eq-32" number="yes">T T^{-1} \cdot \Gamma'_p \approx \xi \delta \Gamma'_p \text{ on } K'.</mrow>
+                </md>
+                Let then
+                <md>
+                    <mrow>T^{-1} \cdot a'^i_p \approx \sum g^{*p}_{ij} a^j_p.</mrow>
+                </md>
+                The sets <m>a</m>, <m>b</m> may be taken coincident, and similarly for <m>a'</m>,
+                <m>b'</m>, so that we can write
+                <md>
+                    <mrow>\Gamma_n \approx \sum \varepsilon^p_{ij} a^i_p \times a'^j_{n-p}.</mrow>
+                </md>
+                If we set
+                <md>
+                    <mrow>T \cdot a^i_p \approx \sum g^p_{ij} a'^j_p; \quad T^{-1} \cdot a'^i_p \approx \sum g^{*p}_{ij} a^j_p;</mrow>
+                    <mrow>\alpha^p_{ij} = (a^i_p \cdot a^j_{n-p}); \qquad \beta^p_{ij} = (a'^i_p \cdot a'^j_{n-p}),</mrow>
+                </md>
+                we find as in <xref ref="ch6-art-21" text="custom">No. 21</xref>, and partly from
+                <xref ref="ch6-eq-19" text="custom">(19)</xref> or
+                <xref ref="ch6-eq-21" text="custom">(21)</xref>:
+                <md>
+                    <!-- Original: (33) -->
+                    <mrow xml:id="ch6-eq-33" number="yes">\left\{\begin{aligned} \boldsymbol{g}^p \amp = (\boldsymbol{\alpha}^{n-p})' \boldsymbol{\varepsilon}^{n-p}, \\ \boldsymbol{g}^{*p} \amp = (-1)^{n-p} (\boldsymbol{\beta}^{n-p})' (\boldsymbol{\varepsilon}^p)'. \end{aligned}\right.</mrow>
+                </md>
+                Hence, from <xref ref="ch6-eq-32" text="custom">(32)</xref>,
+                <md>
+                    <!-- Original: (34) -->
+                    <mrow xml:id="ch6-eq-34" number="yes">\boldsymbol{g}^{*p} \cdot \boldsymbol{g}^p = (-1)^{n-p} (\boldsymbol{\beta}^{n-p})' (\boldsymbol{\varepsilon}^p)' (\boldsymbol{\alpha}^{n-p})' \boldsymbol{\varepsilon}^{n-p} = \xi \delta,</mrow>
+                </md>
+                where the numerical factor <m>\xi \delta</m> at the right stands for its product by
+                the unit matrix of the proper order. A similar remark holds for the matrix relations
+                below.
+            </p>
+            <p>
+                The number <m>\xi</m> depends solely upon <m>n</m> and <m>p</m>. To determine it
+                take <m>K = K'</m>, the bases on <m>K'</m> images of those on <m>K</m>, and for
+                <m>T</m> the identical transformation. Then <m>\delta = 1</m>,
+                <m>\boldsymbol{\alpha}^p = \boldsymbol{\beta}^p</m>;
+                <m>\boldsymbol{g}^p = \boldsymbol{1}</m>. Hence, from
+                <xref ref="ch6-eq-33" text="custom">(33)</xref>,
+                <md>
+                    <mrow>(\boldsymbol{\alpha}^{n-p})' \boldsymbol{\varepsilon}^{n-p} = \boldsymbol{1}; \qquad (\boldsymbol{\alpha}^p)' \boldsymbol{\varepsilon}^p = \boldsymbol{1}.</mrow>
+                </md>
+                <!-- page 280 (PDF 296) -->
+                Under the circumstances, also
+                <md>
+                    <mrow>(\boldsymbol{\beta}^{n-p})' = (-1)^{p(n+1)} \boldsymbol{\beta}^p = (-1)^{p(n+1)} \boldsymbol{\alpha}^p.</mrow>
+                </md>
+                Substituting in <xref ref="ch6-eq-34" text="custom">(34)</xref> and passing to the
+                determinant, we have, in view of <m>|\boldsymbol{\alpha}^p| = \pm 1</m>, finally
+                <m>\xi = (-1)^{n(p+1)}</m>. From this, after an obvious and elementary
+                modification, we have the required relation
+                <md>
+                    <!-- Original: (35) -->
+                    <mrow xml:id="ch6-eq-35" number="yes">(\boldsymbol{\varepsilon}^p)' \boldsymbol{\alpha}^p \boldsymbol{\varepsilon}^{n-p} \boldsymbol{\beta}^p = (-1)^{p(n+1)} \delta.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 34 -->
+        <subsection xml:id="ch6-art-34">
+            <title/>
+            <p>
+                From the relation just obtained we can, with Hopf, deduce a number of interesting
+                consequences, of which we list a few:
+            </p>
+            <!-- Original: I., page 280 (set in roman type) -->
+            <proposition xml:id="ch6-prop-34-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        When there exists a single-valued transformation of <m>K</m> into
+                        <m>K'</m> whose degree <m>\delta \neq 0</m>, the rank of
+                        <m>\boldsymbol{\varepsilon}^p</m> is equal to <m>R_p(K')</m> for every
+                        <m>p</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: II., page 280 (set in roman type) -->
+            <proposition xml:id="ch6-prop-34-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        If <m>T</m> represents a transformation of <m>K</m> into itself the matrices
+                        <m>\boldsymbol{\varepsilon}</m> are square, and their determinants satisfy
+                        <md>
+                            <!-- Original: (36) -->
+                            <mrow xml:id="ch6-eq-36" number="yes">|\boldsymbol{\varepsilon}^p| \cdot |\boldsymbol{\varepsilon}^{n-p}| = \delta^{R_p(K)}.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: III., page 280 (set in roman type) -->
+            <proposition xml:id="ch6-prop-34-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        An <m>H_n</m> cannot have for single-valued transform by a <m>T</m> whose
+                        degree <m>\neq 0</m>, an absolute <m>M_n</m> with an <m>R_p \neq 0</m>,
+                        <m>p \neq 0, n</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: IV., page 280 (set in roman type) -->
+            <proposition xml:id="ch6-prop-34-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        The transformation <m>T</m> multiplies every Kronecker index by the degree
+                        <m>\delta</m>. Hence when <m>\delta \neq 0</m>, intersecting cycles are
+                        transformed into intersecting cycles.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                The proofs of <xref ref="ch6-prop-34-1" text="custom">I</xref>,
+                <xref ref="ch6-prop-34-2" text="custom">II</xref> are immediate. Regarding
+                <xref ref="ch6-prop-34-3" text="custom">III</xref>, the right hand side of
+                <xref ref="ch6-eq-35" text="custom">(35)</xref>, in this case, is
+                <m>R_p(M_n)</m>, that of the left hand side zero, since
+                <m>\boldsymbol{\alpha}^p = 0</m>. Therefore <m>R_p(M_n) = 0</m>. As for
+                <xref ref="ch6-prop-34-4" text="custom">IV</xref>, by a simple calculation we find:
+                <md>
+                    <mrow>\| (T a^i_p \cdot T a^j_{n-p}) \| \amp = \boldsymbol{g}^p \boldsymbol{\beta}^p (\boldsymbol{g}^{n-p})'</mrow>
+                    <mrow>\amp = (-1)^{(n+1)p} \boldsymbol{\alpha}^p \boldsymbol{\varepsilon}^{n-p} \boldsymbol{\beta}^p (\boldsymbol{\varepsilon}^p)' \boldsymbol{\alpha}^p</mrow>
+                    <mrow>\amp = \delta \boldsymbol{\alpha}^p.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>(T a^i_p \cdot T a^j_{n-p}) = \delta (a^i_p \cdot a^j_{n-p}).</mrow>
+                </md>
+                Then by the distributive law for indices, <xref ref="ch6-prop-34-4" text="custom">IV</xref>
+                follows.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 281 (PDF 297) -->
+    <!-- Original: § 7. -->
+    <section xml:id="ch6-sec-7">
+        <title>Extension to Arbitrary Complexes</title>
+
+        <!-- Original: article 35 -->
+        <subsection xml:id="ch6-art-35">
+            <title/>
+            <p>
+                A most curious result was obtained recently by Hopf
+                [<xref ref="bibliography-hopf-7" text="custom">7</xref>,
+                <xref ref="bibliography-hopf-11" text="custom">11</xref>]. Let <m>T</m> be a
+                single-valued transformation of an arbitrary simplicial <m>n</m>-complex <m>K</m>
+                into itself whose fixed points are on the <m>n</m>-cells of <m>K</m>. Its
+                representation on <m>K \times K'</m>, where as previously, <m>K'</m> is a copy of
+                <m>K</m>, is this time by a complex homeomorphic to <m>K</m>. Let <m>\Delta_n</m> be
+                the chain sum of the <m>n</m>-cells of that complex each oriented by means of the
+                image of the indicatrix of the corresponding cell of <m>K</m>. Let
+                <m>\Delta^0_n</m> correspond in similar fashion to the identical transformation
+                <m>I</m>. The fixed points of <m>T</m> correspond to the intersections of
+                <m>\Delta_n</m> and <m>\Delta^0_n</m>. If <m>P \times P'</m> is any such point, and
+                <m>P</m> is on <m>E^i_n</m> of <m>K</m>, then <m>P'</m> is on the image
+                <m>E'^i_n</m> of <m>E^i_n</m> on <m>K'</m>. If we reorient <m>E^i</m> we have to
+                reorient <m>E'^i</m>, and hence we do not change the orientation of their product.
+                On the other hand, this reversal of orientation is accompanied by a reversal of
+                orientation for both <m>\Delta_n</m> and <m>\Delta^0_n</m>. It follows that it does
+                not change the contribution of <m>P \times P'</m> to
+                <m>(\Delta_n \cdot \Delta^0_n)</m>. Hence this index has a value independent of the
+                orientation of the cells of <m>K</m>.
+            </p>
+            <p>
+                Now if the effect of <m>T</m> on the cycles of <m>K</m> is still represented by
+                <xref ref="ch6-eq-20" text="custom">(20)</xref>, Hopf shows that
+                <md>
+                    <mrow>(\Delta_n \cdot \Delta^0_n) = \sum (-1)^p \mathit{trace}\, \boldsymbol{g}^p.</mrow>
+                </md>
+            </p>
+            <p>
+                In other words, <xref ref="ch6-eq-29" text="custom">(29)</xref> is applicable in the
+                present instance, <em>as if <m>K</m> were an absolute manifold</em>. This appears, at
+                first sight, as a most peculiar result, when we remember how essential a role the
+                manifold conditions have played in deriving our coincidence and fixed point
+                formulas. Hopf informed me some time ago, that the above result seems to stand by
+                itself, and to hold only for single-valued transformations, and seems to break down
+                for the more general type. This would explain why his proof is so very special, and
+                seemingly not susceptible of being extended to other transformations.
+            </p>
+            <p>
+                We propose to attack the question from a wholly different angle from Hopf's. We
+                shall show, following our recent
+                <!-- page 282 (PDF 298) -->
+                papers [<xref ref="bibliography-lefschetz-17" text="custom">17</xref>,
+                <xref ref="bibliography-lefschetz-18" text="custom">18</xref>], that, properly
+                interpreted, all the results of the present chapter can be extended to arbitrary
+                complexes and indeed to arbitrary closed sets. At the present time we confine our
+                attention to complexes; the complete extension will be taken up in the next chapter.
+            </p>
+            <p>
+                The treatment is based on a new class of cycles, called <em>pseudocycles</em>,
+                associated with neighborhoods of the complex or set considered. Between cycles and
+                pseudocycles there exist duality relations entirely analogous to those for
+                manifolds. By means of them, the scheme of things leading to our formulas can be
+                extended to complexes in the case of pairs of transformations of type B or C.
+                However, the extension itself is based on the consideration of pairs of
+                transformations of the general type A associated with certain auxiliary manifolds.
+                Hence the type A plays here an essential, if indirect, part.
+            </p>
+        </subsection>
+
+        <!-- Original: article 36 -->
+        <subsection xml:id="ch6-art-36">
+            <title>The pseudocycles of a complex</title>
+            <p>
+                Let <m>K</m> be a given normal <m>n</m>-complex. We can always find an absolute
+                simplicial orientable manifold <m>\mathfrak{K}_r</m>, having a subcomplex
+                <m>K'</m>, whose structure is the same as that of a simplicial subdivision of
+                <m>K</m>. We may and shall impose upon <m>\mathfrak{K}</m> the following additional
+                conditions: (a) <m>r - n</m> is even; (b) the <m>\mathfrak{K}</m>-neighborhood of
+                <m>K'</m> is normal.
+            </p>
+            <p>
+                We can always find an <m>S_r</m>, such that <m>r - n</m> is even, and that it
+                carries a polyhedral image <m>\Pi_n</m> of a subdivision of <m>K</m>. Close
+                <m>S_r</m> at infinity by a point, thus obtaining an <m>H_r</m>. The sphere can be
+                decomposed into simplexes, and then by
+                <xref ref="ch1-art-61" text="custom">Ch. I, No. 61</xref>, Lemma I, there exists a
+                subdivision <m>\mathfrak{K}_r</m>, of the complex covering <m>H_r</m>, having a
+                subdivision <m>K'</m> of <m>\Pi_n</m> for subcomplex. Since <m>\mathfrak{K}</m> can
+                be replaced by its first derived, we may also assume that the
+                <m>\mathfrak{K}</m>-neighborhood of <m>K'</m> is normal. Since <m>\mathfrak{K}</m>
+                is an absolute manifold, we have shown that a <m>\mathfrak{K}</m> such as
+                postulated at the beginning can be found for every <m>K</m>. Thus its existence
+                implies no topological restriction on <m>K</m>. In particular, the
+                <m>\mathfrak{K}</m>-neighborhood, <m>N</m>, of <m>K</m>, will be normal.
+            </p>
+            <p>
+                Since after all we are only concerned with topological properties of <m>K</m>, we
+                may well replace it by <m>K'</m>, or what is
+                <!-- page 283 (PDF 299) -->
+                the same, assume that <m>K</m> is a subdivision of <m>\mathfrak{K}</m> having the
+                properties of <m>K'</m>.
+            </p>
+            <!-- Original: Remark, page 283 -->
+            <remark xml:id="ch6-remark-36">
+                <p>
+                    There is a good deal of arbitrariness as regards <m>r</m>. We can always replace
+                    <m>S_r</m> by any <m>S_{r+2k} \supset S_r</m>, and hence we may take for
+                    <m>r</m> an arbitrary number of its parity above a certain value. The condition
+                    that <m>r - n</m> be even, is on the whole, essentially a convenience. It will
+                    result in an automatic extension of all formulas involving Kronecker indices and
+                    intersections of cycles.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 37 -->
+        <subsection xml:id="ch6-art-37">
+            <title/>
+            <p>
+                Let <m>C_{r-p}</m> be any <m>(r - p)</m>-chain on <m>\mathfrak{K}_r</m>, and let us
+                examine under what condition there can be found a chain <m>C'_{r-p}</m> not meeting
+                <m>K</m>, such that
+                <md>
+                    <!-- Original: (37) -->
+                    <mrow xml:id="ch6-eq-37" number="yes">\lambda C_{r-p} \approx C'_{r-p} \text{ on } \mathfrak{K}; \qquad \lambda \neq 0.</mrow>
+                </md>
+                If <m>C'_{r-p}</m> exists, we can find a subdivision <m>\mathfrak{K}'</m> of
+                <m>\mathfrak{K}</m>, such that if <m>N'</m> is the <m>\mathfrak{K}'</m>-neighborhood
+                of <m>K</m>, <m>C'_{r-p} \subset \mathfrak{K}' - N' = \mathfrak{L}'</m>. Then we
+                shall have, as a consequence of <xref ref="ch6-eq-37" text="custom">(37)</xref>,
+                <md>
+                    <!-- Original: (38) -->
+                    <mrow xml:id="ch6-eq-38" number="yes">C_{r-p} \approx 0 \text{ mod } \mathfrak{L}' \text{ on } \mathfrak{K}.</mrow>
+                </md>
+                Therefore the boundary of <m>C_{r-p}</m> is on <m>\mathfrak{L}'</m>, and hence it
+                does not meet <m>K</m>.
+            </p>
+            <p>
+                Let us apply now Th. I of <xref ref="ch4-art-17" text="custom">Ch. IV, No. 17</xref>,
+                with <m>K = \mathfrak{K}</m>, <m>L^1 = \mathfrak{L}'</m>, <m>L^2 = 0</m>. As a
+                consequence, if <m>\Gamma_p</m> is an arbitrary absolute <m>p</m>-cycle of
+                <m>K</m>, hence a cycle of <m>\mathfrak{K} - \mathfrak{L}'</m>, we shall have
+                <md>
+                    <!-- Original: (39) -->
+                    <mrow xml:id="ch6-eq-39" number="yes">(\Gamma_p \cdot C_{r-p}) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Conversely, if <m>F(C_{r-p})</m> does not meet <m>K</m>, and
+                <xref ref="ch6-eq-39" text="custom">(39)</xref> holds whatever the absolute cycle
+                <m>\Gamma_p</m> of <m>K</m>, then <m>C_{r-p}</m> behaves as required. For we can
+                choose <m>\mathfrak{L}'</m> as above, such that
+                <m>F(C_{r-p}) \subset \mathfrak{L}'</m>. Then <m>C_{r-p}</m> is a cycle of
+                <m>\mathfrak{K}</m> mod <m>\mathfrak{L}'</m>, and by the theorem already quoted,
+                <md>
+                    <mrow>C_{r-p} \approx 0 \text{ mod } \mathfrak{L}' \text{ on } \mathfrak{K}.</mrow>
+                </md>
+                Hence there exists a
+                <md>
+                    <mrow>C_{r-p+1} \to \lambda C_{r-p} - C'_{r-p}; \quad \lambda \neq 0, \quad C'_{r-p} \subset \mathfrak{L}'.</mrow>
+                </md>
+                <!-- page 284 (PDF 300) -->
+                Since <m>C'_{r-p}</m> does not have any points on <m>N'</m>, it does not meet
+                <m>K</m>, and therefore <xref ref="ch6-eq-37" text="custom">(37)</xref> holds with
+                <m>C'_{r-p}</m> as in that relation.
+            </p>
+        </subsection>
+
+        <!-- Original: article 38 -->
+        <subsection xml:id="ch6-art-38">
+            <title/>
+            <p>
+                Let now <m>\{a^i_p\}</m>, <m>i = 1, 2, \cdots, R_p(K)</m>, be a minimum base for the
+                <m>p</m>-cycles of <m>K</m> and <m>\approx</m>. Since <m>N</m> is normal the cycles
+                <m>a^i_p</m> are independent on <m>N</m>. For if a linear combination of them were
+                the boundary of <m>C_{p+1} \subset N</m>, we could deform <m>C_{p+1}</m> along the
+                projecting segments of <m>N</m> onto <m>K</m>, without displacing the <m>a</m>'s.
+                Then the latter would have a linear combination <m>\approx 0</m> on <m>K</m>, which
+                is ruled out. Given arbitrary integers <m>t_i</m> it follows then from Ch. IV, Nos.
+                <xref ref="ch4-art-17" text="custom">17</xref>,
+                <xref ref="ch4-art-39" text="custom">39</xref>, that we can find a chain
+                <m>B_{r-p}</m>, which is a cycle of <m>\mathfrak{K}</m> mod <m>\mathfrak{L}</m>
+                (<m>= \mathfrak{K} - N</m>), such that
+                <md>
+                    <mrow>(a^i_p \cdot B_{r-p}) = t_i, \qquad i = 1, 2, \cdots, R_p.</mrow>
+                </md>
+                As above, <m>F(B_{r-p}) \subset \mathfrak{L}</m>, and hence it does not meet
+                <m>K</m>. If <m>B'_{r-p}</m> is any chain whose boundary does not meet <m>K</m>, and
+                such that
+                <md>
+                    <mrow>(a^i_p \cdot B'_{r-p}) = t_i</mrow>
+                </md>
+                for every <m>i</m>, we shall have
+                <md>
+                    <mrow>(a^i_p \cdot B_{r-p} - B'_{r-p}) = 0.</mrow>
+                </md>
+                But if <m>\Gamma_p</m> is any <m>p</m>-cycle of <m>K</m>, we have
+                <md>
+                    <mrow>\Gamma_p \approx \sum x_i a^i_p \text{ on } K, \text{ hence on } N.</mrow>
+                </md>
+                Therefore,
+                <md>
+                    <mrow>(\Gamma_p \cdot B_{r-p} - B'_{r-p}) = \sum x_i (a^i_p \cdot B_{r-p} - B'_{r-p}) = 0</mrow>
+                </md>
+                and hence, again by <xref ref="ch4-art-17" text="custom">Ch. IV, No. 17</xref>,
+                Th. I, <m>B_{r-p} - B'_{r-p}</m> is <m>\approx</m> on <m>\mathfrak{K}</m>, to a
+                chain which does not meet <m>K</m>.
+            </p>
+            <!-- Original: Conclusion. (run-in heading in capitals and small capitals), page 284 -->
+            <paragraphs xml:id="ch6-conclusion-38">
+                <title>Conclusion</title>
+                <p>
+                    The integers <m>t_i</m> individualize, on every <m>\mathfrak{K}</m>, a unique
+                    family <m>\{B_{r-p}\}</m> of chains whose boundaries do not meet <m>K</m>, and
+                    such that the difference of any two is <m>\approx</m> on <m>\mathfrak{K}</m> to
+                    a chain which does not meet <m>K</m>. The totality of all such families, for all
+                    choices of <m>\mathfrak{K}</m>'s, will be called an <m>(n - p)</m>-<em>pseudocycle</em>
+                    of <m>K</m>, and designated by <m>b_{n-p}</m>. A pseudocycle is uniquely
+                    determined by a set of integers <m>t_i</m>.
+                </p>
+            </paragraphs>
+            <!-- page 285 (PDF 301) -->
+            <p>
+                    The chains <m>B_{r-p}</m>, upon which the existence of the pseudocycles rests,
+                    are after all merely the cycles of <m>\mathfrak{K}</m> mod
+                    <m>\mathfrak{K} - K</m>. The situation is then the reverse of what it has been
+                    throughout this book so far. The analogue of our former <m>L</m>, which is the
+                    present <m>K</m>, is here replaced by its complement, and we have the cycles of
+                    the closed set mod the complementary open set. This is quite in line with the
+                    definition of <xref ref="ch2-sec-1" text="custom">Ch. II, § 1</xref> or of our
+                    paper <xref ref="bibliography-lefschetz-14" text="custom">[14]</xref>.
+                    Incidentally the <q>cycles of a point</q> that Van Kampen
+                    <xref ref="bibliography-kampen-3" text="custom">[3]</xref> used in proving the
+                    invariance of manifolds are what the <m>B</m>'s become when <m>\mathfrak{K}</m>
+                    is any complex, and <m>K</m> a point of it.
+                </p>
+                <p>
+                    It must be observed that it is only by taking the class of all <m>B</m>'s for
+                    all <m>\mathfrak{K}</m>'s, that we obtain pseudocycles bearing a topologically
+                    invariant relation to the given complex <m>K</m>.
+                </p>
+        </subsection>
+
+        <!-- Original: article 39 -->
+        <subsection xml:id="ch6-art-39">
+            <title/>
+            <p>
+                The pseudocycles just introduced may be considered as <em>absolute</em>
+                pseudocycles. There is no difficulty in introducing the relative type. Let <m>L</m>
+                be a closed subcomplex of <m>K</m>, and <m>L^1</m> a closed subcomplex of <m>L</m>,
+                with <m>L^2 = L - L^1</m>. Take for the <m>a</m>'s the cycles on <m>K - L^1</m> mod
+                <m>L^2</m>. Then we have the pseudocycles of <m>K - L^2</m> mod <m>L^1</m>, by
+                taking for the <m>B</m>'s cycles of <m>\mathfrak{K} - L^2</m> mod
+                <m>\mathfrak{L} + L^1</m>, and similarly when the indices 1, 2 are interchanged. If
+                <m>L^2 = 0</m>, the pseudocycles of <m>K - L^1 = K - L</m> are <em>absolute;</em>
+                otherwise they are <em>relative</em>. Similarly with <m>L^1</m> and <m>L^2</m>
+                interchanged.
+            </p>
+            <p>
+                Another, and our last extension of the pseudocycle, is associated with a product
+                <m>K \times K'</m>. We designate all elements associated with <m>K'</m> by accents:
+                <m>\mathfrak{K}'</m>, <m>n'</m>, <m>\cdots</m>. Then the families of products
+                <m>a_p \times B'_q</m>, <m>B_p \times a'_q</m>, define pseudocycles to be designated
+                by <m>a_p \times b'_{q+n'-r'}</m>, <m>b_{p+n-r} \times a'_q</m>. It is always
+                understood that the differences <m>n - r</m>, <m>n' - r'</m> are even.
+            </p>
+        </subsection>
+
+        <!-- Original: article 40 -->
+        <subsection xml:id="ch6-art-40">
+            <title/>
+            <p>
+                We are now in position to define homologies <m>\approx</m>, intersections, products,
+                for combinations of cycles and pseudocycles. The meanings of the various symbols are
+                always referred to the <m>B</m>'s. Owing to the fact that <m>r - n</m>,
+                <m>r' - n'</m> are even, the behavior of the intersection or product symbols under
+                permutation is as for manifolds. The following examples will serve to illustrate the
+                situation.
+            </p>
+            <!-- page 286 (PDF 302) -->
+            <p>
+                I. By definition:
+                <md>
+                    <mrow>(a^i_p \cdot b_{n-p}) \amp = (a^i_p \cdot B_{r-p}) = t_i,</mrow>
+                    <mrow>(a_p \cdot b_{n-p}) \amp = (a_p \cdot B_{r-p}) = \sum x_i t_i; \qquad a_p = \sum x_i a^i_p,</mrow>
+                    <mrow>(b_{n-p} \cdot a_p) \amp = (B_{r-p} \cdot a_p) = (-1)^{p(r+1)} (a_p \cdot B_{r-p})</mrow>
+                    <mrow>\amp = (-1)^{p(n+1)} (a_p \cdot b_{n-p}).</mrow>
+                </md>
+            </p>
+            <p>
+                II. Let <m>K'</m> and <m>\mathfrak{K}'</m> be as in
+                <xref ref="ch6-art-39" text="custom">No. 39</xref>. The difference between the
+                dimensions of <m>\mathfrak{K} \times \mathfrak{K}'</m> and <m>K \times K'</m> is
+                <m>r + r' - n - n'</m>; here also <m>> 0</m> and even. The product family
+                <m>B_{r-p} \times B'_{r'-p'}</m> is uniquely defined (up to zero divisors) on each
+                <m>\mathfrak{K} \times \mathfrak{K}'</m>, and it determines an
+                <m>(n + n' - p - p')</m>-pseudocycle of <m>K \times K'</m> designated by
+                <m>b_{n-p} \times b'_{n'-p'}</m>. Writing more simply <m>q</m>, <m>q'</m> for
+                <m>n - p</m>, <m>n' - p'</m>, we verify by reference to the <m>B</m>'s, that
+                <md>
+                    <mrow>a_p \times a'_{p'} \cdot b_q \times b'_{q'} \approx (-1)^{(n-p)(n'-q')} a_p \cdot b_q \times a'_{p'} \cdot b'_{q'},</mrow>
+                </md>
+                which is essentially the extension of <xref ref="ch5-eq-22" text="custom">(22)</xref>
+                of <xref ref="ch5" text="custom">Ch. V</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 41 -->
+        <subsection xml:id="ch6-art-41">
+            <title/>
+            <p>
+                The only homologies that are to be considered are <m>\approx</m> and they suffice
+                for all interesting applications.
+            </p>
+            <p>
+                To the pseudocycles correspond Betti numbers which we designate by <m>\rho</m> in
+                place of <m>R</m>, as for instance <m>\rho_p(K; L)</m>. We have, then, by means of
+                the indices, as in <xref ref="ch4-sec-2" text="custom">Ch. IV, § 2</xref>, also
+                directly from the duality relations of <xref ref="ch3" text="custom">Ch. III</xref>
+                by proper choice of the sets <m>L^i</m>:
+            </p>
+            <!-- Original: Duality Theorem for the Pseudocycles (run-in heading in capitals and small capitals), page 286 -->
+            <theorem xml:id="ch6-thm-duality">
+                <title>Duality Theorem for the Pseudocycles</title>
+                <statement>
+                    <p>
+                        The duality relations are those obtained for the Betti numbers of
+                        manifolds, (Formulas <xref ref="ch3-eq-3" text="custom">(3)</xref>,
+                        <xref ref="ch3-eq-7" text="custom">(7)</xref>,
+                        <xref ref="ch3-eq-9" text="custom">(9)</xref> of
+                        <xref ref="ch3" text="custom">Ch. III</xref>) when on any one side of them
+                        <m>R</m> is replaced by <m>\rho</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 42 -->
+        <subsection xml:id="ch6-art-42">
+            <title>Application to transformations of arbitrary complexes</title>
+            <p>
+                Let the situation be as previously in this chapter<mdash/>except that all manifold
+                restrictions are dropped. We take then two distinct transformations of a subset of
+                <m>K</m> into a subset of <m>K'</m>, and examine their coincidences. We can assume
+                <m>K</m>, <m>K'</m> to be subcomplexes of <m>\mathfrak{K}</m>,
+                <m>\mathfrak{K}'</m>, where the latter are two complexes whose dimension may be
+                taken to be the same, say <m>r</m>
+                (<xref ref="ch6-remark-36" text="custom">No. 36, Remark</xref>).
+            </p>
+            <!-- page 287 (PDF 303) -->
+            <p>
+                We first introduce the <em>extension</em> <m>\mathfrak{T}</m> of <m>T</m>. It is a
+                transformation of a subset of <m>\mathfrak{K}</m> into a subset of
+                <m>\mathfrak{K}'</m> which acts like <m>T</m> as between <m>K</m> and <m>K'</m>. A
+                <em>contraction</em> is a <m>\mathfrak{T}</m> associated with <m>T</m> as follows:
+                Let <m>PQ</m> be one of the projecting segments of the normal neighborhood <m>N</m>
+                of <m>K</m>, <m>Q</m> its end point on <m>K</m>. Then
+                <m>\mathfrak{T} \cdot PQ = T \cdot Q</m>. In short, the transform by
+                <m>\mathfrak{T}</m> of any projecting segment is the same as the transform by
+                <m>T</m> of its end point <m>Q</m> on <m>K</m>. An <em>expansion</em> is similarly
+                related to <m>T^{-1}</m>. We now make the following restrictive assumption,
+                analogous to those of <xref ref="ch6-art-4" text="custom">No. 4</xref> for
+                manifolds:
+            </p>
+            <!-- Original: Assumption: (run-in heading in capitals and small capitals), page 287 -->
+            <assumption xml:id="ch6-assumption-42">
+                <title>Assumption</title>
+                <statement>
+                    <p>
+                        Any transformation <m>T</m> to be considered possesses an extension
+                        <m>\mathfrak{T}</m> with a unique representative <m>r</m>-chain except for the
+                        possible ambiguity in sign occurring in
+                        <xref ref="ch6-art-20" text="custom">No. 20</xref>. The <m>r</m>-chain
+                        determines an <m>n</m>-pseudocycle representative of <m>T</m>, of type
+                        <m>a \times b'</m> or <m>b \times a'</m>
+                        (<xref ref="ch6-art-39" text="custom">No. 39</xref>), which is again unique
+                        except for a sign ambiguity associated with that of the <m>r</m>-chain.
+                    </p>
+                </statement>
+            </assumption>
+            <p>
+                We will say that two pseudocycles are <em>complementary</em> whenever they are of
+                respective types <m>a \times b'</m>, <m>b \times a'</m>, where in each pair
+                <m>(a, b)</m>, <m>(a', b')</m>, the <m>a</m>'s represent cycles of any particular
+                type and the <m>b</m>'s the associated type of pseudocycles, or <em>vice versa</em>.
+                Here we no longer insist upon the <m>a</m>'s being strictly cycles and the
+                <m>b</m>'s pseudocycles.
+            </p>
+            <p>
+                If we have a pair <m>T_{1c}</m>, <m>T_{2b}</m>, of transformations of <m>L</m> into
+                <m>L'</m> whose extensions are an expansion <m>\mathfrak{T}_1</m> and a contraction
+                <m>\mathfrak{T}_2</m>, these extensions will be represented by complementary
+                pseudocycles, <m>\Gamma^1_n</m>, <m>\Gamma^2_n</m> formally given by homologies
+                <xref ref="ch6-eq-1" text="custom">(1)</xref>. They may be considered as a pair
+                <m>T_{1b}</m>, <m>T_{2b}</m>, as between <m>N</m>, <m>N'</m>, with
+                <m>L + \Phi</m>, <m>L' + \Phi'</m> in place of the former <m>L</m>'s. The
+                coincidences being the same as those of the given transformations <m>T_{1c}</m>,
+                <m>T_{2b}</m>, the derivation of <xref ref="ch6-eq-22" text="custom">(22)</xref> can
+                proceed exactly as before, yielding here also an invariant number which may be
+                considered as the index of the coincidences. It is understood in each case, that the
+                <m>\boldsymbol{f}</m>'s describe the effect of <m>T_{1c}</m> on the <m>b</m>'s, and
+                the <m>\boldsymbol{g}</m>'s that of <m>T_{2b}</m> on the <m>a</m>'s. Therefore
+            </p>
+            <!-- Original: unnumbered Theorem, page 287 -->
+            <theorem xml:id="ch6-thm-42">
+                <statement>
+                    <p>
+                        The fundamental coincidence formula
+                        <xref ref="ch6-eq-22" text="custom">(22)</xref> holds also for complexes
+                        under the interpretation just given for the various terms entering in it.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- page 288 (PDF 304) -->
+        <!-- Original: article 43 -->
+        <subsection xml:id="ch6-art-43">
+            <title/>
+            <!-- Original: 43. Remarks. I., II., page 288 -->
+            <remark xml:id="ch6-remark-43">
+                <title>Remarks</title>
+                <p>
+                    I. When we have orientable manifolds everything reduces back to the earlier
+                    situation. For the <m>B</m>'s now intersect <m>K</m> in cycles of same dimension
+                    as the pseudocycles. If <m>b</m>, <m>b^*</m> are a pseudocycle and the associated
+                    intersection cycle <m>K \cdot B</m>, the numbers <m>(a \cdot b)</m>,
+                    <m>(a \cdot b^*)</m> are equal, from which follows readily that we can substitute
+                    everywhere <m>b^*</m> for <m>b</m>, i. e. go back to
+                    <xref ref="ch6-eq-22" text="custom">(22)</xref> in the strict sense.
+                </p>
+                <p>
+                    II. The extensions can manifestly be replaced by any pair of transformations
+                    <m>\mathfrak{S}</m>, <m>\mathfrak{S}'</m>, of <m>\mathfrak{K}</m> into
+                    <m>\mathfrak{K}'</m>, which have the following properties: (a) They transform
+                    <m>K</m> like <m>T_1</m>, <m>T_2</m>. (b) They transform <m>\overline{N}</m> into
+                    a subset of <m>N'</m>. (c) Their coincidences in the vicinity of <m>K</m>,
+                    <m>K'</m>, are those of <m>T_1</m>, <m>T_2</m>. We shall consider an example in
+                    the next number.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 44 -->
+        <subsection xml:id="ch6-art-44">
+            <title>Fixed point formulas</title>
+            <p>
+                Let <m>L</m> be a subcomplex of <m>K</m>, and <m>T</m> a transformation acting on
+                <m>K - L</m> as a <m>T_b</m> or <m>T_c</m>, which satisfies our basic assumption.
+                Depending on circumstances, we have to have the identity or the identity modified,
+                as the other transformation. As an example, suppose that <m>T</m> is a
+                <m>T_{2b}</m>. Let its extension <m>\mathfrak{T}</m> be a contraction and set
+                <m>\mathfrak{L} = L + (\overline{N} - N)</m>. <m>\mathfrak{T}</m> transforms every
+                point of <m>\overline{N}</m> into one of
+                <m>K - L \subset \overline{N} - \mathfrak{L}</m>. Therefore it is likewise a
+                <m>T_{2b}</m> as acting on <m>(\overline{N}, \mathfrak{L})</m> in place of our
+                customary pair <m>(K, L)</m>. The assumption of
+                <xref ref="ch6-art-42" text="custom">No. 42</xref> means, in this case, that
+                <m>\mathfrak{T}</m> has a representation
+                <md>
+                    <mrow>\Gamma_r \approx \sum \eta^p_{ij} B^i_{p+r-n} \times a'^j_{n-p},</mrow>
+                </md>
+                where <m>a^j_{n-p}</m> is an absolute cycle of <m>K - L</m>, and
+                <m>a'^j_{n-p}</m> its image on the copy <m>K'</m> of <m>K</m>. In an evident sense,
+                then, <m>T_{2b}</m> is represented by the pseudocycle
+                <md>
+                    <mrow>\Gamma_n \approx \sum \eta^p_{ij} b^i_p \times a'^j_{n-p}.</mrow>
+                </md>
+                As to the identity, we take for its extension the identical transformation for
+                <m>\mathfrak{K}</m>. It is representable as
+                <md>
+                    <mrow>\Gamma^0_r \approx \sum \varepsilon^p_{ij} a^i_p \times B'^j_{r-p},</mrow>
+                </md>
+                and determines the unique pseudocycle
+                <md>
+                    <mrow>\Gamma^0_n \approx \sum \varepsilon^p_{ij} a^i_p \times b'^j_{n-p}.</mrow>
+                </md>
+                <!-- page 289 (PDF 305) -->
+                The effect of the identity on the pseudocycles is represented by
+                <m>\boldsymbol{f}^p = \boldsymbol{1}</m> for every <m>p</m>. Therefore
+                <xref ref="ch6-eq-29" text="custom">(29)</xref> gives here also the number of signed
+                fixed points, exactly as it stands, the <m>\boldsymbol{g}</m>'s representing again
+                the effect of <m>T</m> upon the absolute cycles of <m>K - L</m>. Similarly for the
+                case <m>T_{2c}</m>. Regarding <m>T_{1b}</m> and <m>T_{1c}</m>, the application of
+                our method requires that we define them as follows: A <m>T_{1b}</m>, or
+                <m>T_{1c}</m>, for the pair <m>(K, L)</m>, is a transformation which possesses some
+                extension <m>\mathfrak{T}</m>, which is a <m>T_{1b}</m> or <m>T_{1c}</m> for the pair
+                <m>(\overline{N}, L + \Phi)</m>. In this case we take for the extension of the
+                identity, the transformation reducing every projecting segment on
+                <m>\overline{N}</m> to its end-point on <m>K</m>. Under these circumstances,
+                <xref ref="ch6-eq-28" text="custom">(28)</xref> gives the number of signed fixed
+                points, with the <m>\boldsymbol{f}</m>'s representing, this time, the effect of
+                <m>T</m> on the relative pseudocycles. We have, then,
+            </p>
+            <!-- Original: unnumbered Theorem, page 289 -->
+            <theorem xml:id="ch6-thm-44">
+                <statement>
+                    <p>
+                        The number of signed fixed points of a transformation <m>T_b</m> or
+                        <m>T_c</m>, of a subset of <m>K - L</m> into a subset of itself, is given by
+                        <xref ref="ch6-eq-28" text="custom">(28)</xref> or
+                        <xref ref="ch6-eq-29" text="custom">(29)</xref>. It is understood that the
+                        <m>\boldsymbol{f}</m>'s and <m>\boldsymbol{g}</m>'s represent the action of
+                        <m>T</m> upon the cycles or pseudocycles, according as <m>\Gamma_n</m> is of
+                        type <m>\sum a \times b'</m> or <m>\sum b \times a'</m>, with the first
+                        factor a pseudocycle or a cycle.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 45 -->
+        <subsection xml:id="ch6-art-45">
+            <title/>
+            <!-- Original: 45. Remark., page 289 -->
+            <remark xml:id="ch6-remark-45">
+                <p>
+                    Suppose that all fixed points of <m>T</m> are on the <m>n</m>-cells of <m>K</m>.
+                    We can approximate <m>T</m>, as closely as we please, by a polyhedral
+                    transformation <m>T'</m> whose fixed points behave likewise. Let <m>P</m> be one
+                    of them, on <m>E_n</m> of <m>K</m>, and let <m>\Delta_n</m> be the
+                    <m>n</m>-chain image of <m>T'</m> on <m>K \times K'</m>, and <m>\Delta^0_n</m>
+                    the analogue for the identity. Then <m>P</m> is an intersection of
+                    <m>\Delta_n</m> and <m>\Delta^0_n</m>, as well as of <m>\Gamma_r</m> and
+                    <m>\Gamma^0_r</m>. By an elementary consideration of indicatrices or else by the
+                    vector method of <xref ref="ch6-art-32" text="custom">No. 32</xref>, very
+                    convenient here, it is then ascertained that the contributions of <m>P</m> to
+                    <m>(\Delta_n \cdot \Delta^0_n)</m> and <m>(\Gamma_r \cdot \Gamma^0_r)</m> are
+                    equal. Under the circumstances
+                    <md>
+                        <mrow>(\Delta_n \cdot \Delta^0_n) = (\Gamma_r \cdot \Gamma^0_r) = (\Gamma_n \cdot \Gamma^0_n).</mrow>
+                    </md>
+                    In other words <em>the number of signed fixed points is here again the actual
+                    Kronecker index of two <m>n</m>-chains on <m>K \times K'</m></em>.
+                </p>
+                <p>
+                    The argument goes through in the case of the fixed points, but not of
+                    coincidences, due to the reason brought out in
+                    <!-- page 290 (PDF 306) -->
+                    <xref ref="ch6-art-35" text="custom">No. 35</xref>: If
+                    <m>P \subset E_n</m> and <m>E'_n</m> is the image of <m>E_n</m> on <m>K'</m>,
+                    the orientation of <m>E \times E'</m> is independent of that of <m>E</m>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 46 -->
+        <subsection xml:id="ch6-art-46">
+            <title>Single-valued transformations</title>
+            <p>
+                Let <m>T</m> be a continous<!-- As printed: "continous" (PDF 306). --> single-valued
+                transformation which is a <m>T_{2b}</m> or <m>T_{2c}</m>. The contraction defined
+                in <xref ref="ch6-art-42" text="custom">No. 42</xref> is then likewise continuous and
+                single valued, its type being the same for <m>\overline{N}</m>,
+                <m>\mathfrak{L}</m> (<m>= L + \mathfrak{K} - N</m>), as that of <m>T</m> for
+                <m>K</m>, <m>L</m>. Therefore in the representation of <m>T</m>, in the form
+                <m>a \times b'</m> or <m>b \times a'</m>, the first factor is a pseudocycle. Hence
+                from the proposition of <xref ref="ch6-art-44" text="custom">No. 44</xref>:
+            </p>
+            <!-- Original: unnumbered Theorem, page 290 -->
+            <theorem xml:id="ch6-thm-46">
+                <statement>
+                    <p>
+                        For a single valued <m>T_{2b}</m> or <m>T_{2c}</m>, the formulas
+                        <xref ref="ch6-eq-29" text="custom">(29)</xref>,
+                        <xref ref="ch6-eq-28" text="custom">(28)</xref> hold respectively in the
+                        strict sense, i. e. with the matrix <m>\boldsymbol{g}</m> representing the
+                        action upon the cycles and not upon the pseudocycles.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                When <m>L = 0</m> we have to use <xref ref="ch6-eq-29" text="custom">(29)</xref> in
+                its strict form,<!-- As printed: a comma, then a capital C (PDF 306, 600 dpi). --> <em>Coupling this result with the Remark of
+                <xref ref="ch6-remark-45" text="custom">No. 45</xref> this is precisely the result
+                of Hopf, mentioned at the beginning of the section.</em>
+            </p>
+            <!-- Original: Application. (run-in heading in capitals and small capitals), page 290 -->
+            <paragraphs xml:id="ch6-application-46">
+                <title>Application</title>
+                <p>
+                    Let <m>K</m> be a projective plane. Then <m>R_0(K) = 1</m>,
+                    <m>R_1(K) = R_2(K) = 0</m>. Also <m>f^0 = 1</m>. Hence the number of signed fixed
+                    points <m>= 1</m>. Therefore <em>every continuous single-valued transformation
+                    of the projective plane into itself has at least one fixed point</em>
+                    <mdash/> a well known result due to Brouwer
+                    <xref ref="bibliography-brouwer-2" text="custom">[2]</xref>.
+                </p>
+            </paragraphs>
+        </subsection>
+    </section>
 </chapter>
