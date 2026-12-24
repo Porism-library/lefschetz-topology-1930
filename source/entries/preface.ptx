@@ -1,7 +1,146 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
+    <!-- The author prints no byline; the preface is signed only with place and date at its end. -->
+    <!-- page iii (PDF 9) -->
+    <!-- Not transcribed: the library's call number, stamp and accession number on PDF 9 are not the book's. -->
     <p>
-        Not yet transcribed (printed pages iii-vi).
+        Perhaps on no branch of mathematics did Poincaré lay
+        his stamp more indelibly than on topology. To him we owe
+        the basic notion of complex, the boundary relations and related
+        numerical invariants, the first duality theorem. But Poincaré
+        quickly centered his efforts upon the classification of manifolds
+        and other questions, leaving the foundations in rather unstable
+        equilibrium. It is largely to Veblen and Alexander that we
+        owe the remedy for this state of affairs, and the present
+        improved situation. A date marks the transition: 1922, when
+        there appeared Veblen's excellent <pubtitle>Cambridge Colloquium
+        Lectures: Analysis Situs</pubtitle>, which has deservedly become the
+        standard work on the subject. The ground being thus well
+        prepared, new developments came rapidly, and it is with the
+        new phases of the subject that we shall be chiefly
+        concerned here.
+    </p>
+    <p>
+        Our central topic is the theory of manifolds for which
+        the first two chapters are the preparation. The manifolds
+        are of Alexander's combinatorial type. While more general
+        than the usual type their treatment is scarcely more difficult,
+        and in addition it has been possible to prove that they are
+        topologically invariant (van Kampen). They may be open
+        or closed complexes, and in the former case no boundary
+        conditions are imposed. The principal questions treated will
+        include the general theory of the homology characters, their
+        duality theorems, the intersection theory, the study of
+        continuous transformations, their coincidences and fixed points,
+        <!-- page iv (PDF 10) -->
+        the applications to analytical and algebraic varieties. In all
+        these directions we are taking up again questions with which
+        we have dealt in recent papers (<pubtitle>Transactions of the American
+        Mathematical Society</pubtitle>, 1926, 1927, <pubtitle>Annals of Mathematics</pubtitle>,
+        1927<ndash/>1930), recasting and greatly extending our results. In
+        the duality theory it will be recalled that two unrelated
+        basic formulas, due to Poincaré and Alexander, were reduced
+        to a single formula for relative invariants. This work of
+        unification is carried still further, with new results, giving
+        considerably greater reach to our formulas for coincidences and
+        fixed points. We have succeeded, in fact, in extending them
+        to arbitrary compact metric spaces, a fundamental result for
+        real analysis.
+    </p>
+    <p>
+        Regarding the intersection theory, our first treatment was
+        based on intersections of convex cells. This is an excellent
+        procedure from the geometric standpoint and for the
+        applications. <!-- As printed: "Howewer" (PDF 10). -->Howewer, for the basic invariance proofs a procedure
+        followed by Veblen-Weyl in the simplest case (isolated
+        intersections) is to be preferred and we have adopted it here.
+        Unfortunately, in their scheme the intersecting elements are
+        in a very special mutual relationship, which makes it
+        awkward in practise. We have therefore introduced a third and
+        more general type of intersections, based on Brouwer's looping
+        coefficients, which includes the other two types as special
+        cases, and thus acts as the unifying element.
+    </p>
+    <p>
+        Side by side with general topological invariance, one may
+        consider more strictly combinatorial invariance, or invariance
+        under subdivision of the cells of a complex. In its treatment
+        continuity should play no part, and its study constitutes
+        combinatorial topology proper. While we have made a mild
+        effort to separate the two theories, and to establish
+        combinatorial invariance wherever readily possible, we have
+        taken as our program the study of complexes and manifolds
+        from any point of view whatever. In short, in the
+        combinatorial theory, we have not adopted the abstract and
+        postulational point of view of Dehn-Heegaard in their
+        Encyklopädie article. We have taken configurations immersed
+        <!-- page v (PDF 11) -->
+        in some Euclidean number space, and made free use of the
+        elementary properties of the space as regards intersections
+        of its linear subspaces. These properties, and the elementary
+        properties of the rational number system, are all that we
+        assume when we deal with the combinatorial theory.
+    </p>
+    <p>
+        Much of the topological part proper has been put in the
+        <xref ref="ch7" text="custom">seventh chapter</xref>, devoted to the infinite complex. It seems to
+        be just what is wanted for the best treatment of that type
+        of question. Infinite manifolds have already been studied by
+        Kerékjártó, largely in the spirit of the classical theory of
+        finite two dimensional manifolds. We are giving here
+        however for the first time a general theory of infinite complexes
+        and manifolds with their applications to metric spaces. Closely
+        related recent contributions are the approximations to compact
+        metric spaces by finite complexes introduced by Alexandroff,
+        and the homology theory of these spaces due to Vietoris.
+    </p>
+    <p>
+        Perhaps the most novel feature of this book is the rôle
+        played by the so-called <q>relative</q> concepts. It appears that
+        almost all boundary relations and related homologies may be
+        replaced by others in which we omit everything that is not
+        on a certain configuration <m>A</m>, thus obtaining analogous relations
+        relative <m>A</m>. For example it is advantageous to consider an open
+        segment as a relative one-circuit, a plane polygonal region
+        as a relative manifold. This is entirely in line with the
+        <q>relative</q> concepts of point set theory as defined, say, by
+        Hausdorff.
+    </p>
+    <p>
+        When the relative concepts are systematically introduced,
+        it is found that a good part of the combinatorial theory of
+        Poincaré, Veblen, Alexander, also our own results on
+        continuous transformations, etc. have a greatly increased range
+        of application. As a minor, but highly interesting feature,
+        Brouwer's classical results on the invariance of dimensionality
+        and regionality are found to be intimately tied up with the
+        invariance of the homology characters.
+    </p>
+    <p>
+        References are indicated by the author's name, followed
+        by a number in square brackets which corresponds to the
+        <xref ref="bibliography" text="custom">bibliography</xref> at the end.
+    </p>
+    <!-- page vi (PDF 12) -->
+    <p>
+        Valuable assistance was given me by several past or present
+        young members of the Princeton group. Dr. D. A. Flanders
+        was my collaborator in connection with the first two chapters
+        and Dr. L. W. Cohen with <xref ref="ch7-sec-4" text="custom">Ch. VII § 4</xref>. The fairly complete
+        bibliography is largely due to the efforts of Dr. A. B. Brown
+        who also carefully read the proofs, and in this connection
+        made many valuable suggestions. Messrs. W. W. Flexner,
+        J. Singer, and A. W. Tucker helped me also in various ways,
+        especially with the first three chapters, and in addition
+        Mr. Singer made all the drawings. To one and all of them
+        I wish to address here my sincere thanks.
+    </p>
+    <!-- The signature is printed on two lines, "Princeton" in small capitals, the date indented below. -->
+    <p>
+        Princeton, N. J.
+    </p>
+    <p>
+        April 1930.
     </p>
 </preface>
