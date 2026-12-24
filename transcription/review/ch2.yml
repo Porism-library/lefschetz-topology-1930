@@ -1,0 +1,10 @@
+entry: ch2
+decisions:
+  - pdf_page: 126
+    where: "No. 47, end of second paragraph (\"studied at length in Ch. V\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Ch. V (entry ch5) is still a placeholder; the live xref was replaced by the printed words 'Ch. V.' with an <!-- XREF: Ch. V (entry ch5) --> comment, as the entry's other placeholder references are."
+summary: "The single finding was right: a live xref into the placeholder Ch. V on PDF 126 is now the printed words with an XREF comment. No other changes."

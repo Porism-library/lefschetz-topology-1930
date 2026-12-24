@@ -2516,7 +2516,7 @@
                 <xref ref="bibliography-poincare-4" text="custom">[4]</xref>, later also by
                 Newman <xref ref="bibliography-newman-1" text="custom">[1]</xref>. There is a close
                 relationship with the <em>products</em> of configurations studied at length in
-                <xref ref="ch5" text="custom">Ch. V</xref>.
+                Ch. V.<!-- XREF: Ch. V (entry ch5) -->
             </p>
             <p>
                 <!-- A stray rule under "(i + j + 1)" repeats the overline of the next line; a printing artifact. -->
