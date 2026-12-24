@@ -1985,9 +1985,9 @@
                 <m>K^\alpha</m> and similarly for <m>\Gamma^\beta_n</m> and <m>K^\beta</m>. They are
                 merely the subdivisions of <m>\Gamma_n</m> induced by <m>K^\alpha</m> and
                 <m>K^\beta</m>. We have, by the Lemma,
-                <!-- Original: (33'); PDF 208 shows only a faint speck where the prime stands, and the text cites this display as (33') on PDF 209. -->
+                <!-- Original: (33). As printed (PDF 208): the label repeats the Lemma's (33) (only a stray speck stands near it, not a prime); the text cites this display as (33') on PDF 209. -->
                 <md xml:id="ch4-eq-33-prime">
-                    \Gamma^\alpha_n \cdot C^{*\alpha}_q = C^{*\alpha}_q, \qquad \Gamma^\beta_n \cdot C^{*\beta}_q = C^{*\beta}_q. \tag{33'}
+                    \Gamma^\alpha_n \cdot C^{*\alpha}_q = C^{*\alpha}_q, \qquad \Gamma^\beta_n \cdot C^{*\beta}_q = C^{*\beta}_q. \tag{33}
                 </md>
             </p>
             <p>
