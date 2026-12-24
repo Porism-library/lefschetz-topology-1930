@@ -1,0 +1,17 @@
+entry: ch7
+decisions:
+  - pdf_page: 307
+    where: "Introduction, third paragraph: \"the subject matter of §§ 1-3\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints an en dash in §§ 1–3 (longer than a hyphen); now §§ 1<ndash/>3 inside the xref, as the bibliography writes its ranges"
+  - pdf_page: 351
+    where: "No. 39, paragraph after Theorem III: \"[12, 14] (1927-28)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints an en dash in (1927–28); now (1927<ndash/>28)"
+summary: "I checked both of the reviewer's findings on the scan and both were right: two number ranges (§§ 1–3 on PDF 307 and 1927–28 on PDF 351) are printed with an en dash, and both now use <ndash/>. Nothing else was changed."
