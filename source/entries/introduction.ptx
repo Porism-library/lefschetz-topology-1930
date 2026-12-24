@@ -1,7 +1,434 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="introduction" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
-    <p>
-        Not yet transcribed (printed pages 1-6).
-    </p>
+    <!-- page 1 (PDF 17) -->
+
+    <!-- Original: article 1 -->
+    <section xml:id="introduction-art-1">
+        <title/>
+        <p>
+            A rapid glance over the foundations of our subject, besides its intrinsic value,
+            will also provide an excellent occasion for introducing various important concepts
+            needed later. These foundations rest upon the theory of abstract spaces founded by
+            Fréchet<!-- Original: footnote * --><fn xml:id="introduction-fn-1">The general symbolism of the theory of sets will be used throughout.
+            A set of elements, any one of which is <m>a</m>, is designated by <m>\{a\}</m>.
+            Let <m>A</m>, <m>B</m> be two sets. Then the set of all elements
+            <!-- The next three lines are set on lines of their own in the footnote; a fn holds no display, so they run on here. -->
+            in <m>A</m> or in <m>B</m> <m>= A + B =</m> the <em>sum</em> of <m>A + B</m>;
+            in <m>A</m> but not in <m>B = A - B =</m> the <em>complement</em> of <m>B</m> with respect to <m>A</m>;
+            in <m>A</m> and also in <m>B = A \cdot B =</m> the <em>intersection</em> of <m>A</m> and <m>B</m>.
+            <m>A \supset B</m>, or <m>B \subset A</m> mean that <m>B</m> is a subset of <m>A</m>.
+            When <m>B</m> coincides with <m>A</m> we write <m>B = A</m>.
+            Negation of a relation is designated by drawing a line through its symbol,
+            as <m>A \not\subset B</m>, <m>A \neq B</m>, etc.</fn>
+            [1]<!-- XREF: Bibliography, Fréchet [1] -->. On these questions the reader will consult
+            with profit the interesting papers by Chittenden [1, 2]<!-- XREF: Bibliography, Chittenden [1, 2] -->.
+        </p>
+    </section>
+
+    <!-- Original: article 2 -->
+    <section xml:id="introduction-art-2">
+        <title/>
+        <p>
+            <em>Topology</em> or <em>Analysis Situs</em> is usually defined as the study of
+            properties of spaces or their configurations invariant under continuous
+            transformations. But what are <em>spaces</em> and their <em>continuous</em>
+            transformations?
+        </p>
+        <p>
+            Whatever a <em>space</em> may be it is difficult to reconcile it with anything
+            conforming with our <q>spatial</q> intuition unless it is endowed with the following
+            property, the most salient and primitive possessed by the familiar types: With each
+            point there goes a portion of the space in which it is imbedded. This leads to the
+            conception of an abstract space <m>\mathfrak{R}</m> as a set of elements <m>\{x\}</m>,
+            its <em>points</em>, together with an aggregate of subsets <m>\{N\}</m>, the
+            <em>neighborhoods</em>, so chosen as to satisfy:
+        </p>
+        <!-- page 2 (PDF 18) -->
+        <!-- Original: Axiom I. -->
+        <axiom xml:id="introduction-axiom-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    Between the sets <m>\{x\}</m>, <m>\{N\}</m>, there exists a correspondence
+                    such that to each <m>x</m> there corresponds one or more <m>N</m>'s, the
+                    neighborhoods <m>N^x</m> of <m>x</m>. Every <m>N^x \supset x</m>.
+                </p>
+            </statement>
+        </axiom>
+        <p>
+            This is the first of four axioms due to Hausdorff. The other three are given below
+            and are of a more restrictive nature.
+        </p>
+    </section>
+
+    <!-- Original: article 3 -->
+    <section xml:id="introduction-art-3">
+        <title/>
+        <p>
+            We keep <m>\mathfrak{R}</m> fixed for the present and consider certain attributes of
+            its subsets. It is surprising how far it is possible to go even on such a slender
+            foundation as <xref ref="introduction-axiom-1" text="custom">Axiom I</xref>.
+        </p>
+        <p>
+            Let <m>A</m> be a subset of <m>\mathfrak{R}</m>. The point <m>x</m> is an
+            <em>inner</em> point of <m>A</m> whenever there is an <m>N^x \subset A</m>, which by
+            <xref ref="introduction-axiom-1" text="custom">Axiom I</xref> implies <m>x \subset A</m>.
+        </p>
+        <p>
+            A point <m>x</m> is a <em>boundary</em> point of <m>A</m> if every <m>N^x</m>
+            includes points of both <m>A</m> and of its complement <m>\mathfrak{R} - A</m>.
+        </p>
+        <p>
+            The <em>boundary</em> <m>F(A)</m> of <m>A</m> is the sum of the boundary points of
+            <m>A</m>. The set <m>A</m> is <em>open</em> when
+            <!-- As printed: italic R here, where the text elsewhere has Fraktur R. -->
+            <m>F(A) \subset R - A</m>, <em>closed</em> when <m>F(A) \subset A</m>. An open set
+            consists solely of inner points. A closed set is the complement of an open set.
+        </p>
+        <p>
+            If <m>A \subset N \subset \mathfrak{R}</m>, <m>A</m> closed, <m>N</m> open, then
+            <m>N</m> is called a <em>neighborhood</em> of <m>A</m>, and often designated by
+            <m>N^A</m>, <m>\mathfrak{R}^A</m>, etc.
+        </p>
+        <p>
+            The sum <m>A + F(A)</m> is called the <em>closure</em> of <m>A</m> and is designated
+            by <m>\bar{A}</m>. It is a set function defined for <em>all</em> subsets of
+            <m>\mathfrak{R}</m> and will play a particularly important part in the sequel.
+        </p>
+        <p>
+            A set <m>A</m> is <em>dense</em> on <m>\mathfrak{R}</m> whenever there are points of
+            <m>A</m> on every <m>N</m>. An equivalent definition is that
+            <m>\bar{A} = \mathfrak{R}</m>.
+        </p>
+        <p>
+            The point <m>x</m> is a <em>limit point</em> of <m>A</m> whenever <m>A</m> has
+            points on every <m>N^x - x</m>. The closure <m>\bar{A} = A +</m> all its limits
+            points.
+        </p>
+        <p>
+            The infinite sequence <m>\{x_n\}</m> is said to <em>converge to the limit</em>
+            <m>x</m> whenever each <m>N^x</m> contains all but a finite number of points of the
+            sequence.
+        </p>
+        <p>
+            Any given subset of <m>\mathfrak{R}</m>, say <m>A</m>, may be turned into a space by
+            agreeing to choose as neighborhoods for <m>A</m> its intersections <m>N \cdot A</m>
+            with those of <m>\mathfrak{R}</m>. This convention will be adhered to in the sequel.
+            It is then possible to introduce the sets open or closed <em>on</em> <m>A</m>, etc.;
+            these are the well known <em>relative</em> concepts of point-set theory.
+        </p>
+    </section>
+
+    <!-- page 3 (PDF 19) -->
+    <!-- Original: article 4 -->
+    <section xml:id="introduction-art-4">
+        <title/>
+        <p>
+            A <em>transformation</em> <m>T</m> of a space <m>\mathfrak{R}</m> into another
+            <m>\mathfrak{R}'</m> is the assignment of a correspondence between their points such
+            that to every point <m>x</m> of <m>\mathfrak{R}</m> there corresponds at least one
+            point <m>x' = T \cdot x</m> of <m>\mathfrak{R}'</m>. The transform <m>T \cdot A</m>
+            of a subset <m>A</m> of <m>\mathfrak{R}</m> is the set of all points
+            <m>T \cdot x</m> for <m>x \subset A</m>. The transformation is:
+        </p>
+        <p>
+            <em>Single-valued</em> whenever <m>x' = T \cdot x</m> is unique for every <m>x</m>.
+        </p>
+        <p>
+            <em>One-to-one</em> when it assigns also a unique <m>x</m> to every <m>x'</m>, thus
+            pairing off in a unique way the points of <m>\mathfrak{R}</m> and
+            <m>\mathfrak{R}'</m>.
+        </p>
+        <p>
+            <em>Continuous</em> when the transform <m>T \cdot A</m> of every open set <m>A</m> of
+            <m>\mathfrak{R}</m> is an open set of <m>\mathfrak{R}'</m>.
+        </p>
+        <p>
+            <em>Homeomorphic</em> when it is one-to-one and continuous both ways.
+        </p>
+        <p>
+            We have now all the elements needed for a formal
+        </p>
+        <!-- Original: unnumbered, run-in head "Definition of Topology:" in capitals and small capitals, statement in italics, PDF 19 -->
+        <definition xml:id="introduction-def-topology">
+            <title>Definition of Topology</title>
+            <statement>
+                <p>
+                    It is the study of the properties of spaces that are preserved under
+                    homeomorphism.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Any property of a space <m>\mathfrak{R}</m> which belongs to every homeomorph of
+            <m>\mathfrak{R}</m> is said to be <em>topologically invariant.</em> A numerical
+            function attached to <m>\mathfrak{R}</m> which has the same value for all its
+            homeomorphs is a <em>numerical topological invariant.</em> As an example, when
+            <m>\mathfrak{R}</m> is a sphere the fact that any simple closed curve on it
+            decomposes it into two regions is topologically invariant, the number <em>two</em>
+            is a numerical topological invariant.
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading, PDF 19 -->
+        <theorem xml:id="introduction-thm-invariance">
+            <statement>
+                <p>
+                    The concepts introduced in
+                    <xref ref="introduction-art-3" text="custom">No. 3</xref> are topologically
+                    invariant:
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Thus when <m>\mathfrak{R}</m> is homeomorphically transformed into
+            <m>\mathfrak{R}'</m>, its closed (open) sets, etc. go over into similar sets for
+            <m>\mathfrak{R}'</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 5 -->
+    <section xml:id="introduction-art-5">
+        <title/>
+        <p>
+            Given an abstract set <m>\mathfrak{R}</m>, it may be possible to convert it into a
+            space by two distinct choices of subsets as neighborhoods, say <m>\{N\}</m> and
+            <m>\{N'\}</m>. We have thus two different spaces <m>\mathfrak{R}</m>,
+            <m>\mathfrak{R}'</m>, built up out of the same abstract set of elements. The two
+            spaces are considered as <em>identical</em> whenever the identical point-to-point
+            transformation between them is homeomorphic. This means that any subset <m>A</m> of
+            <m>\mathfrak{R}</m> which is open when the <m>N</m>'s are the fundamental
+            neighborhoods remains open when they are replaced by the <m>N'</m>'s and conversely.
+            The two sets of neighborhoods are then called <em>equivalent.</em> The space
+            <m>\mathfrak{R}</m> is not so much characterized by a single aggregate<!-- page 4 (PDF 20) -->
+            of neighborhoods as by a whole class of equivalent sets of them.
+        </p>
+        <p>
+            Since identical spaces are homeomorphic the concepts introduced in
+            <xref ref="introduction-art-3" text="custom">No. 3</xref> are unchanged when a set
+            of neighborhoods is replaced by an equivalent set. From the very general type of
+            space considered so far we proceed to what might be termed <q>working spaces</q> by
+            imposing restrictive axioms upon the neighborhoods. The set in widest use today goes
+            back to Hausdorff [1]<!-- XREF: Bibliography, Hausdorff [1] --> and characterizes
+            what we shall call a <em>Hausdorff space.</em> It consists of
+            <xref ref="introduction-axiom-1" text="custom">Axiom I</xref> plus the following
+            three:
+        </p>
+        <!-- Original: Axiom II. -->
+        <axiom xml:id="introduction-axiom-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    If <m>N</m>, <m>N'</m> are any two neighborhoods of <m>x</m>, there exists a
+                    third neighborhood of <m>x</m>, <m>N'' \subset N \cdot N'</m>.
+                </p>
+            </statement>
+        </axiom>
+        <!-- Original: Axiom III. -->
+        <axiom xml:id="introduction-axiom-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    If the point <m>y \subset N^x</m>, there is an <m>N^y \subset N^x</m>.
+                </p>
+            </statement>
+        </axiom>
+        <!-- Original: Axiom IV. -->
+        <axiom xml:id="introduction-axiom-4">
+            <title>IV</title>
+            <statement>
+                <p>
+                    If <m>x \neq y</m> there exist <m>N^x</m>, <m>N^y</m> without common points.
+                </p>
+            </statement>
+        </axiom>
+        <p>
+            Among the Hausdorff spaces are included the usual simple types: projective,
+            Euclidean, function, <m>n</m>-spaces, with simplexes (generalized triangles) as the
+            neighborhoods.
+        </p>
+        <p>
+            A necessary and sufficient condition for the equivalence of two coincident Hausdorff
+            spaces <m>\mathfrak{R}</m>, <m>\mathfrak{R}'</m>, defined by two distinct sets of
+            neighborhoods <m>\{N\}</m>, <m>\{N'\}</m> is that every <m>N^x</m> carry an
+            <m>N'^x</m> and conversely.
+        </p>
+    </section>
+
+    <!-- Original: article 6 -->
+    <section xml:id="introduction-art-6">
+        <title/>
+        <p>
+            A Hausdorff space <m>\mathfrak{R}</m> is:
+        </p>
+        <p>
+            <em>Regular</em> whenever
+            <xref ref="introduction-axiom-3" text="custom">Axiom III</xref> may be replaced by
+            the stronger condition: When <m>y \subset N^x</m>, there is an
+            <m>\bar{N}^y \subset N^x</m>.
+        </p>
+        <p>
+            <em>Separable</em> (Fréchet) whenever it is identical with a space whose set of
+            neighborhoods is enumerable.
+        </p>
+        <p>
+            <em>Compact</em> (Fréchet) whenever every infinite subset of <m>\mathfrak{R}</m> has
+            a limit point on <m>\mathfrak{R}</m>.
+        </p>
+        <p>
+            An important consequence of separability is the presence on <m>\mathfrak{R}</m> of a
+            dense subset: For if <m>\{N^i\}</m> is the enumerable set of neighborhoods, we can
+            take a point <m>P^i</m> on <m>N^i</m> and the sequence <m>\{P^i\}</m> is dense on
+            <m>\mathfrak{R}</m>.
+        </p>
+        <p>
+            The space whose points are all the real numbers with <m>\{N\}</m> as the intervals
+            whose end points are rational, is separable but not compact, since the set of all
+            integers has no limit point.
+        </p>
+    </section>
+
+    <!-- page 5 (PDF 21) -->
+    <!-- Original: article 7 -->
+    <section xml:id="introduction-art-7">
+        <title/>
+        <p>
+            The definition of a space by means of neighborhoods is, so to speak, purely
+            qualitative. However, one of the most important properties of the more common spaces
+            is that they can serve as a basis for making measurements, that a <em>metric</em>
+            can be affixed to them. If the notion of neighborhood deserves logically the first
+            place, nevertheless in all applications of mathematics the existence of a metric is
+            the essential element.
+        </p>
+        <p>
+            If we take the metric as the basic factor the natural definition of a space
+            <m>\mathfrak{R}</m> assumes the following form: It is an abstract set of elements,
+            its points, such that to their pairs <m>x</m>, <m>y</m> there may be attached a
+            <em>distance function,</em> <m>d(x, y)</m>, or function having the following
+            properties of Euclidean distances:
+        </p>
+        <p>
+            I. <m>d(x, y) = 0</m> when and only when <m>x = y</m>.
+        </p>
+        <p>
+            II. For any three points <m>x</m>, <m>y</m>, <m>z</m> of <m>\mathfrak{R}</m> the
+            <em>triangle</em> inequality holds, i. e.
+            <md>
+                <mrow>d(y, z) \leq d(x, y) + d(x, z).</mrow>
+            </md>
+        </p>
+        <p>
+            From these two properties one may deduce, as observed by Lindenbaum
+            [1]<!-- XREF: Bibliography, Lindenbaum [1] -->, the other two usually ascribed to
+            the distance:
+        </p>
+        <p>
+            III. <m>d(x, y) \geq 0</m>.
+        </p>
+        <p>
+            It is obtained by making <m>z = y</m> in II and taking into account I.
+        </p>
+        <p>
+            IV. <m>d(x, y) = d(y, x)</m>.
+        </p>
+        <p>
+            Making <m>z = x</m> in II we have <m>d(y, x) \leq d(x, y)</m>. Similarly
+            <m>d(x, y) \leq d(y, x)</m>, from which IV follows.
+        </p>
+        <p>
+            The <em>distance</em> <m>d(A, B)</m> between two sets <m>A</m>,
+            <m>B \subset \mathfrak{R}</m>, is the greatest lower bound of <m>d(x, y)</m> for
+            <m>x \subset A</m>, <m>y \subset B</m>. The <em>diameter</em> of <m>A</m>,
+            <m>d(A)</m>, is the least upper bound of <m>d(x, y)</m> for
+            <m>x, y \subset A</m>. By <em>spheroid of center</em> <m>A</m> <em>and radius</em>
+            <m>\varrho</m>, <m>\mathfrak{S}(A; \varrho)</m>, we understand the set of all points
+            <m>x</m> such that <m>d(A; x) \lt \varrho</m>.
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading, PDF 21 -->
+        <theorem xml:id="introduction-thm-spheroids">
+            <statement>
+                <p>
+                    The spheroids <m>\mathfrak{S}(x, \varrho)</m> whose centers are the points
+                    <m>x</m> of <m>\mathfrak{R}</m> constitute a set of neighborhoods which turn
+                    <m>\mathfrak{R}</m> into a regular Hausdorff space.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The verification is instantaneous. The Hausdorff space thus defined is considered as
+            identical with <m>\mathfrak{R}</m>, and continues to be designated by
+            <m>\mathfrak{R}</m>. A practical result of importance is that <em>on a metric space
+            the limit concept can be</em><!-- page 6 (PDF 22) --> <em>put in the same form as in
+            the familiar</em> <m>\varepsilon, \delta</m> <em>procedure of elementary
+            analysis.</em>
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading, PDF 22 -->
+        <theorem xml:id="introduction-thm-separability">
+            <statement>
+                <p>
+                    For a metric space separability is equivalent to the existence of an
+                    enumerable dense subset:
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            We have seen (<xref ref="introduction-art-6" text="custom">No. 6</xref>), that such
+            a set is present on every separable space. On the other hand, <m>\mathfrak{R}</m>
+            being metric, if <m>A = \{x_n\}</m> is dense on it, the spheroids
+            <m>\mathfrak{S}(x_n; \varrho_m)</m>, <m>\varrho_m</m> rational, are enumerable and
+            their set is equivalent to <m>\{\mathfrak{S}(x; \varrho)\}</m>, <m>x</m> any point of
+            <m>\mathfrak{R}</m>, <m>\varrho</m> arbitrary. Hence <m>\mathfrak{R}</m> is
+            separable.
+        </p>
+        <p>
+            The fundamental question that must be answered in order to bridge the two points of
+            view: metric and qualitative, is then: Under what conditions is a Hausdorff space
+            <em>metrisable</em> (susceptible of having a distance function affixed to it)? In
+            the light of the preceding remarks it is largely answered for all spaces that offer
+            any interest by the following fundamental theorem due to Urysohn
+            [1, 2]<!-- XREF: Bibliography, Urysohn [1, 2] -->, with an important complement
+            regarding the condition of regularity by Tychonoff
+            [1]<!-- XREF: Bibliography, Tychonoff [1] -->:
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading, PDF 22 -->
+        <theorem xml:id="introduction-thm-urysohn">
+            <statement>
+                <p>
+                    In order that a separable Hausdorff space be metrisable, it is necessary and
+                    sufficient that it be regular.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            As a rapid Corollary (Urysohn):
+        </p>
+        <!-- Original: unnumbered statement in italics, no heading, PDF 22 -->
+        <corollary xml:id="introduction-cor-urysohn">
+            <statement>
+                <p>
+                    In order that a compact Hausdorff space be metrisable it is necessary and
+                    sufficient that it be separable.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            We are then in possession today of a strictly qualitative characterization of metric
+            spaces with an enumerable dense subset (separable metric spaces). These spaces
+            include the most general type to be considered in any connection whatever in the
+            present work. The preceding sketch is a sufficient description of their foundations
+            to cover all our needs.
+        </p>
+    </section>
+
+    <!-- Original: article 8 -->
+    <section xml:id="introduction-art-8">
+        <title/>
+        <p>
+            An important result obtained in recent years is the proof by Alexandroff
+            [10]<!-- XREF: Bibliography, Alexandroff [10] --> that compact metric spaces can be
+            indefinitely approximated by certain polyhedral configurations, the
+            <em>complexes.</em> The topological theory of complexes acquires thus a fundamental
+            importance; it is in truth the necessary first step in a general study of metric
+            spaces.
+        </p>
+    </section>
 </chapter>
