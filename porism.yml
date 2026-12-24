@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: lefschetz-topology-1930
+scan: {provider: hathitrust, provider_id: "uc1.b4319248", sha256: 8398fd1c55999a53da9a6115a124f2057f8c7bc76a537514f294da4d2355f4d8}
