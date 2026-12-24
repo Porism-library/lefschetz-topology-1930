@@ -1078,7 +1078,8 @@
             <!-- Original: Fig. 13. -->
             <figure xml:id="ch3-fig-13">
                 <caption/>
-                <image source="ch3-figure-13" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-13.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A polygonal region with a thick outline (the boundary L), divided by
@@ -1088,6 +1089,121 @@
                             dashed graph inside the region that does not reach the outline.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch3-figure-13-diagram">
+                        <diagram dimensions="(1100,775)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1100,775)">
+                            <definition>A=(38,349)</definition>
+                            <definition>B=(203,714)</definition>
+                            <definition>C=(406,673)</definition>
+                            <definition>D=(863,739)</definition>
+                            <definition>E=(1058,258)</definition>
+                            <definition>F=(682,27)</definition>
+                            <definition>G=(351,258)</definition>
+                            <definition>H=(680,482)</definition>
+                            <definition>V1=(187,468)</definition>
+                            <definition>V2=(321,543)</definition>
+                            <definition>V3=(477.5,474)</definition>
+                            <definition>V4=(652,633)</definition>
+                            <definition>V5=(874.5,497)</definition>
+                            <definition>V6=(687,359)</definition>
+                            <definition>V7=(691,147.5)</definition>
+
+                            <!-- each dashed edge is drawn as two halves starting at its crossing
+                                 with the thin line, so a dash always runs across that line -->
+                            <definition>X12=(268.1,513.4)</definition>
+                            <definition>X23=(385.0,514.8)</definition>
+                            <definition>X34=(570.3,558.5)</definition>
+                            <definition>X45=(746.4,575.3)</definition>
+                            <definition>X56=(776.5,424.8)</definition>
+                            <definition>X63=(583.1,416.0)</definition>
+                            <definition>X67=(688.9,258)</definition>
+                            <group at="dual-edges">
+                              <group at="d12">
+                                <line endpoints="(X12,V1)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X12,V2)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d23">
+                                <line endpoints="(X23,V2)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X23,V3)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d34">
+                                <line endpoints="(X34,V3)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X34,V4)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d45">
+                                <line endpoints="(X45,V4)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X45,V5)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d56">
+                                <line endpoints="(X56,V5)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X56,V6)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d63">
+                                <line endpoints="(X63,V6)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X63,V3)" thickness="4.5" dash="10 7"/>
+                              </group>
+                              <group at="d67">
+                                <line endpoints="(X67,V6)" thickness="4.5" dash="10 7"/>
+                                <line endpoints="(X67,V7)" thickness="4.5" dash="10 7"/>
+                              </group>
+                            </group>
+
+                            <group at="interior">
+                              <line at="BG" endpoints="(B,G)" thickness="5"/>
+                              <line at="CG" endpoints="(C,G)" thickness="5"/>
+                              <line at="CH" endpoints="(C,H)" thickness="5"/>
+                              <line at="HE" endpoints="(H,E)" thickness="5"/>
+                              <line at="GH" endpoints="(G,H)" thickness="5"/>
+                              <line at="HD" endpoints="(H,D)" thickness="5"/>
+                              <line at="GE" endpoints="(G,E)" thickness="4"/>
+                            </group>
+
+                            <polygon at="L" points="(A,B,C,D,E,F,G)" closed="yes" stroke="black" thickness="9"/>
+
+                            <group at="dual-vertices">
+                              <circle at="v1" center="V1" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v2" center="V2" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v3" center="V3" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v4" center="V4" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v5" center="V5" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v6" center="V6" radius="7" thickness="6" stroke="black" fill="white"/>
+                              <circle at="v7" center="V7" radius="7" thickness="6" stroke="black" fill="white"/>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="A polygon with seven vertices and a heavy outline, the boundary L, cut by thin straight lines into seven polygonal two-cells. Over it the dual complex K star is drawn: a small circle inside each cell, and dashed segments joining the circles of neighbouring cells, each crossing the thin line between them. The dashed graph stays inside the polygon and does not reach the outline.">
+                              <annotation ref="L" text="The heavy outline, the perimeter of the polygon, which is the boundary L. It has seven corners."/>
+                              <annotation ref="interior" text="Thin straight lines dividing the polygon into seven two-cells of the open complex K minus L. Four of them meet at a corner on the lower edge of the outline, and four meet at one interior vertex.">
+                                <annotation ref="BG" text="A thin line from the upper left corner of the outline down to the corner on the lower edge."/>
+                                <annotation ref="CG" text="A thin line from a corner on the top edge down to the corner on the lower edge."/>
+                                <annotation ref="CH" text="A thin line from that top corner down to the interior vertex."/>
+                                <annotation ref="HE" text="A thin line from the interior vertex down to the right corner of the outline."/>
+                                <annotation ref="GH" text="A thin line from the corner on the lower edge up to the interior vertex."/>
+                                <annotation ref="HD" text="A thin line from the interior vertex up to the top right corner of the outline."/>
+                                <annotation ref="GE" text="A horizontal thin line from the corner on the lower edge across to the right corner of the outline."/>
+                              </annotation>
+                              <annotation ref="dual-vertices" text="Seven small open circles, one inside each two-cell: the vertices of the dual complex.">
+                                <annotation ref="v1" text="The dual vertex in the left triangle."/>
+                                <annotation ref="v2" text="The dual vertex in the upper left triangle."/>
+                                <annotation ref="v3" text="The dual vertex in the middle triangle, which has three dashed edges."/>
+                                <annotation ref="v4" text="The dual vertex in the top cell."/>
+                                <annotation ref="v5" text="The dual vertex in the right cell."/>
+                                <annotation ref="v6" text="The dual vertex in the cell above the horizontal line, which has three dashed edges."/>
+                                <annotation ref="v7" text="The dual vertex in the bottom cell, below the horizontal line."/>
+                              </annotation>
+                              <annotation ref="dual-edges" text="Seven dashed segments, the edges of the dual complex, each joining the dual vertices of two cells that share a thin line, and crossing that line.">
+                                <annotation ref="d12" text="Dashed edge from the left dual vertex to the upper left one."/>
+                                <annotation ref="d23" text="Dashed edge from the upper left dual vertex to the middle one."/>
+                                <annotation ref="d34" text="Dashed edge from the middle dual vertex up to the top one."/>
+                                <annotation ref="d45" text="Dashed edge from the top dual vertex down to the right one."/>
+                                <annotation ref="d56" text="Dashed edge from the right dual vertex down to the one above the horizontal line."/>
+                                <annotation ref="d63" text="Dashed edge from that vertex back up to the middle dual vertex, closing a cycle of four dashed edges around the interior vertex."/>
+                                <annotation ref="d67" text="Vertical dashed edge from the vertex above the horizontal line down to the bottom dual vertex."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
             <p>

@@ -314,7 +314,8 @@
             <!-- Original: Fig. 15, page 249 (set at the right of Remarks II and III; label only, no caption) -->
             <figure xml:id="ch6-fig-15">
                 <caption/>
-                <image source="ch6-figure-1" width="45%">
+                <image width="45%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-1.pdf, which stays beside it. -->
                     <description>
                         <p>
                             Three schematic diagrams, one above another, each a rectangle standing
@@ -334,6 +335,133 @@
                             heavy side and <m>\mathcal{A}^1</m> a light one.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch6-figure-1-diagram">
+                        <diagram dimensions="(717,1367)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,717,1367)">
+                            <!-- Top diagram (case A) -->
+                            <definition>TA=(126,1283)</definition>
+                            <definition>TB=(617,1283)</definition>
+                            <definition>TC=(617,1027)</definition>
+                            <definition>TD=(126,1027)</definition>
+                            <group at="top">
+                              <line at="top-left" endpoints="((133,1286),(133,1021))" thickness="14"/>
+                              <line at="top-bottom" endpoints="((126,1027),(617,1027))" thickness="14"/>
+                              <line at="top-top" endpoints="((126,1283),(617,1283))" thickness="6"/>
+                              <line at="top-right" endpoints="((614,1286),(614,1027))" thickness="6"/>
+                              <spline at="top-gamma1" stroke="black" thickness="6"
+                                points="((140,1234),(200,1227),(250,1213),(300,1189),(350,1155),(400,1115),(434,1078),(462,1034))"/>
+                              <spline at="top-gamma2" stroke="black" thickness="6"
+                                points="((255,1283),(257,1250),(267,1200),(288,1150),(305,1125),(328,1100),(370,1076),(410,1068),(450,1071),(500,1090),(550,1123),(600,1166),(614,1174))"/>
+                              <line at="top-K-prime" endpoints="((45,1287),(45,1022))" thickness="6"/>
+                              <point p="(45,1287)" size="6" fill="black"/>
+                              <point p="(45,1022)" size="6" fill="black"/>
+                              <line at="top-K" endpoints="((127,946),(616,946))" thickness="6"/>
+                              <point p="(127,946)" size="6" fill="black"/>
+                              <point p="(616,946)" size="6" fill="black"/>
+                              <label anchor="(53,1314)"><m>L'^2</m></label>
+                              <label anchor="(17,1157)"><m>K'</m></label>
+                              <label anchor="(50,995)"><m>L'^1</m></label>
+                              <label anchor="(359,1170)"><m>\Gamma^1_n</m></label>
+                              <label anchor="(299,1081)"><m>\Gamma^2_n</m></label>
+                              <label anchor="(637,1119)"><m>\mathcal{A}^2</m></label>
+                              <label anchor="(352,995)"><m>\mathcal{A}^1</m></label>
+                              <label anchor="(128,922)"><m>L^1</m></label>
+                              <label anchor="(350,922)"><m>K</m></label>
+                              <label anchor="(624,922)"><m>L^2</m></label>
+                            </group>
+
+                            <!-- Middle diagram (case B) -->
+                            <group at="middle">
+                              <line at="mid-top" endpoints="((122,828),(619,828))" thickness="14"/>
+                              <line at="mid-bottom" endpoints="((122,574),(619,574))" thickness="14"/>
+                              <line at="mid-left" endpoints="((126,828),(126,574))" thickness="6"/>
+                              <line at="mid-right" endpoints="((614,828),(614,574))" thickness="6"/>
+                              <spline at="mid-gamma2" stroke="black" thickness="6"
+                                points="((126,740),(200,749.5),(250,754),(300,753.5),(350,747.5),(400,740),(450,731),(500,720),(550,707),(614,694))"/>
+                              <spline at="mid-gamma1" stroke="black" thickness="6"
+                                points="((130,581),(150,595),(200,624),(250,652),(300,679),(350,702),(400,725),(450,744),(500,764),(525,778),(545,800),(556,824))"/>
+                              <line at="mid-K-prime" endpoints="((45,832),(45,570))" thickness="6"/>
+                              <point p="(45,832)" size="6" fill="black"/>
+                              <point p="(45,570)" size="6" fill="black"/>
+                              <line at="mid-K" endpoints="((127,492),(617,492))" thickness="6"/>
+                              <point p="(127,492)" size="6" fill="black"/>
+                              <point p="(617,492)" size="6" fill="black"/>
+                              <label anchor="(47,854)"><m>L'</m></label>
+                              <label anchor="(17,705)"><m>K'</m></label>
+                              <label anchor="(47,545)"><m>L'</m></label>
+                              <label anchor="(201,777)"><m>\Gamma^2_n</m></label>
+                              <label anchor="(291,640)"><m>\Gamma^1_n</m></label>
+                              <label anchor="(637,666)"><m>\mathcal{A}^2</m></label>
+                              <label anchor="(350,540)"><m>\mathcal{A}^1</m></label>
+                              <label anchor="(126,461)"><m>L</m></label>
+                              <label anchor="(350,465)"><m>K</m></label>
+                              <label anchor="(620,465)"><m>L</m></label>
+                            </group>
+
+                            <!-- Bottom diagram (case C) -->
+                            <group at="bottom">
+                              <line at="bot-left" endpoints="((130,381),(130,116))" thickness="14"/>
+                              <line at="bot-right" endpoints="((611,381),(611,116))" thickness="14"/>
+                              <line at="bot-top" endpoints="((123,378),(618,378))" thickness="6"/>
+                              <line at="bot-bottom" endpoints="((123,119),(618,119))" thickness="6"/>
+                              <spline at="bot-gamma2" stroke="black" thickness="6"
+                                points="((137,124),(158,150),(184,175),(216,200),(250,221),(300,241),(350,257),(400,269),(450,277.5),(500,283),(550,286),(604,284))"/>
+                              <spline at="bot-gamma1" stroke="black" thickness="6"
+                                points="((290,119),(313,150),(327,175),(341,200),(353,225),(365,250),(374,275),(382,300),(388,325),(394,350),(399,378))"/>
+                              <line at="bot-K-prime" endpoints="((45,377),(45,119))" thickness="6"/>
+                              <point p="(45,377)" size="6" fill="black"/>
+                              <point p="(45,119)" size="6" fill="black"/>
+                              <line at="bot-K" endpoints="((126,41),(617,41))" thickness="6"/>
+                              <point p="(126,41)" size="6" fill="black"/>
+                              <point p="(617,41)" size="6" fill="black"/>
+                              <label anchor="(44,397)"><m>L'</m></label>
+                              <label anchor="(17,264)"><m>K'</m></label>
+                              <label anchor="(44,85)"><m>L'</m></label>
+                              <label anchor="(244,256)"><m>\Gamma^2_n</m></label>
+                              <label anchor="(359,175)"><m>\Gamma^1_n</m></label>
+                              <label anchor="(637,222)"><m>\mathcal{A}^2</m></label>
+                              <label anchor="(349,93)"><m>\mathcal{A}^1</m></label>
+                              <label anchor="(126,12)"><m>L</m></label>
+                              <label anchor="(349,13)"><m>K</m></label>
+                              <label anchor="(617,13)"><m>L</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 15: three schematic diagrams stacked vertically, for cases A, B and C. Each is a rectangle standing for the product K times K prime of two segments, with segment K drawn below it and segment K prime at its left; some sides are heavy and some light. Inside each rectangle two curves, Gamma one sub n and Gamma two sub n, cross twice in the top diagram and once in the other two. script A one stands under the bottom side and script A two beside the right side.">
+                              <annotation ref="top" text="Top diagram, case A. The left and bottom sides of the rectangle are heavy, the top and right sides light. Segment K has ends L one at left and L two at right; segment K prime has ends L prime one below and L prime two above.">
+                                <annotation ref="top-left" text="The left side, heavy, opposite the end L one of K."/>
+                                <annotation ref="top-bottom" text="The bottom side, heavy, labeled script A one beneath it."/>
+                                <annotation ref="top-top" text="The top side, light."/>
+                                <annotation ref="top-right" text="The right side, light, labeled script A two beside it."/>
+                                <annotation ref="top-gamma1" text="The curve Gamma one sub n, falling from the left side to the bottom side, crossing Gamma two sub n twice on the way."/>
+                                <annotation ref="top-gamma2" text="The curve Gamma two sub n, falling from the top side, dipping to a low point near the bottom and rising to the right side."/>
+                                <annotation ref="top-K-prime" text="Segment K prime, vertical, with dots at its ends L prime one below and L prime two above."/>
+                                <annotation ref="top-K" text="Segment K, horizontal, with dots at its ends L one at left and L two at right."/>
+                              </annotation>
+                              <annotation ref="middle" text="Middle diagram, case B. The top and bottom sides are heavy, the left and right light. Both ends of K are labeled L and both ends of K prime are labeled L prime.">
+                                <annotation ref="mid-top" text="The top side, heavy."/>
+                                <annotation ref="mid-bottom" text="The bottom side, heavy, labeled script A one beneath it."/>
+                                <annotation ref="mid-left" text="The left side, light."/>
+                                <annotation ref="mid-right" text="The right side, light, labeled script A two beside it."/>
+                                <annotation ref="mid-gamma2" text="The curve Gamma two sub n, running from the left side across to the right side, arching slightly upward."/>
+                                <annotation ref="mid-gamma1" text="The curve Gamma one sub n, rising from the lower left corner to the top side, crossing Gamma two sub n."/>
+                                <annotation ref="mid-K-prime" text="Segment K prime, with both ends dotted and labeled L prime."/>
+                                <annotation ref="mid-K" text="Segment K, with both ends dotted and labeled L."/>
+                              </annotation>
+                              <annotation ref="bottom" text="Bottom diagram, case C. The left and right sides are heavy, the top and bottom light, so that script A two marks a heavy side and script A one a light one. Ends labeled as in the middle diagram.">
+                                <annotation ref="bot-left" text="The left side, heavy."/>
+                                <annotation ref="bot-right" text="The right side, heavy, labeled script A two beside it."/>
+                                <annotation ref="bot-top" text="The top side, light."/>
+                                <annotation ref="bot-bottom" text="The bottom side, light, labeled script A one beneath it."/>
+                                <annotation ref="bot-gamma2" text="The curve Gamma two sub n, rising from the lower left corner and leveling off to meet the right side."/>
+                                <annotation ref="bot-gamma1" text="The curve Gamma one sub n, rising steeply from the bottom side to the top side, crossing Gamma two sub n."/>
+                                <annotation ref="bot-K-prime" text="Segment K prime, with both ends dotted and labeled L prime."/>
+                                <annotation ref="bot-K" text="Segment K, with both ends dotted and labeled L."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </subsection>
@@ -1241,7 +1369,8 @@
             <!-- Original: Fig. 16, page 265 (set at the right of the preceding paragraph; label only, no caption) -->
             <figure xml:id="ch6-fig-16">
                 <caption/>
-                <image source="ch6-figure-2" width="35%">
+                <image width="35%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-2.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A horizontal segment labeled <m>K</m> at the bottom and a vertical
@@ -1255,6 +1384,60 @@
                             labeled <m>E_n</m>.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch6-figure-2-diagram">
+                        <diagram dimensions="(546,404)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,546,404)">
+                            <definition>E=(405,204.5)</definition>
+                            <definition>G0=(151,305.5)</definition>
+                            <definition>G1=(150,107)</definition>
+                            <definition>D0=(280,254.5)</definition>
+                            <definition>D1=(283,157.5)</definition>
+                            <definition>P0=(284,53.2)</definition>
+                            <definition>P1=(410,53.2)</definition>
+
+                            <line at="K-prime" endpoints="((50.1,371),(51.9,101))" thickness="5.5"/>
+                            <line at="K" endpoints="((85,53.2),(493,53.2))" thickness="5.5"/>
+                            <line at="Gamma-0" endpoints="(G0,E)" thickness="5.5"/>
+                            <line at="Gamma-1" endpoints="(G1,E)" thickness="5.5"/>
+
+                            <point at="vertex" p="E" size="5" fill="black"/>
+                            <point at="cell-0" p="D0" size="5" fill="black"/>
+                            <point at="cell-1" p="D1" size="5" fill="black"/>
+                            <point at="proj-left" p="P0" size="4.5" fill="black"/>
+                            <point at="proj-right" p="P1" size="4.5" fill="black"/>
+
+                            <label at="label-K-prime" anchor="(33,245)" alignment="c"><m>K'</m></label>
+                            <label at="label-K" anchor="(256,30)" alignment="c"><m>K</m></label>
+                            <label at="label-Gamma-0" anchor="(162,322)" alignment="c"><m>\Gamma^0_n</m></label>
+                            <label at="label-Gamma-1" anchor="(158,85)" alignment="c"><m>\Gamma^1_n</m></label>
+                            <label at="label-E0" anchor="(347,258)" alignment="c"><m>E^0_n</m></label>
+                            <label at="label-E1" anchor="(350,158)" alignment="c"><m>E^1_n</m></label>
+                            <label at="label-En" anchor="(350,72)" alignment="c"><m>E_n</m></label>
+                            <label at="label-En-1" anchor="(445,204)" alignment="c"><m>E_{n-1}</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Fig. 16, for n equal to 1: a horizontal segment K at the bottom and a vertical segment K prime at the left. Two segments, Gamma zero n from the upper left and Gamma one n from the lower left, meet at the point E sub n minus 1 on the right, forming an angle opening to the left. A dot on each segment marks the cells E zero n and E one n, and their common projection E sub n lies on K between two dots.">
+                              <annotation ref="K-prime" text="The vertical segment K prime, at the left."/>
+                              <annotation ref="K" text="The horizontal segment K, at the bottom."/>
+                              <annotation ref="Gamma-0" text="The segment Gamma zero n, running down from the upper left to E sub n minus 1."/>
+                              <annotation ref="Gamma-1" text="The segment Gamma one n, running up from the lower left to E sub n minus 1."/>
+                              <annotation ref="vertex" text="The point E sub n minus 1, the common n minus 1 cell where Gamma zero n and Gamma one n meet."/>
+                              <annotation ref="cell-0" text="A dot on Gamma zero n; the part of the segment from it to E sub n minus 1 is the cell E zero n."/>
+                              <annotation ref="cell-1" text="A dot on Gamma one n; the part of the segment from it to E sub n minus 1 is the cell E one n."/>
+                              <annotation ref="proj-left" text="A dot on K below the dots on the two segments: the left end of E sub n."/>
+                              <annotation ref="proj-right" text="A dot on K below E sub n minus 1: the right end of E sub n."/>
+                              <annotation ref="label-K-prime" text="Label K prime."/>
+                              <annotation ref="label-K" text="Label K."/>
+                              <annotation ref="label-Gamma-0" text="Label Gamma zero n."/>
+                              <annotation ref="label-Gamma-1" text="Label Gamma one n."/>
+                              <annotation ref="label-E0" text="Label E zero n, above the upper segment."/>
+                              <annotation ref="label-E1" text="Label E one n, below the lower segment."/>
+                              <annotation ref="label-En" text="Label E sub n, above K between its two dots."/>
+                              <annotation ref="label-En-1" text="Label E sub n minus 1, at the vertex."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
         </subsection>

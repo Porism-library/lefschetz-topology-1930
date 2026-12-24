@@ -1,0 +1,15 @@
+figure: ch6-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "top diagram, right end of Gamma two sub n at the right side, near (614, 1174)"
+    scan_shows: "Gamma^2_n levels off and stops flush against the inner edge of the light right side; no ink goes past the side."
+    redraw_shows: "The curve's end goes slightly past the right side line, leaving a small bump outside the rectangle (visible in redraw.png at the right edge, about 3 units)."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "bottom diagram, lower end of Gamma one sub n on the bottom side, near x = 290"
+    scan_shows: "Gamma^1_n meets the bottom side at about x = 296."
+    redraw_shows: "It meets the bottom side at x = 290, about 6 units to the left (blue sliver in the overlay)."
+    confidence: medium
+summary: "Faithful: every side, its weight, the curves and their crossings (two in the top diagram, one in each of the others), the corner meetings, the end dots and all labels match the scan and the text. Only two small end-point differences remain. A tiny ink speck above Gamma^1_n in the top scan was rightly left out."

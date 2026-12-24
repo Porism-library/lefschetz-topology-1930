@@ -1,0 +1,9 @@
+figure: ch2-figure-11
+findings:
+  - kind: style
+    severity: minor
+    where: "all four arrowheads: left drawing at (52,240) and (317,148); right drawing at (630,219) and (920,153)"
+    scan_shows: "open arrowheads: two short barbs drawn as strokes in the same weight as the curve, nothing filled in between them (a 'V' over the line)"
+    redraw_shows: "filled triangular arrowheads. They are in the right places and point the right way; only the head shape differs"
+    confidence: high
+summary: "The redraw is faithful. Both drawings match the scan within a line's width: the loops, the heavy dot P, the rounded corner, the two dotted lines from P (one ends on the corner, the other stops just short of it, as in the scan), and the P labels. The only difference is that the arrowheads are filled triangles where the scan has open barbs. The two stray specks in the scan (near (477,200) and (880,292)) are dirt and were rightly left out."

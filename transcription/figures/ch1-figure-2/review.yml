@@ -1,0 +1,15 @@
+figure: ch1-figure-2
+findings:
+  - kind: topology
+    severity: minor
+    where: "the arc from B down to the left of gamma three, its lower end near (745, 762)"
+    scan_shows: "The thin arc from B runs into gamma three tangentially near (740, 752) and merges with the heavy circle, the two strokes running together down to the meeting point C at (716, 717), where the other arcs converge."
+    redraw_shows: "arc-B-left stops abruptly at (745, 762), its butt end just beside gamma three (it barely touches the stroke's outer edge, about 119.5 from the centre against an outer edge of about 116.5). It does not blend into the circle the way the scan's does."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "several splines: arc-TAD around A (y 940 to 1000), arc-B-hug near (940, 760), arc-BR just before R (1050 to 1100), arc-CG near (606, 606)"
+    scan_shows: "Smooth, evenly bending arcs."
+    redraw_shows: "Visible small kinks and wobbles where the spline passes through closely spaced control points. They stay within a line's width of the scan (the overlay is black there), but the curves look hand-jittered rather than smooth."
+    confidence: medium
+summary: "Every arc, all three heavy circles, the single dashed path from A to B, and the labels A, B, γ¹, γ², γ³ match the scan in place, topology and style. The only differences are cosmetic: the B-left arc ends short of merging into γ³, and some splines have small kinks. (The transcription's prose says 'two dashed closed curves', but the scan and the redraw both show one dashed path from A to B, and the redraw's annotation gets this right.)"

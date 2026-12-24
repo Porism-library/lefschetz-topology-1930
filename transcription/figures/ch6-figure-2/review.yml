@@ -1,0 +1,9 @@
+figure: ch6-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "the dots on Gamma^0_n (280,254.5), Gamma^1_n (283,157.5), on K (284,53) and (410,53), and at E_{n-1} (405,204.5)"
+    scan_shows: "The cell marks are small swellings of the line, only about 1.5 times the stroke width; the dots on K are barely wider than K. The vertex at E_{n-1} is a slightly larger blob."
+    redraw_shows: "Round discs about twice the stroke width (size 5 / 4.5), clearly bigger than the scan's marks, most visibly on K. Where they sit and how many there are match the scan."
+    confidence: medium
+summary: "Faithful. All lines, the five marks, and all eight labels (K, K', Gamma^0_n, Gamma^1_n, E^0_n, E^1_n, E_n, E_{n-1}) are where the scan has them, and they meet the same way. The one difference is that the dots are drawn somewhat larger than the scan's small swellings. The tiny specks near (160,184) and (363,233) look like scan dirt and are rightly left out."

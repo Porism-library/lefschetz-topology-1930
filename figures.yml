@@ -1,0 +1,361 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 16
+settled: 16
+figures:
+  ch1-figure-1:
+    entry: ch1
+    original: Fig. 1 (set in the middle of the sentence "at a point R / on a 2-cell", PDF 28)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.21
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.996
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: all curves, crossings, end points, the dot at R and the seven labels are in place, and the annotations are correct. The only real difference is that the hidden part of arc A0 A3 is dashed like the back rim, where the scan draws it finer and dotted.'
+  ch1-figure-2:
+    entry: ch1
+    original: Fig. 2, PDF 29 (cited in No. 10)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.92
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.98
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "Every arc, all three heavy circles, the single dashed path from A to B, and the labels A, B, γ¹, γ², γ³ match the scan in place, topology and style. The only differences are cosmetic: the B-left arc ends short of merging into γ³, and some splines have small kinks. (The transcription's prose says 'two dashed closed curves', but the scan and the redraw both show one dashed path from A to B, and the redraw's annotation gets this right.)"
+  ch1-figure-3:
+    entry: ch1
+    original: Fig. 3, set at the left of the preceding paragraph's last lines (PDF 62)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.62
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.998
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. The outer curve, its dip to a point at the top (x ≈ 251, y ≈ 439), the inner circle and the vertical segment between them all lie on the scan's ink within a line's width, with the same meetings and nothing added. The scan has two tiny irregular specks, at about (277, 43) and (480, 22). They are not round printed dots and the text never mentions a point there, so I read them as dirt on the page, and the redraw is right to leave them out. The annotations match the redraw and the text's d
+  ch1-figure-4:
+    entry: ch1
+    original: Fig. 4, PDF 67
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.34
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: label
+          where: label C at the left side of K two, anchor (8, 250)
+          what: 'scan shows: A whole italic C left of the tick at y = 252. The crop trims the very edge of its ink but the letter still reads clearly. redraw shows: The C is centred at x = 8 with a bbox starting at x = 0, so the left part of the glyph is clipped at the edge of the figure. Only a broken arc is left (in compare.png it reads more like a reversed C than a C). Move the anchor right, or widen the bbox o'
+    match:
+      scan_ink_matched: 0.998
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: both polygons, all ten cross marks for C, D, H and K, and all 26 labels sit in the right places with the right letters, and the annotations are correct. The only difference is that the C label is drawn smaller than the others.'
+  ch1-figure-5:
+    entry: ch1
+    original: Fig. 5, PDF 69 (cited in No. 42)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.84
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.911
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw matches the scan. It has the triangle ABC, all nine rays with arrowheads at the right ends, and the twelve labels X, Y, Z, A, B, C in the same places, each on the same side of its point. The vertices and arrow tips lie within about 3 units of the scan's. The annotations describe the figure correctly.
+  ch1-figure-6:
+    entry: ch1
+    original: Fig 6, PDF 69 (cited in No. 42)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.953
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw has the same circle, triangle ABC and nine segments to the six boundary points, all in place within a line's width (the overlay is black throughout, and zooms at A, at the upper-right Z and at the left of the circle agree). The labels X, Z, Y, X, Z, Y and A, B, C are on the same sides as in the scan, and the annotations are correct. The small break in the scan's circle just below the lower-left Z is a printing flaw, not part of the figure.
+  ch1-figure-7:
+    entry: ch1
+    original: Fig. 7, set in the middle of the sentence "and then / combining", PDF 75
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.56
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 1.0
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Both triangles, the heavy median and joins, and the dashed lines (left pair meeting the median near y = 111, right one dropping from the interior point near (735,121) to the base) match the scan in place, topology and style. There are no labels, and the annotations describe the figure correctly. The red and blue alternating along the dashes in the overlay comes only from the dash phase, not from where the lines lie.
+  ch1-figure-8:
+    entry: ch1
+    original: Fig. 8, set at the right of the end of No. 56 and the start of No. 57 (PDF 81)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.59
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.986
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Faithful. The rectangle (top edge sloping slightly), the attached triangle and its tip at about (473,107), and the three dotted segments from the middle of the common side to the two left corners and to the triangle's tip all match the scan within a line's width; the segments stop short of the common side as the scan's do, and the redraw adds nothing and has no labels, like the scan. The annotations agree with the text ('point A', elementary subdivision).
+  ch1-figure-9:
+    entry: ch1
+    original: Fig. 9, set in the middle of the sentence "We can then / form", PDF 82
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.79
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.986
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "All three drawings match the scan: every solid and dashed line is present, in place, and in the right style. The triangle centres, the rectangle centres and the dashed lines to the midpoints of the slanting sides line up within a line's width, and the annotations describe the figure correctly. The one dot in the scan near (734, 622) in the top-right rectangle is a print speck, and the redraw rightly leaves it out."
+  ch2-figure-10:
+    entry: ch2
+    original: Fig. 10. (set in the middle of the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.06
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.956
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "Faithful. Every part of the scan is in the redraw in the right place and nothing is added: the heavy broken line Gamma with its two end runs, the line G, the six triangle edges, the thin segments M M' and M' M'', the dots at mu, nu and M'' (no dots at M or M' in either), and the dashed Gamma'. I checked M, M', nu and M'' against zooms of the scan; M' lies on Gamma and M'' on Gamma'. The mu dot sits slightly left of the segment in both. Labels and annotations match the scan and the text."
+  ch2-figure-11:
+    entry: ch2
+    original: Fig. 11. (set in the middle of the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.04
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.99
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw is faithful. Both drawings match the scan within a line's width: the loops, the heavy dot P, the rounded corner, the two dotted lines from P (one ends on the corner, the other stops just short of it, as in the scan), and the P labels. The only difference is that the arrowheads are filled triangles where the scan has open barbs. The two stray specks in the scan (near (477,200) and (880,292)) are dirt and were rightly left out."
+  ch2-figure-12:
+    entry: ch2
+    original: Fig. 12. (set in the middle of the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 3.92
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: where the dotted K_1 crosses the heavy edge from (682,154.5) down to the lower-right corner (796.5,25.5), at about (723,109)
+          what: "scan shows: A large blob of ink, about 12-15 units across (2-3 times the width of the heavy edge), sitting on the edge where the lower dotted arc (from (759,136) to (670,96)) crosses it. It is as big as the vertex dots at (619,269) and (627,244), which also lie on edges, and much bigger than the small bumps at the plain crossings (e.g. (602,124), (239,133), (716,208)). It reads as one of K_1's ver"
+        - job: 1
+          round: 2
+          kind: topology
+          where: right-hand cells, the two dotted strands between x = 619 and x = 710, near (665, 270)
+          what: 'scan shows: The strand from the vertex at (619,269) runs nearly level (y about 271 at x=652, 269 at x=682, 267 at x=695) to the vertex at (710,262). The strand from the vertex at (627,244) climbs steeply through (648,262), (655,266), (668,274), (684,279) to the vertex at (698,281). So the two strands cross each other at about (663,270). (Zoomed at x 615-715, y 245-290.) redraw shows: The pairing i'
+    match:
+      scan_ink_matched: 0.999
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. All ten vertices and nineteen edges of K_2, all 31 vertex dots of K_1, the routing of every dotted strand (including the self-crossings near (235,246), (437,241), (317,110), (668,272)), the dots lying on edges, point A with its label below, and the K_1 and K_2 labels all match the scan. The only difference is an isolated speck near (536,266), which is almost certainly a printing blemish.
+  ch3-figure-13:
+    entry: ch3
+    original: Fig. 13.
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.83
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation 'interior', the corner G at (351, 258)
+          what: "scan shows: Four thin lines meet at the lower corner G: to the upper left corner (B), to the top-edge corner (C), up to the interior vertex (H), and the horizontal line to the right corner (E). With the two heavy outline edges, six lines meet there. redraw shows: The drawing is correct (BG, CG, GH, GE), but the annotation says 'Five of them meet at a corner on the lower edge'. There are four. A sc"
+    match:
+      scan_ink_matched: 0.991
+      redraw_ink_matched: 0.991
+      renderer: rsvg-convert
+    note: Faithful. All seven outline corners, the interior vertex H (with the scan's slight kinks in C-H-E and G-H-D), the seven open-circle dual vertices and the seven dashed dual edges lie within a few units of the scan. Each dashed edge crosses the right thin line, and none reaches the heavy outline. The heavy outline against the thin interior lines and the dashing match the scan, and the annotations describe the cells, crossings and vertex degrees correctly.
+  ch4-figure-14:
+    entry: ch4
+    original: Fig. 14 (set at the left of the preceding paragraph; label only, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.54
+    review:
+      findings: 3
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: extra
+          where: hatching ends at the boundary, worst at the bottom line y = 134.5 (x = 176 and x = 466) and at y = 152.6 (x = 139 and x = 507), y = 171.2 (x = 536), y = 190.8 (x = 90), y = 414.8 (x = 67 and x = 185),
+          what: "scan shows: Every hatch line stops at the inside edge of the kidney's boundary (or just short of it). Nothing sticks out of the region. The bottom line, for example, runs from about x = 192 to x = 433 at y = 135. redraw shows: Many hatch lines run 5 to 14 units past the boundary, so short stubs stick out of the region like ticks: two at the ends of the bottom line (176 to 466), others on the lower"
+    match:
+      scan_ink_matched: 0.98
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'Faithful in structure: same kidney boundary and hatching (including the gap around the Fraktur R), the same arc path with six marked boundary crossings, the self-crossing below at (437,73), five arrowheads in the right places and pointing the right way, and correct labels and annotations. The remaining differences are small: the crossing dots are undersized, the curves may look faceted, and the top of the loop is slightly off.'
+  ch6-figure-1:
+    entry: ch6
+    original: Fig. 15, page 249 (set at the right of Remarks II and III; label only, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.61
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: figure-level annotation (ref="figure")
+          what: "scan shows: In the top diagram (case A), Gamma^1_n and Gamma^2_n cross twice: once near (290, 1205), where Gamma^2_n comes down from the top side, and again near (440, 1068), close to Gamma^2_n's low point. In the middle and bottom diagrams they cross once. redraw shows: The drawing has both crossings in the top diagram, and the top-gamma1 annotation says 'crossing Gamma two sub n twice'. But the "
+    match:
+      scan_ink_matched: 0.92
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: 'Faithful: every side, its weight, the curves and their crossings (two in the top diagram, one in each of the others), the corner meetings, the end dots and all labels match the scan and the text. Only two small end-point differences remain. A tiny ink speck above Gamma^1_n in the top scan was rightly left out.'
+  ch6-figure-2:
+    entry: ch6
+    original: Fig. 16, page 265 (set at the right of the preceding paragraph; label only, no caption)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 2026.12.24.1509+gc0d49c2
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.62
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.713
+      redraw_ink_matched: 0.983
+      renderer: rsvg-convert
+    note: Faithful. All lines, the five marks, and all eight labels (K, K', Gamma^0_n, Gamma^1_n, E^0_n, E^1_n, E_n, E_{n-1}) are where the scan has them, and they meet the same way. The one difference is that the dots are drawn somewhat larger than the scan's small swellings. The tiny specks near (160,184) and (363,233) look like scan dirt and are rightly left out.
