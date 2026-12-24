@@ -1,0 +1,18 @@
+entry: ch1
+decisions:
+  - pdf_page: 68
+    where: "No. 40, second paragraph (A. B. Brown's example): 'from a seeond q holes'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints 'seeond' with a whole e (crossbar and all), not a broken c. Restored as printed, with a comment marking the misprint."
+  - pdf_page: 80
+    pdf_pages: [80, 81]
+    where: "No. 55, Application: prose 'by E_p^{ij} those of K'_n', the displays after 'according to what has just been established' and 'defined by' (PDF 80), and the display after 'We have at once' (PDF 81)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page sets E_p^{ij} and E_{p-1}^{rs} without primes in all three displays, while the primes on C'_p, C'_{p-1} and C_p^{\\prime j} nearby are clear. The superscript in the prose shows the same two letters i, j with no prime. The primes the transcription had supplied are removed, and a comment says the cells are unprimed as printed."
+summary: "Both findings were right. The primes added to the cells of K'_n in No. 55 (PDF 80–81) are removed to match the page, and the printed misprint 'seeond' (PDF 68) is restored with a comment."
