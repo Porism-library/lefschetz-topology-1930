@@ -2,7 +2,1598 @@
 <!-- Original: V. Product complexes -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Product complexes</title>
-    <p>
-        Not yet transcribed (printed pages 220-243).
-    </p>
+    <!-- page 220 (PDF 236) -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="ch5-sec-1">
+        <title>Generalities on Product Sets and Spaces</title>
+
+        <!-- Original: article 1 -->
+        <subsection xml:id="ch5-art-1">
+            <title/>
+            <p>
+                Given two abstract sets of elements <m>X = \{x\}</m>, <m>Y = \{y\}</m> we can
+                consider a new set <m>Z</m> whose elements are the ordered pairs <m>(x, y)</m>,
+                two elements <m>(x, y)</m> and <m>(x', y')</m> of <m>Z</m> being considered as
+                identical when and only when <m>x = x'</m> and <m>y = y'</m>. In particular
+                <m>(x, y) \neq (y, x)</m> unless <m>x = y</m>. The set <m>Z</m> is called the
+                <em>product</em> of <m>X</m> by <m>Y</m> and designated generically by
+                <m>X \times Y</m>; <m>X</m>, <m>Y</m> are the <em>factors</em> of <m>Z</m>. We
+                have <m>X \times Y \neq Y \times X</m> unless <m>X = Y</m>. These very convenient
+                notations go back to Steinitz.
+            </p>
+            <p>
+                We may similarly consider the product <m>X_1 \times X_2 \cdots \times X_n</m> of
+                several sets, or even of an infinite number of them constituting a set of sets of
+                any particular cardinal number.
+            </p>
+            <p>
+                The Steinitz products obey the associative and distributive laws:
+                <md>
+                    <mrow>(X_1 \times X_2) \times X_3 \amp = X_1 \times X_2 \times X_3, \text{ etc.}</mrow>
+                    <mrow>(X_1 + X_2) \times Y \amp = X_1 \times Y + X_2 \times Y.</mrow>
+                </md>
+                In general, however, the commutative law does not hold.
+            </p>
+        </subsection>
+
+        <!-- Original: article 2 -->
+        <subsection xml:id="ch5-art-2">
+            <title/>
+            <p>
+                Simple examples of product sets are readily constructed. Thus if <m>X</m>
+                consists of three objects <m>x_1</m>, <m>x_2</m>, <m>x_3</m> and <m>Y</m> of two
+                objects <m>y_1</m>, <m>y_2</m>, the product set <m>X \times Y</m> consists of the
+                six pairs <m>(x_i, y_j)</m>, while <m>Y \times X</m> consists of the pairs
+                <m>(y_j, x_i)</m>. To take an interesting example of more geometric nature, let
+                <m>x</m>, <m>y</m> be two arbitrary real numbers. The product set
+                <m>X \times Y = (x, y)</m> is the set of all ordered pairs of real numbers. It is
+                in one-to-<!-- page 221 (PDF 237) -->one correspondence with the set of all
+                points of a cartesian plane <m>S_2</m>.
+            </p>
+            <p>
+                The earliest sharp applications of product spaces were made in algebraic
+                geometry. Algebraic correspondences between two algebraic curves <m>A</m>,
+                <m>B</m> are represented by algebraic curves on <m>A \times B</m> which is an
+                algebraic surface (Segre). The latter configuration has been studied for its own
+                sake by a number of authors, notably by De Franchis, Severi, Picard, Lefschetz.
+                Severi in particular utilized this point of view with telling effect in the
+                theory of algebraic correspondences and involutions. On this question see our
+                paper <xref ref="bibliography-lefschetz-10" text="custom">[10]</xref>, where
+                detailed references to the work of the preceding authors will be found.
+            </p>
+            <p>
+                The theory of product complexes to be taken up presently was the essential factor
+                used in our papers [<xref ref="bibliography-lefschetz-8" text="custom">8</xref>,
+                <xref ref="bibliography-lefschetz-9" text="custom">9</xref>] to solve a basic
+                problem on continuous transformations of manifolds. See also
+                <xref ref="ch6" text="custom">Ch. VI</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 3 -->
+        <subsection xml:id="ch5-art-3">
+            <title>Product spaces</title>
+            <p>
+                Suppose that <m>X</m>, <m>Y</m> are spaces with <m>\{N\}</m>, <m>\{N'\}</m> as the
+                corresponding sets of neighborhoods. Then the set of all pairs <m>(x, y)</m>
+                associated with the subsets <m>N \times N'</m> as neighborhoods, is likewise a
+                space. It is that space which we now designate by <m>X \times Y</m> and call the
+                <em>product</em> space of the spaces <m>X</m>, <m>Y</m>, its <em>factors</em>.
+            </p>
+            <p>
+                The following properties can be verified immediately by reference to the
+                <em><xref ref="introduction" text="custom">Introduction</xref></em>:
+            </p>
+            <!-- Original: I., page 221 (set in roman type) -->
+            <proposition xml:id="ch5-prop-3-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Let <m>A \subset X</m>, <m>B \subset Y</m>. Then
+                        <m>A \times B \subset X \times Y</m>, and if <m>x</m>, <m>y</m>, are inner
+                        points of <m>A</m>, <m>B</m> then <m>x \times y</m> is an inner point of
+                        their product. When <m>A</m>, <m>B</m> are both open or closed so is their
+                        product. Furthermore,
+                        <md>
+                            <!-- Original: (1) -->
+                            <mrow xml:id="ch5-eq-1" number="yes">F(A \times B) \amp = A \times F(B) + F(A) \times B + F(A) \times F(B).</mrow>
+                            <!-- Original: (2) -->
+                            <mrow xml:id="ch5-eq-2" number="yes">F(\overline{A} \times \overline{B}) \amp = \overline{A} \times F(B) + F(A) \times \overline{B}.</mrow>
+                            <!-- Original: (3) -->
+                            <mrow xml:id="ch5-eq-3" number="yes">\overline{A \times B} \amp = \overline{A} \times \overline{B}.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: II., page 221 (set in roman type) -->
+            <proposition xml:id="ch5-prop-3-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        When <m>X</m>, <m>Y</m> are respectively homeomorphic to <m>X'</m>,
+                        <m>Y'</m>, then <m>X \times Y</m> is homeomorphic to <m>X' \times Y'</m>.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- page 222 (PDF 238) -->
+            <!-- Original: III., page 222 (set in roman type) -->
+            <proposition xml:id="ch5-prop-3-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        The product of two Hausdorff, separable or compact metric spaces is
+                        respectively a Hausdorff, separable or compact space.
+                    </p>
+                </statement>
+            </proposition>
+            <!-- Original: IV., page 222 (set in roman type) -->
+            <proposition xml:id="ch5-prop-3-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        The product of two metric spaces is a metric space.
+                    </p>
+                </statement>
+            </proposition>
+            <p>
+                <!-- PDF 238: a speck at the baseline after "let", not a comma; omitted. -->
+                For let <m>\mathfrak{z} = (x, y)</m>, <m>\mathfrak{z}' = (x', y')</m>. Then it is
+                easy to verify that if <m>d(x, x')</m>, <m>d'(y, y')</m> are the distance
+                functions for <m>X</m>, <m>Y</m>, the function
+                <!-- Original: (4) -->
+                <md xml:id="ch5-eq-4" number="yes">
+                    D(\mathfrak{z}, \mathfrak{z}') = d(x, x') + d'(y, y')
+                </md>
+                satisfies the two conditions for distance functions given in the
+                <em><xref ref="introduction" text="custom">Introduction</xref></em> relatively to
+                the product space. Therefore the latter is also a metric space.
+            </p>
+            <p>
+                Since we are dealing throughout exclusively with metric spaces, whenever we speak
+                of the product of two metric spaces <m>X</m>, <m>Y</m>, we shall understand the
+                associated metric space <m>Z</m>, i. e. the set of all pairs <m>(x, y)</m> together
+                with some distance function, for example <xref ref="ch5-eq-4" text="custom">(4)</xref>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="ch5-sec-2">
+        <title>Product Complexes</title>
+
+        <!-- Original: article 4 -->
+        <subsection xml:id="ch5-art-4">
+            <title/>
+            <p>
+                Let <m>A</m> be a configuration of an <m>S_p</m> referred to coördinates
+                <m>x_i</m>, <m>B</m> a configuration of an <m>S_q</m> referred to coördinates
+                <m>y_j</m>. We can consider the <m>x</m>'s and <m>y</m>'s together as point
+                coördinates of an <m>S_{p+q}</m>. Then if <m>x_i</m> are the coördinates of a point
+                <m>\xi</m> of <m>A</m>, <m>y_j</m> those of a point <m>\eta</m> of <m>B</m>, when
+                <m>\xi</m>, <m>\eta</m> describe <m>A</m> and <m>B</m> the point <m>\zeta</m> of
+                <m>S_{p+q}</m> whose coördinates are <m>x_i</m>, <m>y_j</m> has a range <m>C</m>
+                which is the homeomorph of <m>A \times B</m>. On the strength of this we prove at
+                once the following propositions in which we assume, as we shall until further
+                notice, that all cells or spheres are ordinary (non-combinatorial) cells or
+                spheres.
+            </p>
+            <!-- Original: I., page 222 -->
+            <theorem xml:id="ch5-thm-4-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The product of a <m>p</m>-cell by a <m>q</m>-cell is a
+                        <m>(p + q)</m>-cell.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For we can take as <m>E_p</m> and <m>E_q</m> the regions of <m>S_p</m> and
+                <m>S_q</m> represented by
+                <md>
+                    <mrow>0 \lt x_i \lt 1, \qquad 0 \lt y_j \lt 1.</mrow>
+                </md>
+                Then <m>E_p \times E_q</m> is the region of <m>S_{p+q}</m> represented by the two
+                inequalities taken together, which is manifestly a <m>(p + q)</m>-cell.
+            </p>
+            <!-- page 223 (PDF 239) -->
+            <!-- Original: II., page 223 -->
+            <!-- As printed (PDF 239): "p- and q-spheres". -->
+            <theorem xml:id="ch5-thm-4-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        If the boundaries of the two cells are respectively <m>p</m>- and
+                        <m>q</m>-spheres, that of the <m>(p + q)</m>-cell, their product, is
+                        likewise a <m>(p + q)</m>-sphere.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                The reasoning is the same with <m>\lt</m> replaced by <m>\leq</m>.
+            </p>
+            <p>
+                As a consequence, taking into account formula
+                <xref ref="ch5-eq-1" text="custom">(1)</xref> we have
+            </p>
+            <!-- Original: III., page 223 -->
+            <!-- As printed (PDF 239): the first term is E_{p-1} x H_q. -->
+            <theorem xml:id="ch5-thm-4-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Let <m>H_{p-1}</m> and <m>H_{q-1}</m> be the boundary spheres of
+                        <m>E_p</m> and <m>E_q</m>. Then
+                        <m>E_{p-1} \times H_q + E_p \times H_{q-1} + H_{p-1} \times H_{q-1}</m> is a
+                        <m>(p + q - 1)</m>-sphere, boundary of the product cell
+                        <m>E_p \times E_q</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Remarks. I., II., page 223 -->
+            <remark xml:id="ch5-remark-4">
+                <p>
+                    I. The case <m>p = 0</m>, <m>q = 0</m> falls in naturally with what precedes:
+                    The product of two points is a point. In particular the product of two points
+                    <m>\xi</m>, <m>\eta</m> of <m>A</m>, <m>B</m>, is the point
+                    <m>\xi \times \eta</m> of the product configuration <m>A \times B</m>. Every
+                    point <m>P</m> of the latter is of type <m>\xi \times \eta</m>. The point
+                    <m>\xi</m> of <m>A</m> is called the <em>projection</em> of <m>P</m> on
+                    <m>A</m>. Similarly <m>\eta</m> is its projection on <m>B</m>. Through every
+                    point <m>\xi \times \eta</m> of <m>A \times B</m> there pass homeomorphs of
+                    <m>A</m> and <m>B</m>, namely the configurations <m>A \times \eta</m> and
+                    <m>\xi \times B</m>.
+                </p>
+                <p>
+                    II. The join <m>(A, B)</m> of two configurations <m>A</m>, <m>B</m>, defined
+                    in <xref ref="ch2-sec-8" text="custom">Ch. II, § 8</xref>, is intimately
+                    related to the product. Assume again as loc. cit. that <m>A</m>, <m>B</m> are
+                    immersed in some <m>S_n</m>, separated by some <m>S_{n-1}</m> of <m>S_n</m>,
+                    and such that segments with different end points on them never meet. Then the
+                    intersection of <m>(A, B)</m> with <m>S_{n-1}</m> is precisely
+                    <m>A \times B</m>. The latter may also be considered as the image of the set of
+                    segments <m>PQ</m>, <m>P \subset A</m>, <m>Q \subset B</m>. When <m>A</m> and
+                    <m>B</m> are complexes <m>(A, B)</m> corresponds cell for cell to
+                    <m>A \times B</m> in such manner that to each <m>p</m>-cell of the latter
+                    corresponds a <m>(p + 1)</m>-cell of <m>(A, B)</m>. This explains why certain
+                    relations developed by Newman for the join are quite similar to those for the
+                    product. Regarding the homology relations, when <m>A</m>, <m>B</m> are
+                    complexes, those for <m>K = (A, B) \bmod (A + B)</m> and the dimension
+                    <m>p + 1</m>, are the same as those for <m>A \times B</m> and the dimension
+                    <m>p</m>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 5 -->
+        <subsection xml:id="ch5-art-5">
+            <title/>
+            <p>
+                It is important to observe that even though the factors are simplexes, the
+                product, as described at the beginning of
+                <xref ref="ch5-art-4" text="custom">No. 4</xref>, is not a simplex. Take for
+                instance <m>p = q = 1</m>. The product cell is the product of two segments and
+                therefore it has the structure of a rectangle. Thus <em>simpliciality</em> is not
+                preserved through the operation of Steinitz
+                <!-- page 224 (PDF 240) -->
+                multiplication. By the second theorem <em>normality</em> is preserved: the product
+                of two normal (ordinary) cells is still a normal cell. <em>Convexity</em> is
+                likewise preserved under suitable definition of rectilinearity: We assume
+                <m>A</m>, <m>B</m>, to be convex regions of <m>S_p</m>, <m>S_q</m> and take for
+                rectilinear segments of <m>A \times B</m> the images of the rectilinear segments of
+                <m>S_{p+q}</m> on the image of <m>A \times B</m> in that space as defined above. It
+                is convenient to identify for the present <m>A \times B</m> with that image. Let
+                <m>\alpha \times \beta</m>, <m>\alpha' \times \beta'</m> be two points of
+                <m>A \times B</m>. The segments <m>\alpha \alpha'</m> and <m>\beta \beta'</m> of
+                <m>S_p</m> and <m>S_q</m> belong wholly to <m>A</m> and <m>B</m>. Let
+                <m>x_i</m>, <m>x'_i</m> be the coördinates of <m>\alpha</m>, <m>\alpha'</m> and
+                <m>y_j</m>, <m>y'_j</m>, those of <m>\beta</m>, <m>\beta'</m>. Consider then the
+                two points <m>\alpha_t</m>, <m>\beta_t</m> of <m>\alpha \alpha'</m>,
+                <m>\beta \beta'</m> whose coördinates are <m>x_i + t x'_i</m>,
+                <m>y_j + t y'_j</m>, <m>0 \leq t \leq 1</m>. The point
+                <m>\alpha_t \times \beta_t</m> belongs to <m>A \times B</m> and as <m>t</m> varies
+                it describes a segment whose extremities are precisely <m>\alpha \times \beta</m>
+                and <m>\alpha' \times \beta'</m>. Therefore <m>A \times B</m> is convex.
+                Incidentally this implies the results of
+                <xref ref="ch5-art-4" text="custom">No. 4</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 6 -->
+        <subsection xml:id="ch5-art-6">
+            <title>Products of oriented cells</title>
+            <p>
+                We take advantage of the result just obtained in assigning a fixed orientation to
+                the product of two oriented simplexes <m>\eta \sigma_p</m>, <m>\eta' \sigma_q</m>.
+                The product cell <m>E_{p+q} = \sigma_p \times \sigma_q</m> is convex and under our
+                definition of rectilinearity it carries the simplex
+                <m>\sigma_{p+q} = A^0 \times B^0 A^1 \times B^0 \cdots A^p \times B^0 A^0 \times B^1 \cdots A^0 \times B^q</m>.
+                <!-- As printed (PDF 240): "A^0 x B^1 ... A^0 x B^q". -->
+                Let <m>|\boldsymbol{x}|</m> be the determinant analogous to that of
+                <xref ref="ch1-art-46" text="custom">Ch. I, No. 46</xref>, for <m>\sigma_p</m>,
+                <m>|\boldsymbol{y}|</m> its analogue for <m>\sigma_q</m>. Then by a simple
+                calculation we find that the similar determinant attached to <m>\sigma_{p+q}</m> is
+                <m>|\boldsymbol{x}| \cdot |\boldsymbol{y}|</m>. Since <m>\sigma_p</m>,
+                <m>\sigma_q</m> are simplexes, both <m>|\boldsymbol{x}|</m> and
+                <m>|\boldsymbol{y}|</m> are <m>\neq 0</m>, hence
+                <m>|\boldsymbol{x}| \cdot |\boldsymbol{y}| \neq 0</m> and the vertices of
+                <m>\sigma_{p+q}</m> are <em>independent</em>, i. e. <m>\sigma_{p+q}</m> is a true
+                <m>(p + q)</m>-simplex, which is not obvious <em>a priori</em>.
+            </p>
+            <p>
+                Suppose next that we replace <m>\sigma_p</m>, <m>\sigma_q</m> by other indicatrices
+                <m>\sigma'_p</m>, <m>\sigma'_q</m> concordant for their cells. Then
+                <m>\sigma_{p+q}</m> is replaced by <m>\sigma'_{p+q}</m>. But
+                <m>|\boldsymbol{x}_1|</m>, <m>|\boldsymbol{y}_1|</m>, the new determinants
+                analogous to the above for the indicatrices, are respectively of the same signs as
+                the old, for this is a necessary and sufficient condition for concordance
+                (<xref ref="ch1-art-46" text="custom">Ch. I, No. 46</xref>). It follows that
+                <m>|\boldsymbol{x}| \cdot |\boldsymbol{y}|</m> and
+                <m>|\boldsymbol{x}_1| \cdot |\boldsymbol{y}_1|</m> have the same sign and
+                <m>\sigma'_{p+q}</m> is concordant with <m>\sigma_{p+q}</m> as indicatrix of
+                <m>E_p \times E_q</m>. In other words <em>the class of indicatrices
+                <m>\{\sigma_{p+q}\}</m> is unique</em>.
+            </p>
+            <!-- page 225 (PDF 241) -->
+            <p>
+                All this applies without change to a product of convex cells
+                <m>E_p \times E_q</m>: We take <m>\eta \sigma_p</m>, <m>\eta' \sigma_q</m>
+                indicatrices of the cells and <m>\eta \eta' \sigma_{p+q}</m> is by definition the
+                indicatrix of the product. The uniqueness of its class is proved as above.
+            </p>
+            <p>
+                From now on <m>E_p \times E_q</m> will stand for the product cell with its
+                orientation as just defined. By examining the effect of permuting two <m>A</m>'s or
+                two <m>B</m>'s we verify readily that
+                <md>
+                    <mrow>E_p \times E_q = -(-E_p) \times E_q = -E_p \times (-E_q).</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 7 -->
+        <subsection xml:id="ch5-art-7">
+            <title>Products of complexes or chains</title>
+            <p>
+                Let <m>K_p</m>, <m>K'_q</m> be two oriented simplicial, or for that matter convex
+                complexes, <m>E^i_h</m>, <m>E^{\prime j}_k</m> their oriented cells. The oriented
+                cells <m>E^i_h \times E^{\prime j}_k</m> are all convex and do not meet one
+                another. From the boundary relation <xref ref="ch5-eq-1" text="custom">(1)</xref>
+                follows also that the boundary of any cell of the set consists of a sum of cells
+                of the set. Therefore the set of oriented cells
+                <m>\{E^i_h \times E^{\prime j}_k\}</m> is a convex <m>(p + q)</m>-complex. It is
+                the product, <m>K_p \times K'_q</m>, of the two given complexes.
+            </p>
+            <p>
+                By the product <m>C_p \times C'_q</m> of the subchains
+                <m>C_p = \sum t_i E^i_p</m>, <m>C'_q = \sum u_j E^{\prime j}_q</m> we understand
+                the <m>(p + q)</m>-subchain of <m>K_p \times K'_q</m>,
+                <md>
+                    <mrow>C_p \times C'_q = \sum t_i u_j E^i_p \times E^{\prime j}_q.</mrow>
+                </md>
+                The chain product obeys the associative and distributive laws.
+            </p>
+            <!-- Original: Remark, page 225 -->
+            <remark xml:id="ch5-remark-7">
+                <p>
+                    The restriction to subchains of the complexes is in no wise essential. We can
+                    consider singular cells <m>E_h</m>, <m>E'_k</m> on <m>K</m>, <m>K'</m>, and
+                    their product <m>E_h \times E'_k</m> is a singular <m>(p + q)</m>-cell on the
+                    product complex. If <m>E_h</m>, <m>E'_k</m> are the singular images of two
+                    non-singular cells <m>\mathfrak{E}_h</m>, <m>\mathfrak{E}'_k</m>, then
+                    <m>E_h \times E'_k</m> is the singular image of
+                    <m>\mathfrak{E}_h \times \mathfrak{E}'_k</m>.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 8 -->
+        <subsection xml:id="ch5-art-8">
+            <title>Boundary relations</title>
+            <p>
+                For the product-cell they offer little difficulty. Let <m>E_{p-1}</m> be a face of
+                <m>E_p</m> so that <m>E_{p-1} \times E_q</m> is a face of <m>E_p \times E_q</m>.
+                Choose <m>\sigma_p</m> with its face <m>\sigma_{p-1} = A^0 A^1 \cdots A^{p-1}</m> on
+                <m>E_{p-1}</m>, and let <m>\eta \sigma_{p-1}</m> be an indicatrix of
+                <m>E_{p-1}</m>. Then <m>(-1)^p \eta E_{p-1}</m> is positively related to
+                <m>E_p</m>. But if we write down the indicatrix of <m>E_{p-1} \times E_q</m>
+                according to our orientation rule, we find it to be
+                <!-- page 226 (PDF 242) begins inside this formula, before the second "\cdots". -->
+                <m>\eta A^0 \times B^0 A^1 \times B^0 \cdots A^{p-1} \times B^0 A^0 \times B^1 \cdots A^0 \times B^q</m>.
+                Hence <m>(-1)^p \eta E_{p-1} \times E_q</m> is
+                positively related to <m>E_p \times E_q</m>. In other words, the relation between
+                the two is the same as between <m>E_p</m> and <m>E_{p-1}</m>.
+            </p>
+            <p>
+                Similarly if <m>E_{q-1}</m> is a face of <m>E_q</m> and related to it with the
+                sign of <m>\eta' = \pm 1</m>, we find that <m>(-1)^p \eta' E_p \times E_{q-1}</m>
+                is positively related to <m>E_p \times E_q</m>. Since the two types considered
+                include all the <m>(p + q - 1)</m>-cells of the boundary of the product cell, its
+                boundary relation is
+                <!-- Original: (5) -->
+                <md xml:id="ch5-eq-5" number="yes">
+                    F(E_p \times E_q) = F(E_p) \times E_q + (-1)^p E_p \times F(E_q).
+                </md>
+                From this follows for chain products the general formula:
+                <!-- Original: (6) -->
+                <md xml:id="ch5-eq-6" number="yes">
+                    F(C_p \times C_q) = F(C_p) \times C_q + (-1)^p C_p \times F(C_q).
+                </md>
+                These formulas offer much similarity with
+                <xref ref="ch4-eq-18" text="custom">(18) of Ch. IV</xref>.
+            </p>
+            <p>
+                Let <m>L</m>, <m>L'</m> be subcomplexes of <m>K</m>, <m>K'</m> and set
+                <m>\mathcal{A} = L \times K' + K \times L'</m>, a subcomplex of
+                <m>K \times K'</m>. We have evidently
+                <md>
+                    <mrow>K \times K' - \mathcal{A} = (K - L) \times (K' - L'),</mrow>
+                </md>
+                since both represent the sum of all cells <m>E \times E'</m> such that
+                <m>E \not\subset L</m>, <m>E' \not\subset L'</m>.
+            </p>
+            <p>
+                From <xref ref="ch5-eq-6" text="custom">(6)</xref> we derive at once the following
+                noteworthy results:
+            </p>
+            <!-- Original: I., page 226 -->
+            <theorem xml:id="ch5-thm-8-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The product of two subcycles of the factor complexes mod <m>L</m> and
+                        <m>L'</m> respectively, is a subcycle of the product complex mod
+                        <m>\mathcal{A}</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: II., page 226 -->
+            <theorem xml:id="ch5-thm-8-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The product of two absolute subcycles of the factors is an absolute
+                        subcycle of the product.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: III., page 226 -->
+            <theorem xml:id="ch5-thm-8-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        If one of the two subcycles in
+                        <xref ref="ch5-thm-8-1" text="custom">I</xref> or
+                        <xref ref="ch5-thm-8-2" text="custom">II</xref> is <m>\approx 0</m> mod
+                        <m>L</m>, mod <m>L'</m> or absolutely as the case may be, the same holds for
+                        the product subcycle mod <m>\mathcal{A}</m> or absolute.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Remark, page 226 -->
+            <remark xml:id="ch5-remark-8">
+                <p>
+                    Here again as in <xref ref="ch5-art-7" text="custom">No. 7</xref> the
+                    restriction to subcycles is inessential and we obtain true theorems by
+                    replacing everywhere <q>subcycle</q> by <q>cycle</q>. However, the theorems as
+                    stated are more precise if more narrow, and that added precision is useful,
+                    for example, in calculating the homology invariants of the product in terms of
+                    those of the factors.
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- page 227 (PDF 243) -->
+        <!-- Original: article 9 -->
+        <subsection xml:id="ch5-art-9">
+            <title/>
+            <p>
+                The first two propositions just proved are to some extent invertible. We obtain the
+                inversion by considering the boundary relations for the product complex.
+            </p>
+            <p>
+                We have shown in <xref ref="ch1-art-27" text="custom">Ch. I, No. 27</xref>, that
+                there exists a base for the <m>s</m>-subchains of <m>K - L</m> consisting of three
+                groups of elements: (a) A set <m>a^i_s</m> of independent cycles mod <m>L</m>. (b)
+                A set <m>b^i_s</m> of cycles <m>\approx 0</m> mod <m>L</m> (zero-divisors or
+                bounding cycles). (c) A set of chains <m>c^i_s</m> no linear combination of which
+                <m>\to 0</m> mod <m>L</m> (i. e. is a cycle mod <m>L</m>). The corresponding
+                elements for <m>K'</m> and <m>L'</m> will be designated by <m>a'</m>, <m>b'</m>,
+                <m>c'</m>.
+            </p>
+            <p>
+                For the dimension <m>k</m> the fundamental chains of <m>K \times K'</m> mod
+                <m>\mathcal{A}</m> are then <m>a^i_s \times a^{\prime j}_{k-s}</m>,
+                <m>a^i_s \times b^{\prime j}_{k-s}</m>, <m>\cdots</m>,
+                <m>c^i_s \times c^{\prime j}_{k-s}</m>, <m>s = 0, 1, \cdots, k</m>. Omitting the
+                indices <m>i</m>, <m>j</m>, the fundamental boundary relations assume the form
+                <!-- Original: (7), two lines joined by a left brace -->
+                <md xml:id="ch5-eq-7" number="yes">
+                    \left\{\begin{aligned} a_s \times c'_{k-s+1} \amp \to (-1)^s t' a_s \times b'_{k-s},\\ c_{s+1} \times a'_{k-s} \amp \to t b_s \times a'_{k-s}, \end{aligned}\right.
+                </md>
+                <!-- Original: (8), two lines joined by a left brace -->
+                <md xml:id="ch5-eq-8" number="yes">
+                    \left\{\begin{aligned} b_s \times c'_{k-s+1} \amp \to (-1)^s t' b_s \times b'_{k-s},\\ c_{s+1} \times b'_{k-s} \amp \to t b_s \times b'_{k-s}, \end{aligned}\right.
+                </md>
+                <!-- Original: (9) -->
+                <md xml:id="ch5-eq-9" number="yes">
+                    c_{s+1} \times c'_{k-s} \to t b_s \times c'_{k-s} + (-1)^{s+1} t' c_{s+1} \times b'_{k-s-1},
+                </md>
+                <!-- Original: (10) -->
+                <md xml:id="ch5-eq-10" number="yes">
+                    a_s \times a'_{k-s} \to 0,
+                </md>
+                <!-- Original: (11), three lines joined by a left brace -->
+                <md xml:id="ch5-eq-11" number="yes">
+                    \left\{\begin{aligned} a_s \times b'_{k-s} \amp \to 0,\\ b_s \times a'_{k-s} \amp \to 0,\\ b_s \times b'_{k-s} \amp \to 0. \end{aligned}\right.
+                </md>
+            </p>
+            <p>
+                In these relations <m>t</m>, <m>t'</m> are <m>+1</m> or else torsion coefficients
+                of <m>K</m> mod <m>L</m> or of <m>K'</m> mod <m>L'</m>, and in any case
+                <m>\neq 0</m>, which is our sole concern here. The boundary relations are all mod
+                <m>\mathcal{A}</m>.
+            </p>
+            <p>
+                If we examine these relations we find that the fundamental <m>k</m>-chains of
+                <m>K \times K'</m> mod <m>\mathcal{A}</m> include the following:
+            </p>
+            <p>
+                (a) Cycles <m>a \times a'</m>. Since they do not occur in the right hand side of the
+                fundamental boundary relations they are independent.
+            </p>
+            <p>
+                (b) Cycles <m>a \times b'</m>, <m>b \times a'</m>, <m>b \times b'</m>. As shown by
+                <xref ref="ch5-eq-7" text="custom">(7)</xref> or
+                <xref ref="ch5-eq-8" text="custom">(8)</xref>, they are all <m>\approx 0</m>.
+            </p>
+            <p>
+                (c) Chains <m>a \times c'</m>, <m>b \times c'</m>, <m>c \times a'</m>,
+                <m>c \times b'</m>, <m>c \times c'</m>.
+            </p>
+        </subsection>
+
+        <!-- page 228 (PDF 244) -->
+        <!-- Original: article 10 -->
+        <subsection xml:id="ch5-art-10">
+            <title/>
+            <p>
+                We obtain a base for all cycles by adding to the first two types the terms of a
+                base for all the cycles made up of chains (c). I say that the latter cycles are all
+                <m>\approx 0</m>.
+            </p>
+            <p>
+                Let indeed <m>\Gamma_k</m> be a cycle sum of chains (c). From
+                <xref ref="ch5-eq-9" text="custom">(9)</xref> follows
+                <md>
+                    <mrow>t b_s \times c'_{k-s} \sim (-1)^s t' c_{s+1} \times b'_{k-s-1}.</mrow>
+                </md>
+                Hence in some multiple of <m>\Gamma</m> every <m>b \times c'</m> may be replaced by
+                a chain <m>c \times b'</m>. Thus we obtain a new cycle
+                <m>\Gamma^0 \sim r \Gamma</m>, <m>r \neq 0</m>, of same type as <m>\Gamma</m> but
+                with chains <m>b \times c'</m> absent in its expression. Since it is a cycle its
+                boundary must be <m>\equiv 0</m>. If we write it down we find that it consists on
+                the one hand, by the first relation <xref ref="ch5-eq-7" text="custom">(7)</xref>,
+                of terms <m>a \times b'</m> on boundaries of the components <m>a \times c'</m>, on
+                the other, of terms without <m>a</m>. Therefore the boundaries of the terms
+                <m>a \times c'</m> must cancel one another. This means that if in
+                <m>\Gamma^0</m> we have a sum of terms
+                <md>
+                    <mrow>a^i_s \times \sum x_j c^{\prime j}_{k-s},</mrow>
+                </md>
+                we must have
+                <!-- PDF 244: the middle bar of the sign is faint; read as three bars, as in "must be ≡ 0" above. -->
+                <md>
+                    <mrow>a^i_s \times \sum x_j t'_j b^{\prime j}_{k-s-1} \equiv 0.</mrow>
+                </md>
+            </p>
+            <p>
+                But the <m>b'</m>'s are all different terms of a base for the
+                <m>(k - s - 1)</m>-cycles mod <m>L'</m> of the complex <m>K'</m> (the terms
+                <m>\approx 0</m>). Hence such an identity can only be trivial, hence every
+                <m>x_j = 0</m>.
+            </p>
+            <p>
+                It follows that <m>\Gamma^0</m> includes no term in <m>a \times c'</m>. The same
+                argument shows that the other terms are also necessarily lacking. Therefore
+                <m>\Gamma^0 \equiv 0</m>, <m>r \Gamma \sim 0</m>, <m>\Gamma \approx 0</m>, which
+                proves our assertion.
+            </p>
+        </subsection>
+
+        <!-- Original: article 11 -->
+        <subsection xml:id="ch5-art-11">
+            <title/>
+            <p>
+                Thus the cycles, sums of chains (c), are at best <m>\approx 0</m>. The only cycles
+                of the base that are <m>\not\approx 0</m> are then those of type (a) and they are
+                independent. Hence
+            </p>
+            <!-- Original: Theorem, page 228 -->
+            <theorem xml:id="ch5-thm-11">
+                <statement>
+                    <p>
+                        The <m>k</m>-cycles <m>a \times a'</m> form a minimum base for all
+                        <m>k</m>-cycles of <m>K \times K'</m> mod <m>\mathcal{A}</m> and the
+                        homologies <m>\approx</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In other words, any <m>k</m>-cycle mod <m>\mathcal{A}</m> of the product complex,
+                say <m>\Gamma_k</m>, satisfies a relation with integer coefficients:
+                <md>
+                    <mrow>\Gamma_k \approx \sum t^s_{ij} a^i_s \times a^{\prime j}_{k-s} \bmod \mathcal{A}.</mrow>
+                </md>
+                <!-- page 229 (PDF 245) -->
+                From this follows at once
+                <!-- Original: (12) -->
+                <!-- PDF 245: a dot over the equals sign is a speck; read as =. -->
+                <md xml:id="ch5-eq-12" number="yes">
+                    R_k(K \times K'; \mathcal{A}) = \sum R_s(K; L) R_{k-s}(K'; L').
+                </md>
+                As usual, this relation is true for any modulus <m>m</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 12 -->
+        <subsection xml:id="ch5-art-12">
+            <title/>
+            <p>
+                We now pass to the zero-divisors and torsion coefficients. The fundamental
+                homologies are
+                <!-- Original: (13) -->
+                <md xml:id="ch5-eq-13" number="yes">
+                    t' a_s \times b'_{k-s} \sim 0, \quad t b_s \times a'_{k-s} \sim 0;
+                </md>
+                <!-- Original: (14) -->
+                <md xml:id="ch5-eq-14" number="yes">
+                    t' b_s \times b'_{k-s} \sim 0, \quad t b_s \times b'_{k-s} \sim 0;
+                </md>
+                <!-- Original: (15) -->
+                <md xml:id="ch5-eq-15" number="yes">
+                    t b_s \times c'_{k-s} + (-1)^{s+1} t' c_{s+1} \times b'_{k-s-1} \sim 0.
+                </md>
+                To obtain a fundamental set for these homologies we must first reduce them to the
+                minimum number. A reduction is possible for the type
+                <xref ref="ch5-eq-14" text="custom">(14)</xref> but not for the other two. Any
+                element <m>b_s \times b'_{k-s}</m> will be found in two homologies
+                <xref ref="ch5-eq-14" text="custom">(14)</xref>. If <m>\theta</m> is the H. C. F.
+                of the corresponding coefficients <m>t</m>, <m>t'</m>, both homologies
+                <xref ref="ch5-eq-14" text="custom">(14)</xref> can be replaced by the unique
+                <!-- Original: (14') -->
+                <md xml:id="ch5-eq-14p">
+                    \theta b_s \times b'_{k-s} \sim 0. \tag{14'}
+                </md>
+                The homologies <xref ref="ch5-eq-13" text="custom">(13)</xref>,
+                <xref ref="ch5-eq-14p" text="custom">(14')</xref>,
+                <xref ref="ch5-eq-15" text="custom">(15)</xref> constitute a fundamental set since
+                each contains elements found in no other. That is obvious for the first two and for
+                the other it follows from the fact that a specific <m>b_s \times c'_{k-s}</m> of a
+                homology <xref ref="ch5-eq-15" text="custom">(15)</xref> is on the right hand side
+                of a uniquely determined boundary relation
+                <xref ref="ch5-eq-9" text="custom">(9)</xref><mdash/>namely the one whose
+                <m>c_{s+1} \to t b_s</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 13 -->
+        <subsection xml:id="ch5-art-13">
+            <title/>
+            <p>
+                The matrix of the coefficients of the new fundamental homologies is not a diagonal
+                matrix. To reduce it to that form we change the base for all <m>k</m>-chains as
+                follows: The two terms in a given homology
+                <xref ref="ch5-eq-15" text="custom">(15)</xref> are found in that homology and in no
+                other. We replace them by two new <m>k</m>-chains <m>A_k</m>, <m>B_k</m>, such that
+                <!-- Original: (16), two lines with one label -->
+                <md xml:id="ch5-eq-16" number="yes">
+                    \begin{aligned} b_s \times c'_{k-s} \amp = x A + y B,\\ c_{s+1} \times b'_{k-s-1} \amp = x' A + y' B \end{aligned}
+                </md>
+                where the coefficients are such that
+                <md>
+                    <mrow>x t + (-1)^{s+1} x' t' = \theta,</mrow>
+                </md>
+                <!-- page 230 (PDF 246) -->
+                the H. C. F. of <m>t</m> and <m>t'</m>,
+                <md>
+                    <mrow>y = (-1)^s \frac{t'}{\theta}, \qquad y' = \frac{t}{\theta},</mrow>
+                </md>
+                so that
+                <md>
+                    <mrow>x y' - y x' = 1.</mrow>
+                </md>
+            </p>
+            <p>
+                As a consequence, the sets of chains obtained by replacing the left hand sides by
+                <m>A</m>, <m>B</m> in the base for all <m>k</m>-chains, is still a base for all
+                <m>k</m>-chains. However, <xref ref="ch5-eq-15" text="custom">(15)</xref> will have
+                been replaced by
+                <!-- Original: (15') -->
+                <md xml:id="ch5-eq-15p">
+                    \theta A \sim 0, \tag{15'}
+                </md>
+                and the homologies <xref ref="ch5-eq-13" text="custom">(13)</xref>,
+                <xref ref="ch5-eq-14p" text="custom">(14')</xref>,
+                <xref ref="ch5-eq-15p" text="custom">(15')</xref> still constitute a minimum base
+                for all homologies between <m>k</m>-chains.
+            </p>
+            <p>
+                We now have a diagonal matrix whose terms are the numbers <m>t</m>, <m>t'</m> and
+                certain H. C. F.'s of pairs <m>t</m>, <m>t'</m>. Once we have a matrix of that sort
+                it is an elementary problem to calculate its invariant factors. Let its terms be
+                <m>x_1, \cdots, x_r</m>. The first, <m>e_1</m>, is the H. C. F. of all numbers
+                <m>x_i</m>; the second that of all pairs <m>x_i x_j</m> divided by <m>e_1</m> etc.
+                The numbers <m>e \gt 1</m> are the torsion coefficients of <m>K \times K'</m> mod
+                <m>\mathcal{A}</m> for the dimension <m>k</m>.
+            </p>
+            <p>
+                The following useful proposition is a direct consequence of our discussion:
+                <em>When <m>K</m>, <m>K'</m> have no torsion coefficients mod <m>L</m>, <m>L'</m>
+                for all dimensions <m>\leq k</m>, their product has none mod <m>\mathcal{A}</m>
+                for the dimension <m>k</m>.</em>
+            </p>
+            <!-- Original: Remarks I., II., page 230 -->
+            <remark xml:id="ch5-remark-13">
+                <p>
+                    I. As usual everything that we have said holds mod <m>m</m>, with orientation
+                    disregarded when <m>m = 2</m>.
+                </p>
+                <p>
+                    II. Regarding the homology characters of a product see our paper
+                    <xref ref="bibliography-lefschetz-8" text="custom">[8]</xref>, also Künneth
+                    [<xref ref="bibliography-kunneth-3" text="custom">3</xref>,
+                    <xref ref="bibliography-kunneth-4" text="custom">4</xref>].
+                </p>
+            </remark>
+        </subsection>
+
+        <!-- Original: article 14 -->
+        <subsection xml:id="ch5-art-14">
+            <title>Product of circuits</title>
+            <p>
+                Let <m>K - L</m> and <m>K' - L'</m> be circuits. By referring to
+                <xref ref="ch1-art-35" text="custom">Ch. I, No. 35</xref>, we have, if <m>E</m>,
+                <m>E'</m> denote generically the cells of <m>K - L</m> and <m>K' - L'</m>:
+                <md>
+                    <mrow>\sum E^i_p \to 0 \bmod (L, 2) \text{ on } K,</mrow>
+                    <mrow>\sum E^{\prime j}_q \to 0 \bmod (L', 2) \text{ on } K';</mrow>
+                </md>
+                the sums being extended to <em>all</em> <m>p</m>- and <m>q</m>-cells respectively,
+                with no subset of them satisfying such a relation.
+                Further<!-- page 231 (PDF 247) -->more, the (closed) circuits coincide with the
+                <m>p</m>- and <m>q</m>-chains at the left. From this follows first that
+                <md>
+                    <mrow>\Gamma_{p+q} = \sum E^i_p \times E^{\prime j}_q \to 0 \bmod (\mathcal{A}, 2) \text{ on } K \times K',</mrow>
+                </md>
+                next that <m>\Gamma_{p+q}</m> coincides with the point set
+                <m>\overline{K \times K' - \mathcal{A}}</m>. Also (loc. cit.),
+                <md>
+                    <mrow>R_p(K; L, 2) = R_q(K'; L', 2) = 1.</mrow>
+                </md>
+                Therefore by <xref ref="ch5-eq-12" text="custom">(12)</xref>
+                <md>
+                    <mrow>R_{p+q}(K \times K'; \mathcal{A}, 2) = 1,</mrow>
+                </md>
+                which implies that no proper subset of the cells
+                <m>E^i_p \times E^{\prime j}_q</m> has for sum a cycle mod
+                <m>(\mathcal{A}, 2)</m>. Therefore <m>K \times K' - \mathcal{A}</m> is a circuit.
+            </p>
+            <p>
+                If in addition the given circuits are orientable, we have
+                (<xref ref="ch1-art-36" text="custom">Ch. I, No. 36</xref>)
+                <md>
+                    <mrow>R_p(K; L) = R_q(K'; L') = 1,</mrow>
+                </md>
+                hence again
+                <md>
+                    <mrow>R_{p+q}(K \times K'; \mathcal{A}) = 1.</mrow>
+                </md>
+                Thus <m>K \times K'</m> is likewise orientable.
+            </p>
+            <p>
+                Finally suppose that both circuits are simple. Then, say <m>E_{p-1}</m> of
+                <m>K - L</m> is incident with two <m>p</m>-cells <m>E^i_p</m>, <m>E^j_p</m> of it.
+                Therefore the <m>(p + q - 1)</m>-cell, <m>E_{p-1} \times E'_q</m> of the product
+                circuit <m>K \times K' - \mathcal{A}</m> is incident with the two
+                <m>(p + q)</m>-cells, <m>E^i_p \times E'_q</m>, <m>E^j_p \times E'_q</m> and with
+                no others, as follows from the boundary relation
+                <xref ref="ch5-eq-5" text="custom">(5)</xref>. Similarly
+                <m>E_p \times E'_{q-1}</m> is incident with only two <m>(p + q)</m>-cells of the
+                product circuit. Since all <m>(p + q - 1)</m>-cells are of one of the two types just
+                considered, the product circuit is simple. We have therefore proved
+            </p>
+            <!-- Original: Theorem, page 231 -->
+            <theorem xml:id="ch5-thm-14">
+                <statement>
+                    <p>
+                        If <m>K - L</m>, <m>K' - L'</m> are circuits their product is also a
+                        circuit, and when both factors are orientable or simple so is the product.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 15 -->
+        <subsection xml:id="ch5-art-15">
+            <title>Products of combinatorial cells and complexes</title>
+            <p>
+                From the preceding results it is a simple matter to deduce the following
+                propositions.
+            </p>
+            <!-- Original: I., page 231 -->
+            <theorem xml:id="ch5-thm-15-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The product of two combinatorial cells is a combinatorial cell.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 232 (PDF 248) -->
+            <p>
+                For let <m>E_p = K - L</m>, <m>E'_q = K' - L'</m> be two combinatorial cells.
+                Since <m>E</m>, <m>E'</m> are orientable circuits, <m>E \times E'</m> is an
+                orientable circuit. Since the numbers <m>R_\mu(K; L)</m>, <m>R_\nu(K'; L')</m>,
+                are all zero for <m>0 \lt \mu \lt p</m>, <m>0 \lt \nu \lt q</m>, from
+                <xref ref="ch5-eq-12" text="custom">(12)</xref> we deduce that
+                <m>R_k(K \times K'; \mathcal{A}) = 0</m> for <m>0 \lt k \lt p + q</m>. Similarly
+                there being no torsion coefficients for the factors mod <m>L</m>, <m>L'</m>, from
+                <xref ref="ch5-art-13" text="custom">No. 13</xref> follows that there are none for
+                the product mod <m>\mathcal{A}</m>. It follows that the product satisfies all
+                conditions required of a combinatorial cell when <m>p</m>, <m>q</m> are not both
+                zero. For <m>p = q = 0</m> this is obviously the case, hence
+                <xref ref="ch5-thm-15-1" text="custom">I</xref> is true without restriction.
+            </p>
+        </subsection>
+
+        <!-- Original: article 16 -->
+        <subsection xml:id="ch5-art-16">
+            <title/>
+            <!-- Original: II., page 232 -->
+            <theorem xml:id="ch5-thm-16-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        When the factor cells have for boundaries combinatorial
+                        <m>(p - 1)</m>- and <m>(q - 1)</m>-spheres, that of the product cell is a
+                        <m>(p + q - 1)</m>-sphere.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                For let <m>L</m>, <m>L'</m> be respectively combinatorial <m>(p - 1)</m>- and
+                <m>(q - 1)</m>-spheres. For the present <m>E_p</m>, <m>E'_q</m> will denote the
+                oriented cells considered as chains. Their boundaries are cycles
+                <m>H_{p-1}</m>, <m>H'_{q-1}</m>, which are fundamental oriented circuits on
+                <m>L</m> and <m>L'</m>. We have then
+                <md>
+                    <mrow>E_p \to H_{p-1}, \qquad E'_q \to H'_{q-1}.</mrow>
+                </md>
+                Hence by <xref ref="ch5-eq-6" text="custom">(6)</xref>,
+                <md>
+                    <mrow>E_p \times E'_q \to H_{p-1} \times E'_q + (-1)^p E_p \times H'_{q-1} = H_{p+q-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                For the present <m>H_{p+q-1}</m> is merely the boundary of the cell-product, which
+                is a <m>(p + q)</m>-chain, in fact a circuit. As far as the cells of
+                <m>H_{p+q-1}</m> are concerned they are those of
+                <m>L \times K' + K \times L' = \mathcal{A}</m>. The problem is then to show that
+                <m>\mathcal{A}</m> is a <m>(p + q - 1)</m>-sphere.
+            </p>
+            <p>
+                Given a subcycle, say <m>\Gamma_k</m>, of <m>\mathcal{A}</m>, we have
+                <m>\Gamma_k = C_k + C'_k</m>, where <m>C_k</m> is a subchain of
+                <m>K \times L'</m> and <m>C'_k</m> one of <m>L \times K'</m>. These two complexes
+                have in common only the subcomplex <m>L \times L'</m> and since
+                <m>C_k + C'_k \to 0</m>, <m>C_k</m> and <m>C'_k</m> can have their boundaries only
+                on <m>L \times L'</m>. Therefore they are respective cycles of <m>K \times L'</m>
+                and <m>L \times K'</m> mod <m>L \times L'</m>.
+            </p>
+            <p>
+                Now <m>K</m> has no torsion coefficients mod <m>L</m>, and <m>L'</m> has no
+                absolute torsion coefficients. Therefore the cycles of <m>K \times L'</m>
+                <!-- page 233 (PDF 249) -->
+                mod <m>L \times L'</m> are all homologous to linear combinations of products of
+                cycles of <m>K</m> mod <m>L</m> and of absolute cycles of <m>L'</m>. Since
+                <m>K - L</m> is a <m>p</m>-cell and <m>L'</m> a <m>(q - 1)</m>-sphere, the only
+                subcycles <m>\not\sim 0</m> mod <m>L \times L'</m> are of the form
+                <m>t E_p \times H'_{q-1}</m>.
+            </p>
+            <p>
+                Similarly, the only subcycles of <m>L \times K'</m> <m>\not\sim 0</m> are of the
+                form <m>t' H_{p-1} \times E_q</m>. Consequently either <m>\Gamma_k \sim</m> a
+                cycle on <m>L \times L'</m> or else <m>k = p + q - 1</m> and
+                <md>
+                    <mrow>\Gamma_k = t E_p \times H'_{q-1} + t' H_{p-1} \times E'_q.</mrow>
+                </md>
+                By <xref ref="ch5-eq-6" text="custom">(6)</xref> however
+                <md>
+                    <mrow>\Gamma_{p+q-1} \to (t + (-1)^{p-1} t') H \times H' \equiv 0.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>t' = (-1)^p t, \qquad \Gamma_{p+q-1} = t' H_{p+q-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Suppose now that <m>\Gamma_k</m> is a subcycle of <m>L \times L'</m>. Again, as
+                above, the only cycles <m>\not\sim 0</m> on <m>L \times L'</m> depend upon
+                <m>H \times H'</m>, <m>H \times A'</m>, <m>A \times H'</m>, <m>A \times A'</m>,
+                where <m>A</m>, <m>A'</m> are points of <m>L</m>, <m>L'</m>, and we have
+                <md>
+                    <mrow>\left.\begin{aligned} E \times A' \amp \to H \times A'\\ A \times E' \amp \to A \times H'\\ E \times H' \amp \to H \times H' \end{aligned}\right\} \sim 0 \text{ on } \mathcal{A}.</mrow>
+                </md>
+                Hence <m>R_{p+q-1}(\mathcal{A}) = R_0(\mathcal{A}) = 1</m>. Since any mod
+                <m>m</m> may be treated in exactly the same way, we have also
+                <m>R_{p+q-1}(\mathcal{A}; 2) = 1</m>. Regarding the <m>(p + q - 1)</m>-cycles, there
+                is actually no other subcycle of <m>\mathcal{A}</m> mod 2 for that dimension than
+                the multiples of <m>H_{p+q-1}</m> as our discussion clearly shows. Since all
+                <m>(p + q - 1)</m>-cells of <m>\mathcal{A}</m> appear in it, and since every cell
+                of <m>\mathcal{A}</m> is a face of one of its <m>(p + q - 1)</m>-cells, the two
+                circuit conditions (<xref ref="ch1-art-35" text="custom">Ch. I, No. 35</xref>) are
+                fulfilled. This completes the proof of
+                <xref ref="ch5-thm-16-2" text="custom">II</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 17 -->
+        <subsection xml:id="ch5-art-17">
+            <title/>
+            <!-- Original: III., page 233 -->
+            <theorem xml:id="ch5-thm-17-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        The product of two combinatorial normal cells is a combinatorial normal
+                        cell.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                It follows from <xref ref="ch5-thm-15-1" text="custom">I</xref>,
+                <xref ref="ch5-thm-16-2" text="custom">II</xref> that when <m>E_p</m>,
+                <m>E'_q</m> are normal, <m>E_p \times E'_q</m> is a <m>(p + q)</m>-cell whose
+                boundary is an <m>H_{p+q-1}</m>. Since <m>E_p</m> and <m>E'_q</m> are sums of
+                simplexes with common vertices <m>A</m>, <m>A'</m>, <m>E_p \times E'_q</m> is a
+                sum of convex cells with the common vertex
+                <!-- page 234 (PDF 250) -->
+                <m>A \times A'</m>. From this follows immediately that <m>E_p \times E'_q</m> is
+                the join of <m>A \times A'</m> and <m>H_{p+q-1}</m>, and hence that it is normal.
+            </p>
+            <!-- Original: IV., page 234 -->
+            <theorem xml:id="ch5-thm-17-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        If <m>E_{p-1}</m>, <m>E'_{q-1}</m> are combinatorial cells respectively on
+                        the boundaries of the combinatorial normal cells <m>E_p</m>, <m>E'_q</m>,
+                        the sum <m>E_p \times E'_{q-1} + E_{p-1} \times E'_q</m> is a combinatorial
+                        <m>(p + q - 1)</m>-cell.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                This proposition is proved like
+                <xref ref="ch5-thm-16-2" text="custom">II</xref>. We give it here in view of an
+                application later (<xref ref="ch5-art-20" text="custom">No. 20</xref>).
+            </p>
+            <p>
+                From the first three propositions just proved follows immediately:
+            </p>
+            <!-- Original: V., page 234 -->
+            <theorem xml:id="ch5-thm-17-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        The product of two combinatorial complexes is a combinatorial complex, and
+                        it is normal if the factors are.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Remark, page 234 -->
+            <remark xml:id="ch5-remark-17">
+                <p>
+                    Henceforth, unless otherwise stated, all cells and spheres are understood to be
+                    combinatorial.
+                </p>
+            </remark>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="ch5-sec-3">
+        <title>Products of Manifolds</title>
+
+        <!-- Original: article 18 -->
+        <subsection xml:id="ch5-art-18">
+            <title/>
+            <p>
+                Let now our factor complexes <m>K</m>, <m>K'</m> be normal. We consider any cell of
+                a complex as one of the cells of its own star. Hence if <m>E_h</m>, <m>E'_k</m> are
+                cells of <m>K</m>, <m>K'</m> and <m>E_i</m>, <m>E'_j</m> cells of their respective
+                stars, the star of <m>E_h \times E'_k</m> with respect to <m>K \times K'</m> is the
+                sum of all cells <m>E_i \times E'_j</m>. This follows at once from
+                <xref ref="ch5-eq-2" text="custom">(2)</xref>.
+            </p>
+            <p>
+                Let <m>A^i</m>, <m>B^j</m> be the respective vertices of first derived complexes
+                <m>K^0</m>, <m>K^{\prime 0}</m> of <m>K</m> and <m>K'</m>; here as in
+                <xref ref="ch3" text="custom">Ch. III</xref>, <m>i</m>, <m>j</m> denote the
+                <em>type</em> of the vertex, that is the dimension of the carrying cell of
+                <m>K</m> or <m>K'</m>. The points <m>A^i \times B^j</m> of <m>K \times K'</m> are
+                so distributed that one and only one is found on each cell of that complex. We can
+                therefore take them as vertices of a first derived complex <m>K^0_{p+q}</m> of the
+                product complex. In particular <m>A^i \times B^j</m> is of type <m>i + j</m>
+                relatively to <m>K \times K'</m>. It is to be observed that
+                <m>K^0_{p+q} \neq K^0 \times K^{\prime 0}</m>, since the cells of the latter
+                product are not simplexes. (We assume tacitly that neither <m>p</m> nor <m>q</m> is
+                zero, which is quite justified since these values are without interest).
+            </p>
+        </subsection>
+
+        <!-- Original: article 19 -->
+        <subsection xml:id="ch5-art-19">
+            <title/>
+            <p>
+                A further study of the relation between <m>K^0_{p+q}</m> and
+                <m>K^0 \times K^{\prime 0}</m> will yield important results concerning the
+                transverse complexes of the product cells.
+            </p>
+            <!-- page 235 (PDF 251) -->
+            <p>
+                Every simplex of <m>K^0_{p+q}</m> is a face of a simplex whose type has a set of
+                consecutive integers. Therefore <m>K^0_{p+q}</m> is the sum of all simplexes
+                <m>\sigma = A^i \times B^j A^h \times B^k \cdots</m> such that:
+            </p>
+            <p>
+                (a) The differences <m>h - i + k - j, \cdots</m> are all <m>+1</m>. Hence in both
+                sequences <m>i, h, \cdots</m> and <m>j, k \cdots</m> the jump from each term to the
+                next is 0 or <m>+1</m>.
+            </p>
+            <p>
+                (b) The cells <m>E_i \times E'_j</m>, <m>E_h \times E'_k</m>, <m>\cdots</m> are
+                mutually incident. According to what has been stated at the beginning of
+                <xref ref="ch5-art-18" text="custom">No. 18</xref>, it follows that the sets
+                <m>E_i, E_h, \cdots</m> and <m>E'_j, \cdots E'_k</m> are separately mutually
+                incident.
+            </p>
+            <p>
+                From (b) follows that <m>A^i A^h \cdots = \sigma^0</m>,
+                <m>B^j B^k \cdots = \sigma^{\prime 0}</m> are respectively cells of <m>K^0</m> and
+                <m>K^{\prime 0}</m>. Therefore the vertices of the cell <m>\sigma</m> of
+                <m>K^0_{p+q}</m> are also vertices of the cell
+                <m>\sigma^0 \times \sigma^{\prime 0}</m> of <m>K^0 \times K^{\prime 0}</m>. Since
+                <m>\sigma^0 \times \sigma^{\prime 0}</m> is convex and polyhedral, it follows that
+                <m>\sigma</m> is on that cell and that every one of its faces is either on that
+                cell or on a unique face of it, since <m>\sigma</m> is a simplex.
+            </p>
+            <p>
+                We have thus shown that every cell of <m>K^0_{p+q}</m> (either a cell such as
+                <m>\sigma</m> or a face of such a cell) is on a unique cell of
+                <m>K^0 \times K^{\prime 0}</m>. Every cell of the latter is then an exact sum of
+                cells of <m>K^0_{p+q}</m> and <m>K^0_{p+q}</m> is a simplicial subdivision not only
+                of <m>K \times K'</m> but likewise of <m>K^0 \times K^{\prime 0}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 20 -->
+        <subsection xml:id="ch5-art-20">
+            <title/>
+            <p>
+                The transverse complex <m>Tv(E_i \times E'_j)</m> is the sum of all cells of
+                <m>K^0_{p+q}</m> such as <m>\sigma</m>, having <m>A^i \times B^j</m> as their first
+                vertex. A given <m>\sigma</m> is on a definite pair
+                <m>\sigma^0 \times \sigma^{\prime 0}</m>, where <m>\sigma^0</m> is a cell of
+                <m>K^0</m> such as above not meeting <m>E_i</m> but having its vertex <m>A^i</m> on
+                it and <m>\sigma^{\prime 0}</m> an analogous cell for <m>E'_j</m> with its vertex
+                <m>B^j</m> on the latter.
+            </p>
+            <p>
+                On the other hand every cell of <m>K^0_{p+q}</m> with <m>A^i \times B^j</m> as its
+                first vertex is a <m>\sigma</m> or a face of a <m>\sigma</m>. In particular, every
+                cell of <m>K^0_{p+q}</m> on <m>\sigma^0 \times \sigma^{\prime 0}</m> with
+                <m>A^i \times B^j</m> as a vertex (then necessarily its first vertex) is of that
+                nature. Therefore the sum of all cells of <m>K^0_{p+q}</m> with
+                <m>A^i \times B^j</m> as their first vertex, or <m>Tv(E_i \times E'_j)</m>, is a
+                subdivision of the sum of all cells <m>\sigma^0 \times \sigma^{\prime 0}</m> of the
+                nature considered.
+            </p>
+            <p>
+                Now <m>Tv(E_i)</m> is the sum of the cells <m>\sigma^0</m>, and similarly for
+                <m>E'_j</m> and the cells <m>\sigma^{\prime 0}</m>. Hence finally
+            </p>
+            <!-- page 236 (PDF 252) -->
+            <!-- Original: Theorem, page 236 -->
+            <theorem xml:id="ch5-thm-20">
+                <statement>
+                    <p>
+                        The transverse complex of <m>E_i \times E'_j</m> is a subdivision of the
+                        product of the transverse complexes of <m>E_i</m> and <m>E'_j</m>.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 21 -->
+        <subsection xml:id="ch5-art-21">
+            <title/>
+            <p>
+                <!-- As printed (PDF 252): "subcomplexes of K x K'". -->
+                Let again <m>L</m>, <m>L'</m> be subcomplexes of <m>K \times K'</m>. Since
+                <m>Lk</m> is the boundary of <m>Tv</m>, the preceding theorem, together with those
+                of Nos. <xref ref="ch5-art-15" text="custom">15</xref>,
+                <xref ref="ch5-art-16" text="custom">16</xref>,
+                <xref ref="ch5-art-17" text="custom">17</xref> and the definitions of manifold and
+                regular and semi-regular cells
+                (<xref ref="ch3-art-5" text="custom">Ch. III, No. 5</xref>), enables us to prove by
+                simultaneous recurrence:
+            </p>
+            <!-- Original: Theorem I., page 236 -->
+            <theorem xml:id="ch5-thm-21-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        The product of two (absolute or orientable) manifolds is a manifold
+                        (absolute or orientable). If the boundaries <m>L</m>, <m>L'</m> of the
+                        factors are regular so is the boundary <m>\mathcal{A}</m> of the product.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: Theorem II., page 236 -->
+            <theorem xml:id="ch5-thm-21-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        The product of two regular cells is regular; the product of a regular by a
+                        semi-regular cell, or of two semi-regular cells, is semi-regular.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: article 22 -->
+        <subsection xml:id="ch5-art-22">
+            <title>Application to products of spheres</title>
+            <p>
+                Let <m>H_p</m>, <m>H'_q</m> be two spheres which are manifolds. The product
+                <m>H \times H'</m> is an <m>M_{p+q}</m>. It has no torsion coefficients since the
+                factors have none. Therefore the products of the cycles of the minimum bases for
+                <m>H</m> and <m>H'</m>, whose dimension is <m>k</m>, constitute a minimum base for
+                the <m>k</m>-cycles of <m>H \times H'</m>, as regards both <m>\sim</m> and
+                <m>\approx</m>. We have two possibilities: (a) <m>p \neq q</m>. Then there are
+                cycles <m>\not\sim 0</m> for the dimensions <m>0</m>, <m>p</m>, <m>q</m> and
+                <m>p + q</m>. The corresponding bases are <m>A \times A'</m>;
+                <m>H \times A'</m>; <m>A \times H'</m>; <m>H \times H'</m>; where <m>A</m>,
+                <m>A'</m> are points of <m>H</m>, <m>H'</m>. The Betti numbers are
+                <!-- As printed (PDF 252): "k = 1, p, q, p + q" (the text above names the dimensions 0, p, q, p + q). -->
+                <md>
+                    <mrow>R_k(H \times H') = \begin{cases} 1 \text{ for } k = 1, p, q, p + q,\\ 0 \text{ otherwise,} \end{cases}</mrow>
+                </md>
+                and there are no torsion coefficients. (b) <m>p = q</m>. Then <m>H \times A'</m>,
+                <m>A \times H'</m> are two independent <m>p</m>-cycles and the homology characters
+                are as before except that <m>R_p(H \times H') = 2</m>.
+            </p>
+            <p>
+                The same scheme can be extended to a product of several spheres. The most
+                interesting is
+                <md>
+                    <mrow>M_p = H^1_1 \times H^2_1 \times \cdots \times H^p_1,</mrow>
+                </md>
+                a product of <m>p</m> circumferences. Here again there are no torsion coefficients.
+                The bases are obtained by inserting
+                <!-- page 237 (PDF 253) -->
+                vertices in place of the <m>H</m>'s in all possible ways in the symbol for
+                <m>M_p</m>. It follows that
+                <md>
+                    <mrow>R_k(M_p) = \binom{p}{k}.</mrow>
+                </md>
+                <m>M_p</m> is called a <em><m>p</m>-ring</em>. The two-ring is the well known
+                anchor ring. The <m>2p</m>-ring plays a fundamental role in investigations on
+                multiply periodic functions and their applications to algebraic geometry. See in
+                this regard the last chapter of our Borel series monograph
+                <xref ref="bibliography-lefschetz-5" text="custom">[5]</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: article 23 -->
+        <subsection xml:id="ch5-art-23">
+            <title/>
+            <p>
+                Returning to our general product of two manifolds, let <m>E_i</m>, <m>E'_j</m> be
+                two cells of the same manifolds <m>K - L</m>, <m>K' - L'</m> that we have
+                considered so far. Their transverse complexes are <m>E^*_{p-i}</m>,
+                <m>E^{\prime *}_{q-j}</m>, where the starred cells are the duals of the given
+                cells. Their product <m>E^*_{p-i} \times E^{\prime *}_{q-j}</m> is the transverse
+                complex of <m>E_i \times E'_j</m>, i. e. its dual cell. This proves the
+            </p>
+            <!-- Original: Theorem, page 237 -->
+            <theorem xml:id="ch5-thm-23">
+                <statement>
+                    <p>
+                        The product of the duals of two regular cells is the dual of their product.
+                        The dual complex of <m>K \times K' - \mathcal{A}</m> is the product of those
+                        of <m>K - L</m> and <m>K' - L'</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Regarding the orientation of the dual cell and with notations as in
+                <xref ref="ch5-art-14" text="custom">No. 14</xref> let <m>E_i</m>,
+                <m>E^*_{p-i}</m>, <m>E'_j</m>, <m>E^{\prime *}_{q-j}</m> have for indicatrices
+                <m>\eta A^0 \cdots A^i</m>, <m>\eta' A^i \cdots A^p</m>,
+                <m>\xi B^0 \cdots B^j</m>, <m>\xi' B^j \cdots B^q</m>. In view of our conventions
+                for orienting dual cells (<xref ref="ch3-art-24" text="custom">Ch. III, No.
+                24</xref>), the indicatrices of <m>K - L</m> and <m>K' - L'</m> at the points
+                <m>A^i</m>, <m>B^j</m> are <m>\eta \eta' A^0 \cdots A^p</m>,
+                <m>\xi \xi' B^0 \cdots B^q</m>. Hence that of <m>K \times K' - \mathcal{A}</m> at
+                <m>A^i \times B^j</m> is
+                <md>
+                    <mrow>(-1)^{i+j} \xi \xi' \eta \eta' A^i \times B^j A^0 \times B^j \cdots A^{i-1} \times B^j A^{i+1} \times B^j</mrow>
+                    <mrow>\cdots A^p \times B^j A^i \times B^0 \cdots A^i \times B^{j-1} A^i \times B^{j+1} \cdots A^i \times B^q.</mrow>
+                </md>
+                For the product cells, on the other hand, they are
+                <md>
+                    <mrow>E_i \times E'_j:</mrow>
+                    <mrow>(-1)^{i+j} \xi \eta A^i \times B^j A^0 \times B^j \cdots A^{i-1} \times B^j A^i \times B^0 \cdots A^i \times B^{j-1},</mrow>
+                    <mrow>E^*_{p-i} \times E^{\prime *}_{q-j}:</mrow>
+                    <mrow>\xi' \eta' A^i \times B^j A^{i+1} \times B^j \cdots A^p \times B^j A^i \times B^{j+1} \cdots A^i \times B^q.</mrow>
+                </md>
+                Comparing the two with that of <m>K \times K' - \mathcal{A}</m> at
+                <m>A^i \times B^j</m> we find, in view of the convention for orienting dual cells,
+                that the <em>oriented dual</em> of <m>E_i \times E'_j</m> is
+                <m>(-1)^{(p-i)j} E^*_{p-i} \times E^{\prime *}_{q-j}</m>.
+            </p>
+        </subsection>
+
+        <!-- page 238 (PDF 254) -->
+        <!-- Original: article 24 -->
+        <subsection xml:id="ch5-art-24">
+            <title/>
+            <p>
+                The preceding result is susceptible of another interpretation. For the Kronecker
+                index of a cell and its transverse being <m>+1</m>, we have
+                <!-- Original: (17), two lines with one label -->
+                <md xml:id="ch5-eq-17" number="yes">
+                    \begin{aligned} (E_i \times E'_j \cdot (-1)^{(p-i)j} E^*_{p-i} \times E^{\prime *}_{q-j}) \amp = +1,\\ (E_i \times E'_j \cdot E^*_{p-i} \times E^{\prime *}_{q-j}) \amp = (-1)^{(p-i)j}. \end{aligned}
+                </md>
+                If we denote the cells by <m>E^m_i</m>, <m>E^{\prime \mu}_j</m> and their duals by
+                <m>E^{*m}_{p-i}</m>, <m>E^{\prime * \mu}_{q-j}</m>, we find that unless both
+                <m>m = n</m> and <m>\mu = \nu</m>, <m>E^m_i \times E^{\prime \mu}_j</m> and
+                <m>E^{*n}_{p-i} \times E^{\prime * \nu}_{q-j}</m> do not meet, hence their index is
+                zero. Therefore
+                <!-- As printed (PDF 254): E'_j without the superscript mu. -->
+                <md>
+                    <mrow>(E^m_i \times E'_j \cdot E^{*n}_{p-i} \times E^{\prime * \nu}_{q-j}) = (-1)^{(p-i)j} \delta_{mn} \delta_{\mu\nu}.</mrow>
+                </md>
+                We have then
+                <!-- Original: (18) -->
+                <md xml:id="ch5-eq-18" number="yes">
+                    (E^m_i \times E^{\prime \mu}_j \cdot E^{*n}_{p-i} \times E^{\prime * \nu}_{q-j}) = (-1)^{(p-i)j} (E^m_i \cdot E^{*n}_{p-i}) (E^{\prime \mu}_j \cdot E^{\prime * \nu}_{q-j}).
+                </md>
+                From this follows that if <m>C_i</m>, <m>C'_j</m>, <m>C^*_{p-i}</m>,
+                <m>C^{\prime *}_{q-j}</m> are subchains of <m>K - L</m>, <m>K' - L'</m> and of the
+                associated duals, we have the important relation
+                <!-- Original: (19) -->
+                <md xml:id="ch5-eq-19" number="yes">
+                    (C_i \times C'_j \cdot C^*_{p-i} \times C^{\prime *}_{q-j}) = (-1)^{(p-i)j} (C_i \cdot C^*_{p-i}) (C'_j \cdot C^{\prime *}_{q-j}).
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 25 -->
+        <subsection xml:id="ch5-art-25">
+            <title/>
+            <p>
+                The extension to intersections of arbitrary cells and chains offers no difficulty.
+                Since pairs of dual cells always intersect in cells, we have
+                <!-- Original: (20) -->
+                <md xml:id="ch5-eq-20" number="yes">
+                    E_i \times E'_j \cdot E^*_k \times E^{\prime *}_l = (-1)^{(p-i)(q-l)} E_i \cdot E^*_k \times E'_j \cdot E^{\prime *}_l,
+                </md>
+                the power of <m>(-1)</m> on the right being determined by the same considerations
+                of indicatrices as before. From this follows
+                <!-- Original: (21) -->
+                <md xml:id="ch5-eq-21" number="yes">
+                    C_i \times C'_j \cdot C^*_k \times C^{\prime *}_l = (-1)^{(p-i)(q-l)} C_i \cdot C^*_k \times C'_j \cdot C^{\prime *}_l.
+                </md>
+            </p>
+            <p>
+                Suppose now that we consider <em>arbitrary</em> chains on <m>K</m> and <m>K'</m>.
+                If <m>N</m>, <m>N'</m> are neighborhoods of <m>L</m>, <m>L'</m> on their
+                respective complexes, <m>\mathfrak{N} = N \times K' + K \times N'</m> is a
+                neighborhood of <m>\mathcal{A}</m> on <m>K \times K'</m>. Moreover if <m>N</m>,
+                <m>N'</m> are the <m>K</m>- and <m>K'</m>-neighborhoods, <m>\mathfrak{N}</m> is
+                likewise the <m>K \times K'</m> neighborhood. Using these facts
+                <!-- page 239 (PDF 255) -->
+                we find readily that when the chains <m>C_i</m>, <m>C_k</m> on <m>K</m> are so
+                disposed (in accordance with <xref ref="ch4-sec-3" text="custom">Ch. IV, §
+                3</xref>) as to yield an intersection cycle mod <m>L</m>, and similarly for
+                <m>C'_j</m>, <m>C'_l</m>, mod <m>L'</m> on <m>K'</m>, then the same holds for
+                <m>C_i \times C'_j</m> and <m>C_k \times C'_l</m> on <m>K \times K'</m> mod
+                <m>\mathcal{A}</m>. Similarly for the Kronecker index. From this follows that under
+                the circumstances just stated, <xref ref="ch5-eq-19" text="custom">(19)</xref> holds
+                whatever the chains, while <xref ref="ch5-eq-20" text="custom">(20)</xref> yields
+                <!-- Original: (22) -->
+                <md xml:id="ch5-eq-22" number="yes">
+                    C_i \times C'_j \cdot C_k \times C'_l \sim (-1)^{(p-i)(q-l)} C_i \cdot C_k \times C'_j \cdot C'_l \quad \bmod \mathcal{A}.
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: article 26 -->
+        <subsection xml:id="ch5-art-26">
+            <title>Application</title>
+            <p>
+                For the purpose of this application the factor complexes may be replaced by any
+                subdivisions and we may therefore assume that they are both simplicial.
+            </p>
+            <p>
+                Let <m>L</m>, <m>L^1</m>, <m>L^2</m>, <m>N</m>, <m>N^1</m>, <m>\mathfrak{F}</m>
+                have the same significance for <m>K</m> as in Ch. III, Nos.
+                <xref ref="ch3-art-29" text="custom">29</xref>,
+                <xref ref="ch3-art-30" text="custom">30</xref>. Let <m>N^2</m> be the
+                <m>K</m>-neigborhood of <m>\mathfrak{F}</m>. Assuming as we may that <m>N</m> and
+                <m>N^1</m> are normal, it is a simple matter to show that <m>N^2</m> is likewise
+                normal. Denote the configurations analogous to <m>L</m>, <m>L^1</m>,
+                <m>\cdots</m>, for <m>K'</m> by accents: <m>L'</m>, <m>L^{\prime 1}</m>,
+                <m>\cdots</m>. Then from <xref ref="ch5-eq-2" text="custom">(2)</xref> and
+                <xref ref="ch5-eq-5" text="custom">(5)</xref> follows that if we set
+                <md>
+                    <mrow>\mathcal{A}^1 \amp = K \times L^{\prime 1} + L^1 \times K',</mrow>
+                    <mrow>\mathcal{A}^2 \amp = (K - L^1) \times L^{\prime 2} + L^2 \times (K' - L^{\prime 1})</mrow>
+                </md>
+                the <m>\mathcal{A}</m>'s behave as regards <m>K \times K'</m> like the <m>L</m>'s as
+                regards <m>K</m>.
+            </p>
+            <p>
+                Let <m>a^i_\mu</m>, <m>b^i_{p-\mu}</m> be associated canonical bases of
+                <m>K - L^2 \bmod L^1</m> and <m>K - L^1 \bmod L^2</m>, relatively to homologies
+                <m>\approx</m>, or bases such that
+                <!-- Original: (23) -->
+                <md xml:id="ch5-eq-23" number="yes">
+                    (a^i \cdot b^j) = \delta_{ij}.
+                </md>
+                We denote the elements of <m>K'</m> corresponding to <m>a^i</m>, <m>b^i</m> by
+                <m>b^{\prime i}</m>, <m>a^{\prime i}</m>, the reverse order being particularly
+                advantageous for the applications in the next chapter, and again
+                <!-- Original: (24) -->
+                <md xml:id="ch5-eq-24" number="yes">
+                    (a^{\prime i} \cdot b^{\prime j}) = \delta_{ij}.
+                </md>
+                The number of cycles in each base of the first pair is
+                <m>R_\mu(K - L^2; L^1)</m>, in each of the second pair
+                <m>R_{q-\mu}(K' - L^{\prime 1}; L^{\prime 2})</m>.
+            </p>
+            <!-- page 240 (PDF 256) -->
+            <p>
+                We now introduce two new subcomplexes of <m>K</m>:
+                <md>
+                    <mrow>K^1 = K - N^2, \qquad K^2 = K - N^1</mrow>
+                </md>
+                and analogously, <m>K^{\prime 1}</m>, <m>K^{\prime 2}</m> for <m>K'</m>. The
+                complexes <m>K^2</m>, <m>K^{\prime 2}</m> are the same as the <m>\mathfrak{K}</m>
+                of <xref ref="ch3-art-30" text="custom">Ch. III, No. 30</xref>. From what has been
+                stated there and due essentially to the sliding properties of our neighborhoods,
+                the sets <m>a</m> play exactly the same part for <m>K^1</m> mod <m>L^1</m> as for
+                <m>K - L^2</m> mod <m>L^1</m> and likewise for the sets <m>b'</m> on <m>K'</m>. A
+                similar remark applies to the sets <m>b</m>, <m>a'</m> with the indices 1, 2
+                interchanged and <m>\mathfrak{F}</m>, <m>\mathfrak{F}'</m> in place of
+                <!-- PDF 256: the mark after the first Fraktur F is a broken comma. -->
+                <m>L^1</m>, <m>L^{\prime 1}</m>. Thus the sets <m>a</m>, <m>a'</m>, <m>b</m>,
+                <m>b'</m> are maximal independent sets for the complexes <m>K^1</m>,
+                <m>K^{\prime 2}</m>, <m>K^2</m>, <m>K^{\prime 1}</m> mod <m>L^1</m>,
+                <m>\mathfrak{F}'</m>, <m>\mathfrak{F}</m>, <m>L^{\prime 1}</m>, respectively. This
+                is the one fact that we need to retain for the present.
+            </p>
+        </subsection>
+
+        <!-- Original: article 27 -->
+        <subsection xml:id="ch5-art-27">
+            <title/>
+            <p>
+                Let us examine now the analogous situation as regards the <m>\mathcal{A}</m>'s and
+                <m>K \times K'</m>. We denote the associated <m>N, \cdots, K^1, \cdots</m> by
+                <m>\mathfrak{N}, \cdots, \mathfrak{K}^1, \cdots</m>. It is a simple matter to show
+                that
+                <!-- Original: (25) -->
+                <md xml:id="ch5-eq-25" number="yes">
+                    \mathfrak{K}^1 = K^1 \times K^{\prime 1}, \qquad \mathfrak{K}^2 = K^2 \times K^{\prime 2}.
+                </md>
+            </p>
+            <p>
+                Since <m>N</m> and <m>N^1</m> are normal neighborhoods of <m>L</m>, <m>L^1</m>, any
+                cell, say of <m>K - L</m> with vertices on <m>L</m>, is of the form
+                <m>\sigma \sigma^*</m> where <m>\sigma</m> is a cell of <m>L</m>, <m>\sigma^*</m> a
+                cell of the boundary of <m>N</m>, and in particular <m>\sigma^* \neq 0</m>. Any
+                point <m>P</m> of <m>\sigma \sigma^*</m> has then a unique projection <m>Q</m> on
+                <m>\sigma^*</m>, the end-point of the usual projecting segment. We will call
+                <m>Q</m> the projection of <m>P</m> on <m>K - L</m>. If <m>P \not\subset N</m>, we
+                will consider it as its own projection. Thus every point <m>P</m> of <m>K - L</m>
+                has a unique projection <m>Q</m> on <m>K - N</m> which is on the closure of the
+                cell of <m>K - L</m> that carries <m>P</m>. A similar situation exists on
+                <m>K'</m>, the projection of the point <m>P'</m> of <m>K' - L'</m> on
+                <m>K' - N'</m> being designated by <m>Q'</m>.
+            </p>
+            <p>
+                Given any point <m>P \times P'</m> of <m>K \times K' - \mathcal{A}</m>, we now
+                define <m>Q \times Q'</m> as its projection on <m>K \times K' - \mathfrak{N}</m>.
+                If <m>P \times P' \subset \mathfrak{N} - \mathcal{A}</m>, either
+                <m>P \neq P'</m> or <m>Q \neq Q'</m>, hence <m>P \times P' \neq Q \times Q'</m>. As
+                there exists a closed cell of <m>K \times K'</m> carrying both points, there
+                <!-- page 241 (PDF 257) -->
+                is a unique segment joining them. These segments projecting the points of
+                <m>\mathfrak{N} - \mathcal{A}</m> onto points of the boundary of
+                <m>\mathfrak{N}</m>, play the same part as the usual segments associated with
+                normal simplicial neighborhoods. They enable us to apply to the product complexes
+                and the <m>\mathcal{A}</m>'s the same treatment as to the factors and the
+                <m>L</m>'s. Therefore a maximal independent set for the <m>k</m>-cycles of
+                <m>\mathfrak{K}^1</m> mod <m>\mathcal{A}^1</m> coincides with such a set for the
+                <m>k</m>-cycles of <m>K \times K' - \mathcal{A}^2</m> mod <m>\mathcal{A}^1</m>,
+                and similarly with the indices 1, 2, interchanged.
+            </p>
+        </subsection>
+
+        <!-- Original: article 28 -->
+        <subsection xml:id="ch5-art-28">
+            <title/>
+            <p>
+                A first consequence of what has just been said together with
+                <xref ref="ch5-eq-25" text="custom">(25)</xref> and the theorem of
+                <xref ref="ch5-art-11" text="custom">No. 11</xref>, is that the cycles
+                <m>a^i_\mu \times b^{\prime j}_{k-\mu}</m>, <m>\mu = 0, 1, 2, \cdots, k</m>,
+                constitute a maximal independent set for <m>K \times K' - \mathcal{A}^2</m> mod
+                <m>\mathcal{A}^1</m>, and <m>b^i_\mu \times a^{\prime j}_{k-\mu}</m> for those of
+                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m>. Hence, incidentally,
+                this extension of <xref ref="ch5-eq-12" text="custom">(12)</xref>:
+                <!-- Original: (26), two lines with one label -->
+                <md xml:id="ch5-eq-26" number="yes">
+                    \begin{aligned} \amp R_k(K \times K' - \mathcal{A}^2; \mathcal{A}^1)\\ \amp \quad = \sum_{\mu=0}^{k} R_\mu(K - L^2; L^1) R_{k-\mu}(K' - L^{\prime 2}; L^{\prime 1}), \end{aligned}
+                </md>
+                and similarly with the indices 1, 2, interchanged. <em>Since the manifold
+                conditions were not utilized in establishing
+                <xref ref="ch5-eq-26" text="custom">(26)</xref>, it holds whatever the complexes
+                involved.</em>
+            </p>
+            <p>
+                Let us now assume, however, that <m>K - L</m> and <m>K' - L'</m> are manifolds.
+                Then <xref ref="ch5-eq-23" text="custom">(23)</xref> and
+                <xref ref="ch5-eq-24" text="custom">(24)</xref> hold, and from
+                <xref ref="ch5-eq-19" text="custom">(19)</xref> follows
+                <!-- Original: (27) -->
+                <md xml:id="ch5-eq-27" number="yes">
+                    (a^i_\mu \times b^{\prime j}_{k-\mu} \cdot b^h_{p-\mu} \times a^{\prime l}_{q-k+\mu}) = (-1)^{(r+1-\mu)(k-\mu)} \delta_{ih} \delta_{jl}.
+                </md>
+                On the other hand,
+                <!-- Original: (28), two lines with one label -->
+                <md xml:id="ch5-eq-28" number="yes">
+                    \begin{aligned} \amp (a^i_\mu \times b^{\prime j}_{k-\mu} \cdot b^h_{p-\nu} \times a^{\prime l}_{q-k+\nu})\\ \amp \quad = \pm (a^i_\mu \cdot b^h_{p-\nu}) (b^{\prime j}_{k-\mu} \cdot a^{\prime l}_{q-k+\nu}) = 0 \end{aligned}
+                </md>
+                for <m>\mu \neq \nu</m>. For let, say, <m>\mu \lt \nu</m>. Approximate
+                <m>a^i_\mu</m> by a subdivision of <m>K</m> whose mesh is suitably fine and
+                <m>b^h_{p-\nu}</m> by the dual of that subdivision mod <m>L</m>. The two
+                approximations do not meet since <m>\mu + p - \nu - p \lt 0</m>. Hence their index,
+                which is by definition that of <m>a^i \cdot b^h</m>, is zero. When
+                <m>\mu \gt \nu</m>, <m>(b^{\prime j} \cdot a^{\prime l}) = 0</m>. Hence in any case
+                <!-- Original: (29) -->
+                <md xml:id="ch5-eq-29" number="yes">
+                    (a^i_\mu \times b^{\prime j}_{k-\mu} \cdot b^h_{p-\nu} \times a^{\prime l}_{q-k+\nu}) = 0 \quad \text{for } \mu \neq \nu.
+                </md>
+            </p>
+            <!-- page 242 (PDF 258) -->
+            <p>
+                Comparing <xref ref="ch5-eq-27" text="custom">(27)</xref> and
+                <xref ref="ch5-eq-29" text="custom">(29)</xref> we see that the two associated
+                bases for the <m>k</m>-cycles of <m>K \times K' - \mathcal{A}^2</m> mod
+                <m>\mathcal{A}^1</m> and the <m>(p + q - k)</m>-cycles of
+                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m>
+                <!-- As printed (PDF 258): the exponent is (r - mu)(k - mu), against (r + 1 - mu)(k - mu) in (27). -->
+                <md>
+                    <mrow>(-1)^{(r-\mu)(k-\mu)} a^i_\mu \times b^{\prime j}_{k-\mu}; \quad b^h_{p-\nu} \times a^{\prime l}_{q-k+\nu}; \quad (\mu, \nu = 0, 1, 2, \cdots, k)</mrow>
+                </md>
+                fulfill all conditions for associated canonical bases. This gives therefore a very
+                simple rule for obtaining the canonical bases on <m>K \times K'</m> when those on
+                the factor complexes are known: <em>Except for the signs, the <m>k</m>-cycles have
+                a canonical base consisting of all products of pairs of cycles of the related
+                canonical bases on <m>K</m>, <m>K'</m> whose dimension <m>\leq k</m>.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: article 29 -->
+        <subsection xml:id="ch5-art-29">
+            <title>Important special cases</title>
+            <p>
+                For special choices of the complexes <m>L^i</m>, <m>L^{\prime i}</m> we have
+                several noteworthy special cases.
+            </p>
+            <p>
+                I. <m>L^1 = L^{\prime 2} = 0</m>. Then <m>L^2 = L</m>, <m>L^{\prime 1} = L'</m> and
+                the manifolds are <m>K - L</m>, <m>K' - L'</m>. We have this time
+                <md>
+                    <mrow>\mathcal{A} \amp = K \times L' + L \times K'; \qquad \mathcal{A}^1 = K \times L';</mrow>
+                    <mrow>\mathcal{A}^2 \amp = K \times K' - \mathcal{A}^1 = L \times (K' - L').</mrow>
+                </md>
+                For the cycles of <m>K \times K' - \mathcal{A}^2</m> mod <m>\mathcal{A}^1</m> and
+                <m>\approx</m>, we have minimum bases consisting of cycles of type
+                <md>
+                    <mrow>(\text{absolute cycle of } K - L) \times (\text{cycle of } K' \bmod L'),</mrow>
+                </md>
+                while for the cycles of <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m>,
+                they will be cycles of type
+                <md>
+                    <mrow>(\text{cycle of } K \bmod L) \times (\text{absolute cycle of } K' - L').</mrow>
+                </md>
+                The derivation of the canonical bases is exactly as before. If we denote by
+                <m>a</m>, <m>a'</m> the absolute cycles, and by <m>b</m>, <m>b'</m> the relative
+                cycles, the situation is formally as in
+                <xref ref="ch5-art-28" text="custom">No. 28</xref>.
+            </p>
+            <p>
+                II. <m>L^2 = L^{\prime 1} = 0</m>. This is essentially as I with the parts of
+                <m>K</m> and <m>K'</m> interchanged throughout.
+            </p>
+            <p>
+                III. <m>L^2 = L^{\prime 2} = 0</m>, <m>L^1 = L</m>, <m>L^{\prime 1} = L'</m>,
+                <m>\mathcal{A} = K \times L' + L \times K'</m>. Then <m>a \times b'</m> is a cycle
+                mod <m>\mathcal{A}</m>, and <m>b \times a'</m> an absolute cycle of
+                <m>K \times K' - \mathcal{A}</m>.
+            </p>
+            <p>
+                IV. <m>L = L' = \mathcal{A} = 0</m>. Both manifolds are absolute, and so are all
+                cycles.
+            </p>
+        </subsection>
+
+        <!-- page 243 (PDF 259) -->
+        <!-- Original: article 30 -->
+        <subsection xml:id="ch5-art-30">
+            <title/>
+            <p>
+                It is possible to solve an important intersection problem for <m>K \times K'</m>.
+                Let <m>\Gamma^1_k</m>, <m>\Gamma^2_{r-k}</m>, <m>r = p + q</m>, be of the two
+                respective types <m>a \times b'</m>, <m>b \times a'</m>. Let this time
+                <m>a^i_\mu, \cdots</m>, be merely minimal bases for <m>\approx</m>, and not
+                necessarily canonical. We assume that we know the indices
+                <md>
+                    <mrow>\alpha^\mu_{ij} = (a^i_\mu \cdot b^j_{p-\mu}), \qquad \beta^\mu_{ij} = (a^{\prime i}_\mu \cdot b^{\prime j}_{q-\mu}).</mrow>
+                </md>
+                The problem is to express <m>(\Gamma^1_k \cdot \Gamma^2_{r-k})</m> in terms of the
+                coefficients in
+                <md>
+                    <mrow>\Gamma^1_k \amp \approx \sum \varepsilon^\mu_{ij} a^i_\mu \times b^{\prime j}_{k-\mu},</mrow>
+                    <mrow>\Gamma^2_{r-k} \amp \approx \sum \eta^{p-\nu}_{hl} b^h_{p-\nu} \times a^{\prime l}_{q-k+\nu}.</mrow>
+                </md>
+                We have at once
+                <md>
+                    <mrow>(\Gamma^1_k \cdot \Gamma^2_{r-k}) = \sum (-1)^{(r-\mu+1)(k-\mu)} \varepsilon^\mu_{ij} \eta^{p-\mu}_{hl} \alpha^\mu_{ih} \beta^{q-k+\mu}_{lj},</mrow>
+                </md>
+                or in the matrix notation,
+                <!-- Original: (30), two lines with one label -->
+                <md xml:id="ch5-eq-30" number="yes">
+                    \begin{aligned} \amp (\Gamma^1_k \cdot \Gamma^2_{r-k})\\ \amp \quad = \sum (-1)^{(r-\mu+1)(k-\mu)} \mathit{trace}\, \boldsymbol{\eta}^{p-\mu} \boldsymbol{\beta}^{q-k+\mu} (\boldsymbol{\varepsilon}^\mu)' \boldsymbol{\alpha}^\mu. \end{aligned}
+                </md>
+                When the bases are canonical <m>\boldsymbol{\alpha}^\mu = 1</m>,
+                <m>\boldsymbol{\beta}^\mu = 1</m>, and we have the simpler relation
+                <!-- Original: (31) -->
+                <md xml:id="ch5-eq-31" number="yes">
+                    (\Gamma^1_k \cdot \Gamma^2_{r-k}) = \sum (-1)^{(r-\mu+1)(k-\mu)} \mathit{trace}\, \boldsymbol{\eta}^{p-\mu} (\boldsymbol{\varepsilon}^\mu)'.
+                </md>
+                The relations <xref ref="ch5-eq-30" text="custom">(30)</xref> or
+                <xref ref="ch5-eq-31" text="custom">(31)</xref> solve the problem proposed.
+            </p>
+            <p>
+                Despite the simpler formula <xref ref="ch5-eq-31" text="custom">(31)</xref> it is on
+                the whole preferable to take arbitrary bases and use
+                <xref ref="ch5-eq-30" text="custom">(30)</xref>. In the case of absolute manifolds
+                that is a positive advantage since it enables us to take a unique set for each
+                dimension and not two concurrent sets as necessitated by the conditions for
+                canonical sets.
+            </p>
+            <p>
+                The problem just treated is of fundamental importance in the next chapter.
+            </p>
+        </subsection>
+    </section>
 </chapter>
