@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Solomon Lefschetz, Topology, New York, American Mathematical Society, 1930. -->
+<!-- Catalog record: books/lefschetz-topology-1930.yml.  Scan: hathitrust uc1.b4319248. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-lefschetz-topology-1930">
+        <title>Topology</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Solomon Lefschetz</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages iii-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction, printed pages 1-6 -->
+        <xi:include href="entries/introduction.ptx"/>
+        <!-- Original: I. Elementary combinatorial theory of complexes, printed pages 7-71 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Topological invariance of the homology characters. Generalized complexes, printed pages 72-114 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Manifolds and their duality theorems, printed pages 115-160 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Intersections of chains on a manifold, printed pages 161-219 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Product complexes, printed pages 220-243 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Transformations of manifolds, their coincidences and fixed points, printed pages 244-290 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Infinite complexes and their applications, printed pages 291-360 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Applications to analytical and algebraic varieties, printed pages 361-392 -->
+        <xi:include href="entries/ch8.ptx"/>
+
+        <backmatter>
+            <!-- Original: Bibliography, printed pages 393-407 -->
+            <xi:include href="entries/bibliography.ptx"/>
+            <!-- Original: Index, printed pages 408-410 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
