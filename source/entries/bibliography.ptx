@@ -34,7 +34,7 @@
             <!-- A reader's pencil marks in the margin beside items 20 and 23 are not transcribed. -->
             <li xml:id="bibliography-alexander-20">Topological invariants of knots and links. <pubtitle>Trans. Am. M. S.</pubtitle> 30 (1928). 275<ndash/>306.</li>
             <li xml:id="bibliography-alexander-21">The combinatorial theory of complexes. <pubtitle>Annals of Math.</pubtitle> (2) 31 (1930), 294<ndash/>322.</li>
-            <li xml:id="bibliography-alexander-22">(With Veblen) Manifolds of <m>n</m> dimensions. <pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 163<ndash/>178.</li>
+            <li xml:id="bibliography-alexander-22">(With Veblen) Manifolds of <m>n</m> dimensions. <url href="https://porism-library.org/annals-of-mathematics-1912-v14/veblen-1913.html" visual=""><pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 163<ndash/>178</url>.</li>
             <li xml:id="bibliography-alexander-23">(With Briggs, G. B.) On types of knotted curves. <pubtitle>Annals of Math.</pubtitle> (2) 28 (1927), 562<ndash/>586.</li>
         </ol>
     </p>
@@ -147,7 +147,7 @@
             767<ndash/>777; 14 (1911), 300<ndash/>310; 15 (1912), 352<ndash/>360; 22 (1920), 811<ndash/>814; 23 (1920), 232<ndash/>234.</li>
             <li xml:id="bibliography-brouwer-3">Die Theorie der endlichen kontinuierlichen Gruppen unabhängig von den Axiomen von Lie. <pubtitle>Math. Ann.</pubtitle> 67 (1909), 246<ndash/>267.</li>
             <li xml:id="bibliography-brouwer-4">Zur Analysis Situs. <pubtitle>Math. Ann.</pubtitle> 68 (1910), 422<ndash/>434.</li>
-            <li xml:id="bibliography-brouwer-5">Beweis des Jordanschen Kurvensatzes. <pubtitle>Math. Ann.</pubtitle> 69 (1910), 169<ndash/>175.</li>
+            <li xml:id="bibliography-brouwer-5">Beweis des Jordanschen Kurvensatzes. <url href="https://porism-library.org/mathematische-annalen-1910-v69/brouwer-1910.html" visual=""><pubtitle>Math. Ann.</pubtitle> 69 (1910), 169<ndash/>175</url>.</li>
             <li xml:id="bibliography-brouwer-6">Beweis der Invarianz der Dimensionszahl. <pubtitle>Math. Ann.</pubtitle> 70 (1911), 161<ndash/>165.</li>
             <li xml:id="bibliography-brouwer-7">Über Abbildungen von Mannigfaltigkeiten. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 97<ndash/>115.</li>
             <li xml:id="bibliography-brouwer-8">Beweis der Invarianz des <m>n</m>-dimensionalen Gebiets. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 305<ndash/>313.</li>
@@ -228,7 +228,7 @@
     <p xml:id="bibliography-dehn">
         Dehn, M.
         <ol>
-            <li xml:id="bibliography-dehn-1">Über die Topologie des drei-dimensionalen Raumes. <pubtitle>Math. Ann.</pubtitle> 69 (1910), 137<ndash/>168.</li>
+            <li xml:id="bibliography-dehn-1">Über die Topologie des drei-dimensionalen Raumes. <url href="https://porism-library.org/mathematische-annalen-1910-v69/dehn-1910.html" visual=""><pubtitle>Math. Ann.</pubtitle> 69 (1910), 137<ndash/>168</url>.</li>
             <li xml:id="bibliography-dehn-2">Über unendliche diskontinuierliche Gruppen. <pubtitle>Math. Ann.</pubtitle> 71 (1911). 116<ndash/>144.</li>
             <li xml:id="bibliography-dehn-3">Transformationen der Kurven auf zweiseitigen Flächen. <pubtitle>Math. Ann.</pubtitle> 71 (1912), 413<ndash/>421.</li>
             <li xml:id="bibliography-dehn-4">Die beiden Kleeblattschlingen. <pubtitle>Math. Ann.</pubtitle> 75 (1914), 402<ndash/>413.</li>
@@ -310,7 +310,7 @@
     <p xml:id="bibliography-hausdorff">
         Hausdorff, F.
         <ol>
-            <li xml:id="bibliography-hausdorff-1"><pubtitle>Grundzüge der Mengenlehre</pubtitle>. First edition, Leipzig (1914), Veit und Co. Second edition, Leipzig (1927), Walter de Gruyter.</li>
+            <li xml:id="bibliography-hausdorff-1"><url href="https://porism-library.org/hausdorff-grundzuge-mengenlehre-1914/" visual=""><pubtitle>Grundzüge der Mengenlehre</pubtitle></url>. First edition, Leipzig (1914), Veit und Co. Second edition, Leipzig (1927), Walter de Gruyter.</li>
         </ol>
     </p>
 
@@ -407,7 +407,7 @@
             <li xml:id="bibliography-kneser-3">Die Topologie der Mannigfaltigkeiten. <pubtitle>Jahresb. der D. M. V.</pubtitle> 34 (1925), 1<ndash/>14.</li>
             <li xml:id="bibliography-kneser-4">Eine Bemerkung über dreidimensionale Mannigfaltigkeiten. <pubtitle>Göttinger Nachr.</pubtitle> (1925), 128<ndash/>130.</li>
             <li xml:id="bibliography-kneser-5">Die Deformationssätze der einfach zusammenhängenden Flächen. <pubtitle>Math. Zeitsch.</pubtitle> 25 (1926), 362<ndash/>372.</li>
-            <li xml:id="bibliography-kneser-6">Glättung von Flächenabbildungen. <pubtitle>Math. Ann.</pubtitle> 100 (1928), 609<ndash/>617.</li>
+            <li xml:id="bibliography-kneser-6">Glättung von Flächenabbildungen. <url href="https://porism-library.org/mathematische-annalen-1928-v100/kneser-1928.html" visual=""><pubtitle>Math. Ann.</pubtitle> 100 (1928), 609<ndash/>617</url>.</li>
             <li xml:id="bibliography-kneser-7">Die kleinste Bedeckungszahl innerhalb einer Klasse von Flächenabbildungen. <pubtitle>Math. Ann.</pubtitle> 103 (1930), 347<ndash/>358.</li>
         </ol>
     </p>
@@ -803,7 +803,7 @@
             <li xml:id="bibliography-veblen-1">Theory of plane curves in non-metrical analysis situs. <pubtitle>Trans. Am. M. S.</pubtitle> 6 (1905), 83<ndash/>98.</li>
             <li xml:id="bibliography-veblen-2">Decomposition of <m>n</m>-space by a polyhedron. <pubtitle>Trans. Am. M. S.</pubtitle> 14 (1913), 65<ndash/>72; 15 (1914), 506.</li>
             <!-- page 407 (PDF 423) -->
-            <li xml:id="bibliography-veblen-3">An application of modular equations in analysis situs. <pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 86<ndash/>94.</li>
+            <li xml:id="bibliography-veblen-3">An application of modular equations in analysis situs. <url href="https://porism-library.org/annals-of-mathematics-1912-v14/veblen-1912.html" visual=""><pubtitle>Annals of Math.</pubtitle> (2) 14 (1913), 86<ndash/>94</url>.</li>
             <li xml:id="bibliography-veblen-4">On the deformation of an <m>n</m>-cell. <pubtitle>Proc. Nat. Acad.</pubtitle> 3 (1917), 654<ndash/>656.</li>
             <li xml:id="bibliography-veblen-5"><pubtitle>Analysis Situs</pubtitle>. <pubtitle>The Cambridge Colloquium</pubtitle>, Part II. New York (1922).</li>
             <li xml:id="bibliography-veblen-6">The intersection numbers. <pubtitle>Trans. Am. M. S.</pubtitle> 25 (1923), 540<ndash/>550.</li>
@@ -855,7 +855,7 @@
             <li xml:id="bibliography-wilson-2">The normal, not absolutely closed, topological space. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 462<ndash/>464.</li>
             <li xml:id="bibliography-wilson-3">Representation of a simplicial manifold in a locally simplicial manifold. <pubtitle>Amsterdam Proc.</pubtitle> 29 (1926), 1129<ndash/>1133.</li>
             <li xml:id="bibliography-wilson-4"><pubtitle>Afbeelding van Ruimten</pubtitle>. Proefschrift (Thesis), Amsterdam (1928).</li>
-            <li xml:id="bibliography-wilson-5">Representation of Manifolds. <pubtitle>Math. Ann.</pubtitle> 100 (1928), 552<ndash/>578.</li>
+            <li xml:id="bibliography-wilson-5">Representation of Manifolds. <url href="https://porism-library.org/mathematische-annalen-1928-v100/wilson-1928.html" visual=""><pubtitle>Math. Ann.</pubtitle> 100 (1928), 552<ndash/>578</url>.</li>
         </ol>
     </p>
 </appendix>
