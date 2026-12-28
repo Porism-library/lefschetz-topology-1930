@@ -82,8 +82,7 @@
         <p>
             The <em>boundary</em> <m>F(A)</m> of <m>A</m> is the sum of the boundary points of
             <m>A</m>. The set <m>A</m> is <em>open</em> when
-            <!-- As printed: italic R here, where the text elsewhere has Fraktur R. -->
-            <m>F(A) \subset R - A</m>, <em>closed</em> when <m>F(A) \subset A</m>. An open set
+            <m>F(A) \subset \mathfrak{R} - A</m><fn xml:id="introduction-corrected-1">The original prints <m>R</m>, an apparent misprint.</fn>, <em>closed</em> when <m>F(A) \subset A</m>. An open set
             consists solely of inner points. A closed set is the complement of an open set.
         </p>
         <p>
@@ -103,8 +102,7 @@
         </p>
         <p>
             The point <m>x</m> is a <em>limit point</em> of <m>A</m> whenever <m>A</m> has
-            points on every <m>N^x - x</m>. The closure <m>\bar{A} = A +</m> all its limits
-            points.
+            points on every <m>N^x - x</m>. The closure <m>\bar{A} = A +</m> all its limit points<fn xml:id="introduction-corrected-2">The original prints <q>limits points</q>, an apparent typo.</fn>.
         </p>
         <p>
             The infinite sequence <m>\{x_n\}</m> is said to <em>converge to the limit</em>

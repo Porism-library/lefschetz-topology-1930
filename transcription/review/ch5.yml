@@ -1,3 +1,67 @@
 entry: ch5
-decisions: []
+decisions:
+  - pdf_page: 239
+    where: 'p. 223'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Then <m>E_{p-1} \times H_q + E_p'
+    corrected: 'Then <m>H_{p-1} \times E_q + E_p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 233'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'are of the form <m>t'' H_{p-1} \times E_q</m>'
+    corrected: 'are of the form <m>t'' H_{p-1} \times E''_q</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 236'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'be subcomplexes of <m>K \times K''</m>'
+    corrected: 'be subcomplexes of <m>K, K''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 252
+    where: 'p. 236'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1 \text{ for } k = 1, p, q'
+    corrected: '1 \text{ for } k = 0, p, q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 238'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(E^m_i \times E''_j \cdot E^{*n}_{p-i}'
+    corrected: '(E^m_i \times E^{\prime \mu}_j \cdot E^{*n}_{p-i}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 239'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'neigborhood'
+    corrected: 'neighborhood'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 258
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(-1)^{(r-\mu)(k-\mu)} a^i_\mu'
+    corrected: '(-1)^{(r+1-\mu)(k-\mu)} a^i_\mu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) found nothing to correct on PDF pages 236-259, and I have nothing to add. The misprints the reviewer lists are kept as printed, and all but 'neigborhood' (PDF 257) already carry an 'As printed' comment. The transcription is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

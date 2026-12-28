@@ -21,4 +21,122 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "'with ease' is the right word in context, and the page prints it."
+  - pdf_page: 179
+    where: 'p. 163'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Since <m>F(E_p)</m> is an absolute <m>M_p</m>'
+    corrected: 'Since <m>F(E_p)</m> is an absolute <m>M_{p-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 183
+    where: 'p. 167'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'follows that <m>E_p \cdot \eta_i E^*_{q-1}</m>'
+    corrected: 'follows that <m>E_p \cdot \eta_i E^{*i}_{q-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 196
+    where: 'p. 180'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum x_i \cdot \Gamma^i_p \not\approx'
+    corrected: '\sum x_i \cdot \gamma^i_p \not\approx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 196
+    where: 'p. 180'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum y_j (\gamma_p \cdot \gamma^{*j}'
+    corrected: '\sum y_j (\Gamma_p \cdot \gamma^{*j}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 201
+    where: 'p. 185'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'comparison of the <m>\Gamma</m>'' and'
+    corrected: 'comparison of the <m>\Gamma</m>''s and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 204
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'conseqnence'
+    corrected: 'consequence'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'if there any'
+    corrected: 'if there are any'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'D_p \cdot C^*_q \sim C^\alpha_p'
+    corrected: 'D_p \cdot C^{*\alpha}_q \sim C^\alpha_p'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 208
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'implies <xref ref="ch4-eq-33" text="custom">(32)</xref>.'
+    corrected: 'implies <xref ref="ch4-eq-33" text="custom">(33)</xref>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 195'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in <xref ref="ch4-art-35" text="custom">No. 34</xref>).'
+    corrected: 'in <xref ref="ch4-art-35" text="custom">No. 35</xref>).'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 197, the last subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C^{h_i}_{q_i+1}] \cdot'
+    corrected: 'C^{h_i}_{q_{i+1}}] \cdot'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 218
+    where: 'p. 202'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'when <m>A \subset G_i</m>'
+    corrected: 'when <m>A \subset G^i</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(C_p - C^\beta_p \cdot (C^*_q \cdot E^{**h}_{n-s})) = 0'
+    corrected: '((C_p - C^\beta_p) \cdot (C^*_q \cdot E^{**h}_{n-s})) = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real finding: the second (33) on PDF 208 had been given a prime the page does not print. It now carries its printed label (33), with a comment. The two flags from the automatic checks were false alarms: 'conseqnence' is a real misprint, already kept with a comment, and 'with ease' is correct."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

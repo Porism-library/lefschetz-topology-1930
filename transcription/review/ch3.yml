@@ -7,4 +7,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "At 300 dpi the sign shows a horizontal bar with a short vertical stub, the same broken-plus type as the subscript p+1 in row 4 of the same table. The text right after the table states the sign as (-1)^{p+1} eta, and (-1)^{p-1} = (-1)^{p+1} in any case. The existing comment before the table already records the broken plus, so p+1 stays."
+  - pdf_page: 136
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ist equivalent to'
+    corrected: 'is equivalent to'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 141
+    where: 'p. 125'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Let <m>K_{n-p-1}</m> be that sum'
+    corrected: 'Let <m>K_{n-q-1}</m> be that sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 154
+    where: 'p. 138'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\beta_o = \beta_n \beta_{n-o}'
+    corrected: '\beta_0 = \beta_n \beta_{n-0}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 157
+    where: 'p. 141'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'If follows as in <xref'
+    corrected: 'It follows as in <xref'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 157
+    where: 'p. 141'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="ch3-art-28" text="custom">No. 29</xref>'
+    corrected: '<xref ref="ch3-art-28" text="custom">No. 28</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding (a possible minus in an exponent in the PDF 154 table) is rejected: the page shows a broken plus, which the following text confirms and which the file's existing comment already records. The transcription is unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

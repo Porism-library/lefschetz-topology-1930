@@ -8,4 +8,50 @@ decisions:
     verdict: fixed
     cause: added
     note: "The description said heavy sides are labelled A^1 and light ones A^2. The page puts A^1 under the bottom side and A^2 beside the right side in every diagram, and in the bottom diagram the right side is heavy and the bottom light. The description now says where the labels stand, and says that in the bottom diagram A^2 marks a heavy side and A^1 a light one."
+  - pdf_page: 268
+    where: 'p. 252'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'extension of No. 5, Remark II'
+    corrected: 'extension of No. 4, Remark II'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 281
+    where: 'p. 265'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'But <m>b''^j \times K'' = b''^j'
+    corrected: 'But <m>b''^j \cdot K'' = b''^j'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 270, the table, Case A'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathcal{A}^1 = K \times L''^1 + L \times K''^1'
+    corrected: '\mathcal{A}^1 = K \times L''^1 + L^1 \times K'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 293
+    where: 'p. 277'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="ch6-art-27" text="custom">No. 28</xref>'
+    corrected: '<xref ref="ch6-art-27" text="custom">No. 27</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 306
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'continous'
+    corrected: 'continuous'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding (the alt-text of Fig. 15 got the heavy and light sides of the bottom diagram wrong) is confirmed on the page and fixed in the image description. The reviewer found nothing else and I added nothing."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
