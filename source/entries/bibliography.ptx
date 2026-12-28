@@ -403,7 +403,7 @@
         Kneser, H.
         <ol>
             <li xml:id="bibliography-kneser-1">Kurvenscharen auf geschlossenen Flächen. <pubtitle>Jahresb. der D. M. V.</pubtitle> 30 (1921), 83<ndash/>85.</li>
-            <li xml:id="bibliography-kneser-2">Reguläre Kurvenscharen auf den Ringflächen. <pubtitle>Mat. Ann.</pubtitle> 91 (1924), 135<ndash/>154.</li>
+            <li xml:id="bibliography-kneser-2">Reguläre Kurvenscharen auf den Ringflächen. <pubtitle>Math. Ann.</pubtitle><fn xml:id="bibliography-corrected-1">The original prints <q>Mat. Ann.</q>, an apparent typo.</fn> 91 (1924), 135<ndash/>154.</li>
             <li xml:id="bibliography-kneser-3">Die Topologie der Mannigfaltigkeiten. <pubtitle>Jahresb. der D. M. V.</pubtitle> 34 (1925), 1<ndash/>14.</li>
             <li xml:id="bibliography-kneser-4">Eine Bemerkung über dreidimensionale Mannigfaltigkeiten. <pubtitle>Göttinger Nachr.</pubtitle> (1925), 128<ndash/>130.</li>
             <li xml:id="bibliography-kneser-5">Die Deformationssätze der einfach zusammenhängenden Flächen. <pubtitle>Math. Zeitsch.</pubtitle> 25 (1926), 362<ndash/>372.</li>
@@ -459,7 +459,7 @@
     <p xml:id="bibliography-landsberg">
         Landsberg, G.
         <ol>
-            <li xml:id="bibliography-landsberg-1">Beiträge zur Topologie geschlossener Kurven mit Knotenpunkten und zur Kronekerschen Charakteristikentheorie. <pubtitle>Math. Ann.</pubtitle> 70 (1911), 563<ndash/>579.</li>
+            <li xml:id="bibliography-landsberg-1">Beiträge zur Topologie geschlossener Kurven mit Knotenpunkten und zur Kroneckerschen<fn xml:id="bibliography-corrected-2">The original prints <q>Kronekerschen</q>, an apparent typo.</fn> Charakteristikentheorie. <pubtitle>Math. Ann.</pubtitle> 70 (1911), 563<ndash/>579.</li>
         </ol>
     </p>
 
@@ -636,7 +636,7 @@
     <p xml:id="bibliography-picard">
         Picard, E.
         <ol>
-            <li xml:id="bibliography-picard-1">(With Simart, G.) <pubtitle>Théorie des fonctions algébriques de deux variables indépendentes</pubtitle>. Paris, Gauthiers-Villars. Vol. I (1897), Vol. II (1906).</li>
+            <li xml:id="bibliography-picard-1">(With Simart, G.) <pubtitle>Théorie des fonctions algébriques de deux variables indépendantes</pubtitle><fn xml:id="bibliography-corrected-3">The original prints <q>indépendentes</q>, an apparent typo.</fn>. Paris, Gauthiers-Villars. Vol. I (1897), Vol. II (1906).</li>
         </ol>
     </p>
 
@@ -720,7 +720,7 @@
             <li xml:id="bibliography-severi-1">Sulle corrispondenze fra i punti di una curva algebrica e sopra certe classi di superficie. <pubtitle>Torino Mem.</pubtitle> 54 (1903).</li>
             <li xml:id="bibliography-severi-2">Sulla totalità delle curve algebriche tracciate sopra una superficie algebrica. <pubtitle>Math. Ann.</pubtitle> 62 (1906).</li>
             <li xml:id="bibliography-severi-3">Sul principio della conservazione del numero. <pubtitle>Palermo Rendic.</pubtitle> 33 (1912), 313<ndash/>327.</li>
-            <li xml:id="bibliography-severi-4">Sui fundamenti della geometria numerativa e sulla teoria delle caratteristiche. <pubtitle>Veneto Atti</pubtitle> 75 (1916), 1121<ndash/>1162.</li>
+            <li xml:id="bibliography-severi-4">Sui fondamenti<fn xml:id="bibliography-corrected-4">The original prints <q>fundamenti</q>, an apparent typo.</fn> della geometria numerativa e sulla teoria delle caratteristiche. <pubtitle>Veneto Atti</pubtitle> 75 (1916), 1121<ndash/>1162.</li>
             <li xml:id="bibliography-severi-5"><pubtitle>Conferenze di geometria algebrica</pubtitle>, raccolte da B. Segre (Lithographed Lectures). Rome (1930).</li>
         </ol>
     </p>
@@ -735,9 +735,7 @@
     <p xml:id="bibliography-smith">
         Smith, P. A.
         <ol>
-            <!-- As printed: the joint paper with Smith is Birkhoff 6; Birkhoff 5 is the one
-                 with Kellogg. The link follows the printed number. -->
-            <li xml:id="bibliography-smith-1">(See <xref ref="bibliography-birkhoff-5" text="custom">Birkhoff 5</xref>.)</li>
+            <li xml:id="bibliography-smith-1">(See <xref ref="bibliography-birkhoff-6" text="custom">Birkhoff 6</xref><fn xml:id="bibliography-corrected-5">The original prints Birkhoff 5, an apparent typo.</fn>.)</li>
         </ol>
     </p>
 
@@ -761,7 +759,7 @@
         <ol>
             <li xml:id="bibliography-tietze-1">Über die topologischen Invarianten mehrdimensionaler Mannigfaltigkeiten. <pubtitle>Monatsh. f. Math. u. Phys.</pubtitle> 19 (1908), 1<ndash/>118.</li>
             <li xml:id="bibliography-tietze-2">Einige Bemerkungen über das Problem des Kartenfärbens auf einseitigen Flächen. <pubtitle>Jahresb. der D. M. V.</pubtitle> 19 (1910), 155<ndash/>159.</li>
-            <li xml:id="bibliography-tietze-3">Sur les réprésentations continues des surfaces sur elles-mêmes. <pubtitle>Comptes Rendus</pubtitle> 157 (1913), 509<ndash/>512.</li>
+            <li xml:id="bibliography-tietze-3">Sur les représentations<fn xml:id="bibliography-corrected-6">The original prints <q>réprésentations</q>, an apparent typo.</fn> continues des surfaces sur elles-mêmes. <pubtitle>Comptes Rendus</pubtitle> 157 (1913), 509<ndash/>512.</li>
             <li xml:id="bibliography-tietze-4">Über stetige Abbildungen einer Quadratfläche auf sich selbst. <pubtitle>Palermo Rendic.</pubtitle> 38 (1914), 247<ndash/>304.</li>
             <li xml:id="bibliography-tietze-5">Über den Richtungssinn und seine Verallgemeinerung. <pubtitle>Jahresb. der D. M. V.</pubtitle> 29 (1920), 95<ndash/>123.</li>
             <li xml:id="bibliography-tietze-6">Über Analysis Situs. <pubtitle>Hamburger Mat. Einzelschr.</pubtitle> 32 (1923), 8.</li>
@@ -791,9 +789,7 @@
             <li xml:id="bibliography-urysohn-1">Über die Metrisation der kompakten topologischen Räume. <pubtitle>Math. Ann.</pubtitle> 92 (1924), 275<ndash/>293.</li>
             <li xml:id="bibliography-urysohn-2">Zum Metrisationsproblem. <pubtitle>Math. Ann.</pubtitle> 94 (1924), 309<ndash/>315.</li>
             <li xml:id="bibliography-urysohn-3">Mémoire sur les multiplicités cantoriennes. <pubtitle>Fundamenta Mat.</pubtitle> 7 (1925), 30<ndash/>140; 8 (1926), 225<ndash/>359.</li>
-            <!-- As printed: the joint memoir with Urysohn is Alexandroff 12; Alexandroff 11 is
-                 "Sur la théorie de la dimension". The link follows the printed number. -->
-            <li xml:id="bibliography-urysohn-4">(See <xref ref="bibliography-alexandroff-11" text="custom">Alexandroff 11</xref>.)</li>
+            <li xml:id="bibliography-urysohn-4">(See <xref ref="bibliography-alexandroff-12" text="custom">Alexandroff 12</xref><fn xml:id="bibliography-corrected-7">The original prints Alexandroff 11, an apparent typo.</fn>.)</li>
         </ol>
     </p>
 

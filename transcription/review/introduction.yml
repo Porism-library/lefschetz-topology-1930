@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "new rule: the page prints ≧ (double bar under >), the counterpart of the ≦ rule; \\geq is right and is the only \\geq in the entry. Added a ≧ → \\geq rule to conventions.md (see PDF 21)."
+  - pdf_page: 18
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'its limits points'
+    corrected: 'its limit points'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>F(A) \subset R - A</m>'
+    corrected: '<m>F(A) \subset \mathfrak{R} - A</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The claude reviewer found nothing. The one check finding (\\geq not named in the conventions) is no error: the page prints ≧, which the transcription correctly writes as \\geq, and a matching rule now sits beside the ≦ rule in conventions.md. The entry file is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

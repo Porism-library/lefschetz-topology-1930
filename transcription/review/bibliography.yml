@@ -7,4 +7,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "German title \"Über die Symmetrie der Zusammenhangszahlen ...\"; the page prints Symmetrie, which is the correct German word, not OCR damage"
+  - pdf_page: 421
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="bibliography-birkhoff-6" text="custom">Birkhoff 5</xref>'
+    corrected: '<xref ref="bibliography-birkhoff-6" text="custom">Birkhoff 6</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="bibliography-alexandroff-12" text="custom">Alexandroff 11</xref>'
+    corrected: '<xref ref="bibliography-alexandroff-12" text="custom">Alexandroff 12</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'réprésentations'
+    corrected: 'représentations'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 416
+    where: 'p. 400'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<pubtitle>Mat. Ann.</pubtitle>'
+    corrected: '<pubtitle>Math. Ann.</pubtitle>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 417
+    where: 'p. 401'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Kronekerschen'
+    corrected: 'Kroneckerschen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 420
+    where: 'p. 404'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indépendentes'
+    corrected: 'indépendantes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 421
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Sui fundamenti'
+    corrected: 'Sui fondamenti'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no errors. The one automatic check, \"Symmetrie\" in Vietoris 2, is correct German as printed and is rejected. The transcription is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

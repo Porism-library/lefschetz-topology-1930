@@ -7,4 +7,68 @@ decisions:
     verdict: fixed
     cause: reference
     note: "Ch. V (entry ch5) is still a placeholder; the live xref was replaced by the printed words 'Ch. V.' with an <!-- XREF: Ch. V (entry ch5) --> comment, as the entry's other placeholder references are."
+  - pdf_page: 91
+    where: 'p. 75'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'non-singular chain <m>C_p^i</m>'
+    corrected: 'non-singular chain <m>c_p^i</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'of the final deformation of <m>K</m>, covers'
+    corrected: 'of the final deformation of <m>K_1</m>, covers'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'connnected'
+    corrected: 'connected'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: 'p. 98'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'on tself'
+    corrected: 'on itself'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'E_1^1 \to 0, \quad E \to 0'
+    corrected: 'E_1^1 \to 0, \quad E_1^2 \to 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 122
+    where: 'p. 106'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Poinaré'
+    corrected: 'Poincaré'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(A, C''_q) \to C_q + (A,'
+    corrected: '(A, C''_q) \to C''_q + (A,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: a live xref into the placeholder Ch. V on PDF 126 is now the printed words with an XREF comment. No other changes."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

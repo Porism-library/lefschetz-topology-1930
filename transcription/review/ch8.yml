@@ -7,4 +7,77 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page clearly prints \"with ease\", which is the intended English; not OCR damage for \"case\"."
+  - pdf_page: 390
+    where: 'p. 374'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Histortcal'
+    corrected: 'Historical'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 391
+    where: 'p. 375'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'V^{i+1, i} \ldots V^n)</mrow>'
+    corrected: 'V^{i+1, i} \ldots V^{ni})</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 397
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Chosing'
+    corrected: 'Choosing'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 397
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dots, u''''_{2p}</m> and'
+    corrected: '\dots, u''''_p</m> and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 397
+    where: 'p. 381'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>u''_1, \dots, u''''_{2p}</m>, we'
+    corrected: '<m>u''_1, \dots, u''''_p</m>, we'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 400
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mathfrak{V}_r \cdot \mathfrak{W}_{p-r})'
+    corrected: '(\mathfrak{V}_r \cdot \mathfrak{V}_{p-r})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 404
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'cuts out on <m>\mathfrak{V}^2</m>'
+    corrected: 'cuts out on <m>\mathfrak{V}_2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 407
+    where: 'p. 391'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="ch8-art-26" text="custom">No. 27</xref>'
+    corrected: '<xref ref="ch8-art-26" text="custom">No. 26</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding (a flagged word \"ease\" on p. 401) is what the page prints and is correct; the Claude reviewer found no discrepancies. No changes to the transcription."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

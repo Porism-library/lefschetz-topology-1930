@@ -15,4 +15,86 @@ decisions:
     verdict: fixed
     cause: added
     note: "The page sets E_p^{ij} and E_{p-1}^{rs} without primes in all three displays, while the primes on C'_p, C'_{p-1} and C_p^{\\prime j} nearby are clear. The superscript in the prose shows the same two letters i, j with no prime. The primes the transcription had supplied are removed, and a comment says the cells are unprimed as printed."
+  - pdf_page: 28
+    where: 'p. 12'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'exclusion of all others. <m>K^n</m>'
+    corrected: 'exclusion of all others. <m>K_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 31
+    where: 'p. 15'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A^2 A^0 A^1 A^3 \cdots A_n'
+    corrected: 'A^2 A^0 A^1 A^3 \cdots A^n'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 36
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(12) follows. </p>'
+    corrected: '(4) follows. </p>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 44
+    where: 'p. 28'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'redundent'
+    corrected: 'redundant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 57
+    where: 'p. 41'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'If follows that <m>\beta</m>'
+    corrected: 'It follows that <m>\beta</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 64
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<p> 1. <em>There'
+    corrected: '<p> I. <em>There'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 68
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'seeond'
+    corrected: 'second'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 76
+    where: 'p. 60'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Heegard'
+    corrected: 'Heegaard'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 85
+    where: 'p. 69, the last row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\\ 0 \amp \eta_{\alpha_p 1}^{p-2} \amp \cdots \amp'
+    corrected: '\\ 0 \amp \eta_{\alpha_p 1}^{p-1} \amp \cdots \amp'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were right. The primes added to the cells of K'_n in No. 55 (PDF 80–81) are removed to match the page, and the printed misprint 'seeond' (PDF 68) is restored with a comment."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

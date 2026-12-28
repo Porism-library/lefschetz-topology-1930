@@ -19,3 +19,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **≠ (vertical stroke) / ± / ‡**: The not-equal sign is an equals sign crossed by a vertical stroke, so it looks like ‡ or like + with two bars. It is \neq, never \pm or \ddagger. Write: `\neq`. (see PDF 333)
 - **≦ (double bar)**: Less-or-equal is printed with a double bar under the <, as ≦ (e.g. the display defining the Hilbert parallelotope, PDF 339). Transcribe as \leq, not \leqq. Write: `\leq`. (see PDF 339)
 - **≧ (double bar)**: Greater-or-equal is printed with a double bar under the >, as ≧ (e.g. 'III. d(x, y) ≧ 0', Introduction No. 7). Like ≦, transcribe as \geq, not \geqq. Write: `\geq`. (see PDF 21)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

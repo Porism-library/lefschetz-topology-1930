@@ -135,8 +135,7 @@
                 </p>
                 <p>
                     II. Since the part of <m>L</m> which is not on <m>\overline{K - L}</m> does not
-                    play any role whatever in the theory, we may remove it, and similarly for
-                    <m>L'</m> and <m>K' - L'</m>. <!-- PDF 262: "K' - L'" is printed here with no
+                    play any role whatever in the theory, we may remove it, and similarly for <m>L'</m> and <m>K' - L'</m>. <!-- PDF 262: "K' - L'" is printed here with no
                     bar over it, unlike the other two. --> We make therefore the explicit assumption
                     that <m>K = \overline{K - L}</m>, <m>K' = \overline{K' - L'}</m>, which will be
                     frequently found advantageous. In short, we assume that <m>K</m> is the closure
@@ -587,7 +586,7 @@
                 <m>\mathcal{A}^2</m> on <m>K \times K' - \mathcal{A}^1</m>. <m>\Gamma_n</m> is then
                 here also a <m>\Gamma^{2b}_n</m>. Therefore in
                 <!-- page 252 (PDF 268) -->
-                the sense of the extension of No. 5, Remark II<!-- As printed: the extension is that of No. 4, Remark II -->,
+                the sense of the extension of No. 4, Remark II<fn xml:id="ch6-corrected-1">The original prints <q>No. 5</q>, an apparent typo.</fn>,
                 the transformation is again a <m>T_{2b}</m>.
             </p>
             <p>
@@ -1469,7 +1468,7 @@
                     <mrow>\Gamma^1_n \cdot b^h_p \times K' \amp \approx \sum \varepsilon^{\mu}_{ij} \overline{a^i_\mu \times b'^j_{n-\mu}} \cdot \overline{b^h_p \times K'}</mrow>
                     <mrow>\amp \approx \sum \varepsilon^{\mu}_{ij} \overline{a^i_\mu \cdot b^h_p} \times \overline{b'^j_{n-\mu} \cdot K'}.</mrow>
                 </md>
-                But <m>b'^j \times K' = b'^j</m><!-- PDF 281: a dot is printed above this equals sign; read as a speck. -->,
+                But <m>b'^j \cdot K' = b'^j</m><fn xml:id="ch6-corrected-2">The original prints <m>\times</m>, an apparent misprint.</fn>,
                 hence
                 <md>
                     <!-- Original: (15) -->
@@ -1741,13 +1740,12 @@
                     <mrow>\mathcal{A} = K \times L' + L \times K'.</mrow>
                 </md>
             </p>
-            <!-- PDF 286: the table prints L × K'^1 in the definition of A^1 for Case A (No. 4 has L^1 × K'). Kept as printed. -->
             <tabular top="major" bottom="major" left="major" right="major">
                 <col halign="right" right="minor"/>
                 <col halign="left"/>
                 <row bottom="minor">
                     <cell>Case A</cell>
-                    <cell><line><m>L^2 = L - L^1</m>, <m>L'^2 = L' - L'^1</m>;</line><line><m>\mathcal{A}^1 = K \times L'^1 + L \times K'^1</m>; <m>\mathcal{A}^2 = \mathcal{A} - \mathcal{A}^1</m>.</line></cell>
+                    <cell><m>L^2 = L - L^1</m>, <m>L'^2 = L' - L'^1</m>; <m>\mathcal{A}^1 = K \times L'^1 + L^1 \times K'</m>; <m>\mathcal{A}^2 = \mathcal{A} - \mathcal{A}^1</m>.<tn>Corrected (Porism note, not in the original). The original prints <m>L \times K'^1</m>, an apparent misprint.</tn></cell>
                 </row>
                 <row bottom="minor">
                     <cell>B</cell>
@@ -2208,7 +2206,7 @@
                 point <m>P</m>. We can again calculate the sum <m>\zeta</m> of the indices as above.
                 When the vectors along <m>L</m> all point inwards, <m>\zeta</m> is <m>(-1)^n</m>
                 times the number of signed fixed points of the deformation associated with
-                <m>\mathfrak{D}</m>, and by <xref ref="ch6-art-28" text="custom">No. 28</xref>
+                <m>\mathfrak{D}</m>, and by <xref ref="ch6-art-27" text="custom">No. 27</xref><fn xml:id="ch6-corrected-3">The original prints No. 28, an apparent typo.</fn>
                 <m>\zeta =</m> the Euler-Poincaré characteristic of <m>K - L</m>. When the vectors
                 point outwards along <m>L</m>, the distribution obtained by reversing them all, is
                 of the preceding type, and has its <m>\zeta</m> as just stated. But the reversal of
@@ -2973,7 +2971,7 @@
         <subsection xml:id="ch6-art-46">
             <title>Single-valued transformations</title>
             <p>
-                Let <m>T</m> be a continous<!-- As printed: "continous" (PDF 306). --> single-valued
+                Let <m>T</m> be a continuous<fn xml:id="ch6-corrected-4">The original prints <q>continous</q>, an apparent typo.</fn> single-valued
                 transformation which is a <m>T_{2b}</m> or <m>T_{2c}</m>. The contraction defined
                 in <xref ref="ch6-art-42" text="custom">No. 42</xref> is then likewise continuous and
                 single valued, its type being the same for <m>\overline{N}</m>,
