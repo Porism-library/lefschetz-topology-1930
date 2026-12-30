@@ -736,7 +736,7 @@
         <subsection xml:id="ch8-art-14">
             <title>Historical note</title>
             <p>
-                The Kronecker index<fn xml:id="ch8-corrected-1">In the heading the original prints <q>Histortcal</q>, an apparent typo.</fn> was considered for the first time in its non-elementary form
+                The Kronecker index<fn xml:id="ch8-corrected-1">In the heading the original prints <q>Histortcal</q>, an apparent typo for <q>Historical</q>.</fn> was considered for the first time in its non-elementary form
                 in a most interesting paper published by Kronecker in 1869,
                 <xref ref="bibliography-kronecker-1" text="custom">[1]</xref>. This fully
                 justifies attaching his name to that index. Kronecker was interested in the
@@ -800,7 +800,7 @@
                 <m>V^{hi}_{n-1}</m> be the subchain of <m>V^h_{n-1}</m> which is on
                 <m>\overline{\mathfrak{R}}^i</m>, that is
                 <m>V^{hi}_{n-1} = V^h \cdot \overline{\mathfrak{R}}^i</m>. Then by reference to
-                <xref ref="ch8-art-13" text="custom">No. 13</xref>, we find that<fn xml:id="ch8-corrected-2">The original prints <m>V^n</m>, an apparent misprint.</fn>
+                <xref ref="ch8-art-13" text="custom">No. 13</xref>, we find that<fn xml:id="ch8-corrected-2">The original prints <m>V^n</m>, an apparent misprint for <m>V^{ni}</m>.</fn>
                 <md>
                     <mrow>\varrho = \pm (V^{0i} \ldots V^{i-1, i} \cdot V^{i+1, i} \ldots V^{ni})</mrow>
                 </md>
@@ -1160,7 +1160,7 @@
                 </statement>
             </theorem>
             <p>
-                Choosing<fn xml:id="ch8-corrected-3">The original prints <q>Chosing</q>, an apparent typo.</fn> an <m>\mathfrak{E}_p</m> on any connected part of
+                Choosing<fn xml:id="ch8-corrected-3">The original prints <q>Chosing</q>, an apparent typo for <q>Choosing</q>.</fn> an <m>\mathfrak{E}_p</m> on any connected part of
                 <m>\mathfrak{V} - \mathfrak{W}</m>, oriented in the manner just prescribed, as
                 indicatrix for that part, we have a unique fundamental <m>2p</m>-cycle mod
                 <m>\mathfrak{W}</m> for each part. Henceforth we designate indifferently by
@@ -1191,8 +1191,8 @@
                 those for the second, there exists an <m>\mathfrak{E}_p</m> on
                 <m>\mathfrak{V}_p - \mathfrak{W}</m> through <m>Q</m>, with <m>u_1, \dots, u_p</m>
                 for parameters. Since the orientations of the three cells are given by the orders
-                <m>u'_1, u''_1, \dots, u''_r</m>; <m>u'_{r+1}, \dots, u''_p</m> and<fn xml:id="ch8-corrected-4">The original prints <m>u''_{2p}</m>, an apparent misprint.</fn>
-                <m>u'_1, \dots, u''_p</m>, we<fn xml:id="ch8-corrected-5">The original prints <m>u''_{2p}</m>, an apparent misprint.</fn> always have
+                <m>u'_1, u''_1, \dots, u''_r</m>; <m>u'_{r+1}, \dots, u''_p</m> and<fn xml:id="ch8-corrected-4">The original prints <m>u''_{2p}</m>, an apparent misprint for <m>u''_p</m>.</fn>
+                <m>u'_1, \dots, u''_p</m>, we<fn xml:id="ch8-corrected-5">The original prints <m>u''_{2p}</m>, an apparent misprint for <m>u''_p</m>.</fn> always have
                 <md>
                     <mrow xml:id="ch8-eq-4" number="yes">(\mathfrak{E}_r \cdot \mathfrak{E}_{p-r}) = +1.</mrow>
                 </md>
@@ -1370,7 +1370,7 @@
                 If we have two varieties <m>\mathfrak{V}_r</m>, <m>\mathfrak{V}_{p-r}</m>
                 intersecting in isolated points of <m>\mathfrak{V}_p - \mathfrak{W}</m> with
                 geometric multiplicities <m>\mu_i</m>, we will have, summing for all the
-                intersections,<fn xml:id="ch8-corrected-6">The original prints <m>\mathfrak{W}_{p-r}</m>, an apparent misprint.</fn>
+                intersections,<fn xml:id="ch8-corrected-6">The original prints <m>\mathfrak{W}_{p-r}</m>, an apparent misprint for <m>\mathfrak{V}_{p-r}</m>.</fn>
                 <md>
                     <mrow>(\mathfrak{V}_r \cdot \mathfrak{V}_{p-r}) = \sum \mu_i.</mrow>
                 </md>
@@ -1618,7 +1618,7 @@
                     generators of opposite systems. Then it is a well known theorem that every
                     algebraic curve <m>D</m> on <m>\mathfrak{V}_2</m> can be cut out by a surface
                     <m>\mathfrak{V}^\mu_2</m> passing, say <m>\nu</m> times, through one of the
-                    generators. But <m>\mathfrak{V}^\mu_2</m> cuts out on <m>\mathfrak{V}_2</m><fn xml:id="ch8-corrected-7">The original prints <m>\mathfrak{V}^2</m>, an apparent misprint.</fn> the
+                    generators. But <m>\mathfrak{V}^\mu_2</m> cuts out on <m>\mathfrak{V}_2</m><fn xml:id="ch8-corrected-7">The original prints <m>\mathfrak{V}^2</m>, an apparent misprint for <m>\mathfrak{V}_2</m>.</fn> the
                     system cut out by <m>\mu \mathfrak{S}_2</m>. Since a suitable tangent
                     <m>\mathfrak{S}_2</m> cuts out <m>G^1 + G^2</m>, we have
                     <md>
@@ -1804,7 +1804,7 @@
                 The doubtful and cumbersome cases which have been brought forth against the
                 principle of Schubert are to be explained off by amplifying the basic
                 <m>\mathfrak{V}_p</m> as indicated at the end of
-                <xref ref="ch8-art-26" text="custom">No. 26</xref><fn xml:id="ch8-corrected-8">The original prints No. 27, an apparent typo.</fn>, so as to turn it into an
+                <xref ref="ch8-art-26" text="custom">No. 26</xref><fn xml:id="ch8-corrected-8">The original prints No. 27, an apparent typo for 26.</fn>, so as to turn it into an
                 absolute <m>\mathfrak{M}_{2p}</m>. This is really implicit in the explanation given
                 by Severi <xref ref="bibliography-severi-3" text="custom">[3]</xref> of the examples
                 proposed by Kohn and Study as contradicting Schubert's principle.

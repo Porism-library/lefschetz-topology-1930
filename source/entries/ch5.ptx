@@ -223,7 +223,7 @@
                 <statement>
                     <p>
                         Let <m>H_{p-1}</m> and <m>H_{q-1}</m> be the boundary spheres of
-                        <m>E_p</m> and <m>E_q</m>. Then <m>H_{p-1} \times E_q + E_p \times H_{q-1} + H_{p-1} \times H_{q-1}</m><fn xml:id="ch5-corrected-1">The original prints <m>E_{p-1} \times H_q</m>, an apparent misprint.</fn> is a
+                        <m>E_p</m> and <m>E_q</m>. Then <m>H_{p-1} \times E_q + E_p \times H_{q-1} + H_{p-1} \times H_{q-1}</m><fn xml:id="ch5-corrected-1">The original prints <m>E_{p-1} \times H_q</m>, an apparent misprint for <m>H_{p-1} \times E_q</m>.</fn> is a
                         <m>(p + q - 1)</m>-sphere, boundary of the product cell
                         <m>E_p \times E_q</m>.
                     </p>
@@ -901,7 +901,7 @@
                 <m>t E_p \times H'_{q-1}</m>.
             </p>
             <p>
-                Similarly, the only subcycles of <m>L \times K'</m> <m>\not\sim 0</m> are of the form <m>t' H_{p-1} \times E'_q</m><fn xml:id="ch5-corrected-2">The original prints <m>E_q</m>, an apparent misprint.</fn>. Consequently either <m>\Gamma_k \sim</m> a
+                Similarly, the only subcycles of <m>L \times K'</m> <m>\not\sim 0</m> are of the form <m>t' H_{p-1} \times E'_q</m><fn xml:id="ch5-corrected-2">The original prints <m>E_q</m>, an apparent misprint for <m>E'_q</m>.</fn>. Consequently either <m>\Gamma_k \sim</m> a
                 cycle on <m>L \times L'</m> or else <m>k = p + q - 1</m> and
                 <md>
                     <mrow>\Gamma_k = t E_p \times H'_{q-1} + t' H_{p-1} \times E'_q.</mrow>
@@ -1118,7 +1118,7 @@
         <subsection xml:id="ch5-art-21">
             <title/>
             <p>
-                Let again <m>L</m>, <m>L'</m> be subcomplexes of <m>K, K'</m><fn xml:id="ch5-corrected-3">The original prints <m>K \times K'</m>, an apparent misprint.</fn>. Since
+                Let again <m>L</m>, <m>L'</m> be subcomplexes of <m>K, K'</m><fn xml:id="ch5-corrected-3">The original prints <m>K \times K'</m>, an apparent misprint for <m>K, K'</m>.</fn>. Since
                 <m>Lk</m> is the boundary of <m>Tv</m>, the preceding theorem, together with those
                 of Nos. <xref ref="ch5-art-15" text="custom">15</xref>,
                 <xref ref="ch5-art-16" text="custom">16</xref>,
@@ -1163,7 +1163,7 @@
                 cycles <m>\not\sim 0</m> for the dimensions <m>0</m>, <m>p</m>, <m>q</m> and
                 <m>p + q</m>. The corresponding bases are <m>A \times A'</m>;
                 <m>H \times A'</m>; <m>A \times H'</m>; <m>H \times H'</m>; where <m>A</m>,
-                <m>A'</m> are points of <m>H</m>, <m>H'</m>. The Betti numbers are<fn xml:id="ch5-corrected-4">The original prints <m>k = 1</m>, an apparent misprint.</fn>
+                <m>A'</m> are points of <m>H</m>, <m>H'</m>. The Betti numbers are<fn xml:id="ch5-corrected-4">The original prints <m>k = 1</m>, an apparent misprint for <m>k = 0</m>.</fn>
                 <md>
                     <mrow>R_k(H \times H') = \begin{cases} 1 \text{ for } k = 0, p, q, p + q,\\ 0 \text{ otherwise,} \end{cases}</mrow>
                 </md>
@@ -1258,7 +1258,7 @@
                 <m>E^{*m}_{p-i}</m>, <m>E^{\prime * \mu}_{q-j}</m>, we find that unless both
                 <m>m = n</m> and <m>\mu = \nu</m>, <m>E^m_i \times E^{\prime \mu}_j</m> and
                 <m>E^{*n}_{p-i} \times E^{\prime * \nu}_{q-j}</m> do not meet, hence their index is
-                zero. Therefore<fn xml:id="ch5-corrected-5">The original prints <m>E'_j</m>, an apparent misprint.</fn>
+                zero. Therefore<fn xml:id="ch5-corrected-5">The original prints <m>E'_j</m>, an apparent misprint for <m>E^{\prime \mu}_j</m>.</fn>
                 <md>
                     <mrow>(E^m_i \times E^{\prime \mu}_j \cdot E^{*n}_{p-i} \times E^{\prime * \nu}_{q-j}) = (-1)^{(p-i)j} \delta_{mn} \delta_{\mu\nu}.</mrow>
                 </md>
@@ -1329,7 +1329,7 @@
                 have the same significance for <m>K</m> as in Ch. III, Nos.
                 <xref ref="ch3-art-29" text="custom">29</xref>,
                 <xref ref="ch3-art-30" text="custom">30</xref>. Let <m>N^2</m> be the
-                <m>K</m>-neighborhood<fn xml:id="ch5-corrected-6">The original prints <q>neigborhood</q>, an apparent typo.</fn> of <m>\mathfrak{F}</m>. Assuming as we may that <m>N</m> and
+                <m>K</m>-neighborhood<fn xml:id="ch5-corrected-6">The original prints <q>neigborhood</q>, an apparent typo for <q>neighborhood</q>.</fn> of <m>\mathfrak{F}</m>. Assuming as we may that <m>N</m> and
                 <m>N^1</m> are normal, it is a simple matter to show that <m>N^2</m> is likewise
                 normal. Denote the configurations analogous to <m>L</m>, <m>L^1</m>,
                 <m>\cdots</m>, for <m>K'</m> by accents: <m>L'</m>, <m>L^{\prime 1}</m>,
@@ -1482,7 +1482,7 @@
                 <xref ref="ch5-eq-29" text="custom">(29)</xref> we see that the two associated
                 bases for the <m>k</m>-cycles of <m>K \times K' - \mathcal{A}^2</m> mod
                 <m>\mathcal{A}^1</m> and the <m>(p + q - k)</m>-cycles of
-                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m><fn xml:id="ch5-corrected-7">The original prints <m>r-\mu</m>, an apparent misprint.</fn>
+                <m>K \times K' - \mathcal{A}^1</m> mod <m>\mathcal{A}^2</m><fn xml:id="ch5-corrected-7">The original prints <m>r-\mu</m>, an apparent misprint for <m>r+1-\mu</m>.</fn>
                 <md>
                     <mrow>(-1)^{(r+1-\mu)(k-\mu)} a^i_\mu \times b^{\prime j}_{k-\mu}; \quad b^h_{p-\nu} \times a^{\prime l}_{q-k+\nu}; \quad (\mu, \nu = 0, 1, 2, \cdots, k)</mrow>
                 </md>

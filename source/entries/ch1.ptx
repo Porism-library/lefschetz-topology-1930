@@ -237,7 +237,7 @@
                 incidence relations are the same. The two figures are very different indeed, yet
                 they have many properties in common; and it is these properties
                 <!-- page 12 (PDF 28) -->
-                that will attract our attention to the exclusion of all others. <m>K_n</m><fn xml:id="ch1-corrected-1">The original prints <m>K^n</m>, an apparent misprint.</fn> may thus be said to embody the structural attributes of <m>\Pi_n</m> to
+                that will attract our attention to the exclusion of all others. <m>K_n</m><fn xml:id="ch1-corrected-1">The original prints <m>K^n</m>, an apparent misprint for <m>K_n</m>.</fn> may thus be said to embody the structural attributes of <m>\Pi_n</m> to
                 the exclusion of those properties which pertain only to the domain of projective
                 or Euclidean geometry.
             </p>
@@ -553,7 +553,7 @@
                 <m>\sigma_n</m> with one of the two classes, by <m>-\sigma_n</m> its association
                 with the other. We also write
                 <m>+\sigma_n = A^0 A^1 \cdots A^n = A^2 A^0 A^1 A^3 \cdots A^n = -A^1 A^0 A^2 \cdots
-                A^n \ldots</m><fn xml:id="ch1-corrected-2">The original prints <m>A_n</m>, an apparent misprint.</fn>, and <m>-\sigma_n = A^1 A^0 A^2 \cdots A^n = -A^0 A^1 \cdots A^n
+                A^n \ldots</m><fn xml:id="ch1-corrected-2">The original prints <m>A_n</m>, an apparent misprint for <m>A^n</m>.</fn>, and <m>-\sigma_n = A^1 A^0 A^2 \cdots A^n = -A^0 A^1 \cdots A^n
                 \ldots</m>. This choice of class is described as <em>orienting</em> the simplex.
             </p>
             <p>
@@ -860,7 +860,7 @@
                 the missing terms being simplexes other than <m>\sigma_{p-2}</m>. Therefore
                 <m>\sigma_{p-2}</m> does not appear in
                 <m>F(A^1 \sigma_{p-2} - A^0 \sigma_{p-2})</m>, and
-                (4) follows.<fn xml:id="ch1-corrected-3">The original prints <q>(12)</q>, an apparent typo.</fn>
+                (4) follows.<fn xml:id="ch1-corrected-3">The original prints <q>(12)</q>, an apparent typo for <q>(4)</q>.</fn>
             </p>
             <p>
                 By combining <xref ref="ch1-prop-15-2" text="custom">II</xref> and
@@ -1341,7 +1341,7 @@
                 </statement>
             </theorem>
             <p>
-                For let a non-redundant<fn xml:id="ch1-corrected-4">The original prints <q>redundent</q>, an apparent typo.</fn> set of homologies
+                For let a non-redundant<fn xml:id="ch1-corrected-4">The original prints <q>redundent</q>, an apparent typo for <q>redundant</q>.</fn> set of homologies
                 <md>
                     A_h = \sum a_{hi}\, y_i \sim 0
                 </md>
@@ -2083,7 +2083,7 @@
                 <m>t = \dfrac{\mu}{m_1}</m> and therefore <m>\beta = \beta_0 + \mu</m>. Any prime
                 factor of <m>m</m> divides <m>\beta_0</m> or <m>\mu</m>. However it cannot divide
                 <m>\beta</m> else it would have to divide both <m>\beta_0</m> and <m>\mu</m>.
-                It follows that <m>\beta</m><fn xml:id="ch1-corrected-5">The original prints <q>If</q>, an apparent typo.</fn> is prime to <m>m</m>.
+                It follows that <m>\beta</m><fn xml:id="ch1-corrected-5">The original prints <q>If</q>, an apparent typo for <q>It</q>.</fn> is prime to <m>m</m>.
             </p>
             <p>
                 We take then all the numbers <m>\beta_h^p</m> prime to <m>m</m>. If we rewrite
@@ -2548,7 +2548,7 @@
             <p>
                 There are now two possibilities:
             </p>
-            <p> I. <em>There are no oriented <m>n</m>-cycles whatever.</em><fn xml:id="ch1-corrected-6">The original prints <q>1.</q>, an apparent typo.</fn> Then
+            <p> I. <em>There are no oriented <m>n</m>-cycles whatever.</em><fn xml:id="ch1-corrected-6">The original prints <q>1.</q>, an apparent typo for <q>I.</q>.</fn> Then
                 <md>
                     R_n(K; L) = 0 \text{ and } R_n(K; L, 2) - R_n(K; L) = 1
                 </md>
@@ -2836,7 +2836,7 @@
             <p>
                 In the following example, communicated to me by A. B. Brown, the circuit is
                 absolute. From one 2-sphere cut <m>p</m> small circular holes; from a
-                second<fn xml:id="ch1-corrected-7">The original prints <q>seeond</q>, an apparent typo.</fn> <m>q</m> holes; where <m>p</m> and <m>q</m> are odd and unequal. Make the
+                second<fn xml:id="ch1-corrected-7">The original prints <q>seeond</q>, an apparent typo for <q>second</q>.</fn> <m>q</m> holes; where <m>p</m> and <m>q</m> are odd and unequal. Make the
                 boundaries of the holes coincide so that if an orientation is given to the circle
                 of coincidence, the corresponding circles on either sphere are uniformly oriented.
                 The result is a 2-circuit with the same properties as in the example above. The
@@ -3491,7 +3491,7 @@
             <p>
                 No answer has been given to this question. It is by no means certain that the
                 answer is affirmative. For accounts which deal with problems of this sort the reader
-                is referred to the Encyklopädie article of Dehn-Heegaard<fn xml:id="ch1-corrected-8">The original prints <q>Heegard</q>, an apparent typo.</fn>
+                is referred to the Encyklopädie article of Dehn-Heegaard<fn xml:id="ch1-corrected-8">The original prints <q>Heegard</q>, an apparent typo for <q>Heegaard</q>.</fn>
                 [2]<!-- XREF: Bibliography, Dehn and Heegaard [2] --> and to the more recent writings
                 of Weyl [<xref ref="bibliography-weyl-3" text="custom">3</xref>], Bilz
                 [<xref ref="bibliography-bilz-1" text="custom">1</xref>], Newman [<xref ref="bibliography-newman-1" text="custom">1</xref>, <xref ref="bibliography-newman-2" text="custom">2</xref>, <xref ref="bibliography-newman-3" text="custom">3</xref>,
@@ -4112,7 +4112,7 @@
                 <m>E'_p</m> is related to <m>E_{p-1}^i</m>, <m>i \leq \beta</m>, like <m>E_p</m>
                 itself and similarly for <m>E''_p</m> and the other faces of <m>E_p</m>, while both
                 <m>E'_p</m> and <m>E''_p</m> are oppositely related to <m>E_{p-1}</m>. Hence we can
-                so orient <m>E_{p-1}</m> that<fn xml:id="ch1-corrected-9">The original prints <m>\eta_{\alpha_p 1}^{p-2}</m>, an apparent misprint.</fn>
+                so orient <m>E_{p-1}</m> that<fn xml:id="ch1-corrected-9">The original prints <m>\eta_{\alpha_p 1}^{p-2}</m>, an apparent misprint for <m>\eta_{\alpha_p 1}^{p-1}</m>.</fn>
                 <!-- The rows end in rows of dots in the original; here each remaining place holds \cdots. -->
                 <md>
                     \zeta^{p-1} = \left\| \begin{matrix} 1 \amp \eta_{11}^{p-1} \amp \cdots \amp \eta_{1\beta}^{p-1} \amp 0 \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ -1 \amp 0 \amp \cdots \amp 0 \amp \eta_{1,\beta+1}^{p-1} \amp \cdots \amp \eta_{1,j}^{p-1} \amp 0 \amp \cdots \\ 0 \amp \eta_{21}^{p-1} \amp \eta_{22}^{p-1} \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp \eta_{\alpha_p 1}^{p-1} \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \amp \cdots \end{matrix} \right\|

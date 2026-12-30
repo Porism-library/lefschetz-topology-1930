@@ -112,7 +112,7 @@
                 the form <m>A^{n-q} \cdots A^{r-1} A^{r+1} \cdots A^p</m>,
                 <m>n - q \lt r \lt p</m>. The <m>\sigma_s</m>'s of which <m>\sigma_{s-1}</m> is a
                 face are obtained by inserting all vertices <m>A^r</m> that are on a cell
-                <m>E_r</m> which is on <m>F(E_{r+1})</m> and has <m>E_{r-1}</m> for face. Since <m>F(E_p)</m> is an absolute <m>M_{p-1}</m><fn xml:id="ch4-corrected-1">The original prints <m>M_p</m>, an apparent misprint.</fn>, the same property belongs to the cells
+                <m>E_r</m> which is on <m>F(E_{r+1})</m> and has <m>E_{r-1}</m> for face. Since <m>F(E_p)</m> is an absolute <m>M_{p-1}</m><fn xml:id="ch4-corrected-1">The original prints <m>M_p</m>, an apparent misprint for <m>M_{p-1}</m>.</fn>, the same property belongs to the cells
                 of its boundary. Therefore <m>F(E_{r+1})</m> is an absolute <m>M_{r+1}</m> and
                 hence a simple circuit. Consequently there are just two cells such as <m>E_r</m>,
                 and two components <m>\sigma_s</m> incident with <m>\sigma_{s-1}</m>, so that
@@ -347,7 +347,7 @@
                 <m>E^{*i}_{q-1}</m>. From <xref ref="ch4-eq-1" text="custom">(1)</xref> applied to
                 <m>E_p \cdot E^{*i}_{q-1}</m> follows that it has for indicatrix
                 <m>\eta_i \beta_s \sigma_{s-1}</m>. Since <m>\beta_s A^{n-q} \sigma_{s-1}</m> is an
-                indicatrix of <m>\mathfrak{E}_s</m> it follows that <m>E_p \cdot \eta_i E^{*i}_{q-1}</m><fn xml:id="ch4-corrected-2">The original prints <m>E^*_{q-1}</m>, an apparent misprint.</fn>
+                indicatrix of <m>\mathfrak{E}_s</m> it follows that <m>E_p \cdot \eta_i E^{*i}_{q-1}</m><fn xml:id="ch4-corrected-2">The original prints <m>E^*_{q-1}</m>, an apparent misprint for <m>E^{*i}_{q-1}</m>.</fn>
                 is positively related to <m>E_p \cdot E^*_q</m>. Therefore
             <!-- Original: (9) -->
             <md xml:id="ch4-eq-9" number="yes">
@@ -1258,7 +1258,7 @@
                     <mrow>\| (\gamma^i_p \cdot \gamma^{*j}_{n-p}) \|</mrow>
                 </md>
                 does not exceed <m>s</m> or <m>t</m>. Assume <m>t \lt s</m>. There exists then a
-                cycle<fn xml:id="ch4-corrected-3">The original prints <m>\Gamma^i_p</m>, an apparent misprint.</fn>
+                cycle<fn xml:id="ch4-corrected-3">The original prints <m>\Gamma^i_p</m>, an apparent misprint for <m>\gamma^i_p</m>.</fn>
                 <md>
                     <mrow>\Gamma_p = \sum x_i \cdot \gamma^i_p \not\approx 0,</mrow>
                 </md>
@@ -1268,7 +1268,7 @@
                 <md>
                     <mrow>\Gamma^*_{n-p} \approx \sum y_j \gamma^{*j}_{n-p}, \quad y_j \text{ rational}.</mrow>
                 </md>
-                Hence by <xref ref="ch4-prop-10-5" text="custom">V of No. 10</xref>,<fn xml:id="ch4-corrected-4">The original prints <m>\gamma_p</m>, an apparent misprint.</fn>
+                Hence by <xref ref="ch4-prop-10-5" text="custom">V of No. 10</xref>,<fn xml:id="ch4-corrected-4">The original prints <m>\gamma_p</m>, an apparent misprint for <m>\Gamma_p</m>.</fn>
                 <!-- PDF 196: the V is italic here. -->
                 <md>
                     <mrow>(\Gamma_p \cdot \Gamma^*_{n-p}) = \sum y_j (\Gamma_p \cdot \gamma^{*j}_{n-p}) = 0,</mrow>
@@ -1591,7 +1591,7 @@
                 plus a chain <m>C'_{p+1}</m> which is on the set of cells of <m>N</m> that meet
                 <m>C_{p+1}</m>. This result is more precise than that of
                 <xref ref="ch2-art-25" text="custom">Ch. II, No. 25</xref> as regards the
-                comparison of the <m>\Gamma</m>'s and<fn xml:id="ch4-corrected-5">The original prints <q><m>\Gamma</m>'</q>, an apparent misprint.</fn> <m>\Delta</m>'s, and that additional precision is needed in the sequel.
+                comparison of the <m>\Gamma</m>'s and<fn xml:id="ch4-corrected-5">The original prints <q><m>\Gamma</m>'</q>, an apparent misprint for <q><m>\Gamma</m>'s</q>.</fn> <m>\Delta</m>'s, and that additional precision is needed in the sequel.
             </p>
         </subsection>
 
@@ -1805,7 +1805,7 @@
         <subsection xml:id="ch4-art-29">
             <title/>
             <p>
-                From the preceding result we shall derive an important consequence<fn xml:id="ch4-corrected-6">The original prints <q>conseqnence</q>, an apparent typo.</fn>.
+                From the preceding result we shall derive an important consequence<fn xml:id="ch4-corrected-6">The original prints <q>conseqnence</q>, an apparent typo for <q>consequence</q>.</fn>.
                 Suppose that <m>C_p</m> is <m>8 \xi</m>-deformed in any manner whatever (after
                 having perhaps been subdivided) into a subchain <m>D_p</m> of
                 <m>\overline{K^\alpha - L}</m>. Let <m>C'_{p+1}</m> and <m>-D'_p</m>, be the
@@ -1835,14 +1835,14 @@
                 </md>
                 But <m>D''_p</m> is not farther than <m>9 \xi \lt \eta(\tfrac{1}{10} \varrho)</m>
                 from <m>F(C_p)</m>, and <m>C^{*\alpha}_q</m> is still nearer to <m>C_q</m>.
-                Therefore the points of <m>D''_p \cdot C^{*\alpha}_q</m> on <m>K - N</m>, if there are any<fn xml:id="ch4-corrected-7">The original prints <q>if there any</q>, an apparent typo.</fn>, are not farther than <m>\tfrac{1}{10} \varrho</m> from <m>G</m>. These points
+                Therefore the points of <m>D''_p \cdot C^{*\alpha}_q</m> on <m>K - N</m>, if there are any<fn xml:id="ch4-corrected-7">The original prints <q>if there any</q>, an apparent typo for <q>if there are any</q>.</fn>, are not farther than <m>\tfrac{1}{10} \varrho</m> from <m>G</m>. These points
                 being also on <m>D''_p</m> would not be farther than <m>9 \xi</m> from
                 <m>F(C_p)</m> and hence the latter would have points on <m>K - N</m> not farther
                 than <m>10 \xi \lt \varrho</m> from <m>G</m>, which contradicts
                 <xref ref="ch4-property-1" text="custom">Property I</xref>.
             </p>
             <p>
-                We have then <m>D''_p \cdot C^{*\alpha}_q \subset N</m>, hence<fn xml:id="ch4-corrected-8">The original prints <m>C^*_q</m>, an apparent misprint.</fn>
+                We have then <m>D''_p \cdot C^{*\alpha}_q \subset N</m>, hence<fn xml:id="ch4-corrected-8">The original prints <m>C^*_q</m>, an apparent misprint for <m>C^{*\alpha}_q</m>.</fn>
                 <md>
                     <mrow>D_p \cdot C^{*\alpha}_q \sim C^\alpha_p \cdot C^{*\alpha}_q \text{ mod } N \text{ on } \mathfrak{N}.</mrow>
                 </md>
@@ -2034,7 +2034,7 @@
                 <md>
                     <mrow>\Gamma_n \cdot E^*_q = E^*_q,</mrow>
                 </md>
-                which implies <xref ref="ch4-eq-33" text="custom">(33)</xref>.<fn xml:id="ch4-corrected-9">The original prints (32), an apparent typo.</fn>
+                which implies <xref ref="ch4-eq-33" text="custom">(33)</xref>.<fn xml:id="ch4-corrected-9">The original prints (32), an apparent typo for (33).</fn>
             </p>
             <p>
                 Let us return now to our problem. As the argument of
@@ -2284,7 +2284,7 @@
                     <xref ref="ch4-art-35" text="custom">No. 35</xref>,
                     <m>G = \sum G^i</m> a sum of disjointed closed sets. Then the intersection
                     cycle <m>\Gamma_0 = \sum \Gamma^i_0</m>, <m>\Gamma^i_0 \subset \mathfrak{N}^i</m>
-                    (<m>\mathfrak{N}^i</m> as in <xref ref="ch4-art-35" text="custom">No. 35</xref>).<fn xml:id="ch4-corrected-10">The original prints No. 34, an apparent typo.</fn>
+                    (<m>\mathfrak{N}^i</m> as in <xref ref="ch4-art-35" text="custom">No. 35</xref>).<fn xml:id="ch4-corrected-10">The original prints No. 34, an apparent typo for 35.</fn>
                     Hence <m>(\Gamma_0) = (C_p \cdot C_q) = \sum (\Gamma^i_0)</m>. Of more importance
                     however is the fact that <em>now instead of one index characteristic of the
                     intersection, we have as many as there are sets <m>G^i</m></em>. Each index
@@ -2371,7 +2371,7 @@
                 <em>If the <m>h</m>'s are replaced by any set of <m>\nu</m> distinct integers the
                 intersection is unchanged.</em> For with obvious meaning of all symbols, by the
                 associative law and the result of
-                <xref ref="ch4-art-36" text="custom">No. 36</xref>,<fn xml:id="ch4-corrected-11">The original prints <m>q_i+1</m>, an apparent misprint.</fn>
+                <xref ref="ch4-art-36" text="custom">No. 36</xref>,<fn xml:id="ch4-corrected-11">The original prints <m>q_i+1</m>, an apparent misprint for <m>q_{i+1}</m>.</fn>
                 <md>
                     <mrow>\Gamma_s \amp \sim [\cdots] \cdot [C^{h_i}_{q_i} \cdot C^{h_{i+1}}_{q_{i+1}}] \cdot [\cdots]</mrow>
                     <mrow>\amp \sim [\cdots] \cdot [C^{h_{i+1}}_{q_i} \cdot C^{h_i}_{q_{i+1}}] \cdot [\cdots].</mrow>
@@ -2645,7 +2645,7 @@
                     <mrow>(G^i \cdot A) = +1, \quad (\overset{\frown}{G^i \cdot A}) = +1</mrow>
                 </md>
                 <!-- page 202 (PDF 218) -->
-                when <m>A \subset G^i</m><fn xml:id="ch4-corrected-12">The original prints <m>G_i</m>, an apparent misprint.</fn>, for every <m>i</m>. Then
+                when <m>A \subset G^i</m><fn xml:id="ch4-corrected-12">The original prints <m>G_i</m>, an apparent misprint for <m>G^i</m>.</fn>, for every <m>i</m>. Then
                 <xref ref="ch4-eq-40" text="custom">(40)</xref> will hold, and hence
                 <xref ref="ch4-eq-36" text="custom">(36)</xref>. <em>We have therefore proved that
                 the Kronecker index does not depend upon the particular choice of complex
@@ -2823,7 +2823,7 @@
                 <m>C^*_q \cdot F(E^{**h})</m>. Hence <m>C_{p+1}</m> will not meet
                 <m>F(C^*_q \cdot E^{**h}) = C^*_q \cdot F(E^{**h}) + (-1)^s F(C^*_q) \cdot E^{**h}</m>.
                 From the theorem of <xref ref="ch4-art-39" text="custom">No. 39</xref> follows once
-                more<fn xml:id="ch4-corrected-13">The original prints <m>(C_p - C^\beta_p \cdot (C^*_q</m>, an apparent misprint.</fn>
+                more<fn xml:id="ch4-corrected-13">The original prints <m>(C_p - C^\beta_p \cdot (C^*_q</m>, an apparent misprint for <m>((C_p - C^\beta_p) \cdot (C^*_q</m>.</fn>
                 <md>
                     <mrow>((C_p - C^\beta_p) \cdot (C^*_q \cdot E^{**h}_{n-s})) = 0,</mrow>
                 </md>

@@ -334,7 +334,7 @@
             </p>
             <p>
                 It may likewise be shown by considerations analogous to those of
-                <xref ref="ch2-art-49" text="custom">Ch. II, No. 49</xref> that (c) is equivalent to<fn xml:id="ch3-corrected-1">The original prints <q>ist</q>, an apparent typo.</fn>
+                <xref ref="ch2-art-49" text="custom">Ch. II, No. 49</xref> that (c) is equivalent to<fn xml:id="ch3-corrected-1">The original prints <q>ist</q>, an apparent typo for <q>is</q>.</fn>
             </p>
             <p>
                 (c') <m>Tv(E_p) = E_{n-p} + E_{n-p-1}</m> where <m>E_{n-p-1}</m> is on the boundary
@@ -662,7 +662,7 @@
                 <m>n + 1</m> cells of <m>K</m> corresponding to the total set are all mutually
                 incident. Then <m>Lk(E'_q)_{K'}</m> has the structure of a simplicial subdivision
                 of the sum of all closed <m>(n - q - 1)</m>-simplexes obtained by writing down
-                <em>all</em> vertices in parentheses. Let <m>K_{n-q-1}</m> be that sum<fn xml:id="ch3-corrected-2">The original prints <m>K_{n-p-1}</m>, an apparent misprint.</fn>. It is
+                <em>all</em> vertices in parentheses. Let <m>K_{n-q-1}</m> be that sum<fn xml:id="ch3-corrected-2">The original prints <m>K_{n-p-1}</m>, an apparent misprint for <m>K_{n-q-1}</m>.</fn>. It is
                 obtained as follows: (a) Construct the complex <m>K^i</m> sum of all simplexes
                 obtained by filling in the <m>i</m>-th parenthesis, for example all simplexes
                 <m>(A^{s+1} \cdots A^{t-1})</m>. (b) Take the join <m>(K^1, K^2)</m> then the join
@@ -1534,7 +1534,7 @@
                 oriented concordantly with the orientation of <m>K - L</m>. In the first case we
                 then have both <m>E^*_{n-p}</m> and <m>E_n</m> oriented by
                 <m>\beta_n A^0 A^1 \cdots A^n</m> so that
-                <m>\beta_0 = \beta_n \beta_{n-0} = \beta_n^2 = 1</m><fn xml:id="ch3-corrected-3">The original prints <m>\beta_o = \beta_n \beta_{n-o}</m>, an apparent misprint.</fn>, i. e. every vertex of
+                <m>\beta_0 = \beta_n \beta_{n-0} = \beta_n^2 = 1</m><fn xml:id="ch3-corrected-3">The original prints <m>\beta_o = \beta_n \beta_{n-o}</m>, an apparent misprint for <m>\beta_0 = \beta_n \beta_{n-0}</m>.</fn>, i. e. every vertex of
                 <m>K</m> is taken with a plus sign. In like manner the case <m>p = n</m> yields the
                 result that the vertices of <m>K^*</m> must be taken with the plus sign.
             </p>
@@ -1761,7 +1761,7 @@
                 <m>E_{p+1}</m> of its star. Their duals <m>E^*_{n-p}</m>, <m>E^*_{n-p-1}</m> are
                 then incident cells of <m>K^* - \Phi</m> and <em>vice versa.</em> Hence the
                 fundamental matrix equation <xref ref="ch3-eq-2" text="custom">(2)</xref> and the
-                reasoning of <xref ref="ch3-art-28" text="custom">No. 28</xref><fn xml:id="ch3-corrected-4">The original prints No. 29, an apparent typo.</fn> are applicable as
+                reasoning of <xref ref="ch3-art-28" text="custom">No. 28</xref><fn xml:id="ch3-corrected-4">The original prints No. 29, an apparent typo for 28.</fn> are applicable as
                 between the boundary relations of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m> and
                 those of <m>K^*</m> mod <m>\Phi</m>. They yield here
                 <!-- Original: (5), (6) -->
@@ -1791,7 +1791,7 @@
                 since <m>\mathfrak{F}</m> consists of the cells common to <m>\mathfrak{K}</m> and
                 <m>L^2</m>. Finally if <m>C_p \sim 0</m> on <m>K - L^1</m> mod <m>L^2</m>, the same
                 reasoning applied to the <m>C_{p+1}</m> which it bounds mod <m>L^2</m>, shows that
-                <m>C''_p</m> bounds a subchain of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m>. It follows as in <xref ref="ch2-sec-4" text="custom">Ch. II, § 4</xref><fn xml:id="ch3-corrected-5">The original prints <q>If</q>, an apparent typo.</fn>, that <em>the
+                <m>C''_p</m> bounds a subchain of <m>\mathfrak{K}</m> mod <m>\mathfrak{F}</m>. It follows as in <xref ref="ch2-sec-4" text="custom">Ch. II, § 4</xref><fn xml:id="ch3-corrected-5">The original prints <q>If</q>, an apparent typo for <q>It</q>.</fn>, that <em>the
                 homology characters of <m>K - L^1</m> mod <m>L^2</m> and <m>\mathfrak{K}</m> mod
                 <m>\mathfrak{F}</m> are the same.</em>
             </p>

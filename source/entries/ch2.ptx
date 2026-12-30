@@ -195,7 +195,7 @@
             </p>
             <p>
                 <em>Every one of the above classes is a modulus.</em> Again if <m>C_p^i</m> is a
-                singular chain on <m>A</m>, image of the non-singular chain <m>c_p^i</m><fn xml:id="ch2-corrected-1">The original prints <m>C_p^i</m>, an apparent misprint.</fn>, then <m>\sum t_i\, C_p^i</m> is a chain on <m>A</m>, image of
+                singular chain on <m>A</m>, image of the non-singular chain <m>c_p^i</m><fn xml:id="ch2-corrected-1">The original prints <m>C_p^i</m>, an apparent misprint for <m>c_p^i</m>.</fn>, then <m>\sum t_i\, C_p^i</m> is a chain on <m>A</m>, image of
                 <m>\sum t_i\, c_p^i</m>. Furthermore from <xref ref="ch2-eq-2" text="custom">(2)</xref>
                 follows
                 <md>
@@ -864,7 +864,7 @@
                 lie from suitably chosen points interior to the 2-cells, such as the point
                 <m>A</m> of the figure, and then <q>smooth out</q> the resulting deformation of
                 <m>K_1</m> on the 0- and 1-cells of <m>K_2</m>, introducing new vertices where
-                necessary, so that each 1-cell of the final deformation of <m>K_1</m>, covers<fn xml:id="ch2-corrected-2">The original prints <m>K</m>, an apparent misprint.</fn> exactly one 1-cell of <m>K_2</m>. Of course the points
+                necessary, so that each 1-cell of the final deformation of <m>K_1</m>, covers<fn xml:id="ch2-corrected-2">The original prints <m>K</m>, an apparent misprint for <m>K_1</m>.</fn> exactly one 1-cell of <m>K_2</m>. Of course the points
                 <m>A</m> must not lie on <m>K_1</m>. But in the fact that <m>K_1</m> may very
                 well fill the whole of a 2-cell of <m>K_2</m>, as shown by Peano curves, for
                 example, lies a real difficulty which renders the proof not wholly elementary.
@@ -1582,7 +1582,7 @@
                 Now <m>E_p + E'_p + \mathfrak{D}</m> is a singular <m>H_p</m> image of the
                 boundary of the deformation complex of an <m>\overline{E}_p</m>, and
                 <m>d(H_p)</m> tends to zero with <m>\varepsilon', \xi, \zeta</m>. Since <m>K</m>
-                is locally connected<fn xml:id="ch2-corrected-3">The original prints <q>connnected</q>, an apparent typo.</fn> we can so choose these three quantities that <m>H_p</m>
+                is locally connected<fn xml:id="ch2-corrected-3">The original prints <q>connnected</q>, an apparent typo for <q>connected</q>.</fn> we can so choose these three quantities that <m>H_p</m>
                 bounds on <m>K</m> a cell <m>\mathfrak{E}_{p+1}</m> whose diameter
                 <m>\lt \varepsilon</m>, and that, furthermore, this be the case for all spheres
                 analogous to <m>H_p</m>. The set of all cells <m>\mathfrak{E}</m> plus the
@@ -1957,7 +1957,7 @@
                 (<xref ref="ch2-art-25" text="custom">No. 25</xref>). The associated deformations
                 impressed upon <m>F</m> never make it leave <m>N</m>. Hence
                 <m>D'_{p+1} \to -C_p</m> mod <m>N</m>, <m>C_p \sim 0</m> mod <m>N</m>, hence mod
-                <m>F</m> on itself<fn xml:id="ch2-corrected-4">The original prints <q>tself</q>, an apparent typo.</fn> which is impossible since it would have to bound a proper
+                <m>F</m> on itself<fn xml:id="ch2-corrected-4">The original prints <q>tself</q>, an apparent typo for <q>itself</q>.</fn> which is impossible since it would have to bound a proper
                 <m>(p + 1)</m>-subchain of itself (<xref ref="ch2-art-17" text="custom">No.
                 17</xref>) and none exists. This proves the lemma.
             </p>
@@ -2445,7 +2445,7 @@
                 The preceding results point to the possibility of extending the scope of our
                 combinatorial machinery. To return again to the anchor ring, when our initial
                 rectangle is turned into the ring we have a system consisting of the cells
-                <m>E_0</m>, <m>E_1^1</m>, <m>E_1^2</m>, <m>E_2</m>, with the boundary relations<fn xml:id="ch2-corrected-5">The original prints <m>E</m>, an apparent misprint.</fn>
+                <m>E_0</m>, <m>E_1^1</m>, <m>E_1^2</m>, <m>E_2</m>, with the boundary relations<fn xml:id="ch2-corrected-5">The original prints <m>E</m>, an apparent misprint for <m>E_1^2</m>.</fn>
                 <md>
                     E_0 \to 0, \quad E_1^1 \to 0, \quad E_1^2 \to 0, \quad E_2 \to 0,
                 </md>
@@ -2530,7 +2530,7 @@
             <p>
                 Ordinary cells and spheres are also combinatorial, and conversely, for
                 <m>n \lt 3</m>.
-                Poincaré<fn xml:id="ch2-corrected-6">The original prints <q>Poinaré</q>, an apparent typo.</fn> <xref ref="bibliography-poincare-7" text="custom">[7]</xref>, however,
+                Poincaré<fn xml:id="ch2-corrected-6">The original prints <q>Poinaré</q>, an apparent typo for <q>Poincaré</q>.</fn> <xref ref="bibliography-poincare-7" text="custom">[7]</xref>, however,
                 has given an example of a combinatorial <m>H_3</m> which is not an ordinary
                 sphere and from this we can construct any number of others
                 (<xref ref="ch2-art-48" text="custom">No. 48</xref>).
@@ -2807,7 +2807,7 @@
                 <md>
                     (F(\sigma_0), \sigma'_q) = \sigma'_q; \qquad (\sigma_p, F(\sigma'_0)) = \sigma_p.
                 </md>
-                In other words if <m>A</m> is a point<fn xml:id="ch2-corrected-7">The original prints <m>C_q</m>, an apparent misprint.</fn>
+                In other words if <m>A</m> is a point<fn xml:id="ch2-corrected-7">The original prints <m>C_q</m>, an apparent misprint for <m>C'_q</m>.</fn>
                 <!-- Original: (9'), one label for the two lines joined by a brace -->
                 <md xml:id="ch2-eq-9-prime">
                     \begin{cases} (C_p, A) \to (F(C_p), A) + (-1)^{p+1} C_p, \\ (A, C'_q) \to C'_q + (A, F(C'_q)). \end{cases} \tag{9'}
