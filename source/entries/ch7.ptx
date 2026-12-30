@@ -44,7 +44,7 @@
             spaces the coincidence and fixed point formulas of
             <xref ref="ch6" text="custom">Ch. VI</xref>, obtaining what we believe to be a
             basic and final theorem in that direction
-            (<xref ref="ch7-art-62" text="custom">No. 62</xref><fn xml:id="ch7-corrected-1">The original prints No. 61, an apparent typo.</fn>). Our general coincidence
+            (<xref ref="ch7-art-62" text="custom">No. 62</xref><fn xml:id="ch7-corrected-1">The original prints No. 61, an apparent typo for 62.</fn>). Our general coincidence
             formula is thus one of the most important and most general formulas in topology.
         </p>
         <p>
@@ -784,7 +784,7 @@
                 is a cycle on <m>K^i</m> which has among its cells <m>E^{i\alpha}_p</m> none that
                 is first cell of a <m>\Gamma^{i\beta}_p</m> or <m>\Delta^{i\beta}_p</m>. Therefore
                 in the expression of <m>\Gamma^1_p</m> there enter no cells <m>E^{i\alpha}_p</m>,
-                hence <m>\Gamma^1_p \subset K^{i-1}</m>. Repeating the reasoning we find in general<fn xml:id="ch7-corrected-2">The original prints <m>K_{i-h-1}</m>, an apparent misprint.</fn>
+                hence <m>\Gamma^1_p \subset K^{i-1}</m>. Repeating the reasoning we find in general<fn xml:id="ch7-corrected-2">The original prints <m>K_{i-h-1}</m>, an apparent misprint for <m>K^{i-h-1}</m>.</fn>
                 <md>
                     <mrow>\Gamma^{h+1}_p = \Gamma^h_p - \sum_\beta x_{i-h, \beta} \Gamma^{i-h, \beta}_p - \sum_\beta y_{i-h, \beta} \Delta^{i-h, \beta}_p \subset K^{i-h-1};</mrow>
                     <mrow>\Gamma^0_p = \Gamma_p; \qquad \Gamma^i_p = 0.</mrow>
@@ -1298,7 +1298,7 @@
                 <statement>
                     <p>
                         The bases <m>\{\Gamma^\alpha_p\}</m>, <m>\{G^\alpha_{n-p}\}</m> may be so
-                        chosen that<fn xml:id="ch7-corrected-3">The original prints <m>G^\alpha_{n-p}</m>, an apparent misprint.</fn>
+                        chosen that<fn xml:id="ch7-corrected-3">The original prints <m>G^\alpha_{n-p}</m>, an apparent misprint for <m>G^\beta_{n-p}</m>.</fn>
                         <md>
                             <mrow xml:id="ch7-eq-16" number="yes">(\Gamma^\alpha_p \cdot G^\beta_{n-p}) = \delta_{\alpha\beta}.</mrow>
                         </md>
@@ -1998,7 +1998,7 @@
                 if <m>P'</m> were any other we would have <m>d(P, P^i) = d(P', P^i)</m>, and since
                 <m>\{P^i\}</m> is everywhere dense on <m>L</m>, this can only occur if
                 <m>P = P'</m>. Thus we pass from <m>L</m> to <m>\mathfrak{L}</m> by a
-                transformation <m>T</m> which is one-to-one. From the definition<fn xml:id="ch7-corrected-4">The original prints <q>difinition</q>, an apparent typo.</fn> of distance it
+                transformation <m>T</m> which is one-to-one. From the definition<fn xml:id="ch7-corrected-4">The original prints <q>difinition</q>, an apparent typo for <q>definition</q>.</fn> of distance it
                 follows readily that <m>d(P, P^i)</m> is a continuous function of <m>P</m>, hence
                 <m>T</m> is continuous. Since <m>L</m> is compact, by a well known theorem in real
                 variables <m>T^{-1}</m> is likewise continuous, hence <m>T</m> is a
@@ -2213,7 +2213,7 @@
                 <statement>
                     <p>
                         Every infinite chain on the compact metric space <m>L</m> is reducible by
-                        subdivision<fn xml:id="ch7-corrected-5">The original prints <q>subdivion</q>, an apparent typo.</fn>, section, deformation to a subchain of the fundamental complex
+                        subdivision<fn xml:id="ch7-corrected-5">The original prints <q>subdivion</q>, an apparent typo for <q>subdivision</q>.</fn>, section, deformation to a subchain of the fundamental complex
                         <m>K</m>.
                     </p>
                 </statement>
@@ -2403,11 +2403,11 @@
                 <m>j</m> increases indefinitely with <m>i</m>. By extending each <m>D</m> down along
                 the projecting lines of <m>K</m>, it is a simple matter to replace
                 <m>\{\Gamma^i_p\}</m> by a cycle <m>\{\Delta^{h_i}_p\}</m>,
-                <m>\Delta^{h_i}_p \subset \Phi^{h_i}</m>, such that the corresponding<fn xml:id="ch7-corrected-6">The original prints <m>D'^{h_i}_p</m>, an apparent misprint.</fn>
+                <m>\Delta^{h_i}_p \subset \Phi^{h_i}</m>, such that the corresponding<fn xml:id="ch7-corrected-6">The original prints <m>D'^{h_i}_p</m>, an apparent misprint for <m>D'^{h_i}_{p+1}</m>.</fn>
                 <md>
                     <mrow>D'^{h_i}_{p+1} \to \Delta^{h_i}_p - \Delta^{h_{i+1}}_p</mrow>
                 </md>
-                is on <m>\overline{N^{h_i} - N^{h_{i+1}}}</m>. Then<fn xml:id="ch7-corrected-7">The original prints <m>D'^{h_i}_p</m>, an apparent misprint.</fn>
+                is on <m>\overline{N^{h_i} - N^{h_{i+1}}}</m>. Then<fn xml:id="ch7-corrected-7">The original prints <m>D'^{h_i}_p</m>, an apparent misprint for <m>D'^{h_i}_{p+1}</m>.</fn>
                 <md>
                     <mrow>\Gamma_{p+1} = \sum D'^{h_i}_{p+1}</mrow>
                 </md>
@@ -2528,7 +2528,7 @@
                     If <m>\rho(\varepsilon)</m> is any particular homology invariant defined for
                     (finite) <m>\varepsilon</m>-chains, they set
                     <m>\rho(L) = \lim_{\varepsilon \to 0} \rho(\varepsilon)</m>. An equivalent
-                    procedure<fn xml:id="ch7-corrected-8">The original prints <q>precedure</q>, an apparent typo.</fn> is to take <m>\rho(L) = \lim_{i \to +\infty} \rho(\Phi^i)</m>. We
+                    procedure<fn xml:id="ch7-corrected-8">The original prints <q>precedure</q>, an apparent typo for <q>procedure</q>.</fn> is to take <m>\rho(L) = \lim_{i \to +\infty} \rho(\Phi^i)</m>. We
                     have shown <xref ref="bibliography-lefschetz-14" text="custom">[14]</xref>
                     that the Betti numbers thus obtained are the same as those derived from
                     rational (not integral) chains by infinite chains or Vietoris cycles, whenever
@@ -3084,7 +3084,7 @@
             </lemma>
             <p>
                 This follows from the fact that <m>E_r</m> is an <m>r</m>-cell, and that
-                <m>G_{r-p-1}</m>, a cycle of dimension <m>\gt 0</m> on <m>E_r</m>, bounds a chain <m>g_{r-p}</m><fn xml:id="ch7-corrected-9">The original prints <m>g_{p-1}</m>, an apparent misprint.</fn> on the cell.
+                <m>G_{r-p-1}</m>, a cycle of dimension <m>\gt 0</m> on <m>E_r</m>, bounds a chain <m>g_{r-p}</m><fn xml:id="ch7-corrected-9">The original prints <m>g_{p-1}</m>, an apparent misprint for <m>g_{r-p}</m>.</fn> on the cell.
             </p>
             <!-- page 343 (PDF 359) -->
             <!-- Original: Lemma II -->
@@ -3797,7 +3797,7 @@
                 returned to <m>N^{i-1}</m>. Therefore it will result in first lowering
                 <m>t^0_i</m> to <m>t^0_{i-1}</m>, then <m>t^1_i</m> to <m>t^1_{i-1}</m>, etc. Thus
                 if <m>\{t^p_{i-1}\}</m>, <m>\{t^p_i\}</m> are two consecutive sets there can be
-                found an <m>N^{0i}</m> whose set <m>\{t^p\}</m> is as follows:<fn xml:id="ch7-corrected-10">The original prints <m>i \gt q</m>, an apparent misprint.</fn><fn xml:id="ch7-corrected-11">The original prints <m>i \lt q</m>, an apparent misprint.</fn>
+                found an <m>N^{0i}</m> whose set <m>\{t^p\}</m> is as follows:<fn xml:id="ch7-corrected-10">The original prints <m>i \gt q</m>, an apparent misprint for <m>p \gt q</m>.</fn><fn xml:id="ch7-corrected-11">The original prints <m>i \lt q</m>, an apparent misprint for <m>p \lt q</m>.</fn>
                 <md>
                     <mrow>t^p = t^p_{i-1}, \quad p \lt q; \qquad t^p = t^p_i, \quad p \gt q;</mrow>
                 </md>
